@@ -2782,6 +2782,66 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Juvita Thapa",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Senior Manager (crew management)",
+  "department": "Crewing/Manning",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Oversees vessels and critical crew changes for ships managed with Ardmore Shipping, Ireland.",
+  "total_experience_years": 34,
+  "sea_experience_years": null,
+  "shore_experience_years": 34,
+  "experience_note": "Career began in 1992 as a Trainee Personnel Officer with Univan Ship Management; 'three-decade career' per the May 2026 report.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Univan Ship Management",
+    "title": "Trainee Personnel Officer, rising to leadership roles",
+    "start_year": 1992,
+    "end_year": 2016,
+    "note": "Univan merged with Anglo-Eastern in 2016."
+   },
+   {
+    "company": "Anglo-Eastern",
+    "title": "Senior Manager",
+    "start_year": 2016,
+    "end_year": null,
+    "note": null
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Honoured at the WIMCA 2026 awards in Mumbai (16 May 2026); her office and nationality are not stated."
+  },
+  "profile_summary": "As of May 2026, Senior Manager at Anglo-Eastern, recognised for 'Excellence in People Management' at Marex Media's Women in Maritime awards. Began in 1992 as a Trainee Personnel Officer with Univan Ship Management and continued after the 2016 merger with Anglo-Eastern; oversees vessels and critical crew changes in collaboration with Ardmore Shipping.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://new.marexmedia.com/2026/05/25/inclusive-leadership-gains-momentum/",
+    "type": "press",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "juvita-thapa-8df9a747",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": "30+",
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [
+   "Univan Ship Management"
+  ],
+  "companies_in_bio": [
+   "Univan"
+  ]
+ },
+ {
   "full_name": "Kapil Kharkwal",
   "current_company": "Anglo-Eastern",
   "current_title": "Fleet Manager",
@@ -4806,6 +4866,11 @@
    {
     "url": "https://www.angloeastern.com/news-and-insights/",
     "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://new.marexmedia.com/2026/05/25/inclusive-leadership-gains-momentum/",
+    "type": "press",
     "accessed": "2026-12-14"
    }
   ],
@@ -12023,6 +12088,47 @@
   "previous_companies": [
    "Bernhard Schulte Shipmanagement"
   ],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Shaviya Sharma",
+  "current_company": "Dockendale Ship Management",
+  "current_title": "Head of Procurement, Dockendale Ship Management Group",
+  "department": "Purchasing/Procurement",
+  "seniority": "Head/GM",
+  "office_city": "Dubai",
+  "office_country": "United Arab Emirates",
+  "vessel_types": [],
+  "responsibility": "Leads group procurement with a cross-border team in four countries; reported spend of more than $360M across 1,000+ vessels.",
+  "total_experience_years": 17,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "'Over 17 years of experience across shipping, logistics, and construction' (May 2026 report).",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Based in Dubai; honoured at the WIMCA 2026 awards in Mumbai (16 May 2026). Nationality is not stated."
+  },
+  "profile_summary": "As of May 2026, Head of Procurement at Dockendale Ship Management Group, based in Dubai, recognised for 'Exceptional Professional Achievement in Maritime' at Marex Media's Women in Maritime awards. Over 17 years across shipping, logistics and construction; built procurement functions and leads a team across four countries.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://new.marexmedia.com/2026/05/25/inclusive-leadership-gains-momentum/",
+    "type": "press",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "shaviya-sharma-d4770727",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": "15-20",
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
   "companies_in_bio": []
  },
  {
@@ -30153,6 +30259,47 @@
   "id": "rajat-marwaha-705f047c",
   "role_family": "HSEQ / DPA",
   "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Rinku Vats",
+  "current_company": "NYK Shipmanagement",
+  "current_title": "Head of Maritime Insurance and Claims Management",
+  "department": "Legal/Insurance/Claims",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Leads legal and claims functions for the fleet: high-value litigation, casualty response and regulatory compliance; works with P&I Clubs and insurers.",
+  "total_experience_years": 23,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "'Over 23 years of experience across shipping, logistics, and insurance' (May 2026 report).",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Honoured at the WIMCA 2026 awards in Mumbai (16 May 2026); her office and nationality are not stated."
+  },
+  "profile_summary": "As of May 2026, Head of Maritime Insurance and Claims Management at NYK Ship Management, recognised for 'Excellence in Operational Impact' at Marex Media's Women in Maritime awards. Over 23 years across shipping, logistics and insurance; has led legal and claims functions for large fleets.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://new.marexmedia.com/2026/05/25/inclusive-leadership-gains-momentum/",
+    "type": "press",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "rinku-vats-f9dee3ab",
+  "role_family": "Insurance / Claims / Legal",
+  "experience_band": "20-30",
   "target_company": true,
   "based_in_india": false,
   "previous_companies": [],

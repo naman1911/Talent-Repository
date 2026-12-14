@@ -1,18 +1,18 @@
 # Build report
 
-Built on 2026-12-14. **826 people** from 1169 input records (328 merged as duplicates, 15 rejected, 0 suppressed).
+Built on 2026-12-14. **829 people** from 1173 input records (329 merged as duplicates, 15 rejected, 0 suppressed).
 
 ## Coverage
 
-- With total experience in years: 104
-- With career history: 320
+- With total experience in years: 107
+- With career history: 321
 - With a public LinkedIn URL: 113
 
 ## By company
 
 | Company | People |
 |---|---:|
-| Anglo-Eastern | 151 |
+| Anglo-Eastern | 152 |
 | Executive Ship Management | 149 |
 | Synergy Marine Group | 131 |
 | Hafnia | 83 |
@@ -20,8 +20,8 @@ Built on 2026-12-14. **826 people** from 1169 input records (328 merged as dupli
 | Bernhard Schulte Shipmanagement | 75 |
 | Wallem Group | 24 |
 | TORM | 20 |
+| NYK Shipmanagement | 17 |
 | V.Group (V.Ships) | 17 |
-| NYK Shipmanagement | 16 |
 | OSM Thome | 16 |
 | Scorpio Marine Management | 13 |
 | Wilhelmsen Ship Management | 9 |
@@ -35,6 +35,7 @@ Built on 2026-12-14. **826 people** from 1169 input records (328 merged as dupli
 | Pacific Basin | 2 |
 | Apeejay Shipping | 1 |
 | BW Maritime | 1 |
+| Dockendale Ship Management | 1 |
 | K Line Ship Management | 1 |
 | Maersk Tankers | 1 |
 | NSK Ship Management (India) Pvt Ltd | 1 |
@@ -43,8 +44,8 @@ Built on 2026-12-14. **826 people** from 1169 input records (328 merged as dupli
 
 | Role family | People |
 |---|---:|
-| Fleet / Technical Manager | 148 |
-| Crewing / Marine HR | 118 |
+| Fleet / Technical Manager | 149 |
+| Crewing / Marine HR | 119 |
 | Leadership | 110 |
 | HSEQ / DPA | 86 |
 | Technical Superintendent / Vessel Manager | 70 |
@@ -57,7 +58,7 @@ Built on 2026-12-14. **826 people** from 1169 input records (328 merged as dupli
 | Commercial / Chartering | 15 |
 | Finance / Accounts | 12 |
 | Purchasing / Procurement | 12 |
-| Insurance / Claims / Legal | 8 |
+| Insurance / Claims / Legal | 9 |
 | IT / Digital | 8 |
 | Vetting | 7 |
 | Electrical / Automation Superintendent | 3 |
@@ -66,11 +67,11 @@ Built on 2026-12-14. **826 people** from 1169 input records (328 merged as dupli
 
 | Country | People |
 |---|---:|
-| Unknown | 325 |
+| Unknown | 327 |
 | India | 260 |
 | Singapore | 126 |
 | Hong Kong | 37 |
-| United Arab Emirates | 14 |
+| United Arab Emirates | 15 |
 | Philippines | 10 |
 | Cyprus | 9 |
 | Indonesia | 8 |
@@ -92,14 +93,14 @@ Built on 2026-12-14. **826 people** from 1169 input records (328 merged as dupli
 
 | City | People |
 |---|---:|
-| Unknown | 394 |
+| Unknown | 396 |
 | Mumbai | 128 |
 | Singapore | 126 |
 | Hong Kong | 37 |
 | Chennai | 33 |
 | Kochi | 19 |
+| Dubai | 14 |
 | Lonavala | 14 |
-| Dubai | 13 |
 | Karjat | 8 |
 | Delhi | 7 |
 | Pune | 7 |
@@ -132,7 +133,7 @@ Built on 2026-12-14. **826 people** from 1169 input records (328 merged as dupli
 
 | India connection | People |
 |---|---:|
-| unverified | 497 |
+| unverified | 500 |
 | confirmed | 250 |
 | likely | 79 |
 
@@ -141,7 +142,7 @@ Built on 2026-12-14. **826 people** from 1169 input records (328 merged as dupli
 | Confidence | People |
 |---|---:|
 | high | 457 |
-| medium | 237 |
+| medium | 240 |
 | low | 132 |
 
 ## Input files
@@ -165,6 +166,7 @@ Built on 2026-12-14. **826 people** from 1169 input records (328 merged as dupli
 | raw/r3_synergy_articles.json | 14 |
 | raw/r4_appointments.json | 118 |
 | raw/r4_india_press.json | 81 |
+| raw/r4_press_extra.json | 4 |
 | raw/site_anglo_eastern.json | 10 |
 | raw/site_anglo_eastern_magazine.json | 49 |
 | raw/site_anglo_eastern_news.json | 51 |

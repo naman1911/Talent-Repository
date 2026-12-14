@@ -295,5 +295,16 @@
     "segments": ["Bulk Carrier"],
     "website": "https://www.apeejayshipping.com",
     "team_pages": []
+  },
+  {
+    "name": "Dockendale Ship Management",
+    "slug": "dockendale",
+    "priority": 3,
+    "aliases": ["Dockendale", "Dockendale Ship Management Group", "Dockendale Ship Management DMCC"],
+    "hq": "Dubai",
+    "india_offices": [],
+    "segments": ["Bulk Carrier"],
+    "website": "",
+    "team_pages": []
   }
 ]
