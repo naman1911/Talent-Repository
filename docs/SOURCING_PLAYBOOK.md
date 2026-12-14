@@ -123,6 +123,5 @@ shows names, headlines and locations. These are recorded with
 ## Target companies
 
 `data/companies.json` lists the companies, their aliases (used to normalise
-employer names) and India offices. "ASM" in the original brief was taken to
-mean Anglo-Eastern Ship Management — correct the file if another company was
-meant.
+employer names) and India offices. "ASM" in the original brief means
+Anglo-Eastern Ship Management (confirmed).

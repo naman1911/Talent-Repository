@@ -55,7 +55,7 @@
     "name": "Anglo-Eastern",
     "slug": "anglo-eastern",
     "priority": 1,
-    "note": "Assumed to be the 'ASM' in the brief (Anglo-Eastern Ship Management). Confirm with HR.",
+    "note": "The 'ASM' in the brief: Anglo-Eastern Ship Management (confirmed by HR, December 2026).",
     "aliases": ["Anglo Eastern", "Anglo-Eastern Ship Management", "Anglo Eastern Ship Management", "Anglo-Eastern Univan Group", "Anglo-Eastern Ship Management (India)", "Anglo-Eastern Ship Management India", "AESM", "ASM", "Anglo-Eastern Group", "Anglo-Eastern Maritime Academy", "Anglo-Eastern Maritime Training Centre", "Anglo-Eastern Shipmanagement"],
     "hq": "Hong Kong",
     "india_offices": ["Mumbai", "Delhi NCR", "Chennai", "Kochi", "Kolkata", "Karjat (AEMA)"],
