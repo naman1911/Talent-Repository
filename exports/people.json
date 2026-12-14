@@ -7683,29 +7683,34 @@
   "office_city": null,
   "office_country": null,
   "vessel_types": [],
-  "responsibility": null,
+  "responsibility": "EU ETS compliance for BSM-managed vessels: emission data monitoring, collection and correction, preparing emission-allowance declarations and tracking EUA receivables against exposure; the 2023 piece, a first-person article for which he is the named contact, describes working directly with the European Commission's Directorate-General for Climate Action on the EU ETS rules and introduces BSM's Carbon Compliance Services.",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": null,
+  "experience_note": "No experience figures stated.",
   "sea_rank": null,
   "career_history": [],
   "education": [],
   "certifications": [],
   "india_connection": {
    "status": "unverified",
-   "evidence": null
+   "evidence": "Articles give no office location, nationality, institute or certificate for him."
   },
-  "profile_summary": "Named with the title “Emission Compliance Manager” in a news article on the company’s website (published since late 2023; the page itself is undated). The title is as printed there and may have changed since.",
+  "profile_summary": "Company articles listed on BSM's media centre under 17 October 2023 and 18 April 2024 (pages undated) name him BSM's Emission Compliance Manager, captioned 'Compliance Manager for Emission Trading Systems'. Office not stated; the latest mention is more than two years old.",
   "linkedin_url": null,
   "sources": [
    {
     "url": "https://www.bs-shipmanagement.com/media-centre/article/385/eu-ets-its-time-to-act/",
     "type": "company_website",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/351/the-road-to-eu-ets-implementation/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
    }
   ],
-  "confidence": "medium",
+  "confidence": "high",
   "as_of": "2026-12-14",
   "id": "alexander-senteris-4379c418",
   "role_family": "HSEQ / DPA",
@@ -7831,22 +7836,55 @@
   "office_city": "Kochi",
   "office_country": "India",
   "vessel_types": [],
-  "responsibility": "Responsible for the overall performance of the BSM-managed fleet, including fuel optimisation, digitalisation and decarbonisation goals, per profile snippet.",
+  "responsibility": "Heads BSM's Fleet Performance Centre, the central unit supporting performance optimisation and decarbonisation of the managed ships, and is responsible for BSM's Emission Management Services: EU ETS and FuelEU Maritime compliance (monitoring plans, FuelEU Dashboard and Simulator in the PAL software, pooling advice), CII rating support, five-year compliance outlooks and cost projections for clients, and webinars/training for fleet teams.",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": "No experience figures shown in the snippet.",
+  "experience_note": "No experience figures stated.",
   "sea_rank": null,
-  "career_history": [],
+  "career_history": [
+   {
+    "company": "Bernhard Schulte Shipmanagement",
+    "title": "Head of Fleet Performance (Fleet Performance Centre); responsible for Emission Management Services",
+    "start_year": null,
+    "end_year": null,
+    "note": "Title carried in articles listed from December 2023 to May 2026."
+   }
+  ],
   "education": [],
   "certifications": [],
   "india_connection": {
    "status": "likely",
    "evidence": "Search snippet of his public profile describes him as Head of Fleet Performance based in Kochi, Kerala; no statement of nationality, institute or CoC was seen."
   },
-  "profile_summary": "Named with the title “Head of Fleet Performance” in a news article on the company’s website (published since late 2023; the page itself is undated). The title is as printed there and may have changed since.",
+  "profile_summary": "Company articles listed on BSM's media centre between December 2023 and 27 May 2026 (pages undated) consistently name him Head of Fleet Performance, heading BSM's Fleet Performance Centre and responsible for BSM's Emission Management Services. These articles do not state his office.",
   "linkedin_url": "https://www.linkedin.com/in/anil-jacob-4655341a/",
   "sources": [
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/469/when-uncertainty-sharpens-focus-how-the-industry-responds-to-more-decarbonisation-regulations/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/431/decoding-maritime-decarbonisation-regulations-complexity-challenges-and-solutions/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/409/fueleu-maritime-fully-integrated-in-bsms-emission-management-services/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/401/bsm-on-track-with-fueleu-maritime-integration/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/361/bsm-is-ready-to-go-for-eu-ets/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
    {
     "url": "https://www.bs-shipmanagement.com/media-centre/article/468/expanding-into-the-extremes-bsm-cruise-services-and-expedition-ship-management/",
     "type": "company_website",
@@ -7858,7 +7896,7 @@
     "accessed": "2026-12-14"
    }
   ],
-  "confidence": "medium",
+  "confidence": "high",
   "as_of": "2026-12-14",
   "id": "anil-jacob-037cba49",
   "role_family": "Fleet / Technical Manager",
@@ -7972,34 +8010,54 @@
   "full_name": "Anup Chechani",
   "current_company": "Bernhard Schulte Shipmanagement",
   "current_title": "Manager of Performance and Decarbonization",
-  "department": "Operations",
+  "department": "Technical",
   "seniority": "Manager",
   "office_city": null,
   "office_country": null,
   "vessel_types": [],
-  "responsibility": null,
+  "responsibility": "Works in BSM's Fleet Performance Centre (vessel performance optimisation, CII and decarbonisation support for owners, crew training on data quality); quoted on BSM contributing anonymised emissions data from more than 100 vessels to INTERTANKO's GHG benchmarking tool.",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": null,
+  "experience_note": "No experience figures stated.",
   "sea_rank": null,
-  "career_history": [],
+  "career_history": [
+   {
+    "company": "Bernhard Schulte Shipmanagement",
+    "title": "Manager of Performance and Decarbonization, Fleet Performance Centre",
+    "start_year": null,
+    "end_year": null,
+    "note": "Title in article listed under 13 May 2025."
+   },
+   {
+    "company": "Bernhard Schulte Shipmanagement",
+    "title": "Team Lead of Performance Analysis and Decarbonisation, Fleet Performance Centre",
+    "start_year": null,
+    "end_year": null,
+    "note": "Title in photo caption of article listed under 17 October 2023."
+   }
+  ],
   "education": [],
   "certifications": [],
   "india_connection": {
    "status": "unverified",
-   "evidence": null
+   "evidence": "Articles give no office location, nationality, institute or certificate for him."
   },
-  "profile_summary": "Named with the title “Manager of Performance and Decarbonization” in a news article on the company’s website (published since late 2023; the page itself is undated). The title is as printed there and may have changed since.",
+  "profile_summary": "As of the company article listed on BSM's media centre under 13 May 2025 (page undated), Manager of Performance and Decarbonization at BSM's Fleet Performance Centre; an article listed under 17 October 2023 captioned him Team Lead of Performance Analysis and Decarbonisation in the same centre. Office not stated in these articles.",
   "linkedin_url": null,
   "sources": [
    {
     "url": "https://www.bs-shipmanagement.com/media-centre/article/433/bsm-becomes-one-of-the-major-contributors-to-intertankos-ghg-benchmarking-tool-None/",
     "type": "company_website",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/352/cii-is-here-to-stay/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
    }
   ],
-  "confidence": "medium",
+  "confidence": "high",
   "as_of": "2026-12-14",
   "id": "anup-chechani-a2ce48de",
   "role_family": "Operations",
@@ -8306,21 +8364,23 @@
   "seniority": "Manager",
   "office_city": null,
   "office_country": null,
-  "vessel_types": [],
-  "responsibility": null,
+  "vessel_types": [
+   "LNG Carrier"
+  ],
+  "responsibility": "Marine operations at Pronav, which manages LNG carriers and has taken on its first floating storage and regasification unit; explains FSRU-specific demands such as the regasification plant, simultaneous operations (SIMOPS) and planning maintenance without interrupting gas send-out.",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": null,
+  "experience_note": "No experience figures stated.",
   "sea_rank": null,
   "career_history": [],
   "education": [],
   "certifications": [],
   "india_connection": {
    "status": "unverified",
-   "evidence": null
+   "evidence": "Article gives no office location, nationality, institute or certificate for him."
   },
-  "profile_summary": "Named with the title “Marine Operations Manager, Pronav (BSM group)” in a news article on the company’s website (published since late 2023; the page itself is undated). The title is as printed there and may have changed since.",
+  "profile_summary": "Undated company article (BSM Highlights, listed on BSM's media centre under 2 December 2025) names him Marine Operations Manager at Pronav, BSM's specialised LNG ship manager, answering questions on FSRU operations after Pronav took its first FSRU, 'Turquoise P', into technical management. Office not stated.",
   "linkedin_url": null,
   "sources": [
    {
@@ -8329,7 +8389,7 @@
     "accessed": "2026-12-14"
    }
   ],
-  "confidence": "medium",
+  "confidence": "high",
   "as_of": "2026-12-14",
   "id": "drazen-predovan-81dccb7e",
   "role_family": "Marine Superintendent / Manager",
@@ -8719,6 +8779,49 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Gurjit Singh",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Business Process Team Leader (Offshore), BSM Germany",
+  "department": "Operations",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": "Germany",
+  "vessel_types": [
+   "Offshore"
+  ],
+  "responsibility": "Business process lead for BSM Germany's offshore business; spoke for BSM on the OceanOpt Emissions Management Platform (automated IMO DCS / EU MRV / EU ETS / FuelEU Maritime reporting, voyage and biofuel optimisation tools, verifier integration, pooling marketplace).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Article places him at BSM Germany; nothing stated about nationality, Indian training or an India posting."
+  },
+  "profile_summary": "Undated company news item (listed on BSM's media centre under 5 December 2025) names him as Business Process Team Leader (Offshore) at BSM Germany, commenting on BSM winning the IMCA Greenhouse Gas Project of the Year award for the OceanOpt Emissions Management Platform.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/455/bsm-wins-imca-greenhouse-gas-project-of-the-year/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "gurjit-singh-85554554",
+  "role_family": "Operations",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Capt. Gurpreet Singh Ahluwalia",
   "current_company": "Bernhard Schulte Shipmanagement",
   "current_title": "Group General Manager, Training and Development; Director, BSM Training Foundation",
@@ -8747,6 +8850,20 @@
     "start_year": null,
     "end_year": null,
     "note": "Title as given in a 2022 BSM article on the new MTC Kochi"
+   },
+   {
+    "company": "Bernhard Schulte Shipmanagement",
+    "title": "Group General Manager, Training and Development",
+    "start_year": null,
+    "end_year": null,
+    "note": "Styled 'Group General Manager' in articles listed from 13 May 2025 onward."
+   },
+   {
+    "company": "Bernhard Schulte Shipmanagement",
+    "title": "General Manager, Training and Development",
+    "start_year": null,
+    "end_year": null,
+    "note": "Styled 'General Manager for Training and Development' in articles listed 18 April 2024 and 30 January 2025."
    }
   ],
   "education": [],
@@ -8795,6 +8912,41 @@
    },
    {
     "url": "https://www.bs-shipmanagement.com/media-centre/bsm-highlights/new-mtc-kochi-incorporating-smart-technologies-into-seafarer-training/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/464/from-conflict-to-clean-decarbonisation-under-pressure/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/462/bsm-joins-training-the-trainer-programme-in-hong-kong/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/460/bsm-becomes-accredited-wingd-strategic-training-partner/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/451/empowering-seafarers-for-a-multi-fuel-future/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/439/bsm-to-launch-its-first-methanol-bunkering-simulator-to-prepare-seafarers-for-a-low-carbon-future/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/415/bernhard-schulte-shipmanagement-launches-bsm-training-foundation-in-india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/387/revolutionising-seafarer-training-breaking-boundaries/",
     "type": "company_website",
     "accessed": "2026-12-14"
    }
@@ -8846,6 +8998,47 @@
   "as_of": "2026-12-14",
   "id": "habeeb-mohammed-df2b4794",
   "role_family": "Finance / Accounts",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Hari Krishna",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Dry-docking specialist, Central Dry Docking Team (exact job title not stated)",
+  "department": "Technical",
+  "seniority": "Executive/Officer",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "In-house dry-docking specialist supporting BSM fleet teams: risk mitigation during dockings and checking that the shipyard's final invoice is reasonable and matches the work done; says the team recently helped a fleet team cut the final cost of a docking at a Chinese shipyard by 5-6%. The team, for which Group Manager Ramkrishnan Vellur speaks in the same article, is described as covering LPG carriers, tankers, bulk carriers, container vessels, cruise and offshore vessels.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Article gives no office location, nationality, institute or certificate for him."
+  },
+  "profile_summary": "Undated company article (BSM Highlights, listed on BSM's media centre under 27 May 2026) quotes him as a member of BSM's Central Dry Docking Team, the in-house specialist group that fleet teams call in for long or complex dry dockings. His exact job title and office are not stated.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/465/seven-figures-at-stake-getting-dry-docking-right/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "hari-krishna-3ee0c46b",
+  "role_family": "Newbuilding / Projects / Dry-dock",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -8986,6 +9179,49 @@
   "id": "jeroen-deelen-3f2894ba",
   "role_family": "Leadership",
   "experience_band": "15-20",
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Johan Lillieskold",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Gas Solutions Specialist, Schulte Group",
+  "department": "Technical",
+  "seniority": "Executive/Officer",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [
+   "Other"
+  ],
+  "responsibility": "Schulte Group gas expert quoted on liquefied CO2 transport for carbon capture and storage (the LCO2 carrier newbuilding chartered to Northern Lights) and on onboard carbon capture as a decarbonisation measure.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No personal experience figures stated (the 'decades of experience in gas transport' quoted refers to the Group).",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Article gives no office location, nationality, institute or certificate for him."
+  },
+  "profile_summary": "Undated company article (BSM Highlights, listed on BSM's media centre under 18 April 2024) quotes him as Gas Solutions Specialist at the Schulte Group on carbon capture and storage, the Group's first liquid-CO2 carrier for the Northern Lights project, and onboard carbon capture. Office not stated; the article is more than two years old, so the title may have changed.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/384/the-potential-of-carbon-capture-and-storage-for-the-shipping-industry/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "johan-lillieskold-4a83c8c0",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
   "target_company": true,
   "based_in_india": false,
   "previous_companies": [],
@@ -9164,29 +9400,54 @@
   "office_city": null,
   "office_country": null,
   "vessel_types": [],
-  "responsibility": null,
+  "responsibility": "Environmental compliance for the BSM-managed fleet: quoted on sharing DCS emissions data from more than 100 BSM-managed vessels with INTERTANKO's GHG benchmarking tool (2025), on switching ships to low-GWP refrigerants and advising owners on this (2024), and on the IMPA SAVE pledge to replace plastic drinking-water bottles on board with filtration units (2023).",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": null,
-  "sea_rank": null,
-  "career_history": [],
+  "experience_note": "Article says he 'served as a Navigating Officer in the 1990s'; no year counts given.",
+  "sea_rank": "Navigating Officer",
+  "career_history": [
+   {
+    "company": "Bernhard Schulte Shipmanagement",
+    "title": "Environmental Compliance Manager",
+    "start_year": null,
+    "end_year": null,
+    "note": "Title carried in articles listed October 2023, April 2024 and May 2025."
+   },
+   {
+    "company": null,
+    "title": "Navigating Officer (seagoing)",
+    "start_year": null,
+    "end_year": null,
+    "note": "'Served as a Navigating Officer in the 1990s' per the October 2023 article; employer not stated."
+   }
+  ],
   "education": [],
   "certifications": [],
   "india_connection": {
    "status": "unverified",
-   "evidence": null
+   "evidence": "Articles give no office location, nationality, institute or certificate for him."
   },
-  "profile_summary": "Named with the title “Environmental Compliance Manager” in a news article on the company’s website (published since late 2023; the page itself is undated). The title is as printed there and may have changed since.",
+  "profile_summary": "Named as BSM's Environmental Compliance Manager in company articles listed on BSM's media centre under 17 October 2023, 18 April 2024 and 13 May 2025 (article pages undated). The 2023 piece says he served as a Navigating Officer at sea in the 1990s. Office not stated.",
   "linkedin_url": null,
   "sources": [
    {
     "url": "https://www.bs-shipmanagement.com/media-centre/article/433/bsm-becomes-one-of-the-major-contributors-to-intertankos-ghg-benchmarking-tool-None/",
     "type": "company_website",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/390/changing-to-the-right-refrigerant/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/358/protecting-the-environment-can-be-so-easy/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
    }
   ],
-  "confidence": "medium",
+  "confidence": "high",
   "as_of": "2026-12-14",
   "id": "martin-mac-mahon-34c897eb",
   "role_family": "HSEQ / DPA",
@@ -9568,44 +9829,76 @@
   "companies_in_bio": []
  },
  {
-  "full_name": "Nick Topham",
+  "full_name": "Capt. Nicole Langosch-Thormann",
   "current_company": "Bernhard Schulte Shipmanagement",
-  "current_title": "Managing Director, BSM Germany",
-  "department": "Management/Leadership",
+  "current_title": "Director Expedition, BSM Cruise Services",
+  "department": "Operations",
   "seniority": "C-suite/Director",
   "office_city": null,
-  "office_country": "Germany",
-  "vessel_types": [],
-  "responsibility": null,
+  "office_country": null,
+  "vessel_types": [
+   "Other"
+  ],
+  "responsibility": "Responsible for developing BSM Cruise Services' expedition ship management offering and supporting owners through the operational lifecycle of expedition cruise vessels: pre-season planning, regulatory compliance and permitting, crewing, audits and ongoing operational support, including polar operations. Works with a fleet team drawn from Technical, Marine, Procurement and Crewing.",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": null,
-  "sea_rank": null,
-  "career_history": [],
+  "experience_note": "Articles say she has worked as a cruise ship captain and in expedition ship management 'for many years'; no year counts given.",
+  "sea_rank": "Master",
+  "career_history": [
+   {
+    "company": "BSM Cruise Services",
+    "title": "Director Expedition",
+    "start_year": 2026,
+    "end_year": null,
+    "note": "Newly created role; appointment press release listed under 29 January 2026 (start year taken from that listing date)."
+   },
+   {
+    "company": "HX Expeditions / BSM Cruise Services joint venture (Hamburg)",
+    "title": "Managing Director",
+    "start_year": null,
+    "end_year": null,
+    "note": "'Most recently' before the 2026 appointment; the joint venture was established in 2021 to provide technical management for HX's fleet of four expedition cruise ships."
+   },
+   {
+    "company": null,
+    "title": "Cruise ship captain",
+    "start_year": null,
+    "end_year": null,
+    "note": "Employer(s) and years not stated."
+   }
+  ],
   "education": [],
   "certifications": [],
   "india_connection": {
    "status": "unverified",
-   "evidence": null
+   "evidence": "Articles link her to Hamburg-based cruise/expedition management; nothing stated about an India connection."
   },
-  "profile_summary": "Named with the title “Managing Director, BSM Germany” in a news article on the company’s website (published since late 2023; the page itself is undated). The title is as printed there and may have changed since.",
+  "profile_summary": "Appointed Director Expedition, a newly created role at BSM Cruise Services (BSM's cruise subsidiary), per an undated company press release listed under 29 January 2026 and a BSM Highlights piece listed under 27 May 2026. A former cruise ship captain, she was most recently Managing Director of the Hamburg-based joint venture of HX Expeditions and BSM Cruise Services, set up in 2021 to provide technical management for HX's four expedition cruise ships.",
   "linkedin_url": null,
   "sources": [
    {
-    "url": "https://www.bs-shipmanagement.com/media-centre/article/447/charting-the-course-to-ammonia-as-fuel/",
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/457/bsm-cruise-services-appoints-director-expedition-to-strengthen-presence-in-expedition-ship-management/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/468/expanding-into-the-extremes-bsm-cruise-services-and-expedition-ship-management/",
     "type": "company_website",
     "accessed": "2026-12-14"
    }
   ],
-  "confidence": "medium",
+  "confidence": "high",
   "as_of": "2026-12-14",
-  "id": "nick-topham-ddfc1a10",
-  "role_family": "Leadership",
+  "id": "nicole-langosch-thormann-a50a1114",
+  "role_family": "Operations",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
-  "previous_companies": [],
+  "previous_companies": [
+   "BSM Cruise Services",
+   "HX Expeditions / BSM Cruise Services joint venture (Hamburg)"
+  ],
   "companies_in_bio": []
  },
  {
@@ -9923,24 +10216,30 @@
   "current_company": "Bernhard Schulte Shipmanagement",
   "current_title": "Group Manager, Central Maintenance Support",
   "department": "Technical",
-  "seniority": "Manager",
+  "seniority": "Head/GM",
   "office_city": null,
   "office_country": null,
-  "vessel_types": [],
-  "responsibility": null,
+  "vessel_types": [
+   "LPG Carrier",
+   "Bulk Carrier",
+   "Container",
+   "Offshore",
+   "Other"
+  ],
+  "responsibility": "Group Manager for Central Maintenance Support; speaks in the article for the Central Dry Docking Team ('our team'), whose in-house specialists support fleet teams on long or complex dry dockings (planning, repair specifications, class and regulatory interpretation, yard selection and negotiation, invoice review). He says the team has in recent years worked on projects for LPG carriers, tankers, bulk carriers, container vessels, cruise and offshore vessels.",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": null,
+  "experience_note": "No experience figures stated.",
   "sea_rank": null,
   "career_history": [],
   "education": [],
   "certifications": [],
   "india_connection": {
    "status": "unverified",
-   "evidence": null
+   "evidence": "Article gives no office location, nationality, institute or certificate for him."
   },
-  "profile_summary": "Named with the title “Group Manager, Central Maintenance Support” in a news article on the company’s website (published since late 2023; the page itself is undated). The title is as printed there and may have changed since.",
+  "profile_summary": "Undated company article (BSM Highlights, listed on BSM's media centre under 27 May 2026) names him Group Manager, Central Maintenance Support, speaking for BSM's Central Dry Docking Team. Office not stated.",
   "linkedin_url": null,
   "sources": [
    {
@@ -9949,7 +10248,7 @@
     "accessed": "2026-12-14"
    }
   ],
-  "confidence": "medium",
+  "confidence": "high",
   "as_of": "2026-12-14",
   "id": "ramkrishnan-vellur-db673b16",
   "role_family": "Fleet / Technical Manager",
@@ -10491,13 +10790,21 @@
   "office_city": null,
   "office_country": null,
   "vessel_types": [],
-  "responsibility": null,
+  "responsibility": "Responsible for workforce standards, employment conditions and personnel planning across BSM's fleet, and oversees the company's Crew Service Centres and Maritime Training Centres.",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": null,
+  "experience_note": "No experience figures stated.",
   "sea_rank": null,
-  "career_history": [],
+  "career_history": [
+   {
+    "company": "Bernhard Schulte Shipmanagement",
+    "title": "Group HR Marine Director",
+    "start_year": 2026,
+    "end_year": null,
+    "note": "Effective 1 June 2026, reporting to the Chief People Officer."
+   }
+  ],
   "education": [],
   "certifications": [],
   "india_connection": {
@@ -10726,25 +11033,27 @@
   "full_name": "Tim Mauersberger",
   "current_company": "Bernhard Schulte Shipmanagement",
   "current_title": "Senior Business Analyst, Maritime Energy Centre (Schulte Group)",
-  "department": "Other",
+  "department": "Newbuilding/Projects",
   "seniority": "Executive/Officer",
   "office_city": null,
   "office_country": null,
-  "vessel_types": [],
-  "responsibility": null,
+  "vessel_types": [
+   "Other"
+  ],
+  "responsibility": "Analyst at the Maritime Energy Centre, described as the Schulte Group's think tank for LNG, alternative fuels and liquid-CO2 shipping; spokesperson on the 7,500 m3 LCO2 carrier built for the Northern Lights carbon capture and storage project (construction overseen by Schulte Marine Concept, ship management by BSM).",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": null,
+  "experience_note": "No personal experience figures stated.",
   "sea_rank": null,
   "career_history": [],
   "education": [],
   "certifications": [],
   "india_connection": {
    "status": "unverified",
-   "evidence": null
+   "evidence": "Article gives no office location, nationality, institute or certificate for him."
   },
-  "profile_summary": "Named with the title “Senior Business Analyst, Maritime Energy Centre (Schulte Group)” in a news article on the company’s website (published since late 2023; the page itself is undated). The title is as printed there and may have changed since.",
+  "profile_summary": "Undated company article (BSM Highlights, listed on BSM's media centre under 13 May 2025) quotes him as Senior Business Analyst at the Schulte Group's Maritime Energy Centre on the progress of the Group's first LCO2 tanker newbuilding at Dalian Shipbuilding & Offshore. Office not stated.",
   "linkedin_url": null,
   "sources": [
    {
@@ -10753,10 +11062,10 @@
     "accessed": "2026-12-14"
    }
   ],
-  "confidence": "medium",
+  "confidence": "high",
   "as_of": "2026-12-14",
   "id": "tim-mauersberger-d8324364",
-  "role_family": "Other",
+  "role_family": "Newbuilding / Projects / Dry-dock",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -25538,6 +25847,47 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Aditya Srivastava",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Decarbonisation and Energy Efficiency Manager, Azolla",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Decarbonisation and energy-efficiency work at Azolla Pte Ltd (Synergy Marine Group's decarbonisation platform), including EU Allowance procurement strategy and emissions compliance for shipowners.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated. Title from a March 2024 press release; not re-confirmed in later articles.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Press release gives title only; no office, nationality or training stated."
+  },
+  "profile_summary": "As of March 2024, Decarbonisation and Energy Efficiency Manager at Azolla Pte Ltd, Synergy Marine Group's maritime decarbonisation solutions platform; quoted on EUA procurement strategy and pictured at the signing of Azolla's partnership with Vertis Environmental Finance. Personal office location not stated.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/press-release/vertis-environmental-finance-and-azolla-launch-an-exclusive-partnership-for-eu-ets-services-decarbonisation-offering/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "aditya-srivastava-289bf761",
+  "role_family": "IT / Digital",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Ajay Chaudhry",
   "current_company": "Synergy Marine Group",
   "current_title": "Co-CEO – Ship Management",
@@ -27226,9 +27576,19 @@
   "shore_experience_years": null,
   "experience_note": "Bio states: “three decades of experience in the maritime industry, including 14 years”; “14 years at sea”",
   "sea_rank": null,
-  "career_history": [],
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": "Fleet Manager (title as of January 2021)",
+    "start_year": 2009,
+    "end_year": null,
+    "note": "Start year approximate: derived from '12 years at Synergy' stated in January 2021. As Fleet Manager he led a technical team managing different types of vessels."
+   }
+  ],
   "education": [],
-  "certifications": [],
+  "certifications": [
+   "Class 1 Marine Engineer"
+  ],
   "india_connection": {
    "status": "confirmed",
    "evidence": "Listed on the company's India page (Chennai)"
@@ -27238,6 +27598,11 @@
   "sources": [
    {
     "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.synergymarinegroup.com/blog/managing-the-transition-to-low-sulphur-fuel-not-always-smooth-sailing-1/",
     "type": "company_website",
     "accessed": "2026-12-14"
    }
@@ -27764,6 +28129,47 @@
   "experience_band": "15-20",
   "target_company": true,
   "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Kiran Shet",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Business Head, Azolla",
+  "department": "Management/Leadership",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Heads Azolla Pte Ltd, Synergy Marine Group's maritime decarbonisation solutions platform (EU ETS exposure evaluation, emission analytics via the CASPER system, carbon allowance procurement support for shipowners).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated. Title from a March 2024 press release; not re-confirmed in later articles.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Press release gives title only; no office, nationality or training stated."
+  },
+  "profile_summary": "As of March 2024, Business Head of Azolla Pte Ltd, described as Synergy Marine Group's specialised maritime decarbonisation solutions platform, quoted in the press release on Azolla's partnership with Vertis Environmental Finance for EU ETS services. Personal office location not stated.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/press-release/vertis-environmental-finance-and-azolla-launch-an-exclusive-partnership-for-eu-ets-services-decarbonisation-offering/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "kiran-shet-997d92bd",
+  "role_family": "Other",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
   "previous_companies": [],
   "companies_in_bio": []
  },
@@ -28428,17 +28834,64 @@
   ]
  },
  {
+  "full_name": "Nitin Kandwal",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Senior Deputy General Manager, Newbuilding and Conversions",
+  "department": "Newbuilding/Projects",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Newbuilding and conversion projects, vessel dry-docking and ship repair: yard selection, docking specifications, commercial negotiation, cost control, audits and vessel lifecycle project management.",
+  "total_experience_years": 20,
+  "sea_experience_years": 12,
+  "shore_experience_years": 8,
+  "experience_note": "Author bio (October 2026): 'two decades of experience, including 12 years at sea and service as Chief Engineer'. Shore years derived as 20 minus 12.",
+  "sea_rank": "Chief Engineer",
+  "career_history": [],
+  "education": [
+   "Bachelor of Marine Engineering (institute not stated)",
+   "Executive MBA (institute not stated)",
+   "IIT Delhi — Postgraduate Diploma in Artificial Intelligence"
+  ],
+  "certifications": [
+   "Class I marine engineer (as described in author bio)"
+  ],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "Author bio states a Postgraduate Diploma in Artificial Intelligence from IIT Delhi (an Indian institute). No office location or nationality stated."
+  },
+  "profile_summary": "As of October 2026, Senior Deputy General Manager (Senior DGM), Newbuilding and Conversions at Synergy Marine Group, and author of a company blog article on dry-dock planning. A Class I marine engineer with two decades of experience including 12 years at sea and service as Chief Engineer; specialises in ship management, dry-docking, ship repair, newbuilding and conversion projects. Office not stated.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/blog/dry-dock-planning-vessel-arrival/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "nitin-kandwal-f1403124",
+  "role_family": "Newbuilding / Projects / Dry-dock",
+  "experience_band": "20-30",
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Peter Hawkin",
   "current_company": "Synergy Marine Group",
-  "current_title": "Synergy Denmark — operations and client leadership (as described)",
+  "current_title": "Deputy Managing Director, Synergy Denmark A/S",
   "department": "Management/Leadership",
-  "seniority": "Manager",
+  "seniority": "C-suite/Director",
   "office_city": "Copenhagen",
   "office_country": "Denmark",
   "vessel_types": [
    "Oil Tanker"
   ],
-  "responsibility": null,
+  "responsibility": "Drives operational excellence and client relationships at Synergy Denmark and leads regional efforts on safety and performance standards; represented the group at the 2025 Shell Maritime Partners in Safety CEO Conference (Antwerp) and an industry safety workshop in Copenhagen.",
   "total_experience_years": 35,
   "sea_experience_years": null,
   "shore_experience_years": null,
@@ -28451,10 +28904,19 @@
     "start_year": null,
     "end_year": null,
     "note": "Per company bio; dates not stated"
+   },
+   {
+    "company": "Synergy Marine Group",
+    "title": "Deputy Managing Director, Synergy Denmark A/S",
+    "start_year": null,
+    "end_year": null,
+    "note": "Title as printed in July 2025 article; start year not stated."
    }
   ],
   "education": [],
-  "certifications": [],
+  "certifications": [
+   "Master Mariner"
+  ],
   "india_connection": {
    "status": "unverified",
    "evidence": null
@@ -28466,12 +28928,17 @@
     "url": "https://www.synergymarinegroup.com/about/meet-the-team/copenhagen/",
     "type": "company_website",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.synergymarinegroup.com/blog/from-antwerp-to-copenhagen-advancing-maritime-safety-through-collaboration/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
    }
   ],
   "confidence": "high",
   "as_of": "2026-12-14",
   "id": "peter-hawkin-0ef1a3e6",
-  "role_family": "Operations",
+  "role_family": "Leadership",
   "experience_band": "30+",
   "target_company": true,
   "based_in_india": false,
@@ -28985,18 +29452,41 @@
   "shore_experience_years": null,
   "experience_note": "Bio: 'maritime career spans more than 30 years' (lower bound). Figures follow from the bio on the company's team page (read in the repository's snapshot of 14 Dec 2026).",
   "sea_rank": "Master",
-  "career_history": [],
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": "Founder; Chairman",
+    "start_year": 2006,
+    "end_year": null,
+    "note": "Founded the company in 2006. Titled CEO and Founder in releases of 2019-2021, Founder and Executive Chairman in November-December 2023 and Founder and Chairman in 2024-2025; since Jesper Kristensen became Group CEO on 24 March 2025 he 'continues to guide the strategic direction'."
+   }
+  ],
   "education": [],
   "certifications": [],
   "india_connection": {
-   "status": "unverified",
-   "evidence": null
+   "status": "likely",
+   "evidence": "Press release (April 2025): received the National Maritime Varuna Award, 'India's highest individual recognition in the maritime sector', from the Government of India at National Maritime Day in Mumbai, for contributions that shaped the country's maritime landscape. Nationality is not stated."
   },
   "profile_summary": "The Founder of Synergy Marine Group, Capt. Unni’s illustrious maritime career spans more than 30 years. Renowned for his innovative and forward-thinking leadership on sustainability, diversity and technology, and his ability to forge thought and technical partnerships with like-minded companies. A passionate marathoner, Captain Unni is a vocal supporter of shipping’s net zero emissions ambition by 2050.",
   "linkedin_url": null,
   "sources": [
    {
     "url": "https://www.synergymarinegroup.com/about/meet-the-team/singapore/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.synergymarinegroup.com/press-release/rajesh-unni-honoured-maritime-varuna-award-2025/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.synergymarinegroup.com/press-release/synergy-marine-appoints-jesper-kristensen-as-group-ceo/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.synergymarinegroup.com/press-release/captain-rajesh-unni-honoured-with-lifetime-achievement-award-and-synergy-marine-group-awarded-ship-manager-of-the-year-2023/",
     "type": "company_website",
     "accessed": "2026-12-14"
    },
@@ -29179,25 +29669,50 @@
   "full_name": "Ravinder Singh",
   "current_company": "Synergy Marine Group",
   "current_title": "General Manager",
-  "department": "Management/Leadership",
+  "department": "Technical",
   "seniority": "Head/GM",
-  "office_city": null,
-  "office_country": null,
-  "vessel_types": [],
-  "responsibility": null,
-  "total_experience_years": null,
-  "sea_experience_years": null,
-  "shore_experience_years": null,
-  "experience_note": null,
-  "sea_rank": null,
-  "career_history": [],
+  "office_city": "Pune",
+  "office_country": "India",
+  "vessel_types": [
+   "Bulk Carrier",
+   "Container"
+  ],
+  "responsibility": "Oversees the technical performance, maintenance and compliance of a fleet of bulk carriers and containerships, including LNG dual-fuel container vessels (wrote about Yang Ming's 15,500 TEU LNG dual-fuel YM WILLPOWER); coordinates crew, owners, shore teams and vendors.",
+  "total_experience_years": 23,
+  "sea_experience_years": 13,
+  "shore_experience_years": 10,
+  "experience_note": "Author bio (October 2026): 'more than 23 years of maritime experience, including 13 years at sea'. Shore years derived as 23 minus 13.",
+  "sea_rank": "Chief Engineer",
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": "General Manager (Pune)",
+    "start_year": null,
+    "end_year": null,
+    "note": "Title and office as of October 2026; joining year not stated."
+   },
+   {
+    "company": "Eastern Pacific Shipping",
+    "title": null,
+    "start_year": null,
+    "end_year": null,
+    "note": "'later worked with Eastern Pacific Shipping' (author bio); role and years not stated."
+   },
+   {
+    "company": "Chellaram Shipping",
+    "title": "Sailed as Chief Engineer",
+    "start_year": null,
+    "end_year": null,
+    "note": "'more than a decade with Chellaram Shipping' (author bio); years not stated."
+   }
+  ],
   "education": [],
   "certifications": [],
   "india_connection": {
-   "status": "unverified",
-   "evidence": null
+   "status": "confirmed",
+   "evidence": "Author bio (October 2026): 'General Manager with Synergy Marine Group in Pune'."
   },
-  "profile_summary": "Named with the title “General Manager” in a news article on the company’s website dated October 2026. The title is as printed there and may have changed since.",
+  "profile_summary": "As of October 2026, General Manager with Synergy Marine Group in Pune, overseeing the technical performance, maintenance and compliance of a fleet of bulk carriers and containerships including LNG dual-fuel container vessels. A marine engineer with more than 23 years of maritime experience (13 at sea), he spent over a decade with Chellaram Shipping, where he sailed as Chief Engineer, and later worked with Eastern Pacific Shipping.",
   "linkedin_url": null,
   "sources": [
    {
@@ -29206,15 +29721,20 @@
     "accessed": "2026-12-14"
    }
   ],
-  "confidence": "medium",
+  "confidence": "high",
   "as_of": "2026-12-14",
   "id": "ravinder-singh-b8ed0bb5",
-  "role_family": "Leadership",
-  "experience_band": null,
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": "20-30",
   "target_company": true,
-  "based_in_india": false,
-  "previous_companies": [],
-  "companies_in_bio": []
+  "based_in_india": true,
+  "previous_companies": [
+   "Chellaram Shipping",
+   "Eastern Pacific Shipping"
+  ],
+  "companies_in_bio": [
+   "Chellaram"
+  ]
  },
  {
   "full_name": "Capt. Ravinder Singh Kohli",
@@ -29573,18 +30093,18 @@
  {
   "full_name": "Dr Sairam K",
   "current_company": "Synergy Marine Group",
-  "current_title": "Senior Technical Superintendent",
-  "department": "Technical",
-  "seniority": "Superintendent",
-  "office_city": null,
+  "current_title": "Senior Deputy General Manager – Training (Technical), MOL Synergy Marine (India)",
+  "department": "HR/Training",
+  "seniority": "Head/GM",
+  "office_city": "Chennai",
   "office_country": "India",
   "vessel_types": [],
-  "responsibility": null,
+  "responsibility": "Technical training of marine engineers at Marine Advanced Simulation and Training (MAST), Chennai, including full-mission ME-GI dual-fuel engine-room simulator courses and alternative-fuel (LNG, methanol) training.",
   "total_experience_years": null,
   "sea_experience_years": 27,
   "shore_experience_years": null,
   "experience_note": "Bio states: “27 years of seagoing and shoreside expertise in combustion, energy, fuel”",
-  "sea_rank": null,
+  "sea_rank": "Chief Engineer",
   "career_history": [
    {
     "company": "Synergy Marine Group",
@@ -29592,6 +30112,34 @@
     "start_year": 2016,
     "end_year": null,
     "note": "Joining year stated in company bio"
+   },
+   {
+    "company": "Synergy Marine Group",
+    "title": "Senior Deputy General Manager – Training (Technical), MOL Synergy Marine (India)",
+    "start_year": null,
+    "end_year": null,
+    "note": "Title as printed in December 2026 article; date of promotion not stated."
+   },
+   {
+    "company": "Synergy Marine Group",
+    "title": "Assistant Technical Manager, MOL SYN training centre",
+    "start_year": null,
+    "end_year": null,
+    "note": "Title as printed in articles of September 2024 and July 2025."
+   },
+   {
+    "company": "Synergy Marine Group",
+    "title": "Senior Technical Superintendent, MOL SYN training center",
+    "start_year": null,
+    "end_year": null,
+    "note": "Title as printed in article of May 2021."
+   },
+   {
+    "company": "Great Eastern",
+    "title": "Sailing Chief Engineer",
+    "start_year": null,
+    "end_year": null,
+    "note": "'He was a sailing Chief Engineer with Great Eastern' (author bios); years not stated."
    }
   ],
   "education": [],
@@ -29607,17 +30155,41 @@
     "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
     "type": "company_website",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.synergymarinegroup.com/blog/me-gi-engine-simulation-dual-fuel-training/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.synergymarinegroup.com/blog/methanol-marine-fuel-decarbonization/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.synergymarinegroup.com/blog/future-proof-maritime-training/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.synergymarinegroup.com/blog/lng-as-fuel-managing-change-through-training-1/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
    }
   ],
   "confidence": "high",
   "as_of": "2026-12-14",
   "id": "sairam-k-23adb184",
-  "role_family": "Technical Superintendent / Vessel Manager",
+  "role_family": "Fleet / Technical Manager",
   "experience_band": null,
   "target_company": true,
   "based_in_india": true,
-  "previous_companies": [],
-  "companies_in_bio": []
+  "previous_companies": [
+   "Great Eastern"
+  ],
+  "companies_in_bio": [
+   "MOL"
+  ]
  },
  {
   "full_name": "Sajikumar KS",
@@ -29910,24 +30482,31 @@
   "office_city": null,
   "office_country": "United States",
   "vessel_types": [],
-  "responsibility": null,
+  "responsibility": "Heads the group's Ship Management Division: maintains common standards across the group's ship management offices, trains superintendents and managers, and acts as the resource for vessels calling the USA and for US industry partners.",
   "total_experience_years": 30,
   "sea_experience_years": null,
   "shore_experience_years": null,
   "experience_note": "Bio states: “three decades of industry experience, Sanjiv heads Synergy’s Ship Managem”",
   "sea_rank": "Marine Engineer",
   "career_history": [],
-  "education": [],
+  "education": [
+   "DMET Calcutta — Marine Engineering"
+  ],
   "certifications": [],
   "india_connection": {
-   "status": "unverified",
-   "evidence": null
+   "status": "confirmed",
+   "evidence": "Author bio (January 2020): 'He studied Marine Engineering in DMET Calcutta'. Based in Synergy's USA office."
   },
   "profile_summary": "A marine engineer with over three decades of industry experience, Sanjiv heads Synergy’s Ship Management Division. He has been a key member of Synergy since 2015, with a vital role in mentoring superintendents and managers in ship management, and overseeing successful implementation of new ventures. Sanjiv believes that taking care of small details allows the big picture to fall into place.",
   "linkedin_url": null,
   "sources": [
    {
     "url": "https://www.synergymarinegroup.com/about/meet-the-team/usa/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.synergymarinegroup.com/blog/the-biggest-change-to-shipping/",
     "type": "company_website",
     "accessed": "2026-12-14"
    }
@@ -30220,6 +30799,47 @@
   "companies_in_bio": [
    "MOL"
   ]
+ },
+ {
+  "full_name": "Capt. Shubham Kapoor",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Asst. General Manager, Business Development",
+  "department": "Commercial/Chartering",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated. Title taken from a photo caption in a December 2023 press release; not re-confirmed in later articles.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Press release gives title only; no office, nationality or training stated."
+  },
+  "profile_summary": "As of December 2023, named as Asst. General Manager, Business Development, Synergy Marine Group, in the photo caption of the press release announcing the Wisdom Synergy Ship Management joint venture (signing ceremony with Wisdom Marine Group). Office not stated; the title is three years old and may have changed.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/press-release/wisdom-marine-group-and-synergy-group-launch-strategic-bulk-carrier-joint-venture/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "shubham-kapoor-d8f59589",
+  "role_family": "Commercial / Chartering",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
  },
  {
   "full_name": "Capt. Sidharth Unni",
@@ -30882,6 +31502,71 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Tata Madhusudhan Sarma",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Senior General Manager – Technical, Synergy Marine Shanghai Ltd.",
+  "department": "Technical",
+  "seniority": "Head/GM",
+  "office_city": "Shanghai",
+  "office_country": "China",
+  "vessel_types": [
+   "Other"
+  ],
+  "responsibility": "Supports the technical management of vessels managed through Synergy's Shanghai operation (Synergy Marine Shanghai Ltd.), including the KING-series 40,000 DWT heavy deck carriers (KING ONE, KING TWO, KING THREE) used for offshore wind foundations.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No year counts stated. Author bio (November 2026): former Chief Engineer; association with Synergy began in 2014; based in China since 2023. Office city entered as Shanghai because the bio places him at Synergy Marine Shanghai Ltd. and 'based in China since 2023'.",
+  "sea_rank": "Chief Engineer",
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": "Senior General Manager – Technical, Synergy Marine Shanghai Ltd. (title as of November 2026)",
+    "start_year": 2023,
+    "end_year": null,
+    "note": "Based in China since 2023 per author bio; date he took the current title not stated."
+   },
+   {
+    "company": "Synergy Marine Group",
+    "title": "Synergy Marine Germany — member of the initial team establishing the office",
+    "start_year": null,
+    "end_year": null,
+    "note": "Stint with Synergy Marine Germany per author bio; years not stated."
+   },
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2014,
+    "end_year": null,
+    "note": "'His association with Synergy began in 2014' (author bio)."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Author bio gives Synergy offices in Germany and China only; nothing stated about nationality, Indian training or an India posting."
+  },
+  "profile_summary": "As of November 2026, Senior General Manager – Technical at Synergy Marine Shanghai Ltd. (part of Synergy Marine Group) and author of the company's article on the KING TWO and KING THREE heavy deck carriers. A former Chief Engineer with Synergy since 2014, he was part of the initial team that set up Synergy Marine Germany and has been based in China since 2023.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/blog/king-two-king-three-heavy-deck-carriers/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "tata-madhusudhan-sarma-e0b4545b",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Capt. Thomas Varghese",
   "current_company": "Synergy Marine Group",
   "current_title": "Head of Dubai office; chemical tanker section (as described)",
@@ -31119,13 +31804,20 @@
    "LNG Carrier",
    "LPG Carrier"
   ],
-  "responsibility": "Leads the tanker and gas carrier (incl. LNG) ship-management division.",
+  "responsibility": "Leads Synergy's Tanker and Gas Carrier division, alongside Ajay Chaudhry who heads the dry vessel portfolio.",
   "total_experience_years": 20,
   "sea_experience_years": null,
   "shore_experience_years": null,
   "experience_note": "Bio states: “two decades of senior Leadership experience in technical operations and”",
   "sea_rank": "Marine Engineer",
   "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": "Co-CEO – Ship Management (Tanker and Gas Carrier division)",
+    "start_year": 2025,
+    "end_year": null,
+    "note": "Appointment announced 29 July 2025; previously Managing Director at an employer the release does not name."
+   },
    {
     "company": "Synergy Marine Group",
     "title": "Co-CEO – Ship Management",
@@ -31135,10 +31827,12 @@
    }
   ],
   "education": [
-   "DMET Kolkata"
+   "DMET Kolkata",
+   "DMET Kolkata (alumnus)"
   ],
   "certifications": [
-   "Class 1 Marine Engineer"
+   "Class 1 Marine Engineer",
+   "Class 1 Marine Chief Engineer (as described in press release)"
   ],
   "india_connection": {
    "status": "confirmed",
@@ -31159,6 +31853,11 @@
    },
    {
     "url": "https://www.synergymarinegroup.com/press-release/synergy-co-ceo-vikas-trivedi-ship-management/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.synergymarinegroup.com/blog/guide-to-technical-ship-management/",
     "type": "company_website",
     "accessed": "2026-12-14"
    },
@@ -31284,35 +31983,70 @@
  {
   "full_name": "Vishal Srivastava",
   "current_company": "Synergy Marine Group",
-  "current_title": "Head – Corporate Communications",
+  "current_title": "Global Head, Media & Communications",
   "department": "Other",
   "seniority": "Head/GM",
   "office_city": null,
   "office_country": null,
   "vessel_types": [],
-  "responsibility": null,
+  "responsibility": "Group media contact and head of media and corporate communications for Synergy Marine Group.",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": null,
+  "experience_note": "No experience figures stated.",
   "sea_rank": null,
-  "career_history": [],
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": "Global Head, Media & Communications",
+    "start_year": 2026,
+    "end_year": null,
+    "note": "Title as printed in press releases of September and October 2026 ('Head of Communications and Media' in May 2026)."
+   },
+   {
+    "company": "Synergy Marine Group",
+    "title": "Head – Corporate Communications",
+    "start_year": null,
+    "end_year": 2026,
+    "note": "Title as printed in press releases from February 2025 to April 2026; 'Group Head – Corporate Communications' in releases of February 2023 to March 2024."
+   }
+  ],
   "education": [],
   "certifications": [],
   "india_connection": {
    "status": "unverified",
-   "evidence": null
+   "evidence": "Press releases give his title only; no office city, nationality or training is stated."
   },
-  "profile_summary": "Named with the title “Head – Corporate Communications” in a news article on the company’s website dated April 2025. The title is as printed there and may have changed since.",
+  "profile_summary": "As of September–October 2026, named as Global Head, Media & Communications in the media-contact line of Synergy Marine Group press releases; earlier releases title him Head of Communications and Media (May 2026), Head – Corporate Communications (2025–April 2026) and Group Head – Corporate Communications (2023–2024). Office city not stated.",
   "linkedin_url": null,
   "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/press-release/karadeniz-lngt-turkiye-fsru/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.synergymarinegroup.com/press-release/synergy-cochin-shipyard-mou/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.synergymarinegroup.com/press-release/statement-response-doj-indictment-mv-dali/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.synergymarinegroup.com/press-release/captain-rajesh-unni-honoured-with-lifetime-achievement-award-and-synergy-marine-group-awarded-ship-manager-of-the-year-2023/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
    {
     "url": "https://www.synergymarinegroup.com/press-release/rajesh-unni-honoured-maritime-varuna-award-2025/",
     "type": "company_website",
     "accessed": "2026-12-14"
    }
   ],
-  "confidence": "medium",
+  "confidence": "high",
   "as_of": "2026-12-14",
   "id": "vishal-srivastava-74da95d8",
   "role_family": "Other",
@@ -31433,9 +32167,30 @@
   "shore_experience_years": null,
   "experience_note": "Bio states: “20 years of expertise in financial strategy, corporate governance, and o”",
   "sea_rank": null,
-  "career_history": [],
-  "education": [],
-  "certifications": [],
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": "Chief Financial Officer",
+    "start_year": 2023,
+    "end_year": null,
+    "note": "Since April 2023 per author bio."
+   },
+   {
+    "company": "Pacific International Lines",
+    "title": "CFO",
+    "start_year": null,
+    "end_year": null,
+    "note": "Immediately before Synergy per author bio; years not stated. Earlier senior finance and accounting roles in manufacturing and logistics (employers not named)."
+   }
+  ],
+  "education": [
+   "Nanyang Technological University — Master's degree in Accountancy",
+   "University of Leicester — MBA",
+   "Doctorate in Business Administration (institute not stated)"
+  ],
+  "certifications": [
+   "Chartered Accountant"
+  ],
   "india_connection": {
    "status": "unverified",
    "evidence": null
@@ -31447,6 +32202,11 @@
     "url": "https://www.synergymarinegroup.com/about/meet-the-team/singapore/",
     "type": "company_website",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.synergymarinegroup.com/blog/modernising-erp-empowering-financial-leadership-for-strategic-agility/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
    }
   ],
   "confidence": "high",
@@ -31456,7 +32216,9 @@
   "experience_band": "20-30",
   "target_company": true,
   "based_in_india": false,
-  "previous_companies": [],
+  "previous_companies": [
+   "Pacific International Lines"
+  ],
   "companies_in_bio": []
  },
  {

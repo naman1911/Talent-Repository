@@ -1891,9 +1891,9 @@
  {
   "full_name": "Dr Sairam K",
   "current_company": "Synergy Marine Group",
-  "current_title": "Senior Technical Superintendent",
-  "department": "Technical",
-  "seniority": "Superintendent",
+  "current_title": "Senior Deputy General Manager – Training (Technical), MOL Synergy Marine (India)",
+  "department": "HR/Training",
+  "seniority": "Head/GM",
   "office_city": null,
   "office_country": "India",
   "vessel_types": [],
@@ -1928,7 +1928,8 @@
    }
   ],
   "confidence": "high",
-  "as_of": "2026-12-14"
+  "as_of": "2026-12-14",
+  "_note": "Title from a company article of December 2026; the team page still says Senior Technical Superintendent"
  },
  {
   "full_name": "Capt. Satheesh Ramkumar",
@@ -3061,9 +3062,9 @@
  {
   "full_name": "Peter Hawkin",
   "current_company": "Synergy Marine Group",
-  "current_title": "Synergy Denmark — operations and client leadership (as described)",
+  "current_title": "Deputy Managing Director, Synergy Denmark A/S",
   "department": "Management/Leadership",
-  "seniority": "Manager",
+  "seniority": "C-suite/Director",
   "office_city": "Copenhagen",
   "office_country": "Denmark",
   "vessel_types": [

@@ -1,11 +1,11 @@
 # Build report
 
-Built on 2026-12-14. **672 people** from 918 input records (231 merged as duplicates, 15 rejected, 0 suppressed).
+Built on 2026-12-14. **680 people** from 944 input records (249 merged as duplicates, 15 rejected, 0 suppressed).
 
 ## Coverage
 
-- With total experience in years: 91
-- With career history: 272
+- With total experience in years: 93
+- With career history: 283
 - With a public LinkedIn URL: 113
 
 ## By company
@@ -14,8 +14,8 @@ Built on 2026-12-14. **672 people** from 918 input records (231 merged as duplic
 |---|---:|
 | Anglo-Eastern | 152 |
 | Executive Ship Management | 149 |
-| Synergy Marine Group | 126 |
-| Bernhard Schulte Shipmanagement | 71 |
+| Synergy Marine Group | 131 |
+| Bernhard Schulte Shipmanagement | 74 |
 | Fleet Management Limited | 68 |
 | TORM | 20 |
 | OSM Thome | 15 |
@@ -38,31 +38,31 @@ Built on 2026-12-14. **672 people** from 918 input records (231 merged as duplic
 
 | Role family | People |
 |---|---:|
-| Fleet / Technical Manager | 123 |
-| Leadership | 100 |
+| Fleet / Technical Manager | 127 |
+| Leadership | 99 |
 | Crewing / Marine HR | 98 |
 | HSEQ / DPA | 78 |
-| Technical Superintendent / Vessel Manager | 56 |
+| Technical Superintendent / Vessel Manager | 55 |
 | Marine Superintendent / Manager | 50 |
 | Training | 44 |
-| Operations | 26 |
+| Operations | 27 |
 | HR / Admin | 18 |
 | Other | 16 |
-| Commercial / Chartering | 14 |
-| Newbuilding / Projects / Dry-dock | 10 |
+| Commercial / Chartering | 15 |
+| Newbuilding / Projects / Dry-dock | 13 |
 | Finance / Accounts | 10 |
 | Purchasing / Procurement | 8 |
 | Vetting | 7 |
 | Insurance / Claims / Legal | 7 |
-| IT / Digital | 6 |
+| IT / Digital | 7 |
 | Electrical / Automation Superintendent | 1 |
 
 ## By country
 
 | Country | People |
 |---|---:|
-| Unknown | 282 |
-| India | 229 |
+| Unknown | 288 |
+| India | 230 |
 | Singapore | 61 |
 | Hong Kong | 34 |
 | Philippines | 9 |
@@ -76,9 +76,9 @@ Built on 2026-12-14. **672 people** from 918 input records (231 merged as duplic
 | Greece | 3 |
 | Australia | 3 |
 | Saudi Arabia | 3 |
+| China | 2 |
 | Malaysia | 2 |
 | Mexico | 1 |
-| China | 1 |
 | Turkey | 1 |
 | Japan | 1 |
 | Croatia | 1 |
@@ -87,17 +87,17 @@ Built on 2026-12-14. **672 people** from 918 input records (231 merged as duplic
 
 | City | People |
 |---|---:|
-| Unknown | 344 |
+| Unknown | 349 |
 | Mumbai | 109 |
 | Singapore | 61 |
 | Hong Kong | 34 |
-| Chennai | 32 |
+| Chennai | 33 |
 | Kochi | 18 |
 | Lonavala | 14 |
 | Karjat | 8 |
 | Delhi | 7 |
+| Pune | 7 |
 | Dubai | 6 |
-| Pune | 6 |
 | Limassol | 4 |
 | Kolkata | 3 |
 | Navi Mumbai | 3 |
@@ -113,30 +113,30 @@ Built on 2026-12-14. **672 people** from 918 input records (231 merged as duplic
 | Vessel type | People |
 |---|---:|
 | Oil Tanker | 50 |
-| Bulk Carrier | 41 |
+| Bulk Carrier | 43 |
 | Chemical Tanker | 32 |
-| Container | 18 |
-| LPG Carrier | 16 |
-| Offshore | 15 |
-| LNG Carrier | 13 |
+| Container | 20 |
+| Offshore | 17 |
+| LPG Carrier | 17 |
+| LNG Carrier | 14 |
 | Product Tanker | 10 |
+| Other | 8 |
 | Car Carrier | 5 |
-| Other | 3 |
 
 ## By India connection
 
 | India connection | People |
 |---|---:|
-| unverified | 390 |
-| confirmed | 220 |
-| likely | 62 |
+| unverified | 394 |
+| confirmed | 222 |
+| likely | 64 |
 
 ## By confidence
 
 | Confidence | People |
 |---|---:|
-| high | 336 |
-| medium | 191 |
+| high | 354 |
+| medium | 181 |
 | low | 145 |
 
 ## Input files
@@ -155,12 +155,14 @@ Built on 2026-12-14. **672 people** from 918 input records (231 merged as duplic
 | raw/r2_other_managers.json | 31 |
 | raw/r2_synergy.json | 17 |
 | raw/r2_torm_vgroup_osmthome.json | 24 |
+| raw/r3_bsm_articles.json | 13 |
+| raw/r3_synergy_articles.json | 14 |
 | raw/site_anglo_eastern.json | 10 |
 | raw/site_anglo_eastern_magazine.json | 49 |
 | raw/site_anglo_eastern_news.json | 52 |
 | raw/site_bsm.json | 22 |
 | raw/site_bsm_contacts.json | 11 |
-| raw/site_bsm_news.json | 27 |
+| raw/site_bsm_news.json | 26 |
 | raw/site_esm.json | 12 |
 | raw/site_esm_newsletters.json | 70 |
 | raw/site_fleet.json | 23 |

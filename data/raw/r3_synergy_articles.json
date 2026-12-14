@@ -1,0 +1,697 @@
+[
+ {
+  "full_name": "Nitin Kandwal",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Senior Deputy General Manager, Newbuilding and Conversions",
+  "department": "Newbuilding/Projects",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Newbuilding and conversion projects, vessel dry-docking and ship repair: yard selection, docking specifications, commercial negotiation, cost control, audits and vessel lifecycle project management.",
+  "total_experience_years": 20,
+  "sea_experience_years": 12,
+  "shore_experience_years": 8,
+  "experience_note": "Author bio (October 2026): 'two decades of experience, including 12 years at sea and service as Chief Engineer'. Shore years derived as 20 minus 12.",
+  "sea_rank": "Chief Engineer",
+  "career_history": [],
+  "education": [
+   "Bachelor of Marine Engineering (institute not stated)",
+   "Executive MBA (institute not stated)",
+   "IIT Delhi — Postgraduate Diploma in Artificial Intelligence"
+  ],
+  "certifications": [
+   "Class I marine engineer (as described in author bio)"
+  ],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "Author bio states a Postgraduate Diploma in Artificial Intelligence from IIT Delhi (an Indian institute). No office location or nationality stated."
+  },
+  "profile_summary": "As of October 2026, Senior Deputy General Manager (Senior DGM), Newbuilding and Conversions at Synergy Marine Group, and author of a company blog article on dry-dock planning. A Class I marine engineer with two decades of experience including 12 years at sea and service as Chief Engineer; specialises in ship management, dry-docking, ship repair, newbuilding and conversion projects. Office not stated.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/blog/dry-dock-planning-vessel-arrival/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Tata Madhusudhan Sarma",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Senior General Manager – Technical, Synergy Marine Shanghai Ltd.",
+  "department": "Technical",
+  "seniority": "Head/GM",
+  "office_city": "Shanghai",
+  "office_country": "China",
+  "vessel_types": [
+   "Other"
+  ],
+  "responsibility": "Supports the technical management of vessels managed through Synergy's Shanghai operation (Synergy Marine Shanghai Ltd.), including the KING-series 40,000 DWT heavy deck carriers (KING ONE, KING TWO, KING THREE) used for offshore wind foundations.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No year counts stated. Author bio (November 2026): former Chief Engineer; association with Synergy began in 2014; based in China since 2023. Office city entered as Shanghai because the bio places him at Synergy Marine Shanghai Ltd. and 'based in China since 2023'.",
+  "sea_rank": "Chief Engineer",
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": "Senior General Manager – Technical, Synergy Marine Shanghai Ltd. (title as of November 2026)",
+    "start_year": 2023,
+    "end_year": null,
+    "note": "Based in China since 2023 per author bio; date he took the current title not stated."
+   },
+   {
+    "company": "Synergy Marine Group",
+    "title": "Synergy Marine Germany — member of the initial team establishing the office",
+    "start_year": null,
+    "end_year": null,
+    "note": "Stint with Synergy Marine Germany per author bio; years not stated."
+   },
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2014,
+    "end_year": null,
+    "note": "'His association with Synergy began in 2014' (author bio)."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Author bio gives Synergy offices in Germany and China only; nothing stated about nationality, Indian training or an India posting."
+  },
+  "profile_summary": "As of November 2026, Senior General Manager – Technical at Synergy Marine Shanghai Ltd. (part of Synergy Marine Group) and author of the company's article on the KING TWO and KING THREE heavy deck carriers. A former Chief Engineer with Synergy since 2014, he was part of the initial team that set up Synergy Marine Germany and has been based in China since 2023.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/blog/king-two-king-three-heavy-deck-carriers/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. Shubham Kapoor",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Asst. General Manager, Business Development",
+  "department": "Commercial/Chartering",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated. Title taken from a photo caption in a December 2023 press release; not re-confirmed in later articles.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Press release gives title only; no office, nationality or training stated."
+  },
+  "profile_summary": "As of December 2023, named as Asst. General Manager, Business Development, Synergy Marine Group, in the photo caption of the press release announcing the Wisdom Synergy Ship Management joint venture (signing ceremony with Wisdom Marine Group). Office not stated; the title is three years old and may have changed.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/press-release/wisdom-marine-group-and-synergy-group-launch-strategic-bulk-carrier-joint-venture/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Kiran Shet",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Business Head, Azolla",
+  "department": "Management/Leadership",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Heads Azolla Pte Ltd, Synergy Marine Group's maritime decarbonisation solutions platform (EU ETS exposure evaluation, emission analytics via the CASPER system, carbon allowance procurement support for shipowners).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated. Title from a March 2024 press release; not re-confirmed in later articles.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Press release gives title only; no office, nationality or training stated."
+  },
+  "profile_summary": "As of March 2024, Business Head of Azolla Pte Ltd, described as Synergy Marine Group's specialised maritime decarbonisation solutions platform, quoted in the press release on Azolla's partnership with Vertis Environmental Finance for EU ETS services. Personal office location not stated.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/press-release/vertis-environmental-finance-and-azolla-launch-an-exclusive-partnership-for-eu-ets-services-decarbonisation-offering/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Aditya Srivastava",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Decarbonisation and Energy Efficiency Manager, Azolla",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Decarbonisation and energy-efficiency work at Azolla Pte Ltd (Synergy Marine Group's decarbonisation platform), including EU Allowance procurement strategy and emissions compliance for shipowners.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated. Title from a March 2024 press release; not re-confirmed in later articles.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Press release gives title only; no office, nationality or training stated."
+  },
+  "profile_summary": "As of March 2024, Decarbonisation and Energy Efficiency Manager at Azolla Pte Ltd, Synergy Marine Group's maritime decarbonisation solutions platform; quoted on EUA procurement strategy and pictured at the signing of Azolla's partnership with Vertis Environmental Finance. Personal office location not stated.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/press-release/vertis-environmental-finance-and-azolla-launch-an-exclusive-partnership-for-eu-ets-services-decarbonisation-offering/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Ravinder Singh",
+  "current_company": "Synergy Marine Group",
+  "current_title": "General Manager",
+  "department": "Technical",
+  "seniority": "Head/GM",
+  "office_city": "Pune",
+  "office_country": "India",
+  "vessel_types": [
+   "Bulk Carrier",
+   "Container"
+  ],
+  "responsibility": "Oversees the technical performance, maintenance and compliance of a fleet of bulk carriers and containerships, including LNG dual-fuel container vessels (wrote about Yang Ming's 15,500 TEU LNG dual-fuel YM WILLPOWER); coordinates crew, owners, shore teams and vendors.",
+  "total_experience_years": 23,
+  "sea_experience_years": 13,
+  "shore_experience_years": 10,
+  "experience_note": "Author bio (October 2026): 'more than 23 years of maritime experience, including 13 years at sea'. Shore years derived as 23 minus 13.",
+  "sea_rank": "Chief Engineer",
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": "General Manager (Pune)",
+    "start_year": null,
+    "end_year": null,
+    "note": "Title and office as of October 2026; joining year not stated."
+   },
+   {
+    "company": "Eastern Pacific Shipping",
+    "title": null,
+    "start_year": null,
+    "end_year": null,
+    "note": "'later worked with Eastern Pacific Shipping' (author bio); role and years not stated."
+   },
+   {
+    "company": "Chellaram Shipping",
+    "title": "Sailed as Chief Engineer",
+    "start_year": null,
+    "end_year": null,
+    "note": "'more than a decade with Chellaram Shipping' (author bio); years not stated."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Author bio (October 2026): 'General Manager with Synergy Marine Group in Pune'."
+  },
+  "profile_summary": "As of October 2026, General Manager with Synergy Marine Group in Pune, overseeing the technical performance, maintenance and compliance of a fleet of bulk carriers and containerships including LNG dual-fuel container vessels. A marine engineer with more than 23 years of maritime experience (13 at sea), he spent over a decade with Chellaram Shipping, where he sailed as Chief Engineer, and later worked with Eastern Pacific Shipping.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/blog/ym-willpower-lng-simops-bunkering-shanghai-cargo-operations/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Dr Sairam K",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Senior Deputy General Manager – Training (Technical), MOL Synergy Marine",
+  "department": "HR/Training",
+  "seniority": "Head/GM",
+  "office_city": "Chennai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Technical training of marine engineers at Marine Advanced Simulation and Training (MAST), Chennai, including full-mission ME-GI dual-fuel engine-room simulator courses and alternative-fuel (LNG, methanol) training.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Articles state teaching experience only: 'over 15 years' (May 2021), 'over 19 years' (September 2024), 'over 20 years' (July 2025 and December 2026). No total or sea-years figure stated in the articles.",
+  "sea_rank": "Chief Engineer",
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": "Senior Deputy General Manager – Training (Technical), MOL Synergy Marine (India)",
+    "start_year": null,
+    "end_year": null,
+    "note": "Title as printed in December 2026 article; date of promotion not stated."
+   },
+   {
+    "company": "Synergy Marine Group",
+    "title": "Assistant Technical Manager, MOL SYN training centre",
+    "start_year": null,
+    "end_year": null,
+    "note": "Title as printed in articles of September 2024 and July 2025."
+   },
+   {
+    "company": "Synergy Marine Group",
+    "title": "Senior Technical Superintendent, MOL SYN training center",
+    "start_year": null,
+    "end_year": null,
+    "note": "Title as printed in article of May 2021."
+   },
+   {
+    "company": "Great Eastern",
+    "title": "Sailing Chief Engineer",
+    "start_year": null,
+    "end_year": null,
+    "note": "'He was a sailing Chief Engineer with Great Eastern' (author bios); years not stated."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "December 2026 article byline: 'Senior Deputy General Manager, Technical (Training), MOL Synergy Marine (India)'; he trains at Marine Advanced Simulation and Training (MAST), Chennai."
+  },
+  "profile_summary": "As of December 2026, Senior Deputy General Manager – Training (Technical) at MOL Synergy Marine (India), specialising in technical training at Marine Advanced Simulation and Training (MAST), Chennai. Earlier articles title him Assistant Technical Manager (2024–2025) and Senior Technical Superintendent (2021) at the MOL SYN training centre. A former seagoing Chief Engineer with Great Eastern with over 20 years of teaching experience; his research focused on fuels and he has published in peer-reviewed journals.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/blog/me-gi-engine-simulation-dual-fuel-training/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.synergymarinegroup.com/blog/methanol-marine-fuel-decarbonization/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.synergymarinegroup.com/blog/future-proof-maritime-training/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.synergymarinegroup.com/blog/lng-as-fuel-managing-change-through-training-1/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Peter Hawkin",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Deputy Managing Director, Synergy Denmark A/S",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": "Copenhagen",
+  "office_country": "Denmark",
+  "vessel_types": [],
+  "responsibility": "Drives operational excellence and client relationships at Synergy Denmark and leads regional efforts on safety and performance standards; represented the group at the 2025 Shell Maritime Partners in Safety CEO Conference (Antwerp) and an industry safety workshop in Copenhagen.",
+  "total_experience_years": 35,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Author bio (July 2025): 'over 35 years of experience in global maritime operations'.",
+  "sea_rank": "Master",
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": "Deputy Managing Director, Synergy Denmark A/S",
+    "start_year": null,
+    "end_year": null,
+    "note": "Title as printed in July 2025 article; start year not stated."
+   },
+   {
+    "company": "Maersk Tankers",
+    "title": "Senior leadership roles",
+    "start_year": null,
+    "end_year": null,
+    "note": "Per author bio; dates not stated."
+   }
+  ],
+  "education": [],
+  "certifications": [
+   "Master Mariner"
+  ],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Article places him at Synergy Denmark A/S; nothing stated about an India connection."
+  },
+  "profile_summary": "As of July 2025, Deputy Managing Director of Synergy Denmark A/S and author of a company article on maritime safety collaboration. A Master Mariner with over 35 years in global maritime operations, he held senior leadership roles at Maersk Tankers and technical and commercial roles in major ship management companies.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/blog/from-antwerp-to-copenhagen-advancing-maritime-safety-through-collaboration/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Vishal Srivastava",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Global Head, Media & Communications",
+  "department": "Other",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Group media contact and head of media and corporate communications for Synergy Marine Group.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": "Global Head, Media & Communications",
+    "start_year": 2026,
+    "end_year": null,
+    "note": "Title as printed in press releases of September and October 2026 ('Head of Communications and Media' in May 2026)."
+   },
+   {
+    "company": "Synergy Marine Group",
+    "title": "Head – Corporate Communications",
+    "start_year": null,
+    "end_year": 2026,
+    "note": "Title as printed in press releases from February 2025 to April 2026; 'Group Head – Corporate Communications' in releases of February 2023 to March 2024."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Press releases give his title only; no office city, nationality or training is stated."
+  },
+  "profile_summary": "As of September–October 2026, named as Global Head, Media & Communications in the media-contact line of Synergy Marine Group press releases; earlier releases title him Head of Communications and Media (May 2026), Head – Corporate Communications (2025–April 2026) and Group Head – Corporate Communications (2023–2024). Office city not stated.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/press-release/karadeniz-lngt-turkiye-fsru/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.synergymarinegroup.com/press-release/synergy-cochin-shipyard-mou/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.synergymarinegroup.com/press-release/statement-response-doj-indictment-mv-dali/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.synergymarinegroup.com/press-release/captain-rajesh-unni-honoured-with-lifetime-achievement-award-and-synergy-marine-group-awarded-ship-manager-of-the-year-2023/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Vikas Trivedi",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Co-CEO – Ship Management",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": "Leads Synergy's Tanker and Gas Carrier division, alongside Ajay Chaudhry who heads the dry vessel portfolio.",
+  "total_experience_years": 25,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Press release (July 2025): 'nearly 25 years of senior leadership experience', 'most recently serving as Managing Director' (previous employer not named). Entered as 25 – a lower bound for total experience, since earlier seagoing years are not counted.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": "Co-CEO – Ship Management (Tanker and Gas Carrier division)",
+    "start_year": 2025,
+    "end_year": null,
+    "note": "Appointment announced 29 July 2025; previously Managing Director at an employer the release does not name."
+   }
+  ],
+  "education": [
+   "DMET Kolkata (alumnus)"
+  ],
+  "certifications": [
+   "Class 1 Marine Chief Engineer (as described in press release)"
+  ],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Press release (July 2025): 'A Class 1 Marine Chief Engineer and alumnus of DMET Kolkata'."
+  },
+  "profile_summary": "As of July 2025 (appointment) and still titled so in April 2026, Co-CEO – Ship Management leading Synergy's Tanker and Gas Carrier division. The appointment release credits him with nearly 25 years of senior leadership experience, most recently as a Managing Director, a Class 1 Marine Chief Engineer qualification and DMET Kolkata training, work on alternative fuels including ammonia readiness, and roles on classification-society technical committees and Shell's Partners in Maritime Safety programme. In April 2026 he was quoted on the SCILAL–Synergy maritime training MoU signed in Mumbai.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/press-release/synergy-co-ceo-vikas-trivedi-ship-management/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.synergymarinegroup.com/press-release/scilal-synergy-marine-mou-maritime-training-india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.synergymarinegroup.com/blog/guide-to-technical-ship-management/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Wee Keng Kwa",
+  "current_company": "Synergy Marine Group",
+  "current_title": "CFO",
+  "department": "Finance/Accounts",
+  "seniority": "C-suite/Director",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": 20,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Author bio (April 2025): 'a distinguished career spanning over two decades'; CFO of Synergy Marine Group since April 2023.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": "Chief Financial Officer",
+    "start_year": 2023,
+    "end_year": null,
+    "note": "Since April 2023 per author bio."
+   },
+   {
+    "company": "Pacific International Lines",
+    "title": "CFO",
+    "start_year": null,
+    "end_year": null,
+    "note": "Immediately before Synergy per author bio; years not stated. Earlier senior finance and accounting roles in manufacturing and logistics (employers not named)."
+   }
+  ],
+  "education": [
+   "Nanyang Technological University — Master's degree in Accountancy",
+   "University of Leicester — MBA",
+   "Doctorate in Business Administration (institute not stated)"
+  ],
+  "certifications": [
+   "Chartered Accountant"
+  ],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Author bio states no India connection."
+  },
+  "profile_summary": "As of April 2025, Chief Financial Officer of Synergy Marine Group (since April 2023) and author of a company article on ERP modernisation. Previously CFO of Pacific International Lines, with earlier senior finance roles in manufacturing and logistics; a Chartered Accountant with a Master's in Accountancy from Nanyang Technological University, an MBA from the University of Leicester and a DBA.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/blog/modernising-erp-empowering-financial-leadership-for-strategic-agility/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Sanjiv Mishra",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Head of Ship Management Division (as described)",
+  "department": "Technical",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": "United States",
+  "vessel_types": [],
+  "responsibility": "Heads the group's Ship Management Division: maintains common standards across the group's ship management offices, trains superintendents and managers, and acts as the resource for vessels calling the USA and for US industry partners.",
+  "total_experience_years": 30,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Author bio (January 2020): 'over three decades of maritime experience'. The bio is from 2020; the role and US base are the same as on the company's current team page.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [
+   "DMET Calcutta — Marine Engineering"
+  ],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Author bio (January 2020): 'He studied Marine Engineering in DMET Calcutta'. Based in Synergy's USA office."
+  },
+  "profile_summary": "Author bio in a January 2020 company article: heads the Ship Management Division of Synergy Marine Group, studied Marine Engineering at DMET Calcutta, has over three decades of maritime experience, and is based in Synergy's USA office as the key resource for vessels calling the USA. The article is older than three years; the same role appears on the current team page.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/blog/the-biggest-change-to-shipping/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Hariprasad N",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Head – Technical",
+  "department": "Technical",
+  "seniority": "Head/GM",
+  "office_city": "Chennai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Author bio (January 2021, printed as 'Mr Hariprasad'): 'more than 28 years of experience in maritime industry including 12 years at Synergy' – so with Synergy since about 2009. Matched to this record on name, company, technical role and consistent experience figures; the 2021 bio does not print the initial.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": "Fleet Manager (title as of January 2021)",
+    "start_year": 2009,
+    "end_year": null,
+    "note": "Start year approximate: derived from '12 years at Synergy' stated in January 2021. As Fleet Manager he led a technical team managing different types of vessels."
+   }
+  ],
+  "education": [],
+  "certifications": [
+   "Class 1 Marine Engineer"
+  ],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India team page (Chennai) per the existing record; the 2021 article itself states no location."
+  },
+  "profile_summary": "A January 2021 company blog article gives the author as Mr Hariprasad, then a Fleet Manager at Synergy leading a technical team managing different types of vessels – a Class 1 Marine Engineer with more than 28 years of experience including 12 years at Synergy. The current team page lists him as Head – Technical in Chennai.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/blog/managing-the-transition-to-low-sulphur-fuel-not-always-smooth-sailing-1/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. Rajesh Unni",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Founder",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No year counts stated in the articles read. Founded the company in 2006 (November 2023 press release).",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": "Founder; Chairman",
+    "start_year": 2006,
+    "end_year": null,
+    "note": "Founded the company in 2006. Titled CEO and Founder in releases of 2019-2021, Founder and Executive Chairman in November-December 2023 and Founder and Chairman in 2024-2025; since Jesper Kristensen became Group CEO on 24 March 2025 he 'continues to guide the strategic direction'."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "Press release (April 2025): received the National Maritime Varuna Award, 'India's highest individual recognition in the maritime sector', from the Government of India at National Maritime Day in Mumbai, for contributions that shaped the country's maritime landscape. Nationality is not stated."
+  },
+  "profile_summary": "As of April 2025, founder of Synergy Marine Group (founded 2006), titled Founder and Chairman after handing day-to-day leadership to Group CEO Jesper Kristensen in March 2025. On 5 April 2025 he received the Government of India's National Maritime Varuna Award in Mumbai; in November 2023 he received the Lifetime Achievement Award at Informa's Marine Fuels 360 Awards in Singapore.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/press-release/rajesh-unni-honoured-maritime-varuna-award-2025/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.synergymarinegroup.com/press-release/synergy-marine-appoints-jesper-kristensen-as-group-ceo/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.synergymarinegroup.com/press-release/captain-rajesh-unni-honoured-with-lifetime-achievement-award-and-synergy-marine-group-awarded-ship-manager-of-the-year-2023/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ }
+]

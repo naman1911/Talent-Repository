@@ -412,7 +412,7 @@
   ]
  },
  "Synergy Marine Group|Peter Hawkin": {
-  "current_title": "Synergy Denmark — operations and client leadership (as described)",
+  "current_title": "Deputy Managing Director, Synergy Denmark A/S",
   "department": "Management/Leadership",
   "sea_rank": "Master",
   "career_history": [
@@ -1240,9 +1240,7 @@
   "office_country": "Hong Kong"
  },
  "Bernhard Schulte Shipmanagement|Nick Topham": {
-  "keep": true,
-  "current_title": "Managing Director, BSM Germany",
-  "office_country": "Germany"
+  "skip": true
  },
  "Bernhard Schulte Shipmanagement|Christophe Ceard": {
   "keep": true,
@@ -1630,5 +1628,10 @@
  },
  "Anglo-Eastern|Ajay Hazari": {
   "skip": true
+ },
+ "Synergy Marine Group|Dr Sairam K": {
+  "current_title": "Senior Deputy General Manager – Training (Technical), MOL Synergy Marine (India)",
+  "department": "HR/Training",
+  "_note": "Title from a company article of December 2026; the team page still says Senior Technical Superintendent"
  }
 }
