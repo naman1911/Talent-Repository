@@ -1,6 +1,6 @@
 # Build report
 
-Built on 2026-12-14. **450 people** from 572 input records (107 merged as duplicates, 15 rejected, 0 suppressed).
+Built on 2026-12-14. **471 people** from 626 input records (140 merged as duplicates, 15 rejected, 0 suppressed).
 
 ## Coverage
 
@@ -14,9 +14,9 @@ Built on 2026-12-14. **450 people** from 572 input records (107 merged as duplic
 |---|---:|
 | Synergy Marine Group | 113 |
 | Executive Ship Management | 88 |
-| Anglo-Eastern | 65 |
+| Anglo-Eastern | 87 |
 | Fleet Management Limited | 59 |
-| Bernhard Schulte Shipmanagement | 55 |
+| Bernhard Schulte Shipmanagement | 54 |
 | TORM | 14 |
 | OSM Thome | 12 |
 | Wallem Group | 12 |
@@ -33,16 +33,16 @@ Built on 2026-12-14. **450 people** from 572 input records (107 merged as duplic
 
 | Role family | People |
 |---|---:|
-| Leadership | 91 |
-| Fleet / Technical Manager | 86 |
-| Crewing / Marine HR | 64 |
-| HSEQ / DPA | 44 |
+| Leadership | 97 |
+| Fleet / Technical Manager | 89 |
+| Crewing / Marine HR | 67 |
+| HSEQ / DPA | 47 |
 | Marine Superintendent / Manager | 32 |
-| Training | 23 |
-| Technical Superintendent / Vessel Manager | 23 |
-| Other | 16 |
-| Operations | 15 |
-| Commercial / Chartering | 13 |
+| Training | 24 |
+| Technical Superintendent / Vessel Manager | 24 |
+| Operations | 17 |
+| Other | 17 |
+| Commercial / Chartering | 14 |
 | Finance / Accounts | 10 |
 | Newbuilding / Projects / Dry-dock | 7 |
 | HR / Admin | 7 |
@@ -56,16 +56,17 @@ Built on 2026-12-14. **450 people** from 572 input records (107 merged as duplic
 
 | Country | People |
 |---|---:|
-| Unknown | 242 |
-| India | 108 |
-| Singapore | 37 |
+| Unknown | 257 |
+| India | 109 |
+| Singapore | 39 |
 | Hong Kong | 11 |
 | Philippines | 9 |
 | Cyprus | 8 |
 | Indonesia | 8 |
+| Germany | 5 |
 | United Arab Emirates | 4 |
-| Germany | 4 |
 | Denmark | 4 |
+| United Kingdom | 3 |
 | Greece | 3 |
 | Saudi Arabia | 3 |
 | Australia | 2 |
@@ -75,15 +76,14 @@ Built on 2026-12-14. **450 people** from 572 input records (107 merged as duplic
 | Japan | 1 |
 | Croatia | 1 |
 | United States | 1 |
-| United Kingdom | 1 |
 
 ## By city
 
 | City | People |
 |---|---:|
-| Unknown | 297 |
+| Unknown | 312 |
 | Mumbai | 45 |
-| Singapore | 37 |
+| Singapore | 39 |
 | Chennai | 21 |
 | Hong Kong | 11 |
 | Kochi | 10 |
@@ -92,15 +92,15 @@ Built on 2026-12-14. **450 people** from 572 input records (107 merged as duplic
 | Limassol | 3 |
 | Dubai | 3 |
 | Copenhagen | 3 |
+| Glasgow | 2 |
 | Athens | 2 |
+| Hamburg | 2 |
+| Delhi | 2 |
 | Manila | 1 |
-| Hamburg | 1 |
 | Dalian | 1 |
 | Tokyo | 1 |
 | Navi Mumbai | 1 |
 | Gurugram | 1 |
-| Makati City | 1 |
-| Delhi | 1 |
 
 ## By vessel type
 
@@ -108,7 +108,7 @@ Built on 2026-12-14. **450 people** from 572 input records (107 merged as duplic
 |---|---:|
 | Oil Tanker | 42 |
 | Bulk Carrier | 32 |
-| Chemical Tanker | 21 |
+| Chemical Tanker | 22 |
 | Container | 17 |
 | LPG Carrier | 14 |
 | Offshore | 10 |
@@ -120,15 +120,15 @@ Built on 2026-12-14. **450 people** from 572 input records (107 merged as duplic
 
 | India connection | People |
 |---|---:|
-| unverified | 314 |
-| confirmed | 113 |
+| unverified | 334 |
+| confirmed | 114 |
 | likely | 23 |
 
 ## By confidence
 
 | Confidence | People |
 |---|---:|
-| medium | 192 |
+| medium | 213 |
 | high | 182 |
 | low | 76 |
 
@@ -136,13 +136,14 @@ Built on 2026-12-14. **450 people** from 572 input records (107 merged as duplic
 
 | File | Records |
 |---|---:|
-| raw/anglo_eastern.json | 21 |
+| raw/anglo_eastern.json | 22 |
 | raw/bsm.json | 37 |
 | raw/esm.json | 36 |
 | raw/fleet_management.json | 29 |
 | raw/other_managers.json | 21 |
 | raw/site_anglo_eastern.json | 10 |
 | raw/site_anglo_eastern_magazine.json | 48 |
+| raw/site_anglo_eastern_news.json | 53 |
 | raw/site_bsm.json | 22 |
 | raw/site_bsm_news.json | 27 |
 | raw/site_esm.json | 12 |
@@ -160,7 +161,6 @@ Built on 2026-12-14. **450 people** from 572 input records (107 merged as duplic
 
 Same company, where one record has only a first name or the names differ only by a middle name or word order. If they are one person, add the pair to `data/aliases.json` and rebuild.
 
-- Bernhard Schulte Shipmanagement: **Capt. Gurpreet Singh** vs **Capt. Gurpreet Singh Ahluwalia**
 - Synergy Marine Group: **Ravinder Singh** vs **Capt. Ravinder Singh Kohli**
 
 ## Same name at more than one company
@@ -169,6 +169,7 @@ Either two different people or someone who has moved — check which record is c
 
 - Ravinder Singh: Executive Ship Management, Synergy Marine Group
 - Thomas Varghese: Executive Ship Management, Synergy Marine Group
+- Vikas Trivedi: Anglo-Eastern, Synergy Marine Group
 
 ## Rejected records
 

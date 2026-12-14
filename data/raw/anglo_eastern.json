@@ -906,5 +906,41 @@
   ],
   "confidence": "medium",
   "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. Ashwani Garg",
+  "current_company": "Anglo-Eastern",
+  "current_title": "QHSE Senior Manager",
+  "department": "Marine/HSEQ",
+  "seniority": "Manager",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [
+   "Chemical Tanker"
+  ],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "QHSE Senior Manager at Anglo-Eastern's Singapore office, named in a July 2026 article on the company's website in which an intern describes joining him on a visit to a managed chemical tanker.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.angloeastern.com/news-and-insights/from-classroom-to-vessel-an-interns-first-onboard-experience/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14"
  }
 ]

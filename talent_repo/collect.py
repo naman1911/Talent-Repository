@@ -387,7 +387,7 @@ _FREE_TITLE = (rf"(?:[A-Z][A-Za-z&/\- ]{{0,40}}?)??\b{_SHORE_ROLE}\b(?:\s+{_SHOR
                rf"(?:,\s+{_FUNCTION}(?:\s+(?:&|and)\s+{_FUNCTION})?(?![A-Za-z]))?"
                r"(?:\s*\((?:[A-Z][A-Za-z ]+)\))?")
 _NOT_A_NAME = re.compile(
-    r"(?:By|Contact|Outlook|Group|Seminar|Conference|Event|Forum|Training|Operations|Compliance|Quotes|With|For|"
+    r"(?:By|As|In|Contact|Outlook|Group|Seminar|Panellists|Eastern[’']s|Conference|Event|Forum|Training|Operations|Compliance|Quotes|With|For|"
     r"Chairman|President|Director|Manager|Singapore|Athens|Norway|Cyprus|Bahrain|Shanghai|Kong|Mumbai|Manila|Dubai|"
     r"India|Greece|Japan|London|Hamburg|Limassol|Zhanjiang)\s")
 _AE = r"Anglo-?\s?Eastern|AE[A-Z]{0,3}\b"

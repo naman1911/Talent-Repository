@@ -43,11 +43,13 @@ How it behaves (`talent_repo/collect.py`):
   descriptions taken from the bio where the page prints no title.
   Add `@<country>` to the key to target one listing of a person who appears
   on two pages.
-- Magazine articles also name clients and guests, so the magazine reader
-  records a person only when the sentence ties them to the company ("our
+- Magazine and news articles also name clients and guests, so those readers
+  record a person only when the sentence ties them to the company ("our
   Fleet Manager", "… at Anglo-Eastern") or the overrides file says
   `{"keep": true}`. Each run prints the names still waiting for that decision
-  as `review`; answer each with `keep` or `skip`.
+  as `review`; answer each with `keep` or `skip`. News articles are dated
+  from the line at the top of the article, articles more than three years old
+  are left out, and each person keeps their most recent mention.
 - Newsletter mining is deliberately narrow: it keeps a name only when a shore
   title is attached to it by a byline, brackets or a comma. Review the output
   after each run — guests from other companies and columns that run together
@@ -59,13 +61,17 @@ register it in `SITES`. Sources worth adding next:
 
 | Company | Source |
 |---|---|
-| Fleet Management | Fleet News PDFs at `training.fleetship.com/fleetnews/`; `/careers/people/*` stories |
-| BSM | "BSM Highlights" magazine; location pages per ship management centre |
-| Executive Ship Management | "Samundra Spirit" magazine; newsletter issues before the last 24 months |
-| Anglo-Eastern | "LeaderShip" quarterly PDFs (`assets.angloeastern.com`); AEMA faculty pages |
-| Scorpio | "Meet the team" posts |
+| Anglo-Eastern | Each new "LeaderShip" issue: add its PDF link to `anglo_eastern_magazine` in `collect.py`; issues before March 2025 are not linked as PDFs on the site |
+| Executive Ship Management | "Samundra Spirit" magazine (training institute faculty) |
+| Fleet Management | Fleet News PDFs, if a public index is found (`training.fleetship.com/fleetnews/` returned 404) |
 | MOL | "Hello MOLMI" newsletter |
 | Wallem / OSM Thome | "True North" and Thome newsletters |
+| Maersk Tankers, Eastern Pacific, Seaspan, K Line, MSC, Columbia | No coverage from company sites yet; their hosts are not on the cloud environment's allowed list |
+
+Looked at and left out: Scorpio's "meet the team" posts profile seafarers, not
+office staff; BSM's ship management centre pages name only the managing
+director already on its management page; Wilhelmsen's contact pages are sales
+contacts.
 
 ## 2. Trade press, conferences, industry bodies
 
