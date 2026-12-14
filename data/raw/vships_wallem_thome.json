@@ -1,1377 +1,1335 @@
 [
-  {
-    "full_name": "Mario Moretti",
-    "current_company": "V.Group (V.Ships)",
-    "current_title": "Managing Director, V.Ships Asia",
-    "department": "Management/Leadership",
-    "seniority": "C-suite/Director",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": "Regional leadership of V.Ships Asia; spokesperson for the 200+ person Chennai office (crewing, ship management, Operations Support Centre supporting 400+ vessels).",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "No experience figures stated. Title is as of the October 2024 press release and may have changed.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Named as Managing Director, V.Ships Asia in V.Group's October 2024 announcement of its expanded Chennai office, where he is quoted on serving Indian clients and seafarers.",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://vgrouplimited.com/chennai-office/",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://www.maritimegateway.com/v-opens-expanded-office-in-chennai/",
-        "type": "press",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "medium",
-    "as_of": "2026-12-14"
+ {
+  "full_name": "Mario Moretti",
+  "current_company": "V.Group (V.Ships)",
+  "current_title": "Managing Director, V.Ships Asia",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Regional leadership of V.Ships Asia; spokesperson for the 200+ person Chennai office (crewing, ship management, Operations Support Centre supporting 400+ vessels).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated. Title is as of the October 2024 press release and may have changed.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Sriram Gopalakrishnan",
-    "current_company": "V.Group (V.Ships)",
-    "current_title": "Global Shared Services Director – Mumbai, Chennai & Manila",
-    "department": "Management/Leadership",
-    "seniority": "C-suite/Director",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": "Global shared services covering the Mumbai, Chennai and Manila centres; described in 2024 coverage as interim MD for Chennai.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "No experience figures stated. Title varies between outlets (2024); current title needs verification.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "likely",
-      "evidence": "Title covers 'Mumbai, Chennai & Manila' and one 2024 outlet calls him 'Interim MD Chennai'; listed as a director of the Chennai-registered V.Ships Ship Management (India) Private Limited. Work location not explicitly stated."
-    },
-    "profile_summary": "Quoted in V.Group's October 2024 Chennai office announcement as Global Shared Services Director; one outlet styles him 'Interim MD Chennai'. A registry listing also names him a director of V.Ships Ship Management (India) Private Limited.",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://vgrouplimited.com/chennai-office/",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://www.maritimegateway.com/v-opens-expanded-office-in-chennai/",
-        "type": "press",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://www.tofler.in/v-ships-ship-management-india-private-limited/company/U61100TN2006PTC060699",
-        "type": "registry",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "medium",
-    "as_of": "2026-12-14"
+  "profile_summary": "Named as Managing Director, V.Ships Asia in V.Group's October 2024 announcement of its expanded Chennai office, where he is quoted on serving Indian clients and seafarers.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://vgrouplimited.com/chennai-office/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.maritimegateway.com/v-opens-expanded-office-in-chennai/",
+    "type": "press",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Sriram Gopalakrishnan",
+  "current_company": "V.Group (V.Ships)",
+  "current_title": "Global Shared Services Director – Mumbai, Chennai & Manila",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Global shared services covering the Mumbai, Chennai and Manila centres; described in 2024 coverage as interim MD for Chennai.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated. Title varies between outlets (2024); current title needs verification.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "Title covers 'Mumbai, Chennai & Manila' and one 2024 outlet calls him 'Interim MD Chennai'; listed as a director of the Chennai-registered V.Ships Ship Management (India) Private Limited. Work location not explicitly stated."
   },
-  {
-    "full_name": "Pradeep Narayan Kale",
-    "current_company": "V.Group (V.Ships)",
-    "current_title": "Director, V.Ships Ship Management (India) Private Limited (statutory directorship per registry listing)",
-    "department": "Management/Leadership",
-    "seniority": "C-suite/Director",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Registry directorship only; operational role, location and experience not stated.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": "Director of a Chennai-registered Indian entity per registry listing; nationality and work location not stated."
-    },
-    "profile_summary": "Listed by a corporate-registry aggregator as one of the directors of V.Ships Ship Management (India) Private Limited (Chennai-registered). Functional job title not shown.",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.tofler.in/v-ships-ship-management-india-private-limited/company/U61100TN2006PTC060699",
-        "type": "registry",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Quoted in V.Group's October 2024 Chennai office announcement as Global Shared Services Director; one outlet styles him 'Interim MD Chennai'. A registry listing also names him a director of V.Ships Ship Management (India) Private Limited.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://vgrouplimited.com/chennai-office/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.maritimegateway.com/v-opens-expanded-office-in-chennai/",
+    "type": "press",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.tofler.in/v-ships-ship-management-india-private-limited/company/U61100TN2006PTC060699",
+    "type": "registry",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Pradeep Narayan Kale",
+  "current_company": "V.Group (V.Ships)",
+  "current_title": "Director, V.Ships Ship Management (India) Private Limited (statutory directorship per registry listing)",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Registry directorship only; operational role, location and experience not stated.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Director of a Chennai-registered Indian entity per registry listing; nationality and work location not stated."
   },
-  {
-    "full_name": "Nitin Rastogi",
-    "current_company": "V.Group (V.Ships)",
-    "current_title": "Technical Superintendent, Gas Fleet",
-    "department": "Technical",
-    "seniority": "Superintendent",
-    "office_city": null,
-    "office_country": "Cyprus",
-    "vessel_types": [],
-    "responsibility": "Technical superintendent on V.Ships' gas fleet (LNG/LPG split not stated).",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "No experience figures shown in snippet.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Technical Superintendent, Gas Fleet at V.Ships'; snippet text says 'Now as Tech Superintendent, V.ships, Cyprus'.",
-    "linkedin_url": "https://www.linkedin.com/in/nitinrastogi/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/nitinrastogi/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Listed by a corporate-registry aggregator as one of the directors of V.Ships Ship Management (India) Private Limited (Chennai-registered). Functional job title not shown.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.tofler.in/v-ships-ship-management-india-private-limited/company/U61100TN2006PTC060699",
+    "type": "registry",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Nitin Rastogi",
+  "current_company": "V.Group (V.Ships)",
+  "current_title": "Technical Superintendent, Gas Fleet",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": null,
+  "office_country": "Cyprus",
+  "vessel_types": [],
+  "responsibility": "Technical superintendent on V.Ships' gas fleet (LNG/LPG split not stated).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures shown in snippet.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Salim Kadri",
-    "current_company": "V.Group (V.Ships)",
-    "current_title": "Technical Superintendent",
-    "department": "Technical",
-    "seniority": "Superintendent",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "No experience figures or location shown in snippet.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Technical Superintendent - V.Ships'; no location shown.",
-    "linkedin_url": "https://www.linkedin.com/in/salim-kadri-8897a911/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/salim-kadri-8897a911/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Technical Superintendent, Gas Fleet at V.Ships'; snippet text says 'Now as Tech Superintendent, V.ships, Cyprus'.",
+  "linkedin_url": "https://www.linkedin.com/in/nitinrastogi/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/nitinrastogi/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Salim Kadri",
+  "current_company": "V.Group (V.Ships)",
+  "current_title": "Technical Superintendent",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures or location shown in snippet.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Vaidyalingam S",
-    "current_company": "V.Group (V.Ships)",
-    "current_title": "Assistant Fleet Superintendent",
-    "department": "Technical",
-    "seniority": "Superintendent",
-    "office_city": "Chennai",
-    "office_country": "India",
-    "vessel_types": [],
-    "responsibility": "Acts as back-up to the Fleet Superintendent under the guidance of the Fleet Superintendent and coordination of the Fleet Manager.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "No experience figures shown in snippet.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "confirmed",
-      "evidence": "Snippet lists employer 'V.Ships India Pvt. Ltd.' with Chennai as work location."
-    },
-    "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Assistant Fleet Superintendent - V.Ships India Pvt. Ltd.'; role described as back-up to the Fleet Superintendent under coordination of the Fleet Manager; work location Chennai.",
-    "linkedin_url": "https://www.linkedin.com/in/vaidyalingam-s-b5259a1aa/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/vaidyalingam-s-b5259a1aa/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Technical Superintendent - V.Ships'; no location shown.",
+  "linkedin_url": "https://www.linkedin.com/in/salim-kadri-8897a911/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/salim-kadri-8897a911/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Vaidyalingam S",
+  "current_company": "V.Group (V.Ships)",
+  "current_title": "Assistant Fleet Superintendent",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": "Chennai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Acts as back-up to the Fleet Superintendent under the guidance of the Fleet Superintendent and coordination of the Fleet Manager.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures shown in snippet.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Snippet lists employer 'V.Ships India Pvt. Ltd.' with Chennai as work location."
   },
-  {
-    "full_name": "Elangovan Rousseau",
-    "current_company": "V.Group (V.Ships)",
-    "current_title": "Fleet Superintendent",
-    "department": "Technical",
-    "seniority": "Superintendent",
-    "office_city": null,
-    "office_country": "India",
-    "vessel_types": [],
-    "responsibility": "Fleet superintendent; profile also lists a Fleet Performance Manager role at V.Ships Ship Management India (which of the two is current is not clear from the snippet).",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "No experience figures shown in snippet. Detail attributed by exact match of title/employer string in the search summary.",
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "V.Ships Ship Management India Pvt Ltd.",
-        "title": "Fleet Performance Manager",
-        "start_year": null,
-        "end_year": null,
-        "note": "Listed on the same profile; dates and order not shown."
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "confirmed",
-      "evidence": "Snippet shows employer 'V.Ships Ship Management India Pvt Ltd.' and a profile location in India."
-    },
-    "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Fleet Superintendent at V.Ships Ship Management India Pvt Ltd.'; profile location India; the same profile also lists a Fleet Performance Manager role at the company.",
-    "linkedin_url": "https://www.linkedin.com/in/elangovan-rousseau-710a169/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/elangovan-rousseau-710a169/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Assistant Fleet Superintendent - V.Ships India Pvt. Ltd.'; role described as back-up to the Fleet Superintendent under coordination of the Fleet Manager; work location Chennai.",
+  "linkedin_url": "https://www.linkedin.com/in/vaidyalingam-s-b5259a1aa/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/vaidyalingam-s-b5259a1aa/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Elangovan Rousseau",
+  "current_company": "V.Group (V.Ships)",
+  "current_title": "Fleet Superintendent",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": null,
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Fleet superintendent; profile also lists a Fleet Performance Manager role at V.Ships Ship Management India (which of the two is current is not clear from the snippet).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures shown in snippet. Detail attributed by exact match of title/employer string in the search summary.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "V.Ships Ship Management India Pvt Ltd.",
+    "title": "Fleet Performance Manager",
+    "start_year": null,
+    "end_year": null,
+    "note": "Listed on the same profile; dates and order not shown."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Snippet shows employer 'V.Ships Ship Management India Pvt Ltd.' and a profile location in India."
   },
-  {
-    "full_name": "Rakin Ravi",
-    "current_company": "V.Group (V.Ships)",
-    "current_title": "Fleet Procurement Officer",
-    "department": "Purchasing/Procurement",
-    "seniority": "Executive/Officer",
-    "office_city": "Chennai",
-    "office_country": "India",
-    "vessel_types": [],
-    "responsibility": "Fleet procurement.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Role start April 2025 per listing; no total experience stated.",
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "V.Ships Ship Management (India) Pvt. Ltd",
-        "title": "Fleet Procurement Officer",
-        "start_year": 2025,
-        "end_year": null,
-        "note": "Start April 2025 per directory listing."
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "confirmed",
-      "evidence": "Listing states 'V.Ships Ship Management (India) Pvt. Ltd, based in Chennai, Tamil Nadu'."
-    },
-    "profile_summary": "People-directory listing shows him as Fleet Procurement Officer at V.Ships Ship Management (India) Pvt. Ltd, based in Chennai, Tamil Nadu, in the role from April 2025.",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://village.ai/person/rakin-ravi-NzE4NzE2NTcy",
-        "type": "other",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Fleet Superintendent at V.Ships Ship Management India Pvt Ltd.'; profile location India; the same profile also lists a Fleet Performance Manager role at the company.",
+  "linkedin_url": "https://www.linkedin.com/in/elangovan-rousseau-710a169/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/elangovan-rousseau-710a169/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Priya Fernandes",
+  "current_company": "V.Group (V.Ships)",
+  "current_title": "Assistant Crew Manager",
+  "department": "Crewing/Manning",
+  "seniority": "Manager",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Snippet dates the Assistant Crew Manager role from 2007 to present; total experience not stated, so year fields left null.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "V.Ships India Pvt. Ltd",
+    "title": "Assistant Crew Manager",
+    "start_year": 2007,
+    "end_year": null,
+    "note": "Dates as shown in search snippet."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Snippet: Assistant Crew Manager at V.Ships India Pvt. Ltd. in Mumbai."
   },
-  {
-    "full_name": "Priya Fernandes",
-    "current_company": "V.Group (V.Ships)",
-    "current_title": "Assistant Crew Manager",
-    "department": "Crewing/Manning",
-    "seniority": "Manager",
-    "office_city": "Mumbai",
-    "office_country": "India",
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Snippet dates the Assistant Crew Manager role from 2007 to present; total experience not stated, so year fields left null.",
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "V.Ships India Pvt. Ltd",
-        "title": "Assistant Crew Manager",
-        "start_year": 2007,
-        "end_year": null,
-        "note": "Dates as shown in search snippet."
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "confirmed",
-      "evidence": "Snippet: Assistant Crew Manager at V.Ships India Pvt. Ltd. in Mumbai."
-    },
-    "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Assistant Crew Manager - V.Ships India PVT. Ltd'; snippet places the role in Mumbai, dated 2007 to present.",
-    "linkedin_url": "https://in.linkedin.com/in/priya-fernandes-712347166",
-    "sources": [
-      {
-        "url": "https://in.linkedin.com/in/priya-fernandes-712347166",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Assistant Crew Manager - V.Ships India PVT. Ltd'; snippet places the role in Mumbai, dated 2007 to present.",
+  "linkedin_url": "https://in.linkedin.com/in/priya-fernandes-712347166",
+  "sources": [
+   {
+    "url": "https://in.linkedin.com/in/priya-fernandes-712347166",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Irfan Shaikh",
+  "current_company": "V.Group (V.Ships)",
+  "current_title": "Global Recruitment Officer",
+  "department": "Crewing/Manning",
+  "seniority": "Executive/Officer",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Recruitment for V.Ships Leisure (headline truncated in search result).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures or city shown in snippet.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "Profile is served on LinkedIn's India country subdomain (in.linkedin.com) and surfaced in a V.Ships India/Mumbai crewing search; city not shown."
   },
-  {
-    "full_name": "Irfan Shaikh",
-    "current_company": "V.Group (V.Ships)",
-    "current_title": "Global Recruitment Officer",
-    "department": "Crewing/Manning",
-    "seniority": "Executive/Officer",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": "Recruitment for V.Ships Leisure (headline truncated in search result).",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "No experience figures or city shown in snippet.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "likely",
-      "evidence": "Profile is served on LinkedIn's India country subdomain (in.linkedin.com) and surfaced in a V.Ships India/Mumbai crewing search; city not shown."
-    },
-    "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Global Recruitment Officer - V.Ships Leisure ...' (truncated).",
-    "linkedin_url": "https://in.linkedin.com/in/irfan-shaikh-712306161",
-    "sources": [
-      {
-        "url": "https://in.linkedin.com/in/irfan-shaikh-712306161",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Global Recruitment Officer - V.Ships Leisure ...' (truncated).",
+  "linkedin_url": "https://in.linkedin.com/in/irfan-shaikh-712306161",
+  "sources": [
+   {
+    "url": "https://in.linkedin.com/in/irfan-shaikh-712306161",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Suresh Ram Ramakrishnan",
+  "current_company": "V.Group (V.Ships)",
+  "current_title": "Marine Consultant",
+  "department": "Marine/HSEQ",
+  "seniority": "Unknown",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures shown. Employment vs. consultancy relationship with V.Ships not clear from snippet.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Suresh Ram Ramakrishnan",
-    "current_company": "V.Group (V.Ships)",
-    "current_title": "Marine Consultant",
-    "department": "Marine/HSEQ",
-    "seniority": "Unknown",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "No experience figures shown. Employment vs. consultancy relationship with V.Ships not clear from snippet.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Marine Consultant @V.ships'; no location or further detail shown.",
-    "linkedin_url": "https://www.linkedin.com/in/suresh-ram-ramakrishnan-609b3b7b/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/suresh-ram-ramakrishnan-609b3b7b/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Marine Consultant @V.ships'; no location or further detail shown.",
+  "linkedin_url": "https://www.linkedin.com/in/suresh-ram-ramakrishnan-609b3b7b/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/suresh-ram-ramakrishnan-609b3b7b/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "John Rowley",
+  "current_company": "Wallem Group",
+  "current_title": "Chief Executive Officer",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated in the results seen.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Wallem Group",
+    "title": "Chief Executive Officer",
+    "start_year": 2024,
+    "end_year": null,
+    "note": "Start date 1 January 2024 per press report."
+   },
+   {
+    "company": "NSF",
+    "title": "Senior Vice President, Global Food and Transportation Divisions",
+    "start_year": null,
+    "end_year": null,
+    "note": "Role held at time of appointment announcement (2023)."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "John Rowley",
-    "current_company": "Wallem Group",
-    "current_title": "Chief Executive Officer",
-    "department": "Management/Leadership",
-    "seniority": "C-suite/Director",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "No experience figures stated in the results seen.",
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "Wallem Group",
-        "title": "Chief Executive Officer",
-        "start_year": 2024,
-        "end_year": null,
-        "note": "Start date 1 January 2024 per press report."
-      },
-      {
-        "company": "NSF",
-        "title": "Senior Vice President, Global Food and Transportation Divisions",
-        "start_year": null,
-        "end_year": null,
-        "note": "Role held at time of appointment announcement (2023)."
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Appointed by the Wallem Board to succeed John-Kaare Aune as CEO, starting 1 January 2024; listed as Chief Executive Officer on Wallem's About page. Previously Senior Vice President, Global Food and Transportation Divisions at NSF.",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://ceoworld.biz/2023/10/13/john-rowley-joins-wallem-to-succeed-john-kaare-aune-in-the-role-of-ceo/",
-        "type": "press",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://www.wallem.com/about",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "high",
-    "as_of": "2026-12-14"
+  "profile_summary": "Appointed by the Wallem Board to succeed John-Kaare Aune as CEO, starting 1 January 2024; listed as Chief Executive Officer on Wallem's About page. Previously Senior Vice President, Global Food and Transportation Divisions at NSF.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://ceoworld.biz/2023/10/13/john-rowley-joins-wallem-to-succeed-john-kaare-aune-in-the-role-of-ceo/",
+    "type": "press",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.wallem.com/about",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Ioannis Stefanou",
+  "current_company": "Wallem Group",
+  "current_title": "Managing Director, Wallem Ship Management",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": "Global leadership and strategic direction of the Ship Management business, together with crewing, procurement, marine and SeaSafe lifeboat inspection services.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Joined Wallem Ship Management in April 2014 to lead Technical Management; total industry experience not stated in results seen.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Wallem Ship Management",
+    "title": "Managing Director",
+    "start_year": null,
+    "end_year": null,
+    "note": "Promotion date not shown in results seen."
+   },
+   {
+    "company": "Wallem Ship Management",
+    "title": "Ship Management Technical Director",
+    "start_year": 2014,
+    "end_year": null,
+    "note": "Joined April 2014 to lead Technical Management; held until promotion to MD."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Ioannis Stefanou",
-    "current_company": "Wallem Group",
-    "current_title": "Managing Director, Wallem Ship Management",
-    "department": "Management/Leadership",
-    "seniority": "C-suite/Director",
-    "office_city": "Singapore",
-    "office_country": "Singapore",
-    "vessel_types": [],
-    "responsibility": "Global leadership and strategic direction of the Ship Management business, together with crewing, procurement, marine and SeaSafe lifeboat inspection services.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Joined Wallem Ship Management in April 2014 to lead Technical Management; total industry experience not stated in results seen.",
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "Wallem Ship Management",
-        "title": "Managing Director",
-        "start_year": null,
-        "end_year": null,
-        "note": "Promotion date not shown in results seen."
-      },
-      {
-        "company": "Wallem Ship Management",
-        "title": "Ship Management Technical Director",
-        "start_year": 2014,
-        "end_year": null,
-        "note": "Joined April 2014 to lead Technical Management; held until promotion to MD."
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Wallem's team page says he joined Wallem Group in 2014 and resides in Singapore; he was Ship Management Technical Director before promotion to Managing Director of Wallem Ship Management.",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.wallem.com/team/ioannis-stefanou",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://www.wallem.com/news/ioannis-stefanou-appointed-as-managing-director-of-wallem-ship-management-6",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "high",
-    "as_of": "2026-12-14"
+  "profile_summary": "Wallem's team page says he joined Wallem Group in 2014 and resides in Singapore; he was Ship Management Technical Director before promotion to Managing Director of Wallem Ship Management.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.wallem.com/team/ioannis-stefanou",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.wallem.com/news/ioannis-stefanou-appointed-as-managing-director-of-wallem-ship-management-6",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Martin Burgess",
+  "current_company": "Wallem Group",
+  "current_title": "Group HR Director",
+  "department": "HR/Training",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": "United Kingdom",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Joined June 2023; no total experience stated in result seen.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Wallem Group",
+    "title": "Group HR Director",
+    "start_year": 2023,
+    "end_year": null,
+    "note": "Joined June 2023."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Martin Burgess",
-    "current_company": "Wallem Group",
-    "current_title": "Group HR Director",
-    "department": "HR/Training",
-    "seniority": "C-suite/Director",
-    "office_city": null,
-    "office_country": "United Kingdom",
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Joined June 2023; no total experience stated in result seen.",
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "Wallem Group",
-        "title": "Group HR Director",
-        "start_year": 2023,
-        "end_year": null,
-        "note": "Joined June 2023."
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Wallem's team page lists him as Group HR Director; joined Wallem Group in June 2023 and resides in the UK.",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.wallem.com/team/martin-burgess",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "medium",
-    "as_of": "2026-12-14"
+  "profile_summary": "Wallem's team page lists him as Group HR Director; joined Wallem Group in June 2023 and resides in the UK.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.wallem.com/team/martin-burgess",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Dickson Chin",
+  "current_company": "Wallem Group",
+  "current_title": "Managing Director, Wallem Ship Agency",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Leads Wallem Ship Agency.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Exact wording of title and bio not captured (page could not be opened); no experience figures seen.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Dickson Chin",
-    "current_company": "Wallem Group",
-    "current_title": "Managing Director, Wallem Ship Agency",
-    "department": "Management/Leadership",
-    "seniority": "C-suite/Director",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": "Leads Wallem Ship Agency.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Exact wording of title and bio not captured (page could not be opened); no experience figures seen.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Has a Wallem team page and is described in search results as leading Wallem Ship Agency.",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.wallem.com/team/dickson-chin",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "medium",
-    "as_of": "2026-12-14"
+  "profile_summary": "Has a Wallem team page and is described in search results as leading Wallem Ship Agency.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.wallem.com/team/dickson-chin",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. Anurag Mathur",
+  "current_company": "Wallem Group",
+  "current_title": "Head of Wallem Maritime Solutions (exact published title not captured)",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Leads Wallem Maritime Solutions (SeaSafe Marine and VITS businesses).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Exact title, location and bio not captured (page could not be opened); no experience figures seen.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Capt. Anurag Mathur",
-    "current_company": "Wallem Group",
-    "current_title": "Head of Wallem Maritime Solutions (exact published title not captured)",
-    "department": "Management/Leadership",
-    "seniority": "C-suite/Director",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": "Leads Wallem Maritime Solutions (SeaSafe Marine and VITS businesses).",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Exact title, location and bio not captured (page could not be opened); no experience figures seen.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Has a Wallem team page and is described in search results as leading Wallem Maritime Solutions, which includes the SeaSafe Marine and VITS businesses.",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.wallem.com/team/anurag-mathur",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "medium",
-    "as_of": "2026-12-14"
+  "profile_summary": "Has a Wallem team page and is described in search results as leading Wallem Maritime Solutions, which includes the SeaSafe Marine and VITS businesses.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.wallem.com/team/anurag-mathur",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Suryansh Srivastava",
+  "current_company": "Wallem Group",
+  "current_title": "Fleet Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": "Hong Kong",
+  "office_country": "Hong Kong SAR",
+  "vessel_types": [],
+  "responsibility": "Fleet manager overseeing a fleet of more than 20 vessels (per snippet).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Snippet dates the Fleet Manager role from April 2015; total experience not stated. Location/date detail attributed by exact match of title/employer string in the search summary - verify.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Wallem Group",
+    "title": "Fleet Manager",
+    "start_year": 2015,
+    "end_year": null,
+    "note": "April 2015 - present per snippet; Hong Kong."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Suryansh Srivastava",
-    "current_company": "Wallem Group",
-    "current_title": "Fleet Manager",
-    "department": "Technical",
-    "seniority": "Manager",
-    "office_city": "Hong Kong",
-    "office_country": "Hong Kong SAR",
-    "vessel_types": [],
-    "responsibility": "Fleet manager overseeing a fleet of more than 20 vessels (per snippet).",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Snippet dates the Fleet Manager role from April 2015; total experience not stated. Location/date detail attributed by exact match of title/employer string in the search summary - verify.",
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "Wallem Group",
-        "title": "Fleet Manager",
-        "start_year": 2015,
-        "end_year": null,
-        "note": "April 2015 - present per snippet; Hong Kong."
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Fleet Manager - Wallem Group'. Search summary reports a 'Fleet Manager, Wallem Group' position based in Hong Kong since April 2015 with oversight of a fleet of more than 20 vessels.",
-    "linkedin_url": "https://www.linkedin.com/in/suryansh-srivastava-166b361b/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/suryansh-srivastava-166b361b/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Fleet Manager - Wallem Group'. Search summary reports a 'Fleet Manager, Wallem Group' position based in Hong Kong since April 2015 with oversight of a fleet of more than 20 vessels.",
+  "linkedin_url": "https://www.linkedin.com/in/suryansh-srivastava-166b361b/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/suryansh-srivastava-166b361b/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Ashoke Sengupta",
+  "current_company": "Wallem Group",
+  "current_title": "Fleet Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": "Hong Kong",
+  "office_country": "Hong Kong SAR",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Snippet dates the Fleet Manager role from May 2005 to present (profile may be stale); total experience not stated. Detail attributed by exact match of title/employer string in the search summary - verify.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Wallem Shipmanagement Ltd.",
+    "title": "Fleet Manager",
+    "start_year": 2005,
+    "end_year": null,
+    "note": "May 2005 - present per snippet; Hong Kong SAR."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Ashoke Sengupta",
-    "current_company": "Wallem Group",
-    "current_title": "Fleet Manager",
-    "department": "Technical",
-    "seniority": "Manager",
-    "office_city": "Hong Kong",
-    "office_country": "Hong Kong SAR",
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Snippet dates the Fleet Manager role from May 2005 to present (profile may be stale); total experience not stated. Detail attributed by exact match of title/employer string in the search summary - verify.",
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "Wallem Shipmanagement Ltd.",
-        "title": "Fleet Manager",
-        "start_year": 2005,
-        "end_year": null,
-        "note": "May 2005 - present per snippet; Hong Kong SAR."
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Fleet Manager - Wallem Shipmanagement Ltd.'. Search summary reports a 'Fleet Manager, Wallem Shipmanagement Ltd.' position in Hong Kong SAR dated May 2005 to present.",
-    "linkedin_url": "https://www.linkedin.com/in/ashoke-sengupta-8b3765117/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/ashoke-sengupta-8b3765117/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Fleet Manager - Wallem Shipmanagement Ltd.'. Search summary reports a 'Fleet Manager, Wallem Shipmanagement Ltd.' position in Hong Kong SAR dated May 2005 to present.",
+  "linkedin_url": "https://www.linkedin.com/in/ashoke-sengupta-8b3765117/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/ashoke-sengupta-8b3765117/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Virendra Kumar",
+  "current_company": "Wallem Group",
+  "current_title": "Superintendent",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures or location shown. Department set to Technical only because the profile surfaced for a 'Technical Superintendent' query - verify.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Virendra Kumar",
-    "current_company": "Wallem Group",
-    "current_title": "Superintendent",
-    "department": "Technical",
-    "seniority": "Superintendent",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "No experience figures or location shown. Department set to Technical only because the profile surfaced for a 'Technical Superintendent' query - verify.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Superintendent - Wallem Ship Management Inc,'. Surfaced in a search for Wallem technical superintendents; discipline (technical/marine) and location not shown.",
-    "linkedin_url": "https://www.linkedin.com/in/virendra-kumar-b5294840/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/virendra-kumar-b5294840/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Superintendent - Wallem Ship Management Inc,'. Surfaced in a search for Wallem technical superintendents; discipline (technical/marine) and location not shown.",
+  "linkedin_url": "https://www.linkedin.com/in/virendra-kumar-b5294840/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/virendra-kumar-b5294840/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Mudit Goyal",
+  "current_company": "Wallem Group",
+  "current_title": "Technical Superintendent",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures shown; location ambiguous (Mumbai or Cyprus) so left null.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Possibly Mumbai-based (one of two Wallem technical superintendent profiles in the result set was listed in Mumbai, Maharashtra) - not attributable from the snippet."
   },
-  {
-    "full_name": "Mudit Goyal",
-    "current_company": "Wallem Group",
-    "current_title": "Technical Superintendent",
-    "department": "Technical",
-    "seniority": "Superintendent",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "No experience figures shown; location ambiguous (Mumbai or Cyprus) so left null.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": "Possibly Mumbai-based (one of two Wallem technical superintendent profiles in the result set was listed in Mumbai, Maharashtra) - not attributable from the snippet."
-    },
-    "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Technical Superintendent - Wallem Group'. The search summary placed one Wallem technical superintendent profile in Mumbai and another in Cyprus without saying which is which.",
-    "linkedin_url": "https://www.linkedin.com/in/mudit-goyal-13a48a92/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/mudit-goyal-13a48a92/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Technical Superintendent - Wallem Group'. The search summary placed one Wallem technical superintendent profile in Mumbai and another in Cyprus without saying which is which.",
+  "linkedin_url": "https://www.linkedin.com/in/mudit-goyal-13a48a92/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/mudit-goyal-13a48a92/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Rahul Jairam",
+  "current_company": "Wallem Group",
+  "current_title": "Technical Superintendent",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures shown; location ambiguous (Mumbai or Cyprus) so left null.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Possibly Mumbai-based (one of two Wallem technical superintendent profiles in the result set was listed in Mumbai, Maharashtra) - not attributable from the snippet."
   },
-  {
-    "full_name": "Rahul Jairam",
-    "current_company": "Wallem Group",
-    "current_title": "Technical Superintendent",
-    "department": "Technical",
-    "seniority": "Superintendent",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "No experience figures shown; location ambiguous (Mumbai or Cyprus) so left null.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": "Possibly Mumbai-based (one of two Wallem technical superintendent profiles in the result set was listed in Mumbai, Maharashtra) - not attributable from the snippet."
-    },
-    "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Technical Superintendent at Wallem Group'. The search summary placed one Wallem technical superintendent profile in Mumbai and another in Cyprus without saying which is which.",
-    "linkedin_url": "https://www.linkedin.com/in/rahul-jairam-3b3b661a3/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/rahul-jairam-3b3b661a3/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Technical Superintendent at Wallem Group'. The search summary placed one Wallem technical superintendent profile in Mumbai and another in Cyprus without saying which is which.",
+  "linkedin_url": "https://www.linkedin.com/in/rahul-jairam-3b3b661a3/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/rahul-jairam-3b3b661a3/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Sriram M R",
+  "current_company": "Wallem Group",
+  "current_title": "Marine Superintendent, Vessel Operations",
+  "department": "Marine/HSEQ",
+  "seniority": "Superintendent",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Marine superintendent, vessel operations.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Snippet dates the current role from October 2017; total/sea experience not stated.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Wallem Group",
+    "title": "Marine Superintendent, Vessel Operations",
+    "start_year": 2017,
+    "end_year": null,
+    "note": "Oct 2017 - present per snippet; Mumbai Area, India."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Snippet: 'Oct 2017 - Present ... Mumbai Area, India'."
   },
-  {
-    "full_name": "Sriram M R",
-    "current_company": "Wallem Group",
-    "current_title": "Marine Superintendent, Vessel Operations",
-    "department": "Marine/HSEQ",
-    "seniority": "Superintendent",
-    "office_city": "Mumbai",
-    "office_country": "India",
-    "vessel_types": [],
-    "responsibility": "Marine superintendent, vessel operations.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Snippet dates the current role from October 2017; total/sea experience not stated.",
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "Wallem Group",
-        "title": "Marine Superintendent, Vessel Operations",
-        "start_year": 2017,
-        "end_year": null,
-        "note": "Oct 2017 - present per snippet; Mumbai Area, India."
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "confirmed",
-      "evidence": "Snippet: 'Oct 2017 - Present ... Mumbai Area, India'."
-    },
-    "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Marine Superintendent, Vessel operations - Wallem Group'; snippet shows the role as October 2017 to present, Mumbai Area, India.",
-    "linkedin_url": "https://www.linkedin.com/in/sriram-m-r-37361021/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/sriram-m-r-37361021/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Marine Superintendent, Vessel operations - Wallem Group'; snippet shows the role as October 2017 to present, Mumbai Area, India.",
+  "linkedin_url": "https://www.linkedin.com/in/sriram-m-r-37361021/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/sriram-m-r-37361021/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Longlong Zhang",
+  "current_company": "Wallem Group",
+  "current_title": "M.Superintendent",
+  "department": "Marine/HSEQ",
+  "seniority": "Superintendent",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures shown. 'M.Superintendent' taken as published; marine vs. other discipline and location need verification.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Longlong Zhang",
-    "current_company": "Wallem Group",
-    "current_title": "M.Superintendent",
-    "department": "Marine/HSEQ",
-    "seniority": "Superintendent",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "No experience figures shown. 'M.Superintendent' taken as published; marine vs. other discipline and location need verification.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'M.Superintendent - Wallem Group'. The search summary mentions a Wallem Group Marine Superintendent profile located in Hong Kong SAR, probably this one but not unambiguously attributed.",
-    "linkedin_url": "https://www.linkedin.com/in/longlong-zhang-78322ab1/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/longlong-zhang-78322ab1/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'M.Superintendent - Wallem Group'. The search summary mentions a Wallem Group Marine Superintendent profile located in Hong Kong SAR, probably this one but not unambiguously attributed.",
+  "linkedin_url": "https://www.linkedin.com/in/longlong-zhang-78322ab1/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/longlong-zhang-78322ab1/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Arun Mehta",
+  "current_company": "OSM Thome",
+  "current_title": "Managing Director, OSM Thome India",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Leads OSM Thome in India (entity OSM Thome India Private Limited, formerly Thome India Private Limited, registered in Andheri East, Mumbai per LEI record).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Joined Thome Group 2016 per org-chart profile; total industry experience not stated. No dated company announcement found.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "OSM Thome India",
+    "title": "Managing Director",
+    "start_year": null,
+    "end_year": null,
+    "note": "Current per org-chart profile."
+   },
+   {
+    "company": "Thome India Pvt Ltd",
+    "title": "Managing Director",
+    "start_year": 2022,
+    "end_year": null,
+    "note": "Entity later renamed OSM Thome India Private Limited."
+   },
+   {
+    "company": "Thome Group",
+    "title": "Chief Operating Officer, Thome India; Head of Learning & Development for Seafarers",
+    "start_year": 2016,
+    "end_year": 2022,
+    "note": "Joined Thome Group in 2016; individual role dates not shown."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Org-chart profile: 'Managing Director for OSM Thome in India'; previously MD of Thome India Pvt Ltd."
   },
-  {
-    "full_name": "Arun Mehta",
-    "current_company": "OSM Thome",
-    "current_title": "Managing Director, OSM Thome India",
-    "department": "Management/Leadership",
-    "seniority": "C-suite/Director",
-    "office_city": null,
-    "office_country": "India",
-    "vessel_types": [],
-    "responsibility": "Leads OSM Thome in India (entity OSM Thome India Private Limited, formerly Thome India Private Limited, registered in Andheri East, Mumbai per LEI record).",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Joined Thome Group 2016 per org-chart profile; total industry experience not stated. No dated company announcement found.",
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "OSM Thome India",
-        "title": "Managing Director",
-        "start_year": null,
-        "end_year": null,
-        "note": "Current per org-chart profile."
-      },
-      {
-        "company": "Thome India Pvt Ltd",
-        "title": "Managing Director",
-        "start_year": 2022,
-        "end_year": null,
-        "note": "Entity later renamed OSM Thome India Private Limited."
-      },
-      {
-        "company": "Thome Group",
-        "title": "Chief Operating Officer, Thome India; Head of Learning & Development for Seafarers",
-        "start_year": 2016,
-        "end_year": 2022,
-        "note": "Joined Thome Group in 2016; individual role dates not shown."
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "confirmed",
-      "evidence": "Org-chart profile: 'Managing Director for OSM Thome in India'; previously MD of Thome India Pvt Ltd."
-    },
-    "profile_summary": "Org-chart profile says he joined Thome Group in 2016, served as Chief Operating Officer of Thome India and Head of Learning & Development for Seafarers, became Managing Director of Thome India Pvt Ltd in 2022 and now leads OSM Thome in India. An older trade listing names him CEO of Thome Shipping (India).",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://theorg.com/org/osm-maritime-group/org-chart/arun-mehta",
-        "type": "other",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://m.indiamart.com/thome-group/aboutus.html",
-        "type": "other",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "medium",
-    "as_of": "2026-12-14"
+  "profile_summary": "Org-chart profile says he joined Thome Group in 2016, served as Chief Operating Officer of Thome India and Head of Learning & Development for Seafarers, became Managing Director of Thome India Pvt Ltd in 2022 and now leads OSM Thome in India. An older trade listing names him CEO of Thome Shipping (India).",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://theorg.com/org/osm-maritime-group/org-chart/arun-mehta",
+    "type": "other",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://m.indiamart.com/thome-group/aboutus.html",
+    "type": "other",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Tommy Olofsen",
+  "current_company": "OSM Thome",
+  "current_title": "Group Managing Director",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures or office location captured from the results seen.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Tommy Olofsen",
-    "current_company": "OSM Thome",
-    "current_title": "Group Managing Director",
-    "department": "Management/Leadership",
-    "seniority": "C-suite/Director",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "No experience figures or office location captured from the results seen.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Promoted to Group Managing Director of the OSM Thome Group following the retirement of CEO Finn Amund Norbye, per trade-press reports.",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.shipmanagementinternational.com/news/osm-thome-group-appoints-tommy-olofsen-as-group-managing-director-to-lead-next-phase-of-growth",
-        "type": "press",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://www.hellenicshippingnews.com/new-osm-thome-boss-olofsen-excited-about-future-with-powerhouse-shareholder-backing/",
-        "type": "press",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "high",
-    "as_of": "2026-12-14"
+  "profile_summary": "Promoted to Group Managing Director of the OSM Thome Group following the retirement of CEO Finn Amund Norbye, per trade-press reports.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.shipmanagementinternational.com/news/osm-thome-group-appoints-tommy-olofsen-as-group-managing-director-to-lead-next-phase-of-growth",
+    "type": "press",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.hellenicshippingnews.com/new-osm-thome-boss-olofsen-excited-about-future-with-powerhouse-shareholder-backing/",
+    "type": "press",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Lisa Holum",
+  "current_company": "OSM Thome",
+  "current_title": "Managing Director, OSM Thome Singapore",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Appointment date and background not shown in snippets.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Lisa Holum",
-    "current_company": "OSM Thome",
-    "current_title": "Managing Director, OSM Thome Singapore",
-    "department": "Management/Leadership",
-    "seniority": "C-suite/Director",
-    "office_city": "Singapore",
-    "office_country": "Singapore",
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Appointment date and background not shown in snippets.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "A public LinkedIn post titled 'Welcome Lisa Holum as the new Managing Director of OSM Thome Singapore' surfaced in search results; her own public profile headline shows OSM Thome.",
-    "linkedin_url": "https://www.linkedin.com/in/lisa-holum-a59b2b54/",
-    "sources": [
-      {
-        "url": "https://no.linkedin.com/in/june-winum-61120771",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://www.linkedin.com/in/lisa-holum-a59b2b54/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "medium",
-    "as_of": "2026-12-14"
+  "profile_summary": "A public LinkedIn post titled 'Welcome Lisa Holum as the new Managing Director of OSM Thome Singapore' surfaced in search results; her own public profile headline shows OSM Thome.",
+  "linkedin_url": "https://www.linkedin.com/in/lisa-holum-a59b2b54/",
+  "sources": [
+   {
+    "url": "https://no.linkedin.com/in/june-winum-61120771",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.linkedin.com/in/lisa-holum-a59b2b54/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Pushkar Kale",
+  "current_company": "OSM Thome",
+  "current_title": "Vice President, Fleet Management",
+  "department": "Technical",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures or location shown in snippet.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Pushkar Kale",
-    "current_company": "OSM Thome",
-    "current_title": "Vice President, Fleet Management",
-    "department": "Technical",
-    "seniority": "Head/GM",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "No experience figures or location shown in snippet.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Vice President, Fleet Management - OSM Thome'; location not shown.",
-    "linkedin_url": "https://www.linkedin.com/in/pushkar-kale-1104/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/pushkar-kale-1104/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Vice President, Fleet Management - OSM Thome'; location not shown.",
+  "linkedin_url": "https://www.linkedin.com/in/pushkar-kale-1104/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/pushkar-kale-1104/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Remsudeen Assanisa",
+  "current_company": "OSM Thome",
+  "current_title": "Senior Vessel Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [
+   "Oil Tanker",
+   "Product Tanker"
+  ],
+  "responsibility": "Technical management of VLCCs and product carriers.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Snippet dates the role from May 2017; total experience not stated.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "OSM Thome Singapore",
+    "title": "Senior Vessel Manager",
+    "start_year": 2017,
+    "end_year": null,
+    "note": "From May 2017 per snippet."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Remsudeen Assanisa",
-    "current_company": "OSM Thome",
-    "current_title": "Senior Vessel Manager",
-    "department": "Technical",
-    "seniority": "Manager",
-    "office_city": "Singapore",
-    "office_country": "Singapore",
-    "vessel_types": [
-      "Oil Tanker",
-      "Product Tanker"
-    ],
-    "responsibility": "Technical management of VLCCs and product carriers.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Snippet dates the role from May 2017; total experience not stated.",
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "OSM Thome Singapore",
-        "title": "Senior Vessel Manager",
-        "start_year": 2017,
-        "end_year": null,
-        "note": "From May 2017 per snippet."
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Senior Vessel Manager - OSM Thome Singapore'; snippet dates the role from May 2017 and describes technical management of VLCCs and product carriers.",
-    "linkedin_url": "https://www.linkedin.com/in/remsudeen-assanisa-2706b489/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/remsudeen-assanisa-2706b489/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Senior Vessel Manager - OSM Thome Singapore'; snippet dates the role from May 2017 and describes technical management of VLCCs and product carriers.",
+  "linkedin_url": "https://www.linkedin.com/in/remsudeen-assanisa-2706b489/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/remsudeen-assanisa-2706b489/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Rohit Kumar Oli",
+  "current_company": "OSM Thome",
+  "current_title": "Senior Vessel Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": "Gurugram",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Snippet dates the role from July 2024; total experience not stated. Location/date attributed by exact match of title/employer string in the search summary - verify.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "OSM Thome",
+    "title": "Senior Vessel Manager",
+    "start_year": 2024,
+    "end_year": null,
+    "note": "From July 2024 per snippet; Gurugram, Haryana, India."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "Search summary: 'Senior Vessel Manager at OSM Thome role based in Gurugram, Haryana, India, starting in July 2024' - matched to this profile by headline, not explicitly named."
   },
-  {
-    "full_name": "Rohit Kumar Oli",
-    "current_company": "OSM Thome",
-    "current_title": "Senior Vessel Manager",
-    "department": "Technical",
-    "seniority": "Manager",
-    "office_city": "Gurugram",
-    "office_country": "India",
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Snippet dates the role from July 2024; total experience not stated. Location/date attributed by exact match of title/employer string in the search summary - verify.",
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "OSM Thome",
-        "title": "Senior Vessel Manager",
-        "start_year": 2024,
-        "end_year": null,
-        "note": "From July 2024 per snippet; Gurugram, Haryana, India."
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "likely",
-      "evidence": "Search summary: 'Senior Vessel Manager at OSM Thome role based in Gurugram, Haryana, India, starting in July 2024' - matched to this profile by headline, not explicitly named."
-    },
-    "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Senior Vessel Manager - OSM Thome'. Search summary reports a 'Senior Vessel Manager at OSM Thome' role based in Gurugram, Haryana, India, starting July 2024.",
-    "linkedin_url": "https://www.linkedin.com/in/rohit-kumar-oli-64056939/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/rohit-kumar-oli-64056939/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Senior Vessel Manager - OSM Thome'. Search summary reports a 'Senior Vessel Manager at OSM Thome' role based in Gurugram, Haryana, India, starting July 2024.",
+  "linkedin_url": "https://www.linkedin.com/in/rohit-kumar-oli-64056939/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/rohit-kumar-oli-64056939/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Pratap Pillai",
+  "current_company": "OSM Thome",
+  "current_title": "Vessel Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [
+   "Bulk Carrier"
+  ],
+  "responsibility": "Vessel manager in the Thome Bulk Division.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures shown; headline still says 'Thome Group' so the profile may pre-date the OSM Thome merger.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Pratap Pillai",
-    "current_company": "OSM Thome",
-    "current_title": "Vessel Manager",
-    "department": "Technical",
-    "seniority": "Manager",
-    "office_city": "Singapore",
-    "office_country": "Singapore",
-    "vessel_types": [
-      "Bulk Carrier"
-    ],
-    "responsibility": "Vessel manager in the Thome Bulk Division.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "No experience figures shown; headline still says 'Thome Group' so the profile may pre-date the OSM Thome merger.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Vessel Manager - Thome Group'; snippet describes a Vessel Manager role in the Thome Bulk Division, based in Singapore.",
-    "linkedin_url": "https://www.linkedin.com/in/pratap-pillai-8365032a/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/pratap-pillai-8365032a/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Vessel Manager - Thome Group'; snippet describes a Vessel Manager role in the Thome Bulk Division, based in Singapore.",
+  "linkedin_url": "https://www.linkedin.com/in/pratap-pillai-8365032a/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/pratap-pillai-8365032a/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Amit Kumar",
+  "current_company": "OSM Thome",
+  "current_title": "Head of Crewing",
+  "department": "Crewing/Manning",
+  "seniority": "Head/GM",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Snippet dates the role from December 2023; total experience not stated.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "OSM Thome",
+    "title": "Head of Crewing",
+    "start_year": 2023,
+    "end_year": null,
+    "note": "Dec 2023 - present per snippet; Singapore."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Amit Kumar",
-    "current_company": "OSM Thome",
-    "current_title": "Head of Crewing",
-    "department": "Crewing/Manning",
-    "seniority": "Head/GM",
-    "office_city": "Singapore",
-    "office_country": "Singapore",
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Snippet dates the role from December 2023; total experience not stated.",
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "OSM Thome",
-        "title": "Head of Crewing",
-        "start_year": 2023,
-        "end_year": null,
-        "note": "Dec 2023 - present per snippet; Singapore."
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Head of crewing - OSM Thome'; snippet shows the role as December 2023 to present, Singapore.",
-    "linkedin_url": "https://www.linkedin.com/in/amitkumarmaritime/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/amitkumarmaritime/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Head of crewing - OSM Thome'; snippet shows the role as December 2023 to present, Singapore.",
+  "linkedin_url": "https://www.linkedin.com/in/amitkumarmaritime/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/amitkumarmaritime/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Sabina K.",
+  "current_company": "OSM Thome",
+  "current_title": "Crew Manager",
+  "department": "Crewing/Manning",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures or location shown in snippet.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Sabina K.",
-    "current_company": "OSM Thome",
-    "current_title": "Crew Manager",
-    "department": "Crewing/Manning",
-    "seniority": "Manager",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "No experience figures or location shown in snippet.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Crew Manager - OSM Thome'; surname abbreviated on the public profile; location not shown.",
-    "linkedin_url": "https://www.linkedin.com/in/sabina-k-b760a3139/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/sabina-k-b760a3139/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Crew Manager - OSM Thome'; surname abbreviated on the public profile; location not shown.",
+  "linkedin_url": "https://www.linkedin.com/in/sabina-k-b760a3139/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/sabina-k-b760a3139/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Anant Nath",
+  "current_company": "OSM Thome",
+  "current_title": "Group Marine Health & Safety Manager",
+  "department": "Marine/HSEQ",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures shown in snippet.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Anant Nath",
-    "current_company": "OSM Thome",
-    "current_title": "Group Marine Health & Safety Manager",
-    "department": "Marine/HSEQ",
-    "seniority": "Manager",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "No experience figures shown in snippet.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Group Marine Health & Safety Manager - OSM Thome'; location not explicitly attributed.",
-    "linkedin_url": "https://www.linkedin.com/in/anant-nath-128ab1a8/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/anant-nath-128ab1a8/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Group Marine Health & Safety Manager - OSM Thome'; location not explicitly attributed.",
+  "linkedin_url": "https://www.linkedin.com/in/anant-nath-128ab1a8/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/anant-nath-128ab1a8/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Chandran Mahalinggam",
+  "current_company": "OSM Thome",
+  "current_title": "Group HSSEQ Superintendent",
+  "department": "Marine/HSEQ",
+  "seniority": "Superintendent",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Snippet dates the role from May 2016; total experience not stated. Headline uses the pre-merger entity name, so the profile may be stale.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Thome Shipmanagement Pte Ltd",
+    "title": "Group HSSEQ Superintendent",
+    "start_year": 2016,
+    "end_year": null,
+    "note": "May 2016 - present per snippet."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Chandran Mahalinggam",
-    "current_company": "OSM Thome",
-    "current_title": "Group HSSEQ Superintendent",
-    "department": "Marine/HSEQ",
-    "seniority": "Superintendent",
-    "office_city": "Singapore",
-    "office_country": "Singapore",
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Snippet dates the role from May 2016; total experience not stated. Headline uses the pre-merger entity name, so the profile may be stale.",
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "Thome Shipmanagement Pte Ltd",
-        "title": "Group HSSEQ Superintendent",
-        "start_year": 2016,
-        "end_year": null,
-        "note": "May 2016 - present per snippet."
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Group HSSEQ Superintendent Thome Shipmanagement Pte Ltd.'; snippet shows the role as May 2016 to present, Singapore.",
-    "linkedin_url": "https://www.linkedin.com/in/chandran-mahalinggam-64858435/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/chandran-mahalinggam-64858435/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Group HSSEQ Superintendent Thome Shipmanagement Pte Ltd.'; snippet shows the role as May 2016 to present, Singapore.",
+  "linkedin_url": "https://www.linkedin.com/in/chandran-mahalinggam-64858435/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/chandran-mahalinggam-64858435/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Marko Ostric",
+  "current_company": "OSM Thome",
+  "current_title": "DPA",
+  "department": "Marine/HSEQ",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": "Croatia",
+  "vessel_types": [],
+  "responsibility": "Designated Person Ashore.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures shown in snippet.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Marko Ostric",
-    "current_company": "OSM Thome",
-    "current_title": "DPA",
-    "department": "Marine/HSEQ",
-    "seniority": "Manager",
-    "office_city": null,
-    "office_country": "Croatia",
-    "vessel_types": [],
-    "responsibility": "Designated Person Ashore.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "No experience figures shown in snippet.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'DPA - OSM Thome'; Croatia-based profile stating 'Presently working as DPA at OSM Thome'.",
-    "linkedin_url": "https://www.linkedin.com/in/marko-ostric-77849a1b0/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/marko-ostric-77849a1b0/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
-  }
+  "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'DPA - OSM Thome'; Croatia-based profile stating 'Presently working as DPA at OSM Thome'.",
+  "linkedin_url": "https://www.linkedin.com/in/marko-ostric-77849a1b0/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/marko-ostric-77849a1b0/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ }
 ]

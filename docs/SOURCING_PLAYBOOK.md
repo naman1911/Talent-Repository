@@ -25,6 +25,7 @@ sites; the build itself needs no network.
 |---|---|---|
 | `synergy` | "Meet the team" pages for 11 countries | ~100 people with bios: fleet, technical and marine managers, DPAs, crewing, training |
 | `bsm` | "Our management" page | Board, group directors, managing directors of each ship management centre |
+| `bsm_contacts` | "Contact us" and training-foundation faculty pages | Named head of each India office and crew service centre (Mumbai, Chennai, Kochi, Kolkata, Delhi, Patna, Goa); training foundation staff |
 | `anglo_eastern` | "Leadership" page | Executive committee: name and position only |
 | `fleet` | Leadership pages and "meet our people" interviews listed in the site map | Board, executive committee and product directors with bios; staff interviews |
 | `fleet_news`, `synergy_news`, `bsm_news`, `anglo_eastern_news` | News and insight articles on each company's site | Managers quoted or named with a title: crewing, QHSE, technical, training |

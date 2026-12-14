@@ -1,27 +1,27 @@
 # Build report
 
-Built on 2026-12-14. **554 people** from 745 input records (176 merged as duplicates, 15 rejected, 0 suppressed).
+Built on 2026-12-14. **607 people** from 833 input records (211 merged as duplicates, 15 rejected, 0 suppressed).
 
 ## Coverage
 
-- With total experience in years: 83
-- With career history: 182
+- With total experience in years: 86
+- With career history: 244
 - With a public LinkedIn URL: 83
 
 ## By company
 
 | Company | People |
 |---|---:|
+| Executive Ship Management | 149 |
 | Synergy Marine Group | 126 |
-| Anglo-Eastern | 88 |
-| Executive Ship Management | 88 |
-| Bernhard Schulte Shipmanagement | 72 |
-| Fleet Management Limited | 71 |
+| Anglo-Eastern | 87 |
+| Bernhard Schulte Shipmanagement | 71 |
+| Fleet Management Limited | 68 |
 | TORM | 20 |
 | OSM Thome | 15 |
 | Wallem Group | 15 |
-| V.Group (V.Ships) | 13 |
-| Scorpio Marine Management | 12 |
+| V.Group (V.Ships) | 12 |
+| Scorpio Marine Management | 10 |
 | Wilhelmsen Ship Management | 8 |
 | MOL | 7 |
 | NYK Shipmanagement | 6 |
@@ -38,38 +38,38 @@ Built on 2026-12-14. **554 people** from 745 input records (176 merged as duplic
 
 | Role family | People |
 |---|---:|
-| Leadership | 102 |
-| Fleet / Technical Manager | 100 |
-| Crewing / Marine HR | 88 |
-| HSEQ / DPA | 58 |
-| Technical Superintendent / Vessel Manager | 37 |
-| Marine Superintendent / Manager | 35 |
-| Training | 28 |
+| Leadership | 101 |
+| Fleet / Technical Manager | 101 |
+| Crewing / Marine HR | 92 |
+| HSEQ / DPA | 65 |
+| Technical Superintendent / Vessel Manager | 49 |
+| Marine Superintendent / Manager | 47 |
+| Training | 37 |
 | Operations | 20 |
-| Other | 19 |
+| Other | 17 |
+| HR / Admin | 17 |
 | Commercial / Chartering | 14 |
-| HR / Admin | 11 |
 | Finance / Accounts | 10 |
-| Newbuilding / Projects / Dry-dock | 7 |
-| Purchasing / Procurement | 7 |
-| Insurance / Claims / Legal | 6 |
+| Newbuilding / Projects / Dry-dock | 8 |
+| Purchasing / Procurement | 8 |
+| Vetting | 7 |
+| Insurance / Claims / Legal | 7 |
 | IT / Digital | 6 |
-| Vetting | 5 |
 | Electrical / Automation Superintendent | 1 |
 
 ## By country
 
 | Country | People |
 |---|---:|
-| Unknown | 277 |
-| India | 157 |
-| Singapore | 44 |
+| Unknown | 262 |
+| India | 215 |
+| Singapore | 51 |
 | Hong Kong | 17 |
 | Philippines | 9 |
 | Cyprus | 9 |
 | Indonesia | 8 |
+| United Arab Emirates | 7 |
 | Germany | 5 |
-| United Arab Emirates | 4 |
 | Denmark | 4 |
 | United Kingdom | 3 |
 | Greece | 3 |
@@ -87,26 +87,26 @@ Built on 2026-12-14. **554 people** from 745 input records (176 merged as duplic
 
 | City | People |
 |---|---:|
-| Unknown | 335 |
-| Mumbai | 68 |
-| Singapore | 44 |
-| Chennai | 30 |
+| Unknown | 319 |
+| Mumbai | 102 |
+| Singapore | 51 |
+| Chennai | 32 |
+| Kochi | 18 |
 | Hong Kong | 17 |
-| Kochi | 15 |
+| Lonavala | 14 |
+| Delhi | 7 |
+| Dubai | 6 |
 | Pune | 6 |
 | Karjat | 4 |
-| Delhi | 4 |
 | Limassol | 4 |
+| Kolkata | 3 |
 | Navi Mumbai | 3 |
-| Dubai | 3 |
 | Copenhagen | 3 |
 | Glasgow | 2 |
 | Athens | 2 |
 | Hamburg | 2 |
-| Kolkata | 2 |
+| Patna | 2 |
 | Kuala Lumpur | 2 |
-| Manila | 1 |
-| Patna | 1 |
 
 ## By vessel type
 
@@ -126,28 +126,29 @@ Built on 2026-12-14. **554 people** from 745 input records (176 merged as duplic
 
 | India connection | People |
 |---|---:|
-| unverified | 362 |
-| confirmed | 152 |
-| likely | 40 |
+| unverified | 353 |
+| confirmed | 203 |
+| likely | 51 |
 
 ## By confidence
 
 | Confidence | People |
 |---|---:|
-| medium | 209 |
-| high | 208 |
-| low | 137 |
+| high | 300 |
+| medium | 185 |
+| low | 122 |
 
 ## Input files
 
 | File | Records |
 |---|---:|
-| raw/anglo_eastern.json | 22 |
-| raw/bsm.json | 37 |
-| raw/esm.json | 36 |
-| raw/fleet_management.json | 29 |
-| raw/other_managers.json | 21 |
+| raw/anglo_eastern.json | 21 |
+| raw/bsm.json | 35 |
+| raw/esm.json | 30 |
+| raw/fleet_management.json | 26 |
+| raw/other_managers.json | 19 |
 | raw/r2_bsm.json | 18 |
+| raw/r2_esm.json | 106 |
 | raw/r2_fleet.json | 16 |
 | raw/r2_other_managers.json | 31 |
 | raw/r2_synergy.json | 17 |
@@ -159,15 +160,15 @@ Built on 2026-12-14. **554 people** from 745 input records (176 merged as duplic
 | raw/site_bsm_contacts.json | 11 |
 | raw/site_bsm_news.json | 27 |
 | raw/site_esm.json | 12 |
-| raw/site_esm_newsletters.json | 72 |
+| raw/site_esm_newsletters.json | 70 |
 | raw/site_fleet.json | 23 |
 | raw/site_fleet_news.json | 35 |
 | raw/site_synergy.json | 102 |
 | raw/site_synergy_news.json | 9 |
 | raw/synergy_india.json | 6 |
 | raw/synergy_overseas.json | 10 |
-| raw/torm.json | 17 |
-| raw/vships_wallem_thome.json | 35 |
+| raw/torm.json | 16 |
+| raw/vships_wallem_thome.json | 34 |
 
 ## Possible duplicates to review
 

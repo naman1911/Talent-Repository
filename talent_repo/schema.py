@@ -45,6 +45,12 @@ CONFIDENCES = ["high", "medium", "low"]
 SOURCE_TYPES = ["company_website", "press", "conference", "linkedin_public", "registry", "manual", "other"]
 
 # Fields we refuse to store (see docs/DATA_GOVERNANCE.md).
+# Sites that sell or scrape personal contact data. Nothing here is accepted as a
+# source: a record that rests only on one of them is not stored.
+CONTACT_DATA_SITES = re.compile(
+    r"(?:^|[/.])(?:rocketreach\.co|zoominfo\.com|datanyze\.com|contactout\.com|signalhire\.com|apollo\.io|lusha\.com|"
+    r"leadiq\.com|easyleadz\.com|highperformr\.ai|village\.ai|cbinsights\.com|bold\.pro|adapt\.io|wiza\.co)(?:[/:]|$)", re.I)
+
 FORBIDDEN_FIELDS = {
     "phone", "mobile", "personal_phone", "personal_email", "email", "home_address", "address",
     "dob", "date_of_birth", "age", "religion", "caste", "marital_status", "family", "photo",
@@ -275,13 +281,16 @@ def clean_record(raw: dict) -> tuple[dict, list[str]]:
         url = _clean_str(src.get("url"))
         if not url or not re.match(r"https?://", url):
             continue
+        if CONTACT_DATA_SITES.search(url.split("?")[0]):
+            warnings.append(f"dropped contact-data site as a source: {url.split('/')[2]}")
+            continue
         sources.append({
             "url": url,
             "type": _pick(src.get("type"), SOURCE_TYPES, "other"),
             "accessed": _clean_str(src.get("accessed")),
         })
     if not sources:
-        raise ValidationError(f"{name}: no source URL — unsourced records are not stored")
+        raise ValidationError(f"{name}: no usable source URL — unsourced records are not stored")
 
     department, known = normalize_department(raw.get("department"))
     if not known and raw.get("department"):

@@ -1625,5 +1625,8 @@
  "Bernhard Schulte Shipmanagement|Capt. Gurpreet Singh Ahluwalia": {
   "current_title": "Group General Manager, Training and Development; Director, BSM Training Foundation",
   "department": "HR/Training"
+ },
+ "Executive Ship Management|Anu Gupta": {
+  "skip": true
  }
 }

@@ -1,1454 +1,1362 @@
 [
-  {
-    "full_name": "Sankalp Shukla",
-    "current_company": "Bernhard Schulte Shipmanagement",
-    "current_title": "Managing Director, BSM India",
-    "department": "Management/Leadership",
-    "seniority": "C-suite/Director",
-    "office_city": null,
-    "office_country": "India",
-    "vessel_types": [],
-    "responsibility": "Heads BSM India (ship management centre and Indian operations) as Managing Director from 1 January 2025, succeeding Sanjeev Sharma who retired after 10 years in the role.",
-    "total_experience_years": 31,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Press report says he joined BSM as a cadet in 1995, i.e. about 31 years with the group as of 2026; sea/shore split not stated. A DG Shipping (India) committee-member page uses the prefix 'Capt' in its URL slug; rank not otherwise confirmed.",
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "Bernhard Schulte Shipmanagement",
-        "title": "Managing Director, BSM India",
-        "start_year": 2025,
-        "end_year": null,
-        "note": "Effective 1 January 2025"
-      },
-      {
-        "company": "Bernhard Schulte Shipmanagement",
-        "title": "Managing Director, CSC India (Crew Service Centre)",
-        "start_year": 2021,
-        "end_year": 2025,
-        "note": "Promoted in 2021 per press report; end year taken from the January 2025 appointment"
-      },
-      {
-        "company": "Bernhard Schulte Shipmanagement (India)",
-        "title": "Director",
-        "start_year": 2014,
-        "end_year": null,
-        "note": "DG Shipping profile says he was made Director in 2014; end not stated"
-      },
-      {
-        "company": "Bernhard Schulte Shipmanagement",
-        "title": "Fleet Personnel Manager / Marine Superintendent / Crew Manager",
-        "start_year": null,
-        "end_year": null,
-        "note": "Earlier posts listed in DG Shipping profile; years not stated"
-      },
-      {
-        "company": "Bernhard Schulte Shipmanagement",
-        "title": "Cadet",
-        "start_year": 1995,
-        "end_year": null,
-        "note": "Joined BSM as a cadet in 1995"
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "confirmed",
-      "evidence": "Managing Director of BSM India; a Directorate General of Shipping (India) page lists him as Director at BS Ship Management India and a committee member of an Indian seafarers' welfare body."
-    },
-    "profile_summary": "Managing Director of BSM India since 1 January 2025. Joined BSM as a cadet in 1995, later held Fleet Personnel Manager, Marine Superintendent and Crew Manager posts, became Director in 2014 and Managing Director of CSC India in 2021.",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://bs-shipmanagement.com/media-centre/article/413/sankalp-shukla-appointed-new-managing-director-of-bsm-india/",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://indiashippingnews.com/?p=56338",
-        "type": "press",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://www.maritimegateway.com/sankalp-shukla-appointed-new-managing-director-of-bsm-india/",
-        "type": "press",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://dgma.gov.in/crew-division/crew-swfs/swfs-organogram/all-com-member-details/captsankalipshukla",
-        "type": "other",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "high",
-    "as_of": "2026-12-14"
+ {
+  "full_name": "Sankalp Shukla",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Managing Director, BSM India",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Heads BSM India (ship management centre and Indian operations) as Managing Director from 1 January 2025, succeeding Sanjeev Sharma who retired after 10 years in the role.",
+  "total_experience_years": 31,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Press report says he joined BSM as a cadet in 1995, i.e. about 31 years with the group as of 2026; sea/shore split not stated. A DG Shipping (India) committee-member page uses the prefix 'Capt' in its URL slug; rank not otherwise confirmed.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Bernhard Schulte Shipmanagement",
+    "title": "Managing Director, BSM India",
+    "start_year": 2025,
+    "end_year": null,
+    "note": "Effective 1 January 2025"
+   },
+   {
+    "company": "Bernhard Schulte Shipmanagement",
+    "title": "Managing Director, CSC India (Crew Service Centre)",
+    "start_year": 2021,
+    "end_year": 2025,
+    "note": "Promoted in 2021 per press report; end year taken from the January 2025 appointment"
+   },
+   {
+    "company": "Bernhard Schulte Shipmanagement (India)",
+    "title": "Director",
+    "start_year": 2014,
+    "end_year": null,
+    "note": "DG Shipping profile says he was made Director in 2014; end not stated"
+   },
+   {
+    "company": "Bernhard Schulte Shipmanagement",
+    "title": "Fleet Personnel Manager / Marine Superintendent / Crew Manager",
+    "start_year": null,
+    "end_year": null,
+    "note": "Earlier posts listed in DG Shipping profile; years not stated"
+   },
+   {
+    "company": "Bernhard Schulte Shipmanagement",
+    "title": "Cadet",
+    "start_year": 1995,
+    "end_year": null,
+    "note": "Joined BSM as a cadet in 1995"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Managing Director of BSM India; a Directorate General of Shipping (India) page lists him as Director at BS Ship Management India and a committee member of an Indian seafarers' welfare body."
   },
-  {
-    "full_name": "Rohan Heranjal",
-    "current_company": "Bernhard Schulte Shipmanagement",
-    "current_title": "Director, CSC India",
-    "department": "Crewing/Manning",
-    "seniority": "C-suite/Director",
-    "office_city": null,
-    "office_country": "India",
-    "vessel_types": [],
-    "responsibility": "Named to take over as Director of BSM's Crew Service Centre (CSC) India when Sankalp Shukla became Managing Director of BSM India on 1 January 2025.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "Bernhard Schulte Shipmanagement",
-        "title": "Director, CSC India",
-        "start_year": 2025,
-        "end_year": null,
-        "note": "Announced December 2024"
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "confirmed",
-      "evidence": "Press report on the BSM India appointments says he takes over the role of Director CSC India (BSM's Indian crew service centre)."
-    },
-    "profile_summary": "Director of BSM's Crew Service Centre India, announced alongside the January 2025 change of Managing Director at BSM India. No biography details were available in the sources seen.",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://indiashippingnews.com/?p=56338",
-        "type": "press",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://bs-shipmanagement.com/media-centre/article/413/sankalp-shukla-appointed-new-managing-director-of-bsm-india/",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "medium",
-    "as_of": "2026-12-14"
+  "profile_summary": "Managing Director of BSM India since 1 January 2025. Joined BSM as a cadet in 1995, later held Fleet Personnel Manager, Marine Superintendent and Crew Manager posts, became Director in 2014 and Managing Director of CSC India in 2021.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://bs-shipmanagement.com/media-centre/article/413/sankalp-shukla-appointed-new-managing-director-of-bsm-india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://indiashippingnews.com/?p=56338",
+    "type": "press",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.maritimegateway.com/sankalp-shukla-appointed-new-managing-director-of-bsm-india/",
+    "type": "press",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://dgma.gov.in/crew-division/crew-swfs/swfs-organogram/all-com-member-details/captsankalipshukla",
+    "type": "other",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Rohan Heranjal",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Director, CSC India",
+  "department": "Crewing/Manning",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Named to take over as Director of BSM's Crew Service Centre (CSC) India when Sankalp Shukla became Managing Director of BSM India on 1 January 2025.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Bernhard Schulte Shipmanagement",
+    "title": "Director, CSC India",
+    "start_year": 2025,
+    "end_year": null,
+    "note": "Announced December 2024"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Press report on the BSM India appointments says he takes over the role of Director CSC India (BSM's Indian crew service centre)."
   },
-  {
-    "full_name": "Capt. Sanjay Kushwaha",
-    "current_company": "Bernhard Schulte Shipmanagement",
-    "current_title": "General Manager",
-    "department": "Management/Leadership",
-    "seniority": "Head/GM",
-    "office_city": null,
-    "office_country": "India",
-    "vessel_types": [],
-    "responsibility": "Listed as General Manager at Bernhard Schulte Shipmanagement India Pvt. Ltd.; function not specified in the source. Conference speaker at CrewConnect Global.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "confirmed",
-      "evidence": "CrewConnect Global speaker page lists him as General Manager at Bernhard Schulte Shipmanagement India Pvt. Ltd. (the Indian entity)."
-    },
-    "profile_summary": "General Manager at Bernhard Schulte Shipmanagement India Pvt. Ltd., listed as a speaker at the CrewConnect Global conference. Speaker page date and functional area were not shown.",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://informaconnect.com/crew-connect-global/speakers/capt-sanjay-kushwaha",
-        "type": "conference",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "medium",
-    "as_of": "2026-12-14"
+  "profile_summary": "Director of BSM's Crew Service Centre India, announced alongside the January 2025 change of Managing Director at BSM India. No biography details were available in the sources seen.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://indiashippingnews.com/?p=56338",
+    "type": "press",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://bs-shipmanagement.com/media-centre/article/413/sankalp-shukla-appointed-new-managing-director-of-bsm-india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. Sanjay Kushwaha",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "General Manager",
+  "department": "Management/Leadership",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Listed as General Manager at Bernhard Schulte Shipmanagement India Pvt. Ltd.; function not specified in the source. Conference speaker at CrewConnect Global.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "CrewConnect Global speaker page lists him as General Manager at Bernhard Schulte Shipmanagement India Pvt. Ltd. (the Indian entity)."
   },
-  {
-    "full_name": "Capt. Gurpreet Singh",
-    "current_company": "Bernhard Schulte Shipmanagement",
-    "current_title": "Group General Manager – Training and Development (HR Marine)",
-    "department": "HR/Training",
-    "seniority": "Head/GM",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": "Group-level head of seafarer training and development (HR Marine). Listed as a speaker for CrewConnect Global, Manila, 20-22 October 2026, and on a CrewConnect Europe panel about connectivity.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "BSM's Group General Manager for Training and Development (HR Marine) and a regular crewing-conference speaker. Office location was not shown in the sources seen.",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://informaconnect.com/crew-connect-global/speakers/capt-gurpreet-singh",
-        "type": "conference",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://informaconnect.com/crew-connect-global/speakers/gurpreet-singh/",
-        "type": "conference",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://informaconnect.com/crewconnect-europe-conference/agenda/2",
-        "type": "conference",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "medium",
-    "as_of": "2026-12-14"
+  "profile_summary": "General Manager at Bernhard Schulte Shipmanagement India Pvt. Ltd., listed as a speaker at the CrewConnect Global conference. Speaker page date and functional area were not shown.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://informaconnect.com/crew-connect-global/speakers/capt-sanjay-kushwaha",
+    "type": "conference",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. Gurpreet Singh",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Group General Manager – Training and Development (HR Marine)",
+  "department": "HR/Training",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Group-level head of seafarer training and development (HR Marine). Listed as a speaker for CrewConnect Global, Manila, 20-22 October 2026, and on a CrewConnect Europe panel about connectivity.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Deepak Kantilal Degadwala",
-    "current_company": "Bernhard Schulte Shipmanagement",
-    "current_title": "Director",
-    "department": "Management/Leadership",
-    "seniority": "C-suite/Director",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": "Listed as a director of Bernhard Schulte Shipmanagement (India) Private Limited on a third-party corporate-registry site; executive function not stated.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "likely",
-      "evidence": "Third-party registry listing (Tofler) names him as a director of Bernhard Schulte Shipmanagement (India) Private Limited, the Indian entity registered in Powai, Mumbai."
-    },
-    "profile_summary": "Named as one of two listed directors of Bernhard Schulte Shipmanagement (India) Private Limited on a corporate-registry aggregator. The listing may be out of date and gives no role detail.",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.tofler.in/bernhard-schulte-shipmanagement-india-private-limited/company/U61100MH2000PTC124110",
-        "type": "registry",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "BSM's Group General Manager for Training and Development (HR Marine) and a regular crewing-conference speaker. Office location was not shown in the sources seen.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://informaconnect.com/crew-connect-global/speakers/capt-gurpreet-singh",
+    "type": "conference",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://informaconnect.com/crew-connect-global/speakers/gurpreet-singh/",
+    "type": "conference",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://informaconnect.com/crewconnect-europe-conference/agenda/2",
+    "type": "conference",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Deepak Kantilal Degadwala",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Director",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Listed as a director of Bernhard Schulte Shipmanagement (India) Private Limited on a third-party corporate-registry site; executive function not stated.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "Third-party registry listing (Tofler) names him as a director of Bernhard Schulte Shipmanagement (India) Private Limited, the Indian entity registered in Powai, Mumbai."
   },
-  {
-    "full_name": "Capt. Mohit Kapoor",
-    "current_company": "Bernhard Schulte Shipmanagement",
-    "current_title": "Group LPSQ Manager",
-    "department": "Marine/HSEQ",
-    "seniority": "Manager",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": "Group-level Loss Prevention, Safety and Quality (LPSQ) manager, per public search listing of his profile.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": "Profile surfaced in a Mumbai-focused search and the result summary grouped a Group LPSQ Manager among Mumbai-based BSM roles, but the location was not shown explicitly."
-    },
-    "profile_summary": "Listed as Group LPSQ Manager at Bernhard Schulte Shipmanagement. Seen only as a public search-result listing (page not opened; no login used).",
-    "linkedin_url": "https://www.linkedin.com/in/capt-mohit-kapoor-33657895/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/capt-mohit-kapoor-33657895/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Named as one of two listed directors of Bernhard Schulte Shipmanagement (India) Private Limited on a corporate-registry aggregator. The listing may be out of date and gives no role detail.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.tofler.in/bernhard-schulte-shipmanagement-india-private-limited/company/U61100MH2000PTC124110",
+    "type": "registry",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. Mohit Kapoor",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Group LPSQ Manager",
+  "department": "Marine/HSEQ",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Group-level Loss Prevention, Safety and Quality (LPSQ) manager, per public search listing of his profile.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Profile surfaced in a Mumbai-focused search and the result summary grouped a Group LPSQ Manager among Mumbai-based BSM roles, but the location was not shown explicitly."
   },
-  {
-    "full_name": "Paul Inasu",
-    "current_company": "Bernhard Schulte Shipmanagement",
-    "current_title": "Technical Training Superintendent",
-    "department": "HR/Training",
-    "seniority": "Superintendent",
-    "office_city": "Kochi",
-    "office_country": "India",
-    "vessel_types": [],
-    "responsibility": "Technical training superintendent; search listing shows 'Technical Training Superintendent, Bernhard Schulte Shipmanagement, Kochi, Kerala, India'.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "confirmed",
-      "evidence": "Public search listing shows his position as based in Kochi, Kerala, India."
-    },
-    "profile_summary": "Technical Training Superintendent at Bernhard Schulte Shipmanagement, listed in Kochi, Kerala. Seen only as a public search-result listing (page not opened; no login used).",
-    "linkedin_url": "https://www.linkedin.com/in/paul-inasu-a016432b/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/paul-inasu-a016432b/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Listed as Group LPSQ Manager at Bernhard Schulte Shipmanagement. Seen only as a public search-result listing (page not opened; no login used).",
+  "linkedin_url": "https://www.linkedin.com/in/capt-mohit-kapoor-33657895/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/capt-mohit-kapoor-33657895/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Paul Inasu",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Technical Training Superintendent",
+  "department": "HR/Training",
+  "seniority": "Superintendent",
+  "office_city": "Kochi",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Technical training superintendent; search listing shows 'Technical Training Superintendent, Bernhard Schulte Shipmanagement, Kochi, Kerala, India'.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Public search listing shows his position as based in Kochi, Kerala, India."
   },
-  {
-    "full_name": "Paritosh Dube",
-    "current_company": "Bernhard Schulte Shipmanagement",
-    "current_title": "Marine Expert",
-    "department": "Marine/HSEQ",
-    "seniority": "Unknown",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": "Marine role; the search listing also described him as a marine superintendent with BSM India in Mumbai, while the BSM experience shown was in Hong Kong (2008 to 2021), so the current location needs checking.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Listing shows BSM experience in Hong Kong from 2008 to 2021; no total, sea or shore figures stated.",
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "Bernhard Schulte Shipmanagement",
-        "title": null,
-        "start_year": 2008,
-        "end_year": 2021,
-        "note": "Hong Kong, per search listing; title for the period not shown"
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "likely",
-      "evidence": "Search listing associated the profile with BSM India, Mumbai; not confirmed because the dated experience shown was in Hong Kong."
-    },
-    "profile_summary": "Listed as Marine Expert at Bernhard Schulte Shipmanagement, with earlier BSM experience in Hong Kong from 2008 to 2021. Seen only as a public search-result listing (page not opened; no login used).",
-    "linkedin_url": "https://www.linkedin.com/in/paritosh-dube-26157735/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/paritosh-dube-26157735/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Technical Training Superintendent at Bernhard Schulte Shipmanagement, listed in Kochi, Kerala. Seen only as a public search-result listing (page not opened; no login used).",
+  "linkedin_url": "https://www.linkedin.com/in/paul-inasu-a016432b/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/paul-inasu-a016432b/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Paritosh Dube",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Marine Expert",
+  "department": "Marine/HSEQ",
+  "seniority": "Unknown",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Marine role; the search listing also described him as a marine superintendent with BSM India in Mumbai, while the BSM experience shown was in Hong Kong (2008 to 2021), so the current location needs checking.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Listing shows BSM experience in Hong Kong from 2008 to 2021; no total, sea or shore figures stated.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Bernhard Schulte Shipmanagement",
+    "title": null,
+    "start_year": 2008,
+    "end_year": 2021,
+    "note": "Hong Kong, per search listing; title for the period not shown"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "Search listing associated the profile with BSM India, Mumbai; not confirmed because the dated experience shown was in Hong Kong."
   },
-  {
-    "full_name": "Capt. Anil Kumar Singh",
-    "current_company": "Bernhard Schulte Shipmanagement",
-    "current_title": "Fleet Personnel Manager",
-    "department": "Crewing/Manning",
-    "seniority": "Manager",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": "Fleet personnel (crewing) manager, per public search listing; fleet and office not shown.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Listed as Fleet Personnel Manager at Bernhard Schulte Shipmanagement. Seen only as a public search-result listing (page not opened; no login used).",
-    "linkedin_url": "https://www.linkedin.com/in/capt-anil-kumar-singh-a0569617/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/capt-anil-kumar-singh-a0569617/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Listed as Marine Expert at Bernhard Schulte Shipmanagement, with earlier BSM experience in Hong Kong from 2008 to 2021. Seen only as a public search-result listing (page not opened; no login used).",
+  "linkedin_url": "https://www.linkedin.com/in/paritosh-dube-26157735/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/paritosh-dube-26157735/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. Anil Kumar Singh",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Fleet Personnel Manager",
+  "department": "Crewing/Manning",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Fleet personnel (crewing) manager, per public search listing; fleet and office not shown.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Suparna Kunnath",
-    "current_company": "Bernhard Schulte Shipmanagement",
-    "current_title": "Senior Fleet Personnel Officer",
-    "department": "Crewing/Manning",
-    "seniority": "Executive/Officer",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": "Senior fleet personnel officer; the search listing shows a shared vacancy for a Marine Superintendent in Mumbai for a BSM client.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Listed as Senior Fleet Personnel Officer at Bernhard Schulte Shipmanagement. Seen only as a public search-result listing (page not opened; no login used).",
-    "linkedin_url": "https://www.linkedin.com/in/suparna-kunnath-6b91b063/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/suparna-kunnath-6b91b063/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Listed as Fleet Personnel Manager at Bernhard Schulte Shipmanagement. Seen only as a public search-result listing (page not opened; no login used).",
+  "linkedin_url": "https://www.linkedin.com/in/capt-anil-kumar-singh-a0569617/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/capt-anil-kumar-singh-a0569617/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Suparna Kunnath",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Senior Fleet Personnel Officer",
+  "department": "Crewing/Manning",
+  "seniority": "Executive/Officer",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Senior fleet personnel officer; the search listing shows a shared vacancy for a Marine Superintendent in Mumbai for a BSM client.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Swaroop Raut",
-    "current_company": "Bernhard Schulte Shipmanagement",
-    "current_title": "Fleet Personnel Officer",
-    "department": "Crewing/Manning",
-    "seniority": "Executive/Officer",
-    "office_city": "Mumbai",
-    "office_country": "India",
-    "vessel_types": [],
-    "responsibility": "Fleet personnel officer (listing spells it 'Fleet personal officer'), shown as January 2023 to present.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Listing shows the current role from January 2023; no other experience figures stated.",
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "Bernhard Schulte Shipmanagement",
-        "title": "Fleet Personnel Officer",
-        "start_year": 2023,
-        "end_year": null,
-        "note": "Jan 2023 - Present per search listing"
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "likely",
-      "evidence": "Search result summary described this fleet personnel officer profile as Mumbai-based."
-    },
-    "profile_summary": "Listed as a fleet personnel officer at Bernhard Schulte Shipmanagement since January 2023, described as Mumbai-based. Seen only as a public search-result listing (page not opened; no login used).",
-    "linkedin_url": "https://www.linkedin.com/in/swarooprout/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/swarooprout/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Listed as Senior Fleet Personnel Officer at Bernhard Schulte Shipmanagement. Seen only as a public search-result listing (page not opened; no login used).",
+  "linkedin_url": "https://www.linkedin.com/in/suparna-kunnath-6b91b063/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/suparna-kunnath-6b91b063/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Swaroop Raut",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Fleet Personnel Officer",
+  "department": "Crewing/Manning",
+  "seniority": "Executive/Officer",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Fleet personnel officer (listing spells it 'Fleet personal officer'), shown as January 2023 to present.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Listing shows the current role from January 2023; no other experience figures stated.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Bernhard Schulte Shipmanagement",
+    "title": "Fleet Personnel Officer",
+    "start_year": 2023,
+    "end_year": null,
+    "note": "Jan 2023 - Present per search listing"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "Search result summary described this fleet personnel officer profile as Mumbai-based."
   },
-  {
-    "full_name": "Krishnaraj Shastri",
-    "current_company": "Bernhard Schulte Shipmanagement",
-    "current_title": "Fleet Manager",
-    "department": "Technical",
-    "seniority": "Manager",
-    "office_city": "Singapore",
-    "office_country": "Singapore",
-    "vessel_types": [
-      "LPG Carrier"
-    ],
-    "responsibility": "Fleet Manager at Bernhard Schulte Shipmanagement (Singapore) since May 2022, in charge of the Avance Gas VLGC fleet with an OPEX budget above USD 20 million, per a self-published CV page. Avance Gas has since agreed to sell its VLGC fleet, so the fleet assignment may have changed.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": 18,
-    "experience_note": "CV page lists shore roles continuously from 2008 (BSM 2008 to 2016, Evergas 2016 to 2022, BSM from May 2022), i.e. about 18 years ashore as of 2026; sea time not stated.",
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "Bernhard Schulte Shipmanagement (Singapore)",
-        "title": "Fleet Manager",
-        "start_year": 2022,
-        "end_year": null,
-        "note": "From May 2022; Avance Gas VLGC fleet"
-      },
-      {
-        "company": "Evergas Ship Management",
-        "title": "Deputy Fleet Group Manager",
-        "start_year": 2016,
-        "end_year": 2022,
-        "note": null
-      },
-      {
-        "company": "Bernhard Schulte Shipmanagement",
-        "title": "Technical Superintendent, later Senior Superintendent (Fleet A)",
-        "start_year": 2008,
-        "end_year": 2016,
-        "note": null
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Fleet Manager at BSM Singapore since May 2022 handling a VLGC fleet, after six years as Deputy Fleet Group Manager at Evergas Ship Management and an earlier 2008 to 2016 stint at Bernhard Schulte as Technical and Senior Superintendent. Details are self-reported on a CV-hosting page.",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://sg.bold.pro/my/krishnaraj-shastri-240609014702",
-        "type": "other",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Listed as a fleet personnel officer at Bernhard Schulte Shipmanagement since January 2023, described as Mumbai-based. Seen only as a public search-result listing (page not opened; no login used).",
+  "linkedin_url": "https://www.linkedin.com/in/swarooprout/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/swarooprout/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Indu Nair",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": null,
+  "department": "Other",
+  "seniority": "Unknown",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "Search listing shows the employer as Bernhard Schulte Shipmanagement (India) Pvt. Ltd., the Indian entity."
   },
-  {
-    "full_name": "Indu Nair",
-    "current_company": "Bernhard Schulte Shipmanagement",
-    "current_title": null,
-    "department": "Other",
-    "seniority": "Unknown",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "likely",
-      "evidence": "Search listing shows the employer as Bernhard Schulte Shipmanagement (India) Pvt. Ltd., the Indian entity."
-    },
-    "profile_summary": "Profile listed under Bernhard Schulte Shipmanagement (India) Pvt. Ltd. in public search results for BSM Mumbai shore roles; job title was not shown. Seen only as a public search-result listing (page not opened; no login used).",
-    "linkedin_url": "https://www.linkedin.com/in/indu-nair-78191550/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/indu-nair-78191550/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Profile listed under Bernhard Schulte Shipmanagement (India) Pvt. Ltd. in public search results for BSM Mumbai shore roles; job title was not shown. Seen only as a public search-result listing (page not opened; no login used).",
+  "linkedin_url": "https://www.linkedin.com/in/indu-nair-78191550/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/indu-nair-78191550/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Ajay Srivastava",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": null,
+  "department": "Other",
+  "seniority": "Unknown",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "Profile surfaced on LinkedIn's India country subdomain (in.linkedin.com) in searches for BSM Mumbai roles; location not otherwise shown."
   },
-  {
-    "full_name": "Ajay Srivastava",
-    "current_company": "Bernhard Schulte Shipmanagement",
-    "current_title": null,
-    "department": "Other",
-    "seniority": "Unknown",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "likely",
-      "evidence": "Profile surfaced on LinkedIn's India country subdomain (in.linkedin.com) in searches for BSM Mumbai roles; location not otherwise shown."
-    },
-    "profile_summary": "Profile listed under Bernhard Schulte Shipmanagement in public search results for BSM India / Mumbai shore roles; job title was not shown, and shore versus sea status is unverified. Seen only as a public search-result listing (page not opened; no login used).",
-    "linkedin_url": "https://in.linkedin.com/in/ajay-srivastava-8a646b8",
-    "sources": [
-      {
-        "url": "https://in.linkedin.com/in/ajay-srivastava-8a646b8",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Profile listed under Bernhard Schulte Shipmanagement in public search results for BSM India / Mumbai shore roles; job title was not shown, and shore versus sea status is unverified. Seen only as a public search-result listing (page not opened; no login used).",
+  "linkedin_url": "https://in.linkedin.com/in/ajay-srivastava-8a646b8",
+  "sources": [
+   {
+    "url": "https://in.linkedin.com/in/ajay-srivastava-8a646b8",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Akshay Pagare",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": null,
+  "department": "Other",
+  "seniority": "Unknown",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Akshay Pagare",
-    "current_company": "Bernhard Schulte Shipmanagement",
-    "current_title": null,
-    "department": "Other",
-    "seniority": "Unknown",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Profile listed under Bernhard Schulte Shipmanagement in public search results for BSM India / Mumbai shore roles; job title was not shown, and shore versus sea status is unverified. Seen only as a public search-result listing (page not opened; no login used).",
-    "linkedin_url": "https://www.linkedin.com/in/akshay-pagare-a2766114b/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/akshay-pagare-a2766114b/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Profile listed under Bernhard Schulte Shipmanagement in public search results for BSM India / Mumbai shore roles; job title was not shown, and shore versus sea status is unverified. Seen only as a public search-result listing (page not opened; no login used).",
+  "linkedin_url": "https://www.linkedin.com/in/akshay-pagare-a2766114b/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/akshay-pagare-a2766114b/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Dr. Delna Shroff",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": null,
+  "department": "Other",
+  "seniority": "Unknown",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Dr. Delna Shroff",
-    "current_company": "Bernhard Schulte Shipmanagement",
-    "current_title": null,
-    "department": "Other",
-    "seniority": "Unknown",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Profile listed under Bernhard Schulte Shipmanagement in public search results for BSM India / Mumbai shore roles; job title was not shown, and shore versus sea status is unverified. Seen only as a public search-result listing (page not opened; no login used).",
-    "linkedin_url": "https://www.linkedin.com/in/dr-delna-shroff-63795461/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/dr-delna-shroff-63795461/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Profile listed under Bernhard Schulte Shipmanagement in public search results for BSM India / Mumbai shore roles; job title was not shown, and shore versus sea status is unverified. Seen only as a public search-result listing (page not opened; no login used).",
+  "linkedin_url": "https://www.linkedin.com/in/dr-delna-shroff-63795461/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/dr-delna-shroff-63795461/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Pankaj Kumar Rai",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": null,
+  "department": "Other",
+  "seniority": "Unknown",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Pankaj Kumar Rai",
-    "current_company": "Bernhard Schulte Shipmanagement",
-    "current_title": null,
-    "department": "Other",
-    "seniority": "Unknown",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Profile listed under Bernhard Schulte Shipmanagement in public search results for BSM India / Mumbai shore roles; job title was not shown, and shore versus sea status is unverified. Seen only as a public search-result listing (page not opened; no login used).",
-    "linkedin_url": "https://www.linkedin.com/in/pankaj-kumar-rai-2a3a4a5a/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/pankaj-kumar-rai-2a3a4a5a/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Profile listed under Bernhard Schulte Shipmanagement in public search results for BSM India / Mumbai shore roles; job title was not shown, and shore versus sea status is unverified. Seen only as a public search-result listing (page not opened; no login used).",
+  "linkedin_url": "https://www.linkedin.com/in/pankaj-kumar-rai-2a3a4a5a/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/pankaj-kumar-rai-2a3a4a5a/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Chetan Mali",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": null,
+  "department": "Other",
+  "seniority": "Unknown",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Chetan Mali",
-    "current_company": "Bernhard Schulte Shipmanagement",
-    "current_title": null,
-    "department": "Other",
-    "seniority": "Unknown",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Profile listed under Bernhard Schulte Shipmanagement in public search results for BSM India / Mumbai shore roles; job title was not shown, and shore versus sea status is unverified. Seen only as a public search-result listing (page not opened; no login used).",
-    "linkedin_url": "https://www.linkedin.com/in/chetan-mali-481648159/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/chetan-mali-481648159/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Profile listed under Bernhard Schulte Shipmanagement in public search results for BSM India / Mumbai shore roles; job title was not shown, and shore versus sea status is unverified. Seen only as a public search-result listing (page not opened; no login used).",
+  "linkedin_url": "https://www.linkedin.com/in/chetan-mali-481648159/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/chetan-mali-481648159/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Rhea D'costa",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": null,
+  "department": "Other",
+  "seniority": "Unknown",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Rhea D'costa",
-    "current_company": "Bernhard Schulte Shipmanagement",
-    "current_title": null,
-    "department": "Other",
-    "seniority": "Unknown",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Profile listed under Bernhard Schulte Shipmanagement in public search results for BSM India / Mumbai shore roles; job title was not shown, and shore versus sea status is unverified. Seen only as a public search-result listing (page not opened; no login used).",
-    "linkedin_url": "https://www.linkedin.com/in/rhea-d-costa-1325b81b4/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/rhea-d-costa-1325b81b4/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Profile listed under Bernhard Schulte Shipmanagement in public search results for BSM India / Mumbai shore roles; job title was not shown, and shore versus sea status is unverified. Seen only as a public search-result listing (page not opened; no login used).",
+  "linkedin_url": "https://www.linkedin.com/in/rhea-d-costa-1325b81b4/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/rhea-d-costa-1325b81b4/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Umesh Bajaj",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": null,
+  "department": "Other",
+  "seniority": "Unknown",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Umesh Bajaj",
-    "current_company": "Bernhard Schulte Shipmanagement",
-    "current_title": null,
-    "department": "Other",
-    "seniority": "Unknown",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Profile listed under Bernhard Schulte Shipmanagement in public search results for BSM India / Mumbai shore roles; job title was not shown, and shore versus sea status is unverified. Seen only as a public search-result listing (page not opened; no login used).",
-    "linkedin_url": "https://www.linkedin.com/in/umesh-bajaj-a41546a8/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/umesh-bajaj-a41546a8/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Profile listed under Bernhard Schulte Shipmanagement in public search results for BSM India / Mumbai shore roles; job title was not shown, and shore versus sea status is unverified. Seen only as a public search-result listing (page not opened; no login used).",
+  "linkedin_url": "https://www.linkedin.com/in/umesh-bajaj-a41546a8/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/umesh-bajaj-a41546a8/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Mohit Makkar",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": null,
+  "department": "Other",
+  "seniority": "Unknown",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Mohit Makkar",
-    "current_company": "Bernhard Schulte Shipmanagement",
-    "current_title": null,
-    "department": "Other",
-    "seniority": "Unknown",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Profile listed under Bernhard Schulte Shipmanagement in public search results for BSM India / Mumbai shore roles; job title was not shown, and shore versus sea status is unverified. Seen only as a public search-result listing (page not opened; no login used).",
-    "linkedin_url": "https://www.linkedin.com/in/mohit-makkar-453b3781/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/mohit-makkar-453b3781/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Profile listed under Bernhard Schulte Shipmanagement in public search results for BSM India / Mumbai shore roles; job title was not shown, and shore versus sea status is unverified. Seen only as a public search-result listing (page not opened; no login used).",
+  "linkedin_url": "https://www.linkedin.com/in/mohit-makkar-453b3781/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/mohit-makkar-453b3781/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Abdul Khader",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": null,
+  "department": "Other",
+  "seniority": "Unknown",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Abdul Khader",
-    "current_company": "Bernhard Schulte Shipmanagement",
-    "current_title": null,
-    "department": "Other",
-    "seniority": "Unknown",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Profile listed under Bernhard Schulte Shipmanagement in public search results for BSM India / Mumbai shore roles; job title was not shown, and shore versus sea status is unverified. Seen only as a public search-result listing (page not opened; no login used).",
-    "linkedin_url": "https://www.linkedin.com/in/abdul-khader-a2578254/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/abdul-khader-a2578254/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Profile listed under Bernhard Schulte Shipmanagement in public search results for BSM India / Mumbai shore roles; job title was not shown, and shore versus sea status is unverified. Seen only as a public search-result listing (page not opened; no login used).",
+  "linkedin_url": "https://www.linkedin.com/in/abdul-khader-a2578254/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/abdul-khader-a2578254/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Sheitaal Sharma",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": null,
+  "department": "Other",
+  "seniority": "Unknown",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Sheitaal Sharma",
-    "current_company": "Bernhard Schulte Shipmanagement",
-    "current_title": null,
-    "department": "Other",
-    "seniority": "Unknown",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Profile listed under Bernhard Schulte Shipmanagement in public search results for BSM India / Mumbai shore roles; job title was not shown, and shore versus sea status is unverified. Seen only as a public search-result listing (page not opened; no login used).",
-    "linkedin_url": "https://www.linkedin.com/in/sheitaal-sharma-6a545336/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/sheitaal-sharma-6a545336/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Profile listed under Bernhard Schulte Shipmanagement in public search results for BSM India / Mumbai shore roles; job title was not shown, and shore versus sea status is unverified. Seen only as a public search-result listing (page not opened; no login used).",
+  "linkedin_url": "https://www.linkedin.com/in/sheitaal-sharma-6a545336/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/sheitaal-sharma-6a545336/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Vijay Halpeth",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": null,
+  "department": "Other",
+  "seniority": "Unknown",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Vijay Halpeth",
-    "current_company": "Bernhard Schulte Shipmanagement",
-    "current_title": null,
-    "department": "Other",
-    "seniority": "Unknown",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Profile listed under Bernhard Schulte Shipmanagement in public search results for BSM India / Mumbai shore roles; job title was not shown, and shore versus sea status is unverified. Seen only as a public search-result listing (page not opened; no login used).",
-    "linkedin_url": "https://www.linkedin.com/in/vijay-halpeth-31585a131",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/vijay-halpeth-31585a131",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Profile listed under Bernhard Schulte Shipmanagement in public search results for BSM India / Mumbai shore roles; job title was not shown, and shore versus sea status is unverified. Seen only as a public search-result listing (page not opened; no login used).",
+  "linkedin_url": "https://www.linkedin.com/in/vijay-halpeth-31585a131",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/vijay-halpeth-31585a131",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Sebastian von Hardenberg",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Chief Executive Officer",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Leads BSM as CEO, having taken over executive management from Ian Beveridge with effect from January 2025; Beveridge remains chairman of the BSM board.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Bernhard Schulte Shipmanagement",
+    "title": "Chief Executive Officer",
+    "start_year": 2025,
+    "end_year": null,
+    "note": "With effect from January 2025"
+   },
+   {
+    "company": "Bernhard Schulte Shipmanagement",
+    "title": "Chief Financial Officer",
+    "start_year": null,
+    "end_year": 2025,
+    "note": "Described as former CFO on appointment; start year not stated"
+   },
+   {
+    "company": "Bernhard Schulte Shipmanagement (Deutschland)",
+    "title": "Financial Director",
+    "start_year": null,
+    "end_year": null,
+    "note": "Joined BSM Germany after 2009; years not stated"
+   },
+   {
+    "company": "Bernhard Schulte",
+    "title": "Head of Controlling",
+    "start_year": 2006,
+    "end_year": 2009,
+    "note": null
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Sebastian von Hardenberg",
-    "current_company": "Bernhard Schulte Shipmanagement",
-    "current_title": "Chief Executive Officer",
-    "department": "Management/Leadership",
-    "seniority": "C-suite/Director",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": "Leads BSM as CEO, having taken over executive management from Ian Beveridge with effect from January 2025; Beveridge remains chairman of the BSM board.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "Bernhard Schulte Shipmanagement",
-        "title": "Chief Executive Officer",
-        "start_year": 2025,
-        "end_year": null,
-        "note": "With effect from January 2025"
-      },
-      {
-        "company": "Bernhard Schulte Shipmanagement",
-        "title": "Chief Financial Officer",
-        "start_year": null,
-        "end_year": 2025,
-        "note": "Described as former CFO on appointment; start year not stated"
-      },
-      {
-        "company": "Bernhard Schulte Shipmanagement (Deutschland)",
-        "title": "Financial Director",
-        "start_year": null,
-        "end_year": null,
-        "note": "Joined BSM Germany after 2009; years not stated"
-      },
-      {
-        "company": "Bernhard Schulte",
-        "title": "Head of Controlling",
-        "start_year": 2006,
-        "end_year": 2009,
-        "note": null
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "CEO of Bernhard Schulte Shipmanagement since January 2025 and previously its CFO. Earlier Head of Controlling at Bernhard Schulte (2006 to 2009) and Financial Director at BSM Germany.",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://bs-shipmanagement.com/media-centre/article/414/sebastian-von-hardenberg-appointed-as-new-ceo-of-bsm/",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://bs-shipmanagement.com/about-us/management/",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://www.lloydslist.com/LL1151891/Bernhard-Schulte-Shipmanagement-appoints-former-chief-financial-officer-to-top-role",
-        "type": "press",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "high",
-    "as_of": "2026-12-14"
+  "profile_summary": "CEO of Bernhard Schulte Shipmanagement since January 2025 and previously its CFO. Earlier Head of Controlling at Bernhard Schulte (2006 to 2009) and Financial Director at BSM Germany.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://bs-shipmanagement.com/media-centre/article/414/sebastian-von-hardenberg-appointed-as-new-ceo-of-bsm/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://bs-shipmanagement.com/about-us/management/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.lloydslist.com/LL1151891/Bernhard-Schulte-Shipmanagement-appoints-former-chief-financial-officer-to-top-role",
+    "type": "press",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Elena Pantazidou",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Chief People Officer",
+  "department": "HR/Training",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Group people function; named Chief People Officer effective 1 June 2026, reporting to the Chief Executive Officer.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Bernhard Schulte Shipmanagement",
+    "title": "Chief People Officer",
+    "start_year": 2026,
+    "end_year": null,
+    "note": "Effective 1 June 2026"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Elena Pantazidou",
-    "current_company": "Bernhard Schulte Shipmanagement",
-    "current_title": "Chief People Officer",
-    "department": "HR/Training",
-    "seniority": "C-suite/Director",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": "Group people function; named Chief People Officer effective 1 June 2026, reporting to the Chief Executive Officer.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "Bernhard Schulte Shipmanagement",
-        "title": "Chief People Officer",
-        "start_year": 2026,
-        "end_year": null,
-        "note": "Effective 1 June 2026"
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Named Chief People Officer of BSM effective 1 June 2026 in a company release on leadership changes across its people functions.",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://bs-shipmanagement.com/media-centre/article/481/leadership-changes-across-bsms-people-functions/",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "medium",
-    "as_of": "2026-12-14"
+  "profile_summary": "Named Chief People Officer of BSM effective 1 June 2026 in a company release on leadership changes across its people functions.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://bs-shipmanagement.com/media-centre/article/481/leadership-changes-across-bsms-people-functions/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Frank Lasse",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Director - Loss Prevention, Safety and Quality (LPSQ)",
+  "department": "Marine/HSEQ",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Group head of Loss Prevention, Safety and Quality, per BSM's management-team page.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Frank Lasse",
-    "current_company": "Bernhard Schulte Shipmanagement",
-    "current_title": "Director - Loss Prevention, Safety and Quality (LPSQ)",
-    "department": "Marine/HSEQ",
-    "seniority": "C-suite/Director",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": "Group head of Loss Prevention, Safety and Quality, per BSM's management-team page.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Listed on BSM's management-team page as Director - Loss Prevention, Safety and Quality (LPSQ).",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://bs-shipmanagement.com/about-us/management/",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "medium",
-    "as_of": "2026-12-14"
+  "profile_summary": "Listed on BSM's management-team page as Director - Loss Prevention, Safety and Quality (LPSQ).",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://bs-shipmanagement.com/about-us/management/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Andreas Solomonides",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Managing Director, BSM Cyprus",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": "Cyprus",
+  "vessel_types": [],
+  "responsibility": "Heads the BSM Cyprus ship management centre; announced to lead the combined Cyprus and Greece operations from 1 January 2027.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Bernhard Schulte Shipmanagement (Cyprus)",
+    "title": "Managing Director",
+    "start_year": 2023,
+    "end_year": null,
+    "note": "Announced as Acting Managing Director in May 2023, succeeding Nikolaos Kretsis"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Andreas Solomonides",
-    "current_company": "Bernhard Schulte Shipmanagement",
-    "current_title": "Managing Director, BSM Cyprus",
-    "department": "Management/Leadership",
-    "seniority": "C-suite/Director",
-    "office_city": null,
-    "office_country": "Cyprus",
-    "vessel_types": [],
-    "responsibility": "Heads the BSM Cyprus ship management centre; announced to lead the combined Cyprus and Greece operations from 1 January 2027.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "Bernhard Schulte Shipmanagement (Cyprus)",
-        "title": "Managing Director",
-        "start_year": 2023,
-        "end_year": null,
-        "note": "Announced as Acting Managing Director in May 2023, succeeding Nikolaos Kretsis"
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Managing Director of BSM Cyprus since 2023 (initially acting), set to lead BSM's combined Cyprus and Greece operations from 1 January 2027.",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://bs-shipmanagement.com/media-centre/article/318/andreas-solomonides-appointed-as-new-managing-director-of-bsm-cyprus/",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://cyprus-mail.com/2026/10/05/bsm-names-andreas-solomonides-to-lead-cyprus-and-greece-operations",
-        "type": "press",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "high",
-    "as_of": "2026-12-14"
+  "profile_summary": "Managing Director of BSM Cyprus since 2023 (initially acting), set to lead BSM's combined Cyprus and Greece operations from 1 January 2027.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://bs-shipmanagement.com/media-centre/article/318/andreas-solomonides-appointed-as-new-managing-director-of-bsm-cyprus/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://cyprus-mail.com/2026/10/05/bsm-names-andreas-solomonides-to-lead-cyprus-and-greece-operations",
+    "type": "press",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Theophanis Theophanous",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Managing Director, BSM Hellas",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": "Athens",
+  "office_country": "Greece",
+  "vessel_types": [],
+  "responsibility": "Managing Director of BSM's Athens ship management centre (BSM Hellas); reported to become non-executive chairman when the Cyprus and Greece operations are combined on 1 January 2027.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Theophanis Theophanous",
-    "current_company": "Bernhard Schulte Shipmanagement",
-    "current_title": "Managing Director, BSM Hellas",
-    "department": "Management/Leadership",
-    "seniority": "C-suite/Director",
-    "office_city": "Athens",
-    "office_country": "Greece",
-    "vessel_types": [],
-    "responsibility": "Managing Director of BSM's Athens ship management centre (BSM Hellas); reported to become non-executive chairman when the Cyprus and Greece operations are combined on 1 January 2027.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Listed as Managing Director of BSM Hellas (Athens). An October 2026 press report says he becomes non-executive chairman from 1 January 2027.",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.bs-shipmanagement.com/en/ship-management-centres/bsm-hellas",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://cyprus-mail.com/2026/10/05/bsm-names-andreas-solomonides-to-lead-cyprus-and-greece-operations",
-        "type": "press",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "medium",
-    "as_of": "2026-12-14"
+  "profile_summary": "Listed as Managing Director of BSM Hellas (Athens). An October 2026 press report says he becomes non-executive chairman from 1 January 2027.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.bs-shipmanagement.com/en/ship-management-centres/bsm-hellas",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://cyprus-mail.com/2026/10/05/bsm-names-andreas-solomonides-to-lead-cyprus-and-greece-operations",
+    "type": "press",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Martin Roolvink",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Managing Director, BSM Deutschland",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": "Germany",
+  "vessel_types": [],
+  "responsibility": "Managing Director of BSM Deutschland effective 1 October 2026, while remaining Managing Director of Pronav Ship Management.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Bernhard Schulte Shipmanagement (Deutschland)",
+    "title": "Managing Director",
+    "start_year": 2026,
+    "end_year": null,
+    "note": "Effective 1 October 2026"
+   },
+   {
+    "company": "Pronav Ship Management",
+    "title": "Managing Director",
+    "start_year": null,
+    "end_year": null,
+    "note": "Role retained alongside BSM Deutschland"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Martin Roolvink",
-    "current_company": "Bernhard Schulte Shipmanagement",
-    "current_title": "Managing Director, BSM Deutschland",
-    "department": "Management/Leadership",
-    "seniority": "C-suite/Director",
-    "office_city": null,
-    "office_country": "Germany",
-    "vessel_types": [],
-    "responsibility": "Managing Director of BSM Deutschland effective 1 October 2026, while remaining Managing Director of Pronav Ship Management.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "Bernhard Schulte Shipmanagement (Deutschland)",
-        "title": "Managing Director",
-        "start_year": 2026,
-        "end_year": null,
-        "note": "Effective 1 October 2026"
-      },
-      {
-        "company": "Pronav Ship Management",
-        "title": "Managing Director",
-        "start_year": null,
-        "end_year": null,
-        "note": "Role retained alongside BSM Deutschland"
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Appointed Managing Director of BSM Deutschland effective 1 October 2026, keeping his role as Managing Director of Pronav Ship Management.",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://bs-shipmanagement.com/media-centre/article/483/martin-roolvink-appointed-managing-director-of-bsm-deutschland/",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "medium",
-    "as_of": "2026-12-14"
+  "profile_summary": "Appointed Managing Director of BSM Deutschland effective 1 October 2026, keeping his role as Managing Director of Pronav Ship Management.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://bs-shipmanagement.com/media-centre/article/483/martin-roolvink-appointed-managing-director-of-bsm-deutschland/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Nicholas Rich",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Director Fleet Management",
+  "department": "Technical",
+  "seniority": "C-suite/Director",
+  "office_city": "Limassol",
+  "office_country": "Cyprus",
+  "vessel_types": [],
+  "responsibility": "Director Fleet Management at Bernhard Schulte Shipmanagement Ltd, per public search listing of a Limassol-based profile.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Jeroen Deelen",
-    "current_company": "Bernhard Schulte Shipmanagement",
-    "current_title": "Chief Operating Officer",
-    "department": "Management/Leadership",
-    "seniority": "C-suite/Director",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": "Listed as Chief Operating Officer of BSM on a third-party company-directory page, which may be out of date.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Named as BSM's Chief Operating Officer by a third-party business directory; not confirmed against a company page in this research.",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.cbinsights.com/company/bernhard-schulte-shipmanagement/people",
-        "type": "other",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Listed as Director Fleet Management at Bernhard Schulte Shipmanagement Ltd, Limassol. Seen only as a public search-result listing (page not opened; no login used).",
+  "linkedin_url": "https://www.linkedin.com/in/nicholas-rich-918b0639/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/nicholas-rich-918b0639/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Miguel Garcia",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Fleet Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": "Cyprus",
+  "vessel_types": [],
+  "responsibility": "Listed as a Fleet Manager on the public LinkedIn company page of Bernhard Schulte Shipmanagement (Cyprus) Ltd.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Nicholas Rich",
-    "current_company": "Bernhard Schulte Shipmanagement",
-    "current_title": "Director Fleet Management",
-    "department": "Technical",
-    "seniority": "C-suite/Director",
-    "office_city": "Limassol",
-    "office_country": "Cyprus",
-    "vessel_types": [],
-    "responsibility": "Director Fleet Management at Bernhard Schulte Shipmanagement Ltd, per public search listing of a Limassol-based profile.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Listed as Director Fleet Management at Bernhard Schulte Shipmanagement Ltd, Limassol. Seen only as a public search-result listing (page not opened; no login used).",
-    "linkedin_url": "https://www.linkedin.com/in/nicholas-rich-918b0639/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/nicholas-rich-918b0639/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Named as a Fleet Manager on the BSM Cyprus company page listing. Seen only as a public search-result listing (page not opened; no login used).",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/company/bernhard-schulte-shipmanagement-cyprus-ltd",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Graeme Jolley",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Fleet Personnel Manager",
+  "department": "Crewing/Manning",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": "Germany",
+  "vessel_types": [],
+  "responsibility": "Fleet personnel manager at Bernhard Schulte Shipmanagement (Deutschland), per public search listing.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Miguel Garcia",
-    "current_company": "Bernhard Schulte Shipmanagement",
-    "current_title": "Fleet Manager",
-    "department": "Technical",
-    "seniority": "Manager",
-    "office_city": null,
-    "office_country": "Cyprus",
-    "vessel_types": [],
-    "responsibility": "Listed as a Fleet Manager on the public LinkedIn company page of Bernhard Schulte Shipmanagement (Cyprus) Ltd.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Named as a Fleet Manager on the BSM Cyprus company page listing. Seen only as a public search-result listing (page not opened; no login used).",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/company/bernhard-schulte-shipmanagement-cyprus-ltd",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Listed as Fleet Personnel Manager at Bernhard Schulte Shipmanagement (Deutschland). Seen only as a public search-result listing (page not opened; no login used).",
+  "linkedin_url": "https://www.linkedin.com/in/graeme-jolley-63b73126/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/graeme-jolley-63b73126/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Carolin Lier",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Fleet Personnel Officer",
+  "department": "Crewing/Manning",
+  "seniority": "Executive/Officer",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Graeme Jolley",
-    "current_company": "Bernhard Schulte Shipmanagement",
-    "current_title": "Fleet Personnel Manager",
-    "department": "Crewing/Manning",
-    "seniority": "Manager",
-    "office_city": null,
-    "office_country": "Germany",
-    "vessel_types": [],
-    "responsibility": "Fleet personnel manager at Bernhard Schulte Shipmanagement (Deutschland), per public search listing.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Listed as Fleet Personnel Manager at Bernhard Schulte Shipmanagement (Deutschland). Seen only as a public search-result listing (page not opened; no login used).",
-    "linkedin_url": "https://www.linkedin.com/in/graeme-jolley-63b73126/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/graeme-jolley-63b73126/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Listed as Fleet Personnel Officer at Bernhard Schulte Shipmanagement; office not shown. Seen only as a public search-result listing (page not opened; no login used).",
+  "linkedin_url": "https://www.linkedin.com/in/carolin-lier/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/carolin-lier/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Olav Wairisal",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Technical Superintendent",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Carolin Lier",
-    "current_company": "Bernhard Schulte Shipmanagement",
-    "current_title": "Fleet Personnel Officer",
-    "department": "Crewing/Manning",
-    "seniority": "Executive/Officer",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Listed as Fleet Personnel Officer at Bernhard Schulte Shipmanagement; office not shown. Seen only as a public search-result listing (page not opened; no login used).",
-    "linkedin_url": "https://www.linkedin.com/in/carolin-lier/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/carolin-lier/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Listed as Technical Superintendent at Bernhard Schulte Shipmanagement; office and fleet not shown. Seen only as a public search-result listing (page not opened; no login used).",
+  "linkedin_url": "https://www.linkedin.com/in/olav-wairisal-74285982/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/olav-wairisal-74285982/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Fatma Farukh Abdi Shakur",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Technical Superintendent",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Olav Wairisal",
-    "current_company": "Bernhard Schulte Shipmanagement",
-    "current_title": "Technical Superintendent",
-    "department": "Technical",
-    "seniority": "Superintendent",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Listed as Technical Superintendent at Bernhard Schulte Shipmanagement; office and fleet not shown. Seen only as a public search-result listing (page not opened; no login used).",
-    "linkedin_url": "https://www.linkedin.com/in/olav-wairisal-74285982/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/olav-wairisal-74285982/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
-  },
-  {
-    "full_name": "Fatma Farukh Abdi Shakur",
-    "current_company": "Bernhard Schulte Shipmanagement",
-    "current_title": "Technical Superintendent",
-    "department": "Technical",
-    "seniority": "Superintendent",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Listed as Technical Superintendent at Bernhard Schulte Shipmanagement; office and fleet not shown. Seen only as a public search-result listing (page not opened; no login used).",
-    "linkedin_url": "https://www.linkedin.com/in/fatmafarukhabdishakur/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/fatmafarukhabdishakur/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
-  }
+  "profile_summary": "Listed as Technical Superintendent at Bernhard Schulte Shipmanagement; office and fleet not shown. Seen only as a public search-result listing (page not opened; no login used).",
+  "linkedin_url": "https://www.linkedin.com/in/fatmafarukhabdishakur/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/fatmafarukhabdishakur/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ }
 ]

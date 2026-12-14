@@ -16,6 +16,15 @@ Sources used: company websites (team pages, press releases, newsletters),
 trade press, conference speaker lists, company registries, and the text that
 public search engines show for public profiles.
 
+Sites that sell or scrape personal contact data (RocketReach, ZoomInfo,
+Datanyze, ContactOut, SignalHire, Apollo, Lusha and the like) are **not**
+accepted as sources. `talent_repo/schema.py` drops them, and a record that
+rests only on such a site is rejected at build time.
+
+When a company publication reports that someone has retired, left or died,
+the record is removed (or skipped in `data/collect_overrides.json`) rather
+than kept with an old title.
+
 ## What is never collected
 
 Personal phone numbers, personal e-mail addresses, home addresses, date of

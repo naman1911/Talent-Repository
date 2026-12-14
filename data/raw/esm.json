@@ -1,1521 +1,1297 @@
 [
-  {
-    "full_name": "B. S. Teeka",
-    "current_company": "Executive Ship Management",
-    "current_title": "Chief Executive Officer, Executive Group",
-    "department": "Management/Leadership",
-    "seniority": "C-suite/Director",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": "Leads the Executive Group (ship management, training, related services).",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "Executive Ship Management",
-        "title": "Managing Director",
-        "start_year": null,
-        "end_year": 2017,
-        "note": "Handed over MD role to S.P. Singh w.e.f. 1 June 2017 (June 2017 newsletter)"
-      },
-      {
-        "company": "Executive Group",
-        "title": "Chief Executive Officer",
-        "start_year": null,
-        "end_year": null,
-        "note": null
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": "Registry aggregator lists 'Balaji Singh Teeka' as a director of Mumbai-registered Executive Ship Management Private Limited; no source seen stating nationality or India base."
-    },
-    "profile_summary": "Founder of Executive Ship Management (1998) and CEO of the Executive Group of Companies per the company leadership page; named 'CEO, Executive Group' in the October 2026 ESM newsletter. Was Managing Director of ESM until 1 June 2017. Record built from search-result extracts of the source (the page itself could not be opened directly).",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.executiveship.com/aboutus_leadership.html",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://www.executiveship.com/newsletter_pdf/oct26.pdf",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://www.executiveship.com/newsletter_pdf/jun17.pdf",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://www.zaubacorp.com/EXECUTIVE-SHIP-MANAGEMENT-PRIVATE-LIMITED-U74140MH1998PTC115191",
-        "type": "registry",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "high",
-    "as_of": "2026-12-14"
+ {
+  "full_name": "B. S. Teeka",
+  "current_company": "Executive Ship Management",
+  "current_title": "Chief Executive Officer, Executive Group",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Leads the Executive Group (ship management, training, related services).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Executive Ship Management",
+    "title": "Managing Director",
+    "start_year": null,
+    "end_year": 2017,
+    "note": "Handed over MD role to S.P. Singh w.e.f. 1 June 2017 (June 2017 newsletter)"
+   },
+   {
+    "company": "Executive Group",
+    "title": "Chief Executive Officer",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Registry aggregator lists 'Balaji Singh Teeka' as a director of Mumbai-registered Executive Ship Management Private Limited; no source seen stating nationality or India base."
   },
-  {
-    "full_name": "Sikha Singh",
-    "current_company": "Executive Ship Management",
-    "current_title": "Deputy CEO, Executive Group",
-    "department": "Management/Leadership",
-    "seniority": "C-suite/Director",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": "Group strategic management; operations of all offices; crewing and administration for all ESM-managed vessels.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "Executive Ship Management",
-        "title": "Director, ESM (in charge of HR and Crewing)",
-        "start_year": null,
-        "end_year": null,
-        "note": "Title on older company team page (c. 2011)"
-      },
-      {
-        "company": "Executive Group",
-        "title": "Deputy CEO",
-        "start_year": null,
-        "end_year": null,
-        "note": null
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": "Registry aggregator lists her as a director of Mumbai-registered Executive Ship Management Private Limited; no source seen stating nationality or India base."
-    },
-    "profile_summary": "Founding partner of the Executive Group who steers strategic management for the Group; oversees operations of all offices plus crewing and administration for ESM-managed vessels. Editorial Director of the ESM monthly newsletter (Oct 2026 issue). Record built from search-result extracts of the source (the page itself could not be opened directly).",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.executiveship.com/aboutus_leadership.html",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://www.executiveship.com/newsletter_pdf/oct26.pdf",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://www.shipmanagementinternational.com/smi-magazine/qampa-with-sikha-singh-deputy-ceoexecutive-ship-managementnbsp",
-        "type": "press",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://www.zaubacorp.com/EXECUTIVE-SHIP-MANAGEMENT-PRIVATE-LIMITED-U74140MH1998PTC115191",
-        "type": "registry",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "high",
-    "as_of": "2026-12-14"
+  "profile_summary": "Founder of Executive Ship Management (1998) and CEO of the Executive Group of Companies per the company leadership page; named 'CEO, Executive Group' in the October 2026 ESM newsletter. Was Managing Director of ESM until 1 June 2017. Record built from search-result extracts of the source (the page itself could not be opened directly).",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/aboutus_leadership.html",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/oct26.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/jun17.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.zaubacorp.com/EXECUTIVE-SHIP-MANAGEMENT-PRIVATE-LIMITED-U74140MH1998PTC115191",
+    "type": "registry",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Sikha Singh",
+  "current_company": "Executive Ship Management",
+  "current_title": "Deputy CEO, Executive Group",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Group strategic management; operations of all offices; crewing and administration for all ESM-managed vessels.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Executive Ship Management",
+    "title": "Director, ESM (in charge of HR and Crewing)",
+    "start_year": null,
+    "end_year": null,
+    "note": "Title on older company team page (c. 2011)"
+   },
+   {
+    "company": "Executive Group",
+    "title": "Deputy CEO",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Registry aggregator lists her as a director of Mumbai-registered Executive Ship Management Private Limited; no source seen stating nationality or India base."
   },
-  {
-    "full_name": "S. P. Singh",
-    "current_company": "Executive Ship Management",
-    "current_title": "Managing Director",
-    "department": "Management/Leadership",
-    "seniority": "C-suite/Director",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Leadership page refers to a long record at sea and ashore; no figures seen.",
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "Executive Ship Management",
-        "title": "Managing Director",
-        "start_year": 2017,
-        "end_year": null,
-        "note": "w.e.f. 1 June 2017"
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Satyendra Pratap (S.P.) Singh is listed as Managing Director of ESM on the company leadership page; the June 2017 newsletter announced he would take over the role with effect from 1 June 2017, succeeding B.S. Teeka. Record built from search-result extracts of the source (the page itself could not be opened directly).",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.executiveship.com/aboutus_leadership.html",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://www.executiveship.com/newsletter_pdf/jun17.pdf",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "high",
-    "as_of": "2026-12-14"
+  "profile_summary": "Founding partner of the Executive Group who steers strategic management for the Group; oversees operations of all offices plus crewing and administration for ESM-managed vessels. Editorial Director of the ESM monthly newsletter (Oct 2026 issue). Record built from search-result extracts of the source (the page itself could not be opened directly).",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/aboutus_leadership.html",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/oct26.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.shipmanagementinternational.com/smi-magazine/qampa-with-sikha-singh-deputy-ceoexecutive-ship-managementnbsp",
+    "type": "press",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.zaubacorp.com/EXECUTIVE-SHIP-MANAGEMENT-PRIVATE-LIMITED-U74140MH1998PTC115191",
+    "type": "registry",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "S. P. Singh",
+  "current_company": "Executive Ship Management",
+  "current_title": "Managing Director",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Leadership page refers to a long record at sea and ashore; no figures seen.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Executive Ship Management",
+    "title": "Managing Director",
+    "start_year": 2017,
+    "end_year": null,
+    "note": "w.e.f. 1 June 2017"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Arvind Saxena",
-    "current_company": "Executive Ship Management",
-    "current_title": "Assistant Managing Director",
-    "department": "Management/Leadership",
-    "seniority": "C-suite/Director",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": "Supports the Managing Director in day-to-day running of the company.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Leadership page describes him as an engineer; no years or rank seen.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Listed as Assistant Managing Director, ESM in an ESM newsletter (issue not positively identified in the search extract); the company leadership page describes 'Mr. Saxena', an engineer, as supporting the Managing Director in running the company day to day. Record built from search-result extracts of the source (the page itself could not be opened directly).",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.executiveship.com/aboutus_leadership.html",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://www.executiveship.com/newsletter_pdf/oct26.pdf",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "medium",
-    "as_of": "2026-12-14"
+  "profile_summary": "Satyendra Pratap (S.P.) Singh is listed as Managing Director of ESM on the company leadership page; the June 2017 newsletter announced he would take over the role with effect from 1 June 2017, succeeding B.S. Teeka. Record built from search-result extracts of the source (the page itself could not be opened directly).",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/aboutus_leadership.html",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/jun17.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Arvind Saxena",
+  "current_company": "Executive Ship Management",
+  "current_title": "Assistant Managing Director",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Supports the Managing Director in day-to-day running of the company.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Leadership page describes him as an engineer; no years or rank seen.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "S. M. Iyer",
-    "current_company": "Executive Ship Management",
-    "current_title": "Director, ESM India (Mumbai)",
-    "department": "Management/Leadership",
-    "seniority": "C-suite/Director",
-    "office_city": "Mumbai",
-    "office_country": "India",
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Title as of 2020-2021 newsletters; not re-confirmed for 2026.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "confirmed",
-      "evidence": "Newsletters (2020/2021) give title 'Director, ESM Mumbai/India', i.e. based at the India office at that time."
-    },
-    "profile_summary": "Listed as Director, ESM Mumbai/India in ESM newsletters of 2020 and 2021. Role may be stale: the current HR & Crew (India) page names Sumit Sahni and Anil Arora as the India directors. Record built from search-result extracts of the source (the page itself could not be opened directly).",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.executiveship.com/newsletter_pdf/dec20.pdf",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://www.executiveship.com/newsletter_pdf/jan22.pdf",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Listed as Assistant Managing Director, ESM in an ESM newsletter (issue not positively identified in the search extract); the company leadership page describes 'Mr. Saxena', an engineer, as supporting the Managing Director in running the company day to day. Record built from search-result extracts of the source (the page itself could not be opened directly).",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/aboutus_leadership.html",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/oct26.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Sumit Sahni",
+  "current_company": "Executive Ship Management",
+  "current_title": "Director (HR & Crew, India)",
+  "department": "Crewing/Manning",
+  "seniority": "C-suite/Director",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Manages manning operations of ESM India.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Sailed on ESM-managed ships before coming ashore; no years or rank stated in the extract.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Executive Ship Management",
+    "title": "Superintendent, ESM Delhi",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   },
+   {
+    "company": "Executive Ship Management",
+    "title": "General Manager, Mumbai office",
+    "start_year": null,
+    "end_year": null,
+    "note": "Also shown as Assistant Director in older newsletters"
+   },
+   {
+    "company": "Executive Ship Management",
+    "title": "Director (HR & Crew, India)",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Company page: progressed 'from managing ESM Delhi as a Superintendent to taking charge as General Manager in the Mumbai office'; manages manning operations of ESM India."
   },
-  {
-    "full_name": "Arun Sundaram",
-    "current_company": "Executive Ship Management",
-    "current_title": "Group Director, HSEQA",
-    "department": "Marine/HSEQ",
-    "seniority": "C-suite/Director",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Title as of 2017 newsletter only.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Listed as Group Director, HSEQA in the June 2017 ESM newsletter. Not re-confirmed since; role may be stale. Record built from search-result extracts of the source (the page itself could not be opened directly).",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.executiveship.com/newsletter_pdf/jun17.pdf",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Director on the company's HR and Crew (India) page; manages the manning operations of ESM India. Moved from sailing on ESM-managed ships to shore, first managing ESM Delhi as a Superintendent, then General Manager of the Mumbai office. Record built from search-result extracts of the source (the page itself could not be opened directly).",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/aboutus_hr_india.html",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.zaubacorp.com/EXECUTIVE-SHIP-MANAGEMENT-PRIVATE-LIMITED-U74140MH1998PTC115191",
+    "type": "registry",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Anil Arora",
+  "current_company": "Executive Ship Management",
+  "current_title": "Director (HR & Crew, India)",
+  "department": "Crewing/Manning",
+  "seniority": "C-suite/Director",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [
+   "Bulk Carrier"
+  ],
+  "responsibility": "Supports all stakeholders in manning operations from Mumbai.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": 20,
+  "experience_note": "Company page: 'manning operations for over two decades' (shore, minimum; page undated); 'five-year sailing journey with the company' (total sea time not stated).",
+  "sea_rank": "Master",
+  "career_history": [
+   {
+    "company": "Executive Ship Management",
+    "title": "Chief Officer, then Master (ESM-managed vessels)",
+    "start_year": null,
+    "end_year": null,
+    "note": "Five years sailing with the company"
+   },
+   {
+    "company": "Executive Ship Management",
+    "title": "Crewing, Mumbai office",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   },
+   {
+    "company": "Executive Ship Management",
+    "title": "Assistant General Manager, Crewing (Singapore)",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   },
+   {
+    "company": "Executive Ship Management",
+    "title": "Director (Mumbai)",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Company page: 'he is now based in Mumbai providing support to all stakeholders'; earlier joined onshore 'in Crewing at the Mumbai office'."
   },
-  {
-    "full_name": "Sumit Sahni",
-    "current_company": "Executive Ship Management",
-    "current_title": "Director (HR & Crew, India)",
-    "department": "Crewing/Manning",
-    "seniority": "C-suite/Director",
-    "office_city": "Mumbai",
-    "office_country": "India",
-    "vessel_types": [],
-    "responsibility": "Manages manning operations of ESM India.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Sailed on ESM-managed ships before coming ashore; no years or rank stated in the extract.",
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "Executive Ship Management",
-        "title": "Superintendent, ESM Delhi",
-        "start_year": null,
-        "end_year": null,
-        "note": null
-      },
-      {
-        "company": "Executive Ship Management",
-        "title": "General Manager, Mumbai office",
-        "start_year": null,
-        "end_year": null,
-        "note": "Also shown as Assistant Director in older newsletters"
-      },
-      {
-        "company": "Executive Ship Management",
-        "title": "Director (HR & Crew, India)",
-        "start_year": null,
-        "end_year": null,
-        "note": null
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "confirmed",
-      "evidence": "Company page: progressed 'from managing ESM Delhi as a Superintendent to taking charge as General Manager in the Mumbai office'; manages manning operations of ESM India."
-    },
-    "profile_summary": "Director on the company's HR and Crew (India) page; manages the manning operations of ESM India. Moved from sailing on ESM-managed ships to shore, first managing ESM Delhi as a Superintendent, then General Manager of the Mumbai office. Record built from search-result extracts of the source (the page itself could not be opened directly).",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.executiveship.com/aboutus_hr_india.html",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://www.zaubacorp.com/EXECUTIVE-SHIP-MANAGEMENT-PRIVATE-LIMITED-U74140MH1998PTC115191",
-        "type": "registry",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "high",
-    "as_of": "2026-12-14"
+  "profile_summary": "Capt. Anil Arora, a bulk carrier specialist, joined an ESM-managed vessel as Chief Officer and rose to Master; came ashore in Crewing at Mumbai, served in Singapore as Assistant General Manager, Crewing, and is now based in Mumbai as Director. Registry aggregator dates his directorship of the Indian company to September 2023. Record built from search-result extracts of the source (the page itself could not be opened directly).",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/aboutus_hr_india.html",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.zaubacorp.com/EXECUTIVE-SHIP-MANAGEMENT-PRIVATE-LIMITED-U74140MH1998PTC115191",
+    "type": "registry",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Gaurav Dwivedi",
+  "current_company": "Executive Ship Management",
+  "current_title": "Director, Technical",
+  "department": "Technical",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [
+   "Chemical Tanker",
+   "Bulk Carrier"
+  ],
+  "responsibility": "Oversees quality performance and operations across chemical tankers and bulk carriers; manages dry dockings and new vessel deliveries.",
+  "total_experience_years": 24,
+  "sea_experience_years": 14,
+  "shore_experience_years": 10,
+  "experience_note": "Company page: 'over 14 years of sailing experience' and 'over a decade onshore'; figures are minimums and the page is undated (total = 14 + 10).",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Executive Ship Management",
+    "title": "Director, Technical",
+    "start_year": null,
+    "end_year": null,
+    "note": "Over a decade ashore with ESM/Executive Group"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Anil Arora",
-    "current_company": "Executive Ship Management",
-    "current_title": "Director (HR & Crew, India)",
-    "department": "Crewing/Manning",
-    "seniority": "C-suite/Director",
-    "office_city": "Mumbai",
-    "office_country": "India",
-    "vessel_types": [
-      "Bulk Carrier"
-    ],
-    "responsibility": "Supports all stakeholders in manning operations from Mumbai.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": 20,
-    "experience_note": "Company page: 'manning operations for over two decades' (shore, minimum; page undated); 'five-year sailing journey with the company' (total sea time not stated).",
-    "sea_rank": "Master",
-    "career_history": [
-      {
-        "company": "Executive Ship Management",
-        "title": "Chief Officer, then Master (ESM-managed vessels)",
-        "start_year": null,
-        "end_year": null,
-        "note": "Five years sailing with the company"
-      },
-      {
-        "company": "Executive Ship Management",
-        "title": "Crewing, Mumbai office",
-        "start_year": null,
-        "end_year": null,
-        "note": null
-      },
-      {
-        "company": "Executive Ship Management",
-        "title": "Assistant General Manager, Crewing (Singapore)",
-        "start_year": null,
-        "end_year": null,
-        "note": null
-      },
-      {
-        "company": "Executive Ship Management",
-        "title": "Director (Mumbai)",
-        "start_year": null,
-        "end_year": null,
-        "note": null
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "confirmed",
-      "evidence": "Company page: 'he is now based in Mumbai providing support to all stakeholders'; earlier joined onshore 'in Crewing at the Mumbai office'."
-    },
-    "profile_summary": "Capt. Anil Arora, a bulk carrier specialist, joined an ESM-managed vessel as Chief Officer and rose to Master; came ashore in Crewing at Mumbai, served in Singapore as Assistant General Manager, Crewing, and is now based in Mumbai as Director. Registry aggregator dates his directorship of the Indian company to September 2023. Record built from search-result extracts of the source (the page itself could not be opened directly).",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.executiveship.com/aboutus_hr_india.html",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://www.zaubacorp.com/EXECUTIVE-SHIP-MANAGEMENT-PRIVATE-LIMITED-U74140MH1998PTC115191",
-        "type": "registry",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "high",
-    "as_of": "2026-12-14"
+  "profile_summary": "One of three Directors, Technical on the company's Technical page. Joined ESM with over 14 years of sailing experience and has since completed over a decade ashore with ESM/Executive Group. Record built from search-result extracts of the source (the page itself could not be opened directly).",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/aboutus_technical.html",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Jitendra Kumar",
+  "current_company": "Executive Ship Management",
+  "current_title": "Director, Technical",
+  "department": "Technical",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": 20,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Company page: 'over two decades of experience in the industry' (minimum; page undated).",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Samundra Institute of Maritime Studies (SIMS)",
+    "title": "Teaching faculty",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   },
+   {
+    "company": "Executive Ship Management",
+    "title": "Director, Technical",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "Company page states an earlier teaching faculty role at SIMS, the Group's training institute (campuses at Lonavala/Mumbai, India); location not stated explicitly in the extract."
   },
-  {
-    "full_name": "Gaurav Dwivedi",
-    "current_company": "Executive Ship Management",
-    "current_title": "Director, Technical",
-    "department": "Technical",
-    "seniority": "C-suite/Director",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [
-      "Chemical Tanker",
-      "Bulk Carrier"
-    ],
-    "responsibility": "Oversees quality performance and operations across chemical tankers and bulk carriers; manages dry dockings and new vessel deliveries.",
-    "total_experience_years": 24,
-    "sea_experience_years": 14,
-    "shore_experience_years": 10,
-    "experience_note": "Company page: 'over 14 years of sailing experience' and 'over a decade onshore'; figures are minimums and the page is undated (total = 14 + 10).",
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "Executive Ship Management",
-        "title": "Director, Technical",
-        "start_year": null,
-        "end_year": null,
-        "note": "Over a decade ashore with ESM/Executive Group"
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "One of three Directors, Technical on the company's Technical page. Joined ESM with over 14 years of sailing experience and has since completed over a decade ashore with ESM/Executive Group. Record built from search-result extracts of the source (the page itself could not be opened directly).",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.executiveship.com/aboutus_technical.html",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "high",
-    "as_of": "2026-12-14"
+  "profile_summary": "One of three Directors, Technical on the company's Technical page. Over two decades in the industry; has held several positions within the Executive Group, including a teaching faculty role at SIMS. Record built from search-result extracts of the source (the page itself could not be opened directly).",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/aboutus_technical.html",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Srinivasan",
+  "current_company": "Executive Ship Management",
+  "current_title": "Director, Technical",
+  "department": "Technical",
+  "seniority": "C-suite/Director",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": "Leads the ESM technical fleet on performance, maintenance and operations standards.",
+  "total_experience_years": 30,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Company page: 'career spanning around three decades'; joined ESM-managed vessel as Second Engineer in 2004 (page undated).",
+  "sea_rank": "Chief Engineer",
+  "career_history": [
+   {
+    "company": "Executive Ship Management",
+    "title": "Second Engineer, later Chief Engineer (ESM-managed vessels)",
+    "start_year": 2004,
+    "end_year": null,
+    "note": null
+   },
+   {
+    "company": "Executive Ship Management",
+    "title": "Technical department, Singapore; now Director, Technical",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Jitendra Kumar",
-    "current_company": "Executive Ship Management",
-    "current_title": "Director, Technical",
-    "department": "Technical",
-    "seniority": "C-suite/Director",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": 20,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Company page: 'over two decades of experience in the industry' (minimum; page undated).",
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "Samundra Institute of Maritime Studies (SIMS)",
-        "title": "Teaching faculty",
-        "start_year": null,
-        "end_year": null,
-        "note": null
-      },
-      {
-        "company": "Executive Ship Management",
-        "title": "Director, Technical",
-        "start_year": null,
-        "end_year": null,
-        "note": null
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "likely",
-      "evidence": "Company page states an earlier teaching faculty role at SIMS, the Group's training institute (campuses at Lonavala/Mumbai, India); location not stated explicitly in the extract."
-    },
-    "profile_summary": "One of three Directors, Technical on the company's Technical page. Over two decades in the industry; has held several positions within the Executive Group, including a teaching faculty role at SIMS. Record built from search-result extracts of the source (the page itself could not be opened directly).",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.executiveship.com/aboutus_technical.html",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "high",
-    "as_of": "2026-12-14"
+  "profile_summary": "One of three Directors, Technical on the company's Technical page (only the single name 'Srinivasan' appeared in the extract). Around three decades in the industry; leads the technical fleet. Joined an ESM-managed vessel as Second Engineer in 2004, rose to Chief Engineer, then moved ashore to the Technical department in Singapore. Record built from search-result extracts of the source (the page itself could not be opened directly).",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/aboutus_technical.html",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Diwakar Bhambri",
+  "current_company": "Executive Ship Management",
+  "current_title": "Director, Vetting & Operations",
+  "department": "Operations",
+  "seniority": "C-suite/Director",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [
+   "Oil Tanker",
+   "Chemical Tanker"
+  ],
+  "responsibility": "Guides sailing staff and facilitates vetting inspections of ESM-managed ships.",
+  "total_experience_years": null,
+  "sea_experience_years": 16,
+  "shore_experience_years": null,
+  "experience_note": "Company page: 16 years of sailing experience; shore years not stated.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Executive Ship Management",
+    "title": "Marine Superintendent (Singapore)",
+    "start_year": null,
+    "end_year": null,
+    "note": "Joined ashore after two years sailing on ESM-managed vessels"
+   },
+   {
+    "company": "Executive Ship Management",
+    "title": "Director, Vetting & Operations",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Srinivasan",
-    "current_company": "Executive Ship Management",
-    "current_title": "Director, Technical",
-    "department": "Technical",
-    "seniority": "C-suite/Director",
-    "office_city": "Singapore",
-    "office_country": "Singapore",
-    "vessel_types": [],
-    "responsibility": "Leads the ESM technical fleet on performance, maintenance and operations standards.",
-    "total_experience_years": 30,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Company page: 'career spanning around three decades'; joined ESM-managed vessel as Second Engineer in 2004 (page undated).",
-    "sea_rank": "Chief Engineer",
-    "career_history": [
-      {
-        "company": "Executive Ship Management",
-        "title": "Second Engineer, later Chief Engineer (ESM-managed vessels)",
-        "start_year": 2004,
-        "end_year": null,
-        "note": null
-      },
-      {
-        "company": "Executive Ship Management",
-        "title": "Technical department, Singapore; now Director, Technical",
-        "start_year": null,
-        "end_year": null,
-        "note": null
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "One of three Directors, Technical on the company's Technical page (only the single name 'Srinivasan' appeared in the extract). Around three decades in the industry; leads the technical fleet. Joined an ESM-managed vessel as Second Engineer in 2004, rose to Chief Engineer, then moved ashore to the Technical department in Singapore. Record built from search-result extracts of the source (the page itself could not be opened directly).",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.executiveship.com/aboutus_technical.html",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "high",
-    "as_of": "2026-12-14"
+  "profile_summary": "Capt. Diwakar Bhambri is Director, Vetting & Operations on the company's Vetting & Operations page. 16 years of sailing on oil and chemical tankers; after two years on ESM-managed vessels he joined the Singapore corporate office as a Marine Superintendent and grew through various roles. Record built from search-result extracts of the source (the page itself could not be opened directly).",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/aboutus_operation.html",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Thomas Varghese",
+  "current_company": "Executive Ship Management",
+  "current_title": "Assistant Director, Compliance Projects & Training",
+  "department": "Marine/HSEQ",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Leads a team of superintendents in marine operations; compliance projects and training.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Executive Ship Management",
+    "title": "Manager, Vetting and Operations",
+    "start_year": null,
+    "end_year": null,
+    "note": "Per older company team page referring to 2011"
+   },
+   {
+    "company": "Executive Ship Management",
+    "title": "Assistant Director, Compliance Projects & Training",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Diwakar Bhambri",
-    "current_company": "Executive Ship Management",
-    "current_title": "Director, Vetting & Operations",
-    "department": "Operations",
-    "seniority": "C-suite/Director",
-    "office_city": "Singapore",
-    "office_country": "Singapore",
-    "vessel_types": [
-      "Oil Tanker",
-      "Chemical Tanker"
-    ],
-    "responsibility": "Guides sailing staff and facilitates vetting inspections of ESM-managed ships.",
-    "total_experience_years": null,
-    "sea_experience_years": 16,
-    "shore_experience_years": null,
-    "experience_note": "Company page: 16 years of sailing experience; shore years not stated.",
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "Executive Ship Management",
-        "title": "Marine Superintendent (Singapore)",
-        "start_year": null,
-        "end_year": null,
-        "note": "Joined ashore after two years sailing on ESM-managed vessels"
-      },
-      {
-        "company": "Executive Ship Management",
-        "title": "Director, Vetting & Operations",
-        "start_year": null,
-        "end_year": null,
-        "note": null
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Capt. Diwakar Bhambri is Director, Vetting & Operations on the company's Vetting & Operations page. 16 years of sailing on oil and chemical tankers; after two years on ESM-managed vessels he joined the Singapore corporate office as a Marine Superintendent and grew through various roles. Record built from search-result extracts of the source (the page itself could not be opened directly).",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.executiveship.com/aboutus_operation.html",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "high",
-    "as_of": "2026-12-14"
+  "profile_summary": "Listed on the company's Vetting & Operations page as Assistant Director, Compliance Projects & Training, leading a team of superintendents in marine operations. An older company team page (c. 2011) names Thomas T. Varghese as Manager, Vetting and Operations. Record built from search-result extracts of the source (the page itself could not be opened directly).",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/aboutus_operation.html",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.executiveship.com/newsite/company_team.asp",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Lancy D'Souza",
+  "current_company": "Executive Ship Management",
+  "current_title": "Director, HR & Crew",
+  "department": "Crewing/Manning",
+  "seniority": "C-suite/Director",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": "Leads HR and crewing at the Singapore head office.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": 20,
+  "experience_note": "Company page: 'over two decades of onshore experience' (minimum; page undated); sea years not stated.",
+  "sea_rank": "Radio Officer",
+  "career_history": [
+   {
+    "company": "Executive Ship Management",
+    "title": "HR & Crew Manager",
+    "start_year": 2011,
+    "end_year": null,
+    "note": null
+   },
+   {
+    "company": "Executive Ship Management",
+    "title": "Director, HR & Crew",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Thomas Varghese",
-    "current_company": "Executive Ship Management",
-    "current_title": "Assistant Director, Compliance Projects & Training",
-    "department": "Marine/HSEQ",
-    "seniority": "Head/GM",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": "Leads a team of superintendents in marine operations; compliance projects and training.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "Executive Ship Management",
-        "title": "Manager, Vetting and Operations",
-        "start_year": null,
-        "end_year": null,
-        "note": "Per older company team page referring to 2011"
-      },
-      {
-        "company": "Executive Ship Management",
-        "title": "Assistant Director, Compliance Projects & Training",
-        "start_year": null,
-        "end_year": null,
-        "note": null
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Listed on the company's Vetting & Operations page as Assistant Director, Compliance Projects & Training, leading a team of superintendents in marine operations. An older company team page (c. 2011) names Thomas T. Varghese as Manager, Vetting and Operations. Record built from search-result extracts of the source (the page itself could not be opened directly).",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.executiveship.com/aboutus_operation.html",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://www.executiveship.com/newsite/company_team.asp",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "high",
-    "as_of": "2026-12-14"
+  "profile_summary": "Director, HR & Crew leading HR and crewing from the Singapore head office per the company's HR and Crew (Singapore) page. Over two decades of onshore experience after sailing early in his career as a Radio Officer; became HR & Crew Manager in 2011 per an older team page. Record built from search-result extracts of the source (the page itself could not be opened directly).",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/aboutus_hr_sg.html",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.executiveship.com/newsite/company_team.asp",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Siju George",
+  "current_company": "Executive Ship Management",
+  "current_title": "Director, Finance",
+  "department": "Finance/Accounts",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Heads accounting and finance.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Team page (old, c. 2011) says he had headed the division for over ten years at that time.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Lancy D'Souza",
-    "current_company": "Executive Ship Management",
-    "current_title": "Director, HR & Crew",
-    "department": "Crewing/Manning",
-    "seniority": "C-suite/Director",
-    "office_city": "Singapore",
-    "office_country": "Singapore",
-    "vessel_types": [],
-    "responsibility": "Leads HR and crewing at the Singapore head office.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": 20,
-    "experience_note": "Company page: 'over two decades of onshore experience' (minimum; page undated); sea years not stated.",
-    "sea_rank": "Radio Officer",
-    "career_history": [
-      {
-        "company": "Executive Ship Management",
-        "title": "HR & Crew Manager",
-        "start_year": 2011,
-        "end_year": null,
-        "note": null
-      },
-      {
-        "company": "Executive Ship Management",
-        "title": "Director, HR & Crew",
-        "start_year": null,
-        "end_year": null,
-        "note": null
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Director, HR & Crew leading HR and crewing from the Singapore head office per the company's HR and Crew (Singapore) page. Over two decades of onshore experience after sailing early in his career as a Radio Officer; became HR & Crew Manager in 2011 per an older team page. Record built from search-result extracts of the source (the page itself could not be opened directly).",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.executiveship.com/aboutus_hr_sg.html",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://www.executiveship.com/newsite/company_team.asp",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "high",
-    "as_of": "2026-12-14"
+  "profile_summary": "Described on an older company team page as 'our Director, Finance' who has headed accounting and finance 'for over last ten years since the formative days of the organization'; a third-party directory (ZoomInfo) lists him as CFO. Current title not confirmed on a dated source. Record built from search-result extracts of the source (the page itself could not be opened directly).",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/newsite/company_team.asp",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Vijay Cherukuri",
+  "current_company": "Executive Ship Management",
+  "current_title": "Assistant Director, HSEQA",
+  "department": "Marine/HSEQ",
+  "seniority": "Head/GM",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Quality management / DPA function (as of 2016).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Executive Ship Management",
+    "title": "Quality Manager and DPA",
+    "start_year": null,
+    "end_year": null,
+    "note": "As of April 2016 newsletter"
+   },
+   {
+    "company": "Executive Ship Management",
+    "title": "Assistant Director, HSEQA",
+    "start_year": null,
+    "end_year": null,
+    "note": "Per ZoomInfo listing; undated"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "ZoomInfo listing: 'Assistant Director, HSEQA at Executive Ship Management based in Govandi, Maharashtra' (third-party aggregator; verify)."
   },
-  {
-    "full_name": "Siju George",
-    "current_company": "Executive Ship Management",
-    "current_title": "Director, Finance",
-    "department": "Finance/Accounts",
-    "seniority": "C-suite/Director",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": "Heads accounting and finance.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Team page (old, c. 2011) says he had headed the division for over ten years at that time.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Described on an older company team page as 'our Director, Finance' who has headed accounting and finance 'for over last ten years since the formative days of the organization'; a third-party directory (ZoomInfo) lists him as CFO. Current title not confirmed on a dated source. Record built from search-result extracts of the source (the page itself could not be opened directly).",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.executiveship.com/newsite/company_team.asp",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://www.zoominfo.com/c/executive-ship-management-pte-ltd/351667666",
-        "type": "other",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "medium",
-    "as_of": "2026-12-14"
+  "profile_summary": "Named 'Quality Manager and DPA, ESM' in the April 2016 ESM newsletter; a third-party directory (ZoomInfo) lists him as Assistant Director, HSEQA based in Govandi, Maharashtra. Current title rests on the aggregator only. Record built from search-result extracts of the source (the page itself could not be opened directly).",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/apr16.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Govind Madhav Cowlagi",
+  "current_company": "Executive Ship Management",
+  "current_title": "Quality Support Manager",
+  "department": "Marine/HSEQ",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Source page refers to 2011; role may be stale.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Vijay Cherukuri",
-    "current_company": "Executive Ship Management",
-    "current_title": "Assistant Director, HSEQA",
-    "department": "Marine/HSEQ",
-    "seniority": "Head/GM",
-    "office_city": "Mumbai",
-    "office_country": "India",
-    "vessel_types": [],
-    "responsibility": "Quality management / DPA function (as of 2016).",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "Executive Ship Management",
-        "title": "Quality Manager and DPA",
-        "start_year": null,
-        "end_year": null,
-        "note": "As of April 2016 newsletter"
-      },
-      {
-        "company": "Executive Ship Management",
-        "title": "Assistant Director, HSEQA",
-        "start_year": null,
-        "end_year": null,
-        "note": "Per ZoomInfo listing; undated"
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "likely",
-      "evidence": "ZoomInfo listing: 'Assistant Director, HSEQA at Executive Ship Management based in Govandi, Maharashtra' (third-party aggregator; verify)."
-    },
-    "profile_summary": "Named 'Quality Manager and DPA, ESM' in the April 2016 ESM newsletter; a third-party directory (ZoomInfo) lists him as Assistant Director, HSEQA based in Govandi, Maharashtra. Current title rests on the aggregator only. Record built from search-result extracts of the source (the page itself could not be opened directly).",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.executiveship.com/newsletter_pdf/apr16.pdf",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://www.zoominfo.com/p/Vijay-Cherukuri/5794832206",
-        "type": "other",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Named as Quality Support Manager on an older company team page (c. 2011). Not re-confirmed; role is likely stale. Record built from search-result extracts of the source (the page itself could not be opened directly).",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/newsite/company_team.asp",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Mukesh Kumar",
+  "current_company": "Executive Ship Management",
+  "current_title": "Senior Marine Superintendent",
+  "department": "Marine/HSEQ",
+  "seniority": "Superintendent",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Govind Madhav Cowlagi",
-    "current_company": "Executive Ship Management",
-    "current_title": "Quality Support Manager",
-    "department": "Marine/HSEQ",
-    "seniority": "Manager",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Source page refers to 2011; role may be stale.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Named as Quality Support Manager on an older company team page (c. 2011). Not re-confirmed; role is likely stale. Record built from search-result extracts of the source (the page itself could not be opened directly).",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.executiveship.com/newsite/company_team.asp",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Capt. Mukesh Kumar is bylined as Senior Marine Superintendent on an article in the April 2026 ESM newsletter (Issue 256). Record built from search-result extracts of the source (the page itself could not be opened directly).",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/apr26.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Vinod Dubey",
+  "current_company": "Executive Ship Management",
+  "current_title": "Manager, Adhart",
+  "department": "Marine/HSEQ",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Executive Ship Management",
+    "title": "Senior HSEQA Superintendent",
+    "start_year": null,
+    "end_year": null,
+    "note": "As of June 2018 newsletter"
+   },
+   {
+    "company": "Executive Ship Management",
+    "title": "Manager, Adhart",
+    "start_year": null,
+    "end_year": null,
+    "note": "As of April 2026 newsletter"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Mukesh Kumar",
-    "current_company": "Executive Ship Management",
-    "current_title": "Senior Marine Superintendent",
-    "department": "Marine/HSEQ",
-    "seniority": "Superintendent",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Capt. Mukesh Kumar is bylined as Senior Marine Superintendent on an article in the April 2026 ESM newsletter (Issue 256). Record built from search-result extracts of the source (the page itself could not be opened directly).",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.executiveship.com/newsletter_pdf/apr26.pdf",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "medium",
-    "as_of": "2026-12-14"
+  "profile_summary": "Capt. Vinod Dubey is bylined as 'Manager, Adhart' in the April 2026 ESM newsletter (the unit name is recorded as published; not explained in the extract). The June 2018 newsletter refers to him as Senior HSEQA Superintendent. Record built from search-result extracts of the source (the page itself could not be opened directly).",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/apr26.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/jun18.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Naga Vishwanath Mudigonda",
+  "current_company": "Executive Ship Management",
+  "current_title": "Senior Technical Superintendent",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Title as of September 2023.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Vinod Dubey",
-    "current_company": "Executive Ship Management",
-    "current_title": "Manager, Adhart",
-    "department": "Marine/HSEQ",
-    "seniority": "Manager",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "Executive Ship Management",
-        "title": "Senior HSEQA Superintendent",
-        "start_year": null,
-        "end_year": null,
-        "note": "As of June 2018 newsletter"
-      },
-      {
-        "company": "Executive Ship Management",
-        "title": "Manager, Adhart",
-        "start_year": null,
-        "end_year": null,
-        "note": "As of April 2026 newsletter"
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Capt. Vinod Dubey is bylined as 'Manager, Adhart' in the April 2026 ESM newsletter (the unit name is recorded as published; not explained in the extract). The June 2018 newsletter refers to him as Senior HSEQA Superintendent. Record built from search-result extracts of the source (the page itself could not be opened directly).",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.executiveship.com/newsletter_pdf/apr26.pdf",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://www.executiveship.com/newsletter_pdf/jun18.pdf",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "medium",
-    "as_of": "2026-12-14"
+  "profile_summary": "Bylined as Senior Technical Superintendent on an article in the September 2023 ESM newsletter. Not re-confirmed for 2026. Record built from search-result extracts of the source (the page itself could not be opened directly).",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/sep23.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Rohit Mazumdar",
+  "current_company": "Executive Ship Management",
+  "current_title": "Technical Superintendent",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Title as of March 2024.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Naga Vishwanath Mudigonda",
-    "current_company": "Executive Ship Management",
-    "current_title": "Senior Technical Superintendent",
-    "department": "Technical",
-    "seniority": "Superintendent",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Title as of September 2023.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Bylined as Senior Technical Superintendent on an article in the September 2023 ESM newsletter. Not re-confirmed for 2026. Record built from search-result extracts of the source (the page itself could not be opened directly).",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.executiveship.com/newsletter_pdf/sep23.pdf",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "medium",
-    "as_of": "2026-12-14"
+  "profile_summary": "Co-author of a technical article in the March 2024 ESM newsletter, bylined as Technical Superintendent. Not re-confirmed for 2026. Record built from search-result extracts of the source (the page itself could not be opened directly).",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/mar24.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Adarsh Munshi",
+  "current_company": "Executive Ship Management",
+  "current_title": "Deputy Technical Superintendent",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Title as of March 2024.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Rohit Mazumdar",
-    "current_company": "Executive Ship Management",
-    "current_title": "Technical Superintendent",
-    "department": "Technical",
-    "seniority": "Superintendent",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Title as of March 2024.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Co-author of a technical article in the March 2024 ESM newsletter, bylined as Technical Superintendent. Not re-confirmed for 2026. Record built from search-result extracts of the source (the page itself could not be opened directly).",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.executiveship.com/newsletter_pdf/mar24.pdf",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "medium",
-    "as_of": "2026-12-14"
+  "profile_summary": "Co-author of a technical article in the March 2024 ESM newsletter, bylined as Deputy Technical Superintendent. Not re-confirmed for 2026. Record built from search-result extracts of the source (the page itself could not be opened directly).",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/mar24.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Sanjay Jakhmola",
+  "current_company": "Executive Ship Management",
+  "current_title": "Senior Marine Superintendent",
+  "department": "Marine/HSEQ",
+  "seniority": "Superintendent",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Title as of April 2024.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Adarsh Munshi",
-    "current_company": "Executive Ship Management",
-    "current_title": "Deputy Technical Superintendent",
-    "department": "Technical",
-    "seniority": "Superintendent",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Title as of March 2024.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Co-author of a technical article in the March 2024 ESM newsletter, bylined as Deputy Technical Superintendent. Not re-confirmed for 2026. Record built from search-result extracts of the source (the page itself could not be opened directly).",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.executiveship.com/newsletter_pdf/mar24.pdf",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "medium",
-    "as_of": "2026-12-14"
+  "profile_summary": "Listed as Senior Marine Superintendent in the April 2024 ESM newsletter. Not re-confirmed for 2026. Record built from search-result extracts of the source (the page itself could not be opened directly).",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/apr24.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Abhishek Singh",
+  "current_company": "Executive Ship Management",
+  "current_title": "HSEQA Superintendent",
+  "department": "Marine/HSEQ",
+  "seniority": "Superintendent",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Title as of April 2024.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Sanjay Jakhmola",
-    "current_company": "Executive Ship Management",
-    "current_title": "Senior Marine Superintendent",
-    "department": "Marine/HSEQ",
-    "seniority": "Superintendent",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Title as of April 2024.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Listed as Senior Marine Superintendent in the April 2024 ESM newsletter. Not re-confirmed for 2026. Record built from search-result extracts of the source (the page itself could not be opened directly).",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.executiveship.com/newsletter_pdf/apr24.pdf",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "medium",
-    "as_of": "2026-12-14"
+  "profile_summary": "Listed as HSEQA Superintendent in the April 2024 ESM newsletter. Not re-confirmed for 2026. Record built from search-result extracts of the source (the page itself could not be opened directly).",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/apr24.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Niladri Shekhar Pal",
+  "current_company": "Executive Ship Management",
+  "current_title": "HSEQA Superintendent",
+  "department": "Marine/HSEQ",
+  "seniority": "Superintendent",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Title as of April 2024.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Abhishek Singh",
-    "current_company": "Executive Ship Management",
-    "current_title": "HSEQA Superintendent",
-    "department": "Marine/HSEQ",
-    "seniority": "Superintendent",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Title as of April 2024.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Listed as HSEQA Superintendent in the April 2024 ESM newsletter. Not re-confirmed for 2026. Record built from search-result extracts of the source (the page itself could not be opened directly).",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.executiveship.com/newsletter_pdf/apr24.pdf",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "medium",
-    "as_of": "2026-12-14"
+  "profile_summary": "Listed as HSEQA Superintendent in the April 2024 ESM newsletter. Not re-confirmed for 2026. Record built from search-result extracts of the source (the page itself could not be opened directly).",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/apr24.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Paul Benhur",
+  "current_company": "Executive Ship Management",
+  "current_title": "HSEQA Superintendent",
+  "department": "Marine/HSEQ",
+  "seniority": "Superintendent",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Title as of December 2021.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Niladri Shekhar Pal",
-    "current_company": "Executive Ship Management",
-    "current_title": "HSEQA Superintendent",
-    "department": "Marine/HSEQ",
-    "seniority": "Superintendent",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Title as of April 2024.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Listed as HSEQA Superintendent in the April 2024 ESM newsletter. Not re-confirmed for 2026. Record built from search-result extracts of the source (the page itself could not be opened directly).",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.executiveship.com/newsletter_pdf/apr24.pdf",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "medium",
-    "as_of": "2026-12-14"
+  "profile_summary": "Named as HSEQA Superintendent in the December 2021 ESM newsletter. Role may be stale. Record built from search-result extracts of the source (the page itself could not be opened directly).",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/dec21.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Pradeep Bhadauria",
+  "current_company": "Executive Ship Management",
+  "current_title": "Senior HSEQA Superintendent",
+  "department": "Marine/HSEQ",
+  "seniority": "Superintendent",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Title as of December 2020.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Paul Benhur",
-    "current_company": "Executive Ship Management",
-    "current_title": "HSEQA Superintendent",
-    "department": "Marine/HSEQ",
-    "seniority": "Superintendent",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Title as of December 2021.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Named as HSEQA Superintendent in the December 2021 ESM newsletter. Role may be stale. Record built from search-result extracts of the source (the page itself could not be opened directly).",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.executiveship.com/newsletter_pdf/dec21.pdf",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Named as Senior HSEQA Superintendent in the December 2020 ESM newsletter. Role may be stale. Record built from search-result extracts of the source (the page itself could not be opened directly).",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/dec20.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "K. Raja Mohan",
+  "current_company": "Executive Ship Management",
+  "current_title": "Senior Technical Superintendent",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Title and office as of December 2018.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Pradeep Bhadauria",
-    "current_company": "Executive Ship Management",
-    "current_title": "Senior HSEQA Superintendent",
-    "department": "Marine/HSEQ",
-    "seniority": "Superintendent",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Title as of December 2020.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Named as Senior HSEQA Superintendent in the December 2020 ESM newsletter. Role may be stale. Record built from search-result extracts of the source (the page itself could not be opened directly).",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.executiveship.com/newsletter_pdf/dec20.pdf",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Listed as Senior Technical Superintendent, ESM Singapore in the December 2018 ESM newsletter. Role may be stale. Record built from search-result extracts of the source (the page itself could not be opened directly).",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/dec18.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Jestin K Jose",
+  "current_company": "Executive Ship Management",
+  "current_title": "Manager, Fleet Personnel",
+  "department": "Crewing/Manning",
+  "seniority": "Manager",
+  "office_city": "Kochi",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Title and office as of December 2018.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "December 2018 newsletter lists him as 'Manager, Fleet Personnel' at ESM Cochin (India office) at that time."
   },
-  {
-    "full_name": "K. Raja Mohan",
-    "current_company": "Executive Ship Management",
-    "current_title": "Senior Technical Superintendent",
-    "department": "Technical",
-    "seniority": "Superintendent",
-    "office_city": "Singapore",
-    "office_country": "Singapore",
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Title and office as of December 2018.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Listed as Senior Technical Superintendent, ESM Singapore in the December 2018 ESM newsletter. Role may be stale. Record built from search-result extracts of the source (the page itself could not be opened directly).",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.executiveship.com/newsletter_pdf/dec18.pdf",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Listed as Manager, Fleet Personnel at ESM Cochin in the December 2018 ESM newsletter. Role may be stale. Record built from search-result extracts of the source (the page itself could not be opened directly).",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/dec18.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Rawla Sumit",
+  "current_company": "Executive Ship Management",
+  "current_title": "Fleet Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Title as of August 2016.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Jestin K Jose",
-    "current_company": "Executive Ship Management",
-    "current_title": "Manager, Fleet Personnel",
-    "department": "Crewing/Manning",
-    "seniority": "Manager",
-    "office_city": "Kochi",
-    "office_country": "India",
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Title and office as of December 2018.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "confirmed",
-      "evidence": "December 2018 newsletter lists him as 'Manager, Fleet Personnel' at ESM Cochin (India office) at that time."
-    },
-    "profile_summary": "Listed as Manager, Fleet Personnel at ESM Cochin in the December 2018 ESM newsletter. Role may be stale. Record built from search-result extracts of the source (the page itself could not be opened directly).",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.executiveship.com/newsletter_pdf/dec18.pdf",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Appears as 'Rawla Sumit, Fleet Manager' in a staff list in the August 2016 ESM newsletter (name order as published). Ten years old; role is likely stale. Record built from search-result extracts of the source (the page itself could not be opened directly).",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/aug16.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Kumar Shashank",
+  "current_company": "Executive Ship Management",
+  "current_title": "Technical Superintendent",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Title as of August 2016.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Akshay Rai",
-    "current_company": "Executive Ship Management",
-    "current_title": "Marine Superintendent",
-    "department": "Marine/HSEQ",
-    "seniority": "Superintendent",
-    "office_city": "Singapore",
-    "office_country": "Singapore",
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Title and office as of October 2016.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Listed as Marine Superintendent from ESM Singapore in the October 2016 ESM newsletter. Ten years old; role is likely stale. Record built from search-result extracts of the source (the page itself could not be opened directly).",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.executiveship.com/newsletter_pdf/oct16.pdf",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Appears as 'Kumar Shashank, Technical Superintendent' in a staff list in the August 2016 ESM newsletter (name order as published). Ten years old; role is likely stale. Record built from search-result extracts of the source (the page itself could not be opened directly).",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/aug16.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Arssh Jagasia",
+  "current_company": "Executive Ship Management",
+  "current_title": "Editorial Assistant",
+  "department": "Other",
+  "seniority": "Executive/Officer",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
   },
-  {
-    "full_name": "Rawla Sumit",
-    "current_company": "Executive Ship Management",
-    "current_title": "Fleet Manager",
-    "department": "Technical",
-    "seniority": "Manager",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Title as of August 2016.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Appears as 'Rawla Sumit, Fleet Manager' in a staff list in the August 2016 ESM newsletter (name order as published). Ten years old; role is likely stale. Record built from search-result extracts of the source (the page itself could not be opened directly).",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.executiveship.com/newsletter_pdf/aug16.pdf",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
-  },
-  {
-    "full_name": "Kumar Shashank",
-    "current_company": "Executive Ship Management",
-    "current_title": "Technical Superintendent",
-    "department": "Technical",
-    "seniority": "Superintendent",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Title as of August 2016.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Appears as 'Kumar Shashank, Technical Superintendent' in a staff list in the August 2016 ESM newsletter (name order as published). Ten years old; role is likely stale. Record built from search-result extracts of the source (the page itself could not be opened directly).",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.executiveship.com/newsletter_pdf/aug16.pdf",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
-  },
-  {
-    "full_name": "Arssh Jagasia",
-    "current_company": "Executive Ship Management",
-    "current_title": "Editorial Assistant",
-    "department": "Other",
-    "seniority": "Executive/Officer",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Named as Editorial Assistant in the editorial team of the October 2026 ESM monthly newsletter (Issue 262). Record built from search-result extracts of the source (the page itself could not be opened directly).",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.executiveship.com/newsletter_pdf/oct26.pdf",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "medium",
-    "as_of": "2026-12-14"
-  },
-  {
-    "full_name": "Arjun Jayashankar",
-    "current_company": "Executive Ship Management",
-    "current_title": "Head of Crewing",
-    "department": "Crewing/Manning",
-    "seniority": "Head/GM",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "likely",
-      "evidence": "RocketReach profile (third-party aggregator) describes a Mumbai-based Arjun Jayashankar in manning; verify."
-    },
-    "profile_summary": "Listed as Head of Crewing at Executive Ship Management on a third-party directory (Datanyze); a RocketReach profile links a Mumbai-based person of the same name to manning. Aggregator data only; not confirmed on a company source.",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.datanyze.com/companies/executive-ship-management/351667666",
-        "type": "other",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://rocketreach.co/executive-ship-management-profile_b5c9f098f42e3138",
-        "type": "other",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
-  },
-  {
-    "full_name": "Yadvendra Singh",
-    "current_company": "Executive Ship Management",
-    "current_title": "Assistant General Manager, Manning",
-    "department": "Crewing/Manning",
-    "seniority": "Head/GM",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Listed as Assistant General Manager, Manning at Executive Ship Management on a third-party directory (Datanyze). Aggregator data only; not confirmed on a company source.",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.datanyze.com/companies/executive-ship-management/351667666",
-        "type": "other",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
-  },
-  {
-    "full_name": "Ruxshin Daruwala",
-    "current_company": "Executive Ship Management",
-    "current_title": "Assistant General Manager, Fleet Personnel",
-    "department": "Crewing/Manning",
-    "seniority": "Head/GM",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": null,
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": null
-    },
-    "profile_summary": "Listed as Assistant General Manager, Fleet Personnel at Executive Ship Management on a third-party directory (Datanyze); no location given. Aggregator data only; not confirmed on a company source.",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.datanyze.com/companies/executive-ship-management/351667666",
-        "type": "other",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
-  }
+  "profile_summary": "Named as Editorial Assistant in the editorial team of the October 2026 ESM monthly newsletter (Issue 262). Record built from search-result extracts of the source (the page itself could not be opened directly).",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/oct26.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14"
+ }
 ]

@@ -1,753 +1,697 @@
 [
-  {
-    "full_name": "Jasdeep Singh Loney",
-    "current_company": "TORM",
-    "current_title": "Head of India; Whole-time Director, TORM Shipping India Private Limited",
-    "department": "Management/Leadership",
-    "seniority": "Head/GM",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": "Head of TORM's India organisation and whole-time director of the Indian subsidiary (TORM Shipping India Pvt Ltd, Mumbai). Fleet/functional scope not stated in sources.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "No experience figures stated. Styled 'Captain' in a TORM LinkedIn post snippet; sea rank not explicitly stated, so left null.",
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "TORM Shipping India Private Limited",
-        "title": "Whole-time Director",
-        "start_year": 2017,
-        "end_year": null,
-        "note": "Registry aggregators disagree on appointment date: Qorpiq shows 17 Aug 2017, Paperli shows 28 Sep 2018."
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "likely",
-      "evidence": "TORM LinkedIn post snippet calls him 'Captain Jasdeep Loney, as our Head of India'; registry aggregators list him as Whole-time director of TORM Shipping India Private Limited (Mumbai). Office location not explicitly stated; public LinkedIn URL is on the Denmark (dk) subdomain, so base city needs verification."
-    },
-    "profile_summary": "Head of India at TORM and whole-time director of TORM Shipping India Private Limited per registry aggregators. Referred to as Captain in a TORM post. Exact base (Mumbai vs Copenhagen) not confirmed.",
-    "linkedin_url": "https://dk.linkedin.com/in/jasdeep-loney-73138049",
-    "sources": [
-      {
-        "url": "https://dk.linkedin.com/in/jasdeep-loney-73138049",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://qorpiq.com/company/torm-shipping-india-private-limited/U63000MH1996PTC103985",
-        "type": "registry",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://paperli.ai/company/torm-shipping-india-private-limited-U63000MH1996PTC103985",
-        "type": "registry",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "medium",
-    "as_of": "2026-12-14"
+ {
+  "full_name": "Jasdeep Singh Loney",
+  "current_company": "TORM",
+  "current_title": "Head of India; Whole-time Director, TORM Shipping India Private Limited",
+  "department": "Management/Leadership",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Head of TORM's India organisation and whole-time director of the Indian subsidiary (TORM Shipping India Pvt Ltd, Mumbai). Fleet/functional scope not stated in sources.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated. Styled 'Captain' in a TORM LinkedIn post snippet; sea rank not explicitly stated, so left null.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "TORM Shipping India Private Limited",
+    "title": "Whole-time Director",
+    "start_year": 2017,
+    "end_year": null,
+    "note": "Registry aggregators disagree on appointment date: Qorpiq shows 17 Aug 2017, Paperli shows 28 Sep 2018."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "TORM LinkedIn post snippet calls him 'Captain Jasdeep Loney, as our Head of India'; registry aggregators list him as Whole-time director of TORM Shipping India Private Limited (Mumbai). Office location not explicitly stated; public LinkedIn URL is on the Denmark (dk) subdomain, so base city needs verification."
   },
-  {
-    "full_name": "Abhiram Nagarkar",
-    "current_company": "TORM",
-    "current_title": "Vice President, Head of Marine HR India",
-    "department": "Crewing/Manning",
-    "seniority": "Head/GM",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": "Heads Marine HR (seafarer HR/crewing) for India per a people-directory listing; earlier technical roles at TORM. Scope/headcount not stated.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "No experience figures stated in the sources seen. Directory lists earlier TORM roles (Vessel Group Manager, Technical Superintendent) without dates.",
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "TORM",
-        "title": "Vice President, Head of Marine HR India",
-        "start_year": null,
-        "end_year": null,
-        "note": "Per RocketReach listing; may be stale."
-      },
-      {
-        "company": "TORM",
-        "title": "Vessel Group Manager",
-        "start_year": null,
-        "end_year": null,
-        "note": "Earlier role per RocketReach listing; dates not shown (end_year unknown, not current)."
-      },
-      {
-        "company": "TORM",
-        "title": "Technical Superintendent",
-        "start_year": null,
-        "end_year": null,
-        "note": "Earlier role per RocketReach listing; dates not shown (end_year unknown, not current)."
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "likely",
-      "evidence": "Third-party directory lists him as 'Vice President, Head of Marine HR India at TORM'; India-focused title, but office location not explicitly shown."
-    },
-    "profile_summary": "Listed by a third-party people directory as Vice President, Head of Marine HR India at TORM, having earlier been Vessel Group Manager and Technical Superintendent at TORM.",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://rocketreach.co/abhiram-nagarkar-email_7889907",
-        "type": "other",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Head of India at TORM and whole-time director of TORM Shipping India Private Limited per registry aggregators. Referred to as Captain in a TORM post. Exact base (Mumbai vs Copenhagen) not confirmed.",
+  "linkedin_url": "https://dk.linkedin.com/in/jasdeep-loney-73138049",
+  "sources": [
+   {
+    "url": "https://dk.linkedin.com/in/jasdeep-loney-73138049",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://qorpiq.com/company/torm-shipping-india-private-limited/U63000MH1996PTC103985",
+    "type": "registry",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://paperli.ai/company/torm-shipping-india-private-limited-U63000MH1996PTC103985",
+    "type": "registry",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Deepesh Merchant",
+  "current_company": "TORM",
+  "current_title": "Vessel Manager",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Vessel Manager at TORM; profile headline also describes him as Marine Technical Superintendent / Vessel Performance Manager. Fleet size not stated.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated in the sources seen.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "TORM",
+    "title": "Vessel Manager",
+    "start_year": null,
+    "end_year": null,
+    "note": "Per public LinkedIn search result title."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Public LinkedIn search result: 'Deepesh Merchant - Vessel Manager - TORM', shown as based in Mumbai."
   },
-  {
-    "full_name": "Deepesh Merchant",
-    "current_company": "TORM",
-    "current_title": "Vessel Manager",
-    "department": "Technical",
-    "seniority": "Superintendent",
-    "office_city": "Mumbai",
-    "office_country": "India",
-    "vessel_types": [],
-    "responsibility": "Vessel Manager at TORM; profile headline also describes him as Marine Technical Superintendent / Vessel Performance Manager. Fleet size not stated.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "No experience figures stated in the sources seen.",
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "TORM",
-        "title": "Vessel Manager",
-        "start_year": null,
-        "end_year": null,
-        "note": "Per public LinkedIn search result title."
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "confirmed",
-      "evidence": "Public LinkedIn search result: 'Deepesh Merchant - Vessel Manager - TORM', shown as based in Mumbai."
-    },
-    "profile_summary": "Vessel Manager at TORM based in Mumbai per public LinkedIn search result; headline mentions Marine Technical Superintendent / Vessel Performance Manager.",
-    "linkedin_url": "https://www.linkedin.com/in/deepeshmerchant-99421b30/",
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/deepeshmerchant-99421b30/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Vessel Manager at TORM based in Mumbai per public LinkedIn search result; headline mentions Marine Technical Superintendent / Vessel Performance Manager.",
+  "linkedin_url": "https://www.linkedin.com/in/deepeshmerchant-99421b30/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/deepeshmerchant-99421b30/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Vidyadhar Kamath",
+  "current_company": "TORM",
+  "current_title": "Vessel Group Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Vessel Group Manager at TORM (leads a vessel group in vessel management); group size/location not stated.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated in the sources seen.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "TORM",
+    "title": "Vessel Group Manager",
+    "start_year": null,
+    "end_year": null,
+    "note": "Per 'people also viewed' entry on another public LinkedIn profile."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No location, nationality or education shown in the snippet."
   },
-  {
-    "full_name": "Vidyadhar Kamath",
-    "current_company": "TORM",
-    "current_title": "Vessel Group Manager",
-    "department": "Technical",
-    "seniority": "Manager",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": "Vessel Group Manager at TORM (leads a vessel group in vessel management); group size/location not stated.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "No experience figures stated in the sources seen.",
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "TORM",
-        "title": "Vessel Group Manager",
-        "start_year": null,
-        "end_year": null,
-        "note": "Per 'people also viewed' entry on another public LinkedIn profile."
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": "No location, nationality or education shown in the snippet."
-    },
-    "profile_summary": "Listed as 'Vessel Group Manager at TORM' in the 'people also viewed' section of a public LinkedIn profile search result. Own profile URL not seen.",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.linkedin.com/in/deepeshmerchant-99421b30/",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Listed as 'Vessel Group Manager at TORM' in the 'people also viewed' section of a public LinkedIn profile search result. Own profile URL not seen.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/deepeshmerchant-99421b30/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Karan Khemani",
+  "current_company": "TORM",
+  "current_title": "Manager (exact title not stated in source)",
+  "department": "Other",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Described on TORM's careers page as a manager with direct reports who works with vessel crews and stresses crew wellbeing. Exact function not stated.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated in the sources seen.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [
+   "Tolani Maritime Institute"
+  ],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "TORM careers page story says he first learned about TORM while studying at the Tolani Maritime Institute (an Indian maritime institute)."
   },
-  {
-    "full_name": "Karan Khemani",
-    "current_company": "TORM",
-    "current_title": "Manager (exact title not stated in source)",
-    "department": "Other",
-    "seniority": "Manager",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": "Described on TORM's careers page as a manager with direct reports who works with vessel crews and stresses crew wellbeing. Exact function not stated.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "No experience figures stated in the sources seen.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [
-      "Tolani Maritime Institute"
-    ],
-    "certifications": [],
-    "india_connection": {
-      "status": "confirmed",
-      "evidence": "TORM careers page story says he first learned about TORM while studying at the Tolani Maritime Institute (an Indian maritime institute)."
-    },
-    "profile_summary": "Featured in a TORM 'Working at TORM' employee story as a manager with direct reports; studied at Tolani Maritime Institute. Exact title and office not stated in the search result.",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://torm.com/careers/working-at-torm/default.aspx",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "medium",
-    "as_of": "2026-12-14"
+  "profile_summary": "Featured in a TORM 'Working at TORM' employee story as a manager with direct reports; studied at Tolani Maritime Institute. Exact title and office not stated in the search result.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://torm.com/careers/working-at-torm/default.aspx",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Jesper Søndergaard Jensen",
+  "current_company": "TORM",
+  "current_title": "Senior Vice President & Head of Technical Division",
+  "department": "Technical",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Heads TORM's group Technical Division; also listed as a director of TORM Shipping India Private Limited.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated in the sources seen.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "TORM",
+    "title": "Senior Vice President & Head of Technical Division",
+    "start_year": null,
+    "end_year": null,
+    "note": "Listed by Yahoo Finance, Simply Wall St and theorg; one MarketScreener snippet words the role as 'previously held', so current status should be verified."
+   },
+   {
+    "company": "TORM Shipping India Private Limited",
+    "title": "Director",
+    "start_year": null,
+    "end_year": null,
+    "note": "Per Qorpiq registry aggregator."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Listed as a director of TORM Shipping India Private Limited, which alone does not indicate Indian nationality or an India base."
   },
-  {
-    "full_name": "Jesper Søndergaard Jensen",
-    "current_company": "TORM",
-    "current_title": "Senior Vice President & Head of Technical Division",
-    "department": "Technical",
-    "seniority": "C-suite/Director",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": "Heads TORM's group Technical Division; also listed as a director of TORM Shipping India Private Limited.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "No experience figures stated in the sources seen.",
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "TORM",
-        "title": "Senior Vice President & Head of Technical Division",
-        "start_year": null,
-        "end_year": null,
-        "note": "Listed by Yahoo Finance, Simply Wall St and theorg; one MarketScreener snippet words the role as 'previously held', so current status should be verified."
-      },
-      {
-        "company": "TORM Shipping India Private Limited",
-        "title": "Director",
-        "start_year": null,
-        "end_year": null,
-        "note": "Per Qorpiq registry aggregator."
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": "Listed as a director of TORM Shipping India Private Limited, which alone does not indicate Indian nationality or an India base."
-    },
-    "profile_summary": "Senior VP and Head of the Technical Division at TORM per finance/aggregator profiles, and a director of the Indian subsidiary. One source hints the role may be past; verify.",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://au.finance.yahoo.com/quote/0RG4.IL/profile",
-        "type": "other",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://simplywall.st/stocks/dk/energy/cph-trmd-a/torm-shares/management",
-        "type": "other",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://uk.marketscreener.com/insider/JESPER-SONDERGAARD-JENSEN-A1RWB8/",
-        "type": "other",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://theorg.com/org/torm",
-        "type": "other",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://qorpiq.com/company/torm-shipping-india-private-limited/U63000MH1996PTC103985",
-        "type": "registry",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "medium",
-    "as_of": "2026-12-14"
+  "profile_summary": "Senior VP and Head of the Technical Division at TORM per finance/aggregator profiles, and a director of the Indian subsidiary. One source hints the role may be past; verify.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://au.finance.yahoo.com/quote/0RG4.IL/profile",
+    "type": "other",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://simplywall.st/stocks/dk/energy/cph-trmd-a/torm-shares/management",
+    "type": "other",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://uk.marketscreener.com/insider/JESPER-SONDERGAARD-JENSEN-A1RWB8/",
+    "type": "other",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://theorg.com/org/torm",
+    "type": "other",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://qorpiq.com/company/torm-shipping-india-private-limited/U63000MH1996PTC103985",
+    "type": "registry",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Spyros Goumalatsos",
+  "current_company": "TORM",
+  "current_title": "Head of Vessel Management, Vice President",
+  "department": "Technical",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Heads Vessel Management (technical management of the fleet) at TORM.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Source states he has held the role since October 2020; no total experience figures stated.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "TORM",
+    "title": "Head of Vessel Management, Vice President",
+    "start_year": 2020,
+    "end_year": null,
+    "note": "Since October 2020 per theorg profile (community-maintained; may be stale)."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No India link stated in the source."
   },
-  {
-    "full_name": "Spyros Goumalatsos",
-    "current_company": "TORM",
-    "current_title": "Head of Vessel Management, Vice President",
-    "department": "Technical",
-    "seniority": "Head/GM",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": "Heads Vessel Management (technical management of the fleet) at TORM.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Source states he has held the role since October 2020; no total experience figures stated.",
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "TORM",
-        "title": "Head of Vessel Management, Vice President",
-        "start_year": 2020,
-        "end_year": null,
-        "note": "Since October 2020 per theorg profile (community-maintained; may be stale)."
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": "No India link stated in the source."
-    },
-    "profile_summary": "Head of Vessel Management and Vice President at TORM since October 2020 per theorg org-chart profile.",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://6895eddcc5a59a0008124e78--theorg.netlify.app/org/torm/org-chart/spyros-goumalatsos",
-        "type": "other",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://theorg.com/org/torm",
-        "type": "other",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "medium",
-    "as_of": "2026-12-14"
+  "profile_summary": "Head of Vessel Management and Vice President at TORM since October 2020 per theorg org-chart profile.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://6895eddcc5a59a0008124e78--theorg.netlify.app/org/torm/org-chart/spyros-goumalatsos",
+    "type": "other",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://theorg.com/org/torm",
+    "type": "other",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Allan Dan Jensen",
+  "current_company": "TORM",
+  "current_title": "VP, Head of Marine HR",
+  "department": "Crewing/Manning",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Heads Marine HR (seafarer HR) for TORM per theorg org chart.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated in the sources seen.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "TORM",
+    "title": "VP, Head of Marine HR",
+    "start_year": null,
+    "end_year": null,
+    "note": "Per theorg org chart; no date shown."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No India link stated in the source."
   },
-  {
-    "full_name": "Allan Dan Jensen",
-    "current_company": "TORM",
-    "current_title": "VP, Head of Marine HR",
-    "department": "Crewing/Manning",
-    "seniority": "Head/GM",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": "Heads Marine HR (seafarer HR) for TORM per theorg org chart.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "No experience figures stated in the sources seen.",
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "TORM",
-        "title": "VP, Head of Marine HR",
-        "start_year": null,
-        "end_year": null,
-        "note": "Per theorg org chart; no date shown."
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": "No India link stated in the source."
-    },
-    "profile_summary": "Listed on theorg's TORM org chart as VP, Head of Marine HR. Undated, community-maintained source.",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://theorg.com/org/torm",
-        "type": "other",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "medium",
-    "as_of": "2026-12-14"
+  "profile_summary": "Listed on theorg's TORM org chart as VP, Head of Marine HR. Undated, community-maintained source.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://theorg.com/org/torm",
+    "type": "other",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Lars Christensen",
+  "current_company": "TORM",
+  "current_title": "Senior Vice President & Head of Projects",
+  "department": "Newbuilding/Projects",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Heads Projects at TORM per Simply Wall St management listing; scope not described.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated in the sources seen.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No India link stated in the source."
   },
-  {
-    "full_name": "Lars Christensen",
-    "current_company": "TORM",
-    "current_title": "Senior Vice President & Head of Projects",
-    "department": "Newbuilding/Projects",
-    "seniority": "C-suite/Director",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": "Heads Projects at TORM per Simply Wall St management listing; scope not described.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "No experience figures stated in the sources seen.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": "No India link stated in the source."
-    },
-    "profile_summary": "Listed by Simply Wall St as Senior VP and Head of Projects at TORM.",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://simplywall.st/stocks/dk/energy/cph-trmd-a/torm-shares/management",
-        "type": "other",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "medium",
-    "as_of": "2026-12-14"
+  "profile_summary": "Listed by Simply Wall St as Senior VP and Head of Projects at TORM.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://simplywall.st/stocks/dk/energy/cph-trmd-a/torm-shares/management",
+    "type": "other",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Jacob Balslev Meldgaard",
+  "current_company": "TORM",
+  "current_title": "Chief Executive Officer",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "CEO of TORM and member of the TORM plc Board of Directors.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Sources state CEO since 1 April 2010; no total experience figures stated.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "TORM",
+    "title": "Chief Executive Officer",
+    "start_year": 2010,
+    "end_year": null,
+    "note": "Since 1 April 2010 per Simply Wall St / Yahoo Finance. Named on the TORM plc board in an October 2026 press release."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No India link stated in the sources."
   },
-  {
-    "full_name": "Jacob Balslev Meldgaard",
-    "current_company": "TORM",
-    "current_title": "Chief Executive Officer",
-    "department": "Management/Leadership",
-    "seniority": "C-suite/Director",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": "CEO of TORM and member of the TORM plc Board of Directors.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Sources state CEO since 1 April 2010; no total experience figures stated.",
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "TORM",
-        "title": "Chief Executive Officer",
-        "start_year": 2010,
-        "end_year": null,
-        "note": "Since 1 April 2010 per Simply Wall St / Yahoo Finance. Named on the TORM plc board in an October 2026 press release."
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": "No India link stated in the sources."
-    },
-    "profile_summary": "CEO of TORM since April 2010 per finance profiles; listed on the TORM plc board in an October 2026 company press release.",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://simplywall.st/stocks/dk/energy/cph-trmd-a/torm-shares/management",
-        "type": "other",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://www.morningstar.com/news/pr-newswire/20261009hs67719/torm-plc-announces-change-to-the-board",
-        "type": "press",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "high",
-    "as_of": "2026-12-14"
+  "profile_summary": "CEO of TORM since April 2010 per finance profiles; listed on the TORM plc board in an October 2026 company press release.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://simplywall.st/stocks/dk/energy/cph-trmd-a/torm-shares/management",
+    "type": "other",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.morningstar.com/news/pr-newswire/20261009hs67719/torm-plc-announces-change-to-the-board",
+    "type": "press",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Kim Balle",
+  "current_company": "TORM",
+  "current_title": "Chief Financial Officer",
+  "department": "Finance/Accounts",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Group CFO; also a director of TORM Shipping India Private Limited.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Sources state CFO since December 2019; no total experience figures stated.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "TORM",
+    "title": "Chief Financial Officer",
+    "start_year": 2019,
+    "end_year": null,
+    "note": "Since December 2019 per theorg profile."
+   },
+   {
+    "company": "TORM Shipping India Private Limited",
+    "title": "Director",
+    "start_year": 2025,
+    "end_year": null,
+    "note": "Appointed 17 Jan 2025 per Qorpiq director profile."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Director of the Indian subsidiary since Jan 2025; no Indian nationality or India base stated."
   },
-  {
-    "full_name": "Kim Balle",
-    "current_company": "TORM",
-    "current_title": "Chief Financial Officer",
-    "department": "Finance/Accounts",
-    "seniority": "C-suite/Director",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": "Group CFO; also a director of TORM Shipping India Private Limited.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "Sources state CFO since December 2019; no total experience figures stated.",
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "TORM",
-        "title": "Chief Financial Officer",
-        "start_year": 2019,
-        "end_year": null,
-        "note": "Since December 2019 per theorg profile."
-      },
-      {
-        "company": "TORM Shipping India Private Limited",
-        "title": "Director",
-        "start_year": 2025,
-        "end_year": null,
-        "note": "Appointed 17 Jan 2025 per Qorpiq director profile."
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": "Director of the Indian subsidiary since Jan 2025; no Indian nationality or India base stated."
-    },
-    "profile_summary": "CFO of TORM since December 2019 and, per a registry aggregator, director of TORM Shipping India Private Limited since January 2025.",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://6895eddcc5a59a0008124e78--theorg.netlify.app/org/torm/org-chart/kim-balle",
-        "type": "other",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://qorpiq.com/director/kim-balle/10909632",
-        "type": "registry",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://www.streetinsider.com/Press+Releases/TORM+appoints+Kim+Balle+as+new+CFO/15550347.html",
-        "type": "press",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "high",
-    "as_of": "2026-12-14"
+  "profile_summary": "CFO of TORM since December 2019 and, per a registry aggregator, director of TORM Shipping India Private Limited since January 2025.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://6895eddcc5a59a0008124e78--theorg.netlify.app/org/torm/org-chart/kim-balle",
+    "type": "other",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://qorpiq.com/director/kim-balle/10909632",
+    "type": "registry",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.streetinsider.com/Press+Releases/TORM+appoints+Kim+Balle+as+new+CFO/15550347.html",
+    "type": "press",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Lars Vandborg Mathiasen",
+  "current_company": "TORM",
+  "current_title": "Director, TORM Shipping India Private Limited (group title not shown in sources)",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Board director of TORM's Indian subsidiary; functional role at TORM group not shown in the search results.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated in the sources seen.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "TORM Shipping India Private Limited",
+    "title": "Director",
+    "start_year": null,
+    "end_year": null,
+    "note": "Per Qorpiq/Tofler registry aggregator snippets."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Director of the Indian subsidiary only; public LinkedIn URL is on the Denmark (dk) subdomain."
   },
-  {
-    "full_name": "Lars Vandborg Mathiasen",
-    "current_company": "TORM",
-    "current_title": "Director, TORM Shipping India Private Limited (group title not shown in sources)",
-    "department": "Management/Leadership",
-    "seniority": "C-suite/Director",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": "Board director of TORM's Indian subsidiary; functional role at TORM group not shown in the search results.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "No experience figures stated in the sources seen.",
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "TORM Shipping India Private Limited",
-        "title": "Director",
-        "start_year": null,
-        "end_year": null,
-        "note": "Per Qorpiq/Tofler registry aggregator snippets."
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": "Director of the Indian subsidiary only; public LinkedIn URL is on the Denmark (dk) subdomain."
-    },
-    "profile_summary": "Listed by registry aggregators as a director of TORM Shipping India Private Limited. Group-level title not visible in results.",
-    "linkedin_url": "https://dk.linkedin.com/in/lars-v-mathiasen",
-    "sources": [
-      {
-        "url": "https://qorpiq.com/company/torm-shipping-india-private-limited/U63000MH1996PTC103985",
-        "type": "registry",
-        "accessed": "2026-12-14"
-      },
-      {
-        "url": "https://dk.linkedin.com/in/lars-v-mathiasen",
-        "type": "linkedin_public",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Listed by registry aggregators as a director of TORM Shipping India Private Limited. Group-level title not visible in results.",
+  "linkedin_url": "https://dk.linkedin.com/in/lars-v-mathiasen",
+  "sources": [
+   {
+    "url": "https://qorpiq.com/company/torm-shipping-india-private-limited/U63000MH1996PTC103985",
+    "type": "registry",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://dk.linkedin.com/in/lars-v-mathiasen",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Anand Nandkishor Mandhane",
+  "current_company": "TORM",
+  "current_title": "Director, TORM Shipping India Private Limited",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Board director of TORM Shipping India Private Limited; functional role not shown.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated in the sources seen.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "TORM Shipping India Private Limited",
+    "title": "Director",
+    "start_year": null,
+    "end_year": null,
+    "note": "Per Qorpiq registry aggregator; may be an external/nominee director - employment by TORM not confirmed."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Listed as director of the Mumbai-registered subsidiary; base and nationality not stated."
   },
-  {
-    "full_name": "Anand Nandkishor Mandhane",
-    "current_company": "TORM",
-    "current_title": "Director, TORM Shipping India Private Limited",
-    "department": "Management/Leadership",
-    "seniority": "C-suite/Director",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": "Board director of TORM Shipping India Private Limited; functional role not shown.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "No experience figures stated in the sources seen.",
-    "sea_rank": null,
-    "career_history": [
-      {
-        "company": "TORM Shipping India Private Limited",
-        "title": "Director",
-        "start_year": null,
-        "end_year": null,
-        "note": "Per Qorpiq registry aggregator; may be an external/nominee director - employment by TORM not confirmed."
-      }
-    ],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": "Listed as director of the Mumbai-registered subsidiary; base and nationality not stated."
-    },
-    "profile_summary": "Listed by a registry aggregator as one of five active directors of TORM Shipping India Private Limited. Whether he is a TORM employee is not confirmed.",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://qorpiq.com/company/torm-shipping-india-private-limited/U63000MH1996PTC103985",
-        "type": "registry",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Listed by a registry aggregator as one of five active directors of TORM Shipping India Private Limited. Whether he is a TORM employee is not confirmed.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://qorpiq.com/company/torm-shipping-india-private-limited/U63000MH1996PTC103985",
+    "type": "registry",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Mikael Bo Larsen",
+  "current_company": "TORM",
+  "current_title": "Head of Investor Relations",
+  "department": "Finance/Accounts",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Heads Investor Relations at TORM per Simply Wall St listing.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated in the sources seen.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No India link stated in the source."
   },
-  {
-    "full_name": "Mikael Bo Larsen",
-    "current_company": "TORM",
-    "current_title": "Head of Investor Relations",
-    "department": "Finance/Accounts",
-    "seniority": "Head/GM",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": "Heads Investor Relations at TORM per Simply Wall St listing.",
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "No experience figures stated in the sources seen.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": "No India link stated in the source."
-    },
-    "profile_summary": "Listed by Simply Wall St as Head of Investor Relations at TORM.",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://simplywall.st/stocks/dk/energy/cph-trmd-a/torm-shares/management",
-        "type": "other",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "medium",
-    "as_of": "2026-12-14"
+  "profile_summary": "Listed by Simply Wall St as Head of Investor Relations at TORM.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://simplywall.st/stocks/dk/energy/cph-trmd-a/torm-shares/management",
+    "type": "other",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Chand Singh Bedi",
+  "current_company": "TORM",
+  "current_title": "Not stated in source (named contact on TORM contact page)",
+  "department": "Other",
+  "seniority": "Unknown",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated in the sources seen.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Name appears on TORM's official contact page in a block that also shows the Mumbai office number, but the search snippet layout was scrambled and does not reliably tie the person to an office."
   },
-  {
-    "full_name": "Chand Singh Bedi",
-    "current_company": "TORM",
-    "current_title": "Not stated in source (named contact on TORM contact page)",
-    "department": "Other",
-    "seniority": "Unknown",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "No experience figures stated in the sources seen.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": "Name appears on TORM's official contact page in a block that also shows the Mumbai office number, but the search snippet layout was scrambled and does not reliably tie the person to an office."
-    },
-    "profile_summary": "Named as a contact on TORM's official contact page; role, department and office could not be determined from the search snippet. Needs verification on the page itself.",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.torm.com:443/contact/default.aspx",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Named as a contact on TORM's official contact page; role, department and office could not be determined from the search snippet. Needs verification on the page itself.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.torm.com:443/contact/default.aspx",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Kadamb Singh Rawat",
+  "current_company": "TORM",
+  "current_title": "Not stated in source (named contact on TORM contact page)",
+  "department": "Other",
+  "seniority": "Unknown",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated in the sources seen.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Name appears on TORM's official contact page in a block that also shows the Mumbai office number, but the search snippet layout was scrambled and does not reliably tie the person to an office."
   },
-  {
-    "full_name": "Kadamb Singh Rawat",
-    "current_company": "TORM",
-    "current_title": "Not stated in source (named contact on TORM contact page)",
-    "department": "Other",
-    "seniority": "Unknown",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "No experience figures stated in the sources seen.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": "Name appears on TORM's official contact page in a block that also shows the Mumbai office number, but the search snippet layout was scrambled and does not reliably tie the person to an office."
-    },
-    "profile_summary": "Named as a contact on TORM's official contact page; role, department and office could not be determined from the search snippet. Needs verification on the page itself.",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.torm.com:443/contact/default.aspx",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
+  "profile_summary": "Named as a contact on TORM's official contact page; role, department and office could not be determined from the search snippet. Needs verification on the page itself.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.torm.com:443/contact/default.aspx",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Prakhar Gupta",
+  "current_company": "TORM",
+  "current_title": "Not stated in source (named contact on TORM contact page)",
+  "department": "Other",
+  "seniority": "Unknown",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated in the sources seen.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Name appears on TORM's official contact page in a block that also shows the Mumbai office number, but the search snippet layout was scrambled and does not reliably tie the person to an office."
   },
-  {
-    "full_name": "Prakhar Gupta",
-    "current_company": "TORM",
-    "current_title": "Not stated in source (named contact on TORM contact page)",
-    "department": "Other",
-    "seniority": "Unknown",
-    "office_city": null,
-    "office_country": null,
-    "vessel_types": [],
-    "responsibility": null,
-    "total_experience_years": null,
-    "sea_experience_years": null,
-    "shore_experience_years": null,
-    "experience_note": "No experience figures stated in the sources seen.",
-    "sea_rank": null,
-    "career_history": [],
-    "education": [],
-    "certifications": [],
-    "india_connection": {
-      "status": "unverified",
-      "evidence": "Name appears on TORM's official contact page in a block that also shows the Mumbai office number, but the search snippet layout was scrambled and does not reliably tie the person to an office."
-    },
-    "profile_summary": "Named as a contact on TORM's official contact page; role, department and office could not be determined from the search snippet. Needs verification on the page itself.",
-    "linkedin_url": null,
-    "sources": [
-      {
-        "url": "https://www.torm.com:443/contact/default.aspx",
-        "type": "company_website",
-        "accessed": "2026-12-14"
-      }
-    ],
-    "confidence": "low",
-    "as_of": "2026-12-14"
-  }
+  "profile_summary": "Named as a contact on TORM's official contact page; role, department and office could not be determined from the search snippet. Needs verification on the page itself.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.torm.com:443/contact/default.aspx",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ }
 ]

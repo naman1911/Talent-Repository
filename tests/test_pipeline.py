@@ -50,7 +50,7 @@ def test_clean_record_coerces_fields():
 
 
 def test_unsourced_record_is_rejected():
-    with pytest.raises(ValidationError, match="no source URL"):
+    with pytest.raises(ValidationError, match="no usable source URL"):
         clean_record(person(sources=[]))
 
 
@@ -241,3 +241,14 @@ def test_companies_named_in_bio_are_listed_apart_from_career_history():
     assert "MOL" not in found                       # part of the current employer's own name
     assert "Maersk" not in found                    # already in the stated career history
     assert "Fleet Management Limited" not in found  # "fleet management" as plain words
+
+
+def test_contact_data_sites_are_not_accepted_as_sources():
+    base = {"full_name": "Test Person", "current_company": "TORM", "current_title": "Vessel Manager"}
+    with pytest.raises(ValidationError):
+        clean_record({**base, "sources": [{"url": "https://rocketreach.co/test-person-email_1", "type": "other"}]})
+    record, warnings = clean_record({**base, "sources": [
+        {"url": "https://www.zoominfo.com/p/Test-Person/1", "type": "other"},
+        {"url": "https://www.example.com/team", "type": "company_website"}]})
+    assert [s["url"] for s in record["sources"]] == ["https://www.example.com/team"]
+    assert any("contact-data" in w for w in warnings)
