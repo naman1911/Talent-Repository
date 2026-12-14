@@ -1,12 +1,12 @@
 # Build report
 
-Built on 2026-12-14. **530 people** from 714 input records (169 merged as duplicates, 15 rejected, 0 suppressed).
+Built on 2026-12-14. **554 people** from 745 input records (176 merged as duplicates, 15 rejected, 0 suppressed).
 
 ## Coverage
 
-- With total experience in years: 77
-- With career history: 174
-- With a public LinkedIn URL: 81
+- With total experience in years: 83
+- With career history: 182
+- With a public LinkedIn URL: 83
 
 ## By company
 
@@ -19,51 +19,54 @@ Built on 2026-12-14. **530 people** from 714 input records (169 merged as duplic
 | Fleet Management Limited | 71 |
 | TORM | 20 |
 | OSM Thome | 15 |
+| Wallem Group | 15 |
 | V.Group (V.Ships) | 13 |
-| Wallem Group | 12 |
-| Scorpio Marine Management | 8 |
-| MOL | 4 |
-| NYK Shipmanagement | 3 |
+| Scorpio Marine Management | 12 |
+| Wilhelmsen Ship Management | 8 |
+| MOL | 7 |
+| NYK Shipmanagement | 6 |
+| MSC Shipmanagement | 3 |
+| Columbia Shipmanagement | 2 |
 | Elegant Marine Services | 2 |
-| MSC Shipmanagement | 2 |
 | Nura Shipco Management | 2 |
-| Wilhelmsen Ship Management | 2 |
-| Columbia Shipmanagement | 1 |
+| BW Maritime | 1 |
+| Hafnia | 1 |
+| Maersk Tankers | 1 |
 | NSK Ship Management (India) Pvt Ltd | 1 |
 
 ## By role family
 
 | Role family | People |
 |---|---:|
-| Leadership | 100 |
-| Fleet / Technical Manager | 95 |
-| Crewing / Marine HR | 82 |
-| HSEQ / DPA | 53 |
-| Technical Superintendent / Vessel Manager | 36 |
+| Leadership | 102 |
+| Fleet / Technical Manager | 100 |
+| Crewing / Marine HR | 88 |
+| HSEQ / DPA | 58 |
+| Technical Superintendent / Vessel Manager | 37 |
 | Marine Superintendent / Manager | 35 |
-| Training | 27 |
-| Operations | 18 |
-| Other | 18 |
+| Training | 28 |
+| Operations | 20 |
+| Other | 19 |
 | Commercial / Chartering | 14 |
 | HR / Admin | 11 |
 | Finance / Accounts | 10 |
 | Newbuilding / Projects / Dry-dock | 7 |
 | Purchasing / Procurement | 7 |
+| Insurance / Claims / Legal | 6 |
 | IT / Digital | 6 |
 | Vetting | 5 |
-| Insurance / Claims / Legal | 5 |
 | Electrical / Automation Superintendent | 1 |
 
 ## By country
 
 | Country | People |
 |---|---:|
-| Unknown | 268 |
-| India | 152 |
-| Singapore | 40 |
-| Hong Kong | 15 |
+| Unknown | 277 |
+| India | 157 |
+| Singapore | 44 |
+| Hong Kong | 17 |
 | Philippines | 9 |
-| Cyprus | 8 |
+| Cyprus | 9 |
 | Indonesia | 8 |
 | Germany | 5 |
 | United Arab Emirates | 4 |
@@ -72,27 +75,28 @@ Built on 2026-12-14. **530 people** from 714 input records (169 merged as duplic
 | Greece | 3 |
 | Saudi Arabia | 3 |
 | Australia | 2 |
+| United States | 2 |
+| Malaysia | 2 |
 | Mexico | 1 |
 | China | 1 |
 | Turkey | 1 |
 | Japan | 1 |
 | Croatia | 1 |
-| United States | 1 |
 
 ## By city
 
 | City | People |
 |---|---:|
-| Unknown | 325 |
-| Mumbai | 64 |
-| Singapore | 40 |
+| Unknown | 335 |
+| Mumbai | 68 |
+| Singapore | 44 |
 | Chennai | 30 |
-| Hong Kong | 15 |
+| Hong Kong | 17 |
 | Kochi | 15 |
 | Pune | 6 |
 | Karjat | 4 |
 | Delhi | 4 |
-| Limassol | 3 |
+| Limassol | 4 |
 | Navi Mumbai | 3 |
 | Dubai | 3 |
 | Copenhagen | 3 |
@@ -100,21 +104,21 @@ Built on 2026-12-14. **530 people** from 714 input records (169 merged as duplic
 | Athens | 2 |
 | Hamburg | 2 |
 | Kolkata | 2 |
+| Kuala Lumpur | 2 |
 | Manila | 1 |
 | Patna | 1 |
-| Goa | 1 |
 
 ## By vessel type
 
 | Vessel type | People |
 |---|---:|
-| Oil Tanker | 46 |
-| Bulk Carrier | 34 |
+| Oil Tanker | 47 |
+| Bulk Carrier | 36 |
 | Chemical Tanker | 26 |
-| Container | 17 |
-| LPG Carrier | 14 |
+| Container | 18 |
+| LPG Carrier | 16 |
+| LNG Carrier | 12 |
 | Offshore | 12 |
-| LNG Carrier | 9 |
 | Product Tanker | 6 |
 | Car Carrier | 5 |
 
@@ -122,17 +126,17 @@ Built on 2026-12-14. **530 people** from 714 input records (169 merged as duplic
 
 | India connection | People |
 |---|---:|
-| unverified | 345 |
-| confirmed | 150 |
-| likely | 35 |
+| unverified | 362 |
+| confirmed | 152 |
+| likely | 40 |
 
 ## By confidence
 
 | Confidence | People |
 |---|---:|
-| medium | 211 |
-| high | 195 |
-| low | 124 |
+| medium | 209 |
+| high | 208 |
+| low | 137 |
 
 ## Input files
 
@@ -145,6 +149,7 @@ Built on 2026-12-14. **530 people** from 714 input records (169 merged as duplic
 | raw/other_managers.json | 21 |
 | raw/r2_bsm.json | 18 |
 | raw/r2_fleet.json | 16 |
+| raw/r2_other_managers.json | 31 |
 | raw/r2_synergy.json | 17 |
 | raw/r2_torm_vgroup_osmthome.json | 24 |
 | raw/site_anglo_eastern.json | 10 |

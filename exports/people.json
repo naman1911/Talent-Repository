@@ -4093,6 +4093,49 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Deepu Kishinchandani",
+  "current_company": "BW Maritime",
+  "current_title": "Vice President, BW Maritime (India Branch office)",
+  "department": "Crewing/Manning",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Senior role at the BW Maritime India branch, which manages Indian seafarer recruitment/records for Hafnia (department assigned on that basis).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "Hafnia news item (October 2024) on an award ceremony in Mumbai identifies him as VP, BW Maritime, 'India Branch office'; the office city is not given in the summary seen."
+  },
+  "profile_summary": "As of October 2024, Vice President at BW Maritime's India Branch office, the entity that handles Indian seafarers for Hafnia; named in Hafnia's news item on the ShipTek International Awards 2024. Details are from a search-result summary; the page itself could not be opened from this session.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://hafnia.com/news/hafnia-wins-green-shipping-award-at-the-20th-shiptek-international-awards-2024/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "deepu-kishinchandani-102557f2",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": false,
+  "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": [
+   "Hafnia"
+  ]
+ },
+ {
   "full_name": "Abhishek Tandon",
   "current_company": "Bernhard Schulte Shipmanagement",
   "current_title": "Technical Manager, Fleet Performance Centre",
@@ -7567,6 +7610,76 @@
   "based_in_india": false,
   "previous_companies": [],
   "companies_in_bio": []
+ },
+ {
+  "full_name": "Capt. Saurabh Mahesh",
+  "current_company": "Columbia Shipmanagement",
+  "current_title": "Director of Crewing (Operations), Columbia Group",
+  "department": "Crewing/Manning",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Group crewing operations.",
+  "total_experience_years": 30,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "March 2025 press reports describe 'a career spanning 30 years' at sea and ashore, 19 of them with A.P. Moller-Maersk; 30 is the stated figure as of 2025. Sea/shore split not stated.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Maersk Tankers",
+    "title": "Leadership roles in recruiting, training and crewing",
+    "start_year": null,
+    "end_year": null,
+    "note": "19 years; dates not stated."
+   },
+   {
+    "company": "Columbia Shipmanagement",
+    "title": "Director of Crewing (Operations)",
+    "start_year": null,
+    "end_year": null,
+    "note": "In post as of March 2025."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Press reports give title and career outline only; nationality, training institute and office are not stated in the summaries seen."
+  },
+  "profile_summary": "As of March 2025, Director of Crewing (Operations) at Columbia Group (also styled Group Director Crewing Operations in a Cyprus business-press item on his IMEC committee candidacy). A former seafarer with a 30-year career, including 19 years with A.P. Moller-Maersk in leadership roles in recruiting, training and crewing. Columbia's maritime HR leadership was restructured in 2025-26, so the title should be re-checked. Details are from a search-result summary; the page itself could not be opened from this session.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.shipmanagementinternational.com/news/columbia-group-appoints-simona-toma-as-chief-of-maritime-hr",
+    "type": "press",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://cyprusshippingnews.com/2025/03/13/columbia-group-appoints-simona-toma-as-chief-of-maritime-hr-following-a-strategic-restructuring-of-the-department-after-the-departure-of-captain-faouzi-fradi",
+    "type": "press",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.cbn.com.cy/article/109007/columbia-group-s-capt-saurabh-mahesh-a-candidate-for-imec-committee",
+    "type": "press",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "saurabh-mahesh-8e1af205",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": "30+",
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [
+   "Maersk Tankers"
+  ],
+  "companies_in_bio": [
+   "Maersk"
+  ]
  },
  {
   "full_name": "Capt. P.S. Rangnekar",
@@ -15388,6 +15501,100 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Shivas Kapoor",
+  "current_company": "Hafnia",
+  "current_title": "General Manager, Head of Crewing",
+  "department": "Crewing/Manning",
+  "seniority": "Head/GM",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": "Heads crewing for Hafnia's fleet from Singapore.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Hafnia's careers page lists him as GM Head of Crewing based in Singapore; a July 2026 Hafnia news item reports an honorary doctorate conferred on him by AMET University (Chennai), which is an honour rather than stated education or nationality."
+  },
+  "profile_summary": "General Manager and Head of Crewing at Hafnia, based in Singapore, per Hafnia's careers page and his Safety4Sea author profile; Hafnia reported in July 2026 that AMET University conferred an honorary doctorate on him. Hafnia's Indian seafarers are handled through the BW Maritime India Branch office. Details are from a search-result summary; the page itself could not be opened from this session.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://hafnia.com/career",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://hafnia.com/news/shivas-kapoor-conferred-honorary-doctorate-by-amet-university/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://safety4sea.com/author/shivas-kapoor",
+    "type": "press",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "shivas-kapoor-6bfca8f3",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": false,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Capt. Ajay Dhiman",
+  "current_company": "MOL",
+  "current_title": "Sr. Superintendent - LNG Operations",
+  "department": "Operations",
+  "seniority": "Superintendent",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [
+   "LNG Carrier"
+  ],
+  "responsibility": "LNG carrier operations superintendent.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures seen (long-service recognition mentioned without years). 'Capt.' is as published.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Named in the MOL Maritime (India) newsletter 'Hello MOLMI' Vol. 52 (June 2023) as a speaker at the Manager's Seminar held in Mumbai on 3 March 2023 and among those recognised for long service; which MOL office he works from is not stated."
+  },
+  "profile_summary": "As of March-June 2023, Senior Superintendent for LNG Operations in the MOL group; addressed the LNG Manager's Seminar in Mumbai (3 March 2023) and was recognised for long service, per the MOL Maritime (India) newsletter. Source is over three years old. Details are from a search-result summary; the page itself could not be opened from this session.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://res.cloudinary.com/acebox/image/upload/v1716345689/AceBox%20Media%20-%20Clients/MOLMI/Hello%20MOLMI/52_Hello-Molmi-Vol-52_g3gmis.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "ajay-dhiman-a22a6cdb",
+  "role_family": "Operations",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Capt. Albe Zachariah",
   "current_company": "MOL",
   "current_title": "General Manager, MOL Maritime (India)",
@@ -15585,6 +15792,90 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Uday Kumar",
+  "current_company": "MOL",
+  "current_title": "Deputy General Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Technical subjects (fuel handling, machinery condition) per the seminar session he led; department assigned on that basis.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Named as a MOL speaker at a Synergy Marine seminar held in Mumbai (trade-press article, August 2026); his office is not stated."
+  },
+  "profile_summary": "As of August 2026, Deputy General Manager at MOL; led a technical session on fuel handling and machinery condition at a Synergy Marine seminar in Mumbai run with MOL as partner (Bhandarkar Shipping News article hosted on Synergy's site). MOL entity and office not stated. Details are from a search-result summary; the page itself could not be opened from this session.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/wp-content/uploads/2026/08/Synergy-Marine-Seminar-BSN-Article.pdf",
+    "type": "press",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "uday-kumar-4eed1567",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": [
+   "Synergy Marine Group"
+  ]
+ },
+ {
+  "full_name": "Capt. Umakant Garg",
+  "current_company": "MOL",
+  "current_title": "Superintendent - Dry Operations",
+  "department": "Operations",
+  "seniority": "Superintendent",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Operations superintendent for the dry fleet (vessel types not itemised in the source).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures seen. 'Capt.' is as published.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Named in the MOL Maritime (India) newsletter 'Hello MOLMI' Vol. 52 (June 2023) as a speaker at the Dry Manager's Seminar in Mumbai (March 2023); which MOL office he works from is not stated."
+  },
+  "profile_summary": "As of March-June 2023, Superintendent for Dry Operations in the MOL group; addressed the Dry Manager's Seminar held in Mumbai, per the MOL Maritime (India) newsletter. Source is over three years old. Details are from a search-result summary; the page itself could not be opened from this session.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://res.cloudinary.com/acebox/image/upload/v1716345689/AceBox%20Media%20-%20Clients/MOLMI/Hello%20MOLMI/52_Hello-Molmi-Vol-52_g3gmis.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "umakant-garg-0d1fd28a",
+  "role_family": "Operations",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Mahendra Pal Bhasin",
   "current_company": "MSC Shipmanagement",
   "current_title": "Managing Director, MSC Crewing Services Pvt Ltd",
@@ -15635,6 +15926,11 @@
     "url": "https://crewell.net/en/companies/350313",
     "type": "other",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://issuu.com/marexmediapvtltd/docs/marine_medical_2025_booklet",
+    "type": "conference",
+    "accessed": "2026-12-14"
    }
   ],
   "confidence": "medium",
@@ -15644,6 +15940,47 @@
   "experience_band": null,
   "target_company": true,
   "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Capt. Mritunjay Singh",
+  "current_company": "MSC Shipmanagement",
+  "current_title": "Safety & Quality Superintendent",
+  "department": "Marine/HSEQ",
+  "seniority": "Superintendent",
+  "office_city": "Limassol",
+  "office_country": "Cyprus",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures shown. 'Capt.' is as published in the profile name.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Search snippet of a public LinkedIn profile on the Cyprus subdomain shows title and Limassol; nationality and training are not shown."
+  },
+  "profile_summary": "Search-result snippet of a public LinkedIn profile lists him as Safety & Quality Superintendent at MSC (MSC Shipmanagement) in Limassol, Cyprus. Snippet only - the LinkedIn page was not opened, and the snippet is undated.",
+  "linkedin_url": "https://cy.linkedin.com/in/capt-mritunjay-singh-00a54820",
+  "sources": [
+   {
+    "url": "https://cy.linkedin.com/in/capt-mritunjay-singh-00a54820",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "mritunjay-singh-328ee70e",
+  "role_family": "HSEQ / DPA",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
   "previous_companies": [],
   "companies_in_bio": []
  },
@@ -15723,6 +16060,62 @@
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Ajay Arora",
+  "current_company": "Maersk Tankers",
+  "current_title": "Managing Director, Maersk Tankers India",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Head of Maersk Tankers' Mumbai office (described in trade press as the company's global service hub).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Maersk Tankers",
+    "title": "Role in Copenhagen (title not shown)",
+    "start_year": null,
+    "end_year": null,
+    "note": "Snippet mentions a period in Copenhagen before the Mumbai appointment."
+   },
+   {
+    "company": "Maersk Tankers",
+    "title": "Managing Director, Maersk Tankers India (Mumbai)",
+    "start_year": null,
+    "end_year": null,
+    "note": "Start date not shown in the snippet."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "Search snippet of his public LinkedIn post: 'starting as Managing Director of Maersk Tankers India in Mumbai', after a period in Copenhagen. Undated snippet; not confirmed by a company source."
+  },
+  "profile_summary": "Search-result snippet of a public LinkedIn post says he is starting as Managing Director of Maersk Tankers India in Mumbai after a period in Copenhagen. Snippet only - the LinkedIn page was not opened and the post date is not shown; older sources name other people in this post (Binu John, Mehul Bhatt, Aditya Trehan), so treat as a lead to confirm.",
+  "linkedin_url": "https://dk.linkedin.com/in/ajay1arora",
+  "sources": [
+   {
+    "url": "https://dk.linkedin.com/in/ajay1arora",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "ajay-arora-b5c82145",
+  "role_family": "Leadership",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
   "previous_companies": [],
   "companies_in_bio": []
  },
@@ -15838,6 +16231,88 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Deepak Arora",
+  "current_company": "NYK Shipmanagement",
+  "current_title": "General Manager, MHR",
+  "department": "Crewing/Manning",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Marex Media report of the NYKSM Officers' Seminar (16-17 April 2026, Mumbai) says he gave the introductions with the NYKSM India general manager; his office is not stated."
+  },
+  "profile_summary": "As of April 2026, 'General Manager, MHR' at NYK Shipmanagement; gave the introductions at the NYKSM Officers' Seminar in Mumbai together with Capt. Purendu Nansi. 'MHR' is as published (not expanded in the summary seen; it appears to be the seafarer HR function, hence the department assigned here). Details are from a search-result summary; the page itself could not be opened from this session.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://new.marexmedia.com/?p=4648",
+    "type": "press",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "deepak-arora-206bf357",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Keshav Agarwala",
+  "current_company": "NYK Shipmanagement",
+  "current_title": "Country Manager, NYKSM (India)",
+  "department": "Management/Leadership",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Country head role for NYK Shipmanagement's India operation (title only; scope not described).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "Marex Media report of the NYKSM Officers' Dialogue (February 2025, Navi Mumbai) describes him as 'Country Manager of NYKSM (India)'; his office address is not stated in the summary seen."
+  },
+  "profile_summary": "As of February 2025, Country Manager of NYK Shipmanagement (India); gave the welcome note at the NYKSM Officers' Dialogue held in Navi Mumbai. Note that Capt. Purendu Nansi is described as General Manager, NYKSM India in 2026 reports, so the split of roles should be checked. Details are from a search-result summary; the page itself could not be opened from this session.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://new.marexmedia.com/?p=2420",
+    "type": "press",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "keshav-agarwala-bb819027",
+  "role_family": "Other",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Capt. Purendu Nansi",
   "current_company": "NYK Shipmanagement",
   "current_title": "General Manager, NYKSM India",
@@ -15912,6 +16387,47 @@
   "confidence": "low",
   "as_of": "2026-12-14",
   "id": "rajat-marwaha-705f047c",
+  "role_family": "HSEQ / DPA",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Vivek Venugopal",
+  "current_company": "NYK Shipmanagement",
+  "current_title": "Deputy General Manager, HSEQ",
+  "department": "Marine/HSEQ",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "HSEQ (title only; scope not described).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Named as 'DGM HSEQ' of NYKSM in a Marex Media report of an NYKSM event in Navi Mumbai; the summary does not say which office he works from."
+  },
+  "profile_summary": "As of February 2025, Deputy General Manager HSEQ at NYK Shipmanagement, named among company speakers in a Marex Media report of the NYKSM officers' event in Navi Mumbai. Office (India or Singapore head office) not confirmed. Details are from a search-result summary; the page itself could not be opened from this session.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://new.marexmedia.com/?p=2420",
+    "type": "press",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "vivek-venugopal-3aba57a8",
   "role_family": "HSEQ / DPA",
   "experience_band": null,
   "target_company": true,
@@ -16885,6 +17401,134 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Capt. Amit Parihar",
+  "current_company": "Scorpio Marine Management",
+  "current_title": "Quality Auditor & Trainer",
+  "department": "Marine/HSEQ",
+  "seniority": "Unknown",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Quality auditing and training; attends charterer fleet-engagement / safety sessions on board.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated. 'Capt.' is as published; sea rank not otherwise stated.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Scorpio article (December 2025) gives title only; office, nationality and background are not stated."
+  },
+  "profile_summary": "As of December 2025, Quality Auditor & Trainer at Scorpio; represented the company on board STI Osceola during a charterer (AMPOL) safety engagement visit on 5 November 2025. Office location not stated.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.scorpiogroup.net/women-in-seafaring-a-changing-tide/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "amit-parihar-db2748ec",
+  "role_family": "HSEQ / DPA",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Haren Nayak",
+  "current_company": "Scorpio Marine Management",
+  "current_title": "Seafarer Wellness Officer",
+  "department": "Crewing/Manning",
+  "seniority": "Executive/Officer",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Direct support to seafarers and their families; coordinates welfare activities and reports to top management; runs wellness programmes; routes seafarers' concerns to the right person.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "Scorpio article (August 2024) names her in the Seafarer Welfare Cell set up for 'seafarers managed through the Scorpio Marine Management (SMM) office in Mumbai'; her own desk location is not separately stated."
+  },
+  "profile_summary": "As of August 2024, Seafarer Wellness Officer in the Seafarer Welfare Cell of Scorpio Marine Management's Mumbai office; in June 2025 she wrote the company's report on the family outreach programme at the Udaipur senior officer seminar.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.scorpiogroup.net/new-seafarer-welfare-cell/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.scorpiogroup.net/strengthening-bonds-beyond-the-shore/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "haren-nayak-97902c2c",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Leonara Mendes",
+  "current_company": "Scorpio Marine Management",
+  "current_title": "P&I Specialist",
+  "department": "Legal/Insurance/Claims",
+  "seniority": "Executive/Officer",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Handles seafarer medical cases and medical/life insurance queries; coordinates claim settlements with other departments.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "Scorpio article (August 2024) names her in the Seafarer Welfare Cell set up for 'seafarers managed through the Scorpio Marine Management (SMM) office in Mumbai'; her own desk location is not separately stated."
+  },
+  "profile_summary": "As of August 2024, P&I Specialist in the Seafarer Welfare Cell of Scorpio Marine Management's Mumbai office and the main support contact for seafarers' medical and life insurance queries.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.scorpiogroup.net/new-seafarer-welfare-cell/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "leonara-mendes-64083ef5",
+  "role_family": "Insurance / Claims / Legal",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Capt. Pawan Kumar",
   "current_company": "Scorpio Marine Management",
   "current_title": "General Manager - Crewing (Mumbai)",
@@ -16898,7 +17542,7 @@
   "sea_experience_years": null,
   "shore_experience_years": 12,
   "experience_note": "Minimum figure: company profile says he joined Scorpio ashore as Marine Superintendent in 2014 (about 12 years to 2026). Any earlier shore roles and sea years are not stated. 'Captain' title is as published; sea rank not otherwise stated.",
-  "sea_rank": null,
+  "sea_rank": "Master",
   "career_history": [
    {
     "company": "Scorpio Marine Management",
@@ -16920,6 +17564,13 @@
     "start_year": 2024,
     "end_year": null,
     "note": null
+   },
+   {
+    "company": "Scorpio Marine Management",
+    "title": "Manager, Fleet Support & Vetting",
+    "start_year": 2016,
+    "end_year": 2019,
+    "note": "Handled safety and vetting for the entire fleet; 'by 2019' moved to Fleet Manager."
    }
   ],
   "education": [],
@@ -16935,6 +17586,16 @@
     "url": "https://www.scorpiogroup.net/category/life-at-scorpio/meet-our-shorestaff",
     "type": "company_website",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.scorpiogroup.net/captain-pawan-kumar-navigating-success/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.scorpiogroup.net/honoring-captains-for-their-years-of-service/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
    }
   ],
   "confidence": "high",
@@ -16944,6 +17605,47 @@
   "experience_band": null,
   "target_company": true,
   "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Ram Kumar",
+  "current_company": "Scorpio Marine Management",
+  "current_title": "Technical Superintendent",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Technical superintendent; attended the AMPOL charterer visit to STI Osceola for the company.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Scorpio article (December 2025) gives title only; office, nationality and background are not stated."
+  },
+  "profile_summary": "As of December 2025, Technical Superintendent at Scorpio; represented the company on board STI Osceola during a charterer (AMPOL) safety engagement visit on 5 November 2025. Office location not stated.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.scorpiogroup.net/women-in-seafaring-a-changing-tide/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "ram-kumar-334a2da2",
+  "role_family": "Technical Superintendent / Vessel Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
   "previous_companies": [],
   "companies_in_bio": []
  },
@@ -17142,9 +17844,9 @@
   "office_city": "Mumbai",
   "office_country": "India",
   "vessel_types": [],
-  "responsibility": null,
-  "total_experience_years": null,
-  "sea_experience_years": null,
+  "responsibility": "Oversees crew operations and leads the crewing team: coordination with crew, crew logistics, seafarer and family support.",
+  "total_experience_years": 27,
+  "sea_experience_years": 0,
   "shore_experience_years": 16,
   "experience_note": "Minimum figure: company profile says he joined as Crew Manager in May 2010 and has been with Scorpio more than 16 years. Earlier career not captured.",
   "sea_rank": null,
@@ -17162,9 +17864,25 @@
     "start_year": 2025,
     "end_year": null,
     "note": "Promoted January 2025."
+   },
+   {
+    "company": "Wilhelmsen Ship Management",
+    "title": "Crewing (entry-level role)",
+    "start_year": 1999,
+    "end_year": 2010,
+    "note": "Joined after graduation in 1999; end year taken from his May 2010 move to Scorpio."
+   },
+   {
+    "company": "Scorpio Marine Management",
+    "title": "Deputy General Manager of Crewing",
+    "start_year": 2025,
+    "end_year": null,
+    "note": "Promoted January 2025."
    }
   ],
-  "education": [],
+  "education": [
+   "Lloyd's Maritime Academy (UK) - Postgraduate Diploma in Crew Management"
+  ],
   "certifications": [],
   "india_connection": {
    "status": "confirmed",
@@ -17177,16 +17895,28 @@
     "url": "https://www.scorpiogroup.net/?p=4785",
     "type": "company_website",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.scorpiogroup.net/yatin-khamkar-leading-with-trust/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.scorpiogroup.net/honoring-captains-for-their-years-of-service/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
    }
   ],
   "confidence": "high",
   "as_of": "2026-12-14",
   "id": "yatin-khamkar-08f232c5",
   "role_family": "Crewing / Marine HR",
-  "experience_band": null,
+  "experience_band": "20-30",
   "target_company": true,
   "based_in_india": true,
-  "previous_companies": [],
+  "previous_companies": [
+   "Wilhelmsen Ship Management"
+  ],
   "companies_in_bio": []
  },
  {
@@ -25134,26 +25864,59 @@
  {
   "full_name": "Capt. Anurag Mathur",
   "current_company": "Wallem Group",
-  "current_title": "Head of Wallem Maritime Solutions (exact published title not captured)",
+  "current_title": "Managing Director, Wallem Maritime Solutions",
   "department": "Management/Leadership",
   "seniority": "C-suite/Director",
-  "office_city": null,
-  "office_country": null,
+  "office_city": "Singapore",
+  "office_country": "Singapore",
   "vessel_types": [],
-  "responsibility": "Leads Wallem Maritime Solutions (SeaSafe Marine and VITS businesses).",
-  "total_experience_years": null,
+  "responsibility": "Leads Wallem's Commercial Services business worldwide (chartering, sale & purchase, advisory) plus SeaSafe Marine (lifeboat and firefighting-equipment inspection) and VITS (Vessel IT Services).",
+  "total_experience_years": 40,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": "Exact title, location and bio not captured (page could not be opened); no experience figures seen.",
-  "sea_rank": null,
-  "career_history": [],
-  "education": [],
-  "certifications": [],
+  "experience_note": "Team page says 'over four decades' of maritime management expertise; 40 is the stated minimum. Sea/shore split not stated.",
+  "sea_rank": "Master",
+  "career_history": [
+   {
+    "company": "Sandilands Ship Management",
+    "title": "Director",
+    "start_year": null,
+    "end_year": null,
+    "note": "Order and years not stated."
+   },
+   {
+    "company": "Rickmers Shipping",
+    "title": "Chief Commercial Officer and Managing Director",
+    "start_year": null,
+    "end_year": null,
+    "note": "Years not stated."
+   },
+   {
+    "company": "V.Group (V.Ships)",
+    "title": "Managing Director",
+    "start_year": null,
+    "end_year": null,
+    "note": "Years not stated."
+   },
+   {
+    "company": "Wallem Group",
+    "title": "Managing Director, Wallem Maritime Solutions",
+    "start_year": 2023,
+    "end_year": null,
+    "note": "Joined January 2023."
+   }
+  ],
+  "education": [
+   "Training Ship Rajendra, Mumbai"
+  ],
+  "certifications": [
+   "Master Mariner"
+  ],
   "india_connection": {
-   "status": "unverified",
-   "evidence": null
+   "status": "confirmed",
+   "evidence": "Wallem team page: 'educated at the Training Ship Rajendra in Mumbai and has lived and worked in India, Hong Kong and Singapore'."
   },
-  "profile_summary": "Has a Wallem team page and is described in search results as leading Wallem Maritime Solutions, which includes the SeaSafe Marine and VITS businesses.",
+  "profile_summary": "Managing Director of Wallem Maritime Solutions, based in Singapore; joined Wallem in January 2023. Master mariner with over four decades in the industry; previously Managing Director at V.Ships, Chief Commercial Officer and Managing Director at Rickmers Shipping, and Director at Sandilands Ship Management. Sailed on tankers, bulk carriers and container vessels.",
   "linkedin_url": null,
   "sources": [
    {
@@ -25162,14 +25925,18 @@
     "accessed": "2026-12-14"
    }
   ],
-  "confidence": "medium",
+  "confidence": "high",
   "as_of": "2026-12-14",
   "id": "anurag-mathur-655815c5",
   "role_family": "Leadership",
-  "experience_band": null,
+  "experience_band": "30+",
   "target_company": true,
   "based_in_india": false,
-  "previous_companies": [],
+  "previous_companies": [
+   "Rickmers Shipping",
+   "Sandilands Ship Management",
+   "V.Group (V.Ships)"
+  ],
   "companies_in_bio": []
  },
  {
@@ -25227,23 +25994,40 @@
   "current_title": "Managing Director, Wallem Ship Agency",
   "department": "Management/Leadership",
   "seniority": "C-suite/Director",
-  "office_city": null,
-  "office_country": null,
+  "office_city": "Hong Kong",
+  "office_country": "Hong Kong",
   "vessel_types": [],
-  "responsibility": "Leads Wallem Ship Agency.",
+  "responsibility": "Global ship agency business: cruise agency and husbandry services for chemical tankers, container lines, bulk vessels and naval visits.",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": "Exact wording of title and bio not captured (page could not be opened); no experience figures seen.",
+  "experience_note": "Joined Wallem in 2008; total experience not stated.",
   "sea_rank": null,
-  "career_history": [],
-  "education": [],
+  "career_history": [
+   {
+    "company": "Wallem Group",
+    "title": "Head of Hong Kong agency business, then IndoChina business",
+    "start_year": 2008,
+    "end_year": null,
+    "note": "Joined 2008; dates of each role not stated."
+   },
+   {
+    "company": "Wallem Group",
+    "title": "Managing Director, Wallem Ship Agency",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   }
+  ],
+  "education": [
+   "Southampton Solent University - Bachelor's degree in Maritime Leisure Management"
+  ],
   "certifications": [],
   "india_connection": {
    "status": "unverified",
-   "evidence": null
+   "evidence": "Wallem team page says he resides in Hong Kong and has lived and worked in Hong Kong and Thailand; no India link stated."
   },
-  "profile_summary": "Has a Wallem team page and is described in search results as leading Wallem Ship Agency.",
+  "profile_summary": "Managing Director of Wallem Ship Agency, based in Hong Kong; joined Wallem in 2008 and previously led the Hong Kong and then the IndoChina agency businesses.",
   "linkedin_url": null,
   "sources": [
    {
@@ -25252,7 +26036,7 @@
     "accessed": "2026-12-14"
    }
   ],
-  "confidence": "medium",
+  "confidence": "high",
   "as_of": "2026-12-14",
   "id": "dickson-chin-523d10a9",
   "role_family": "Leadership",
@@ -25271,35 +26055,70 @@
   "office_city": "Singapore",
   "office_country": "Singapore",
   "vessel_types": [],
-  "responsibility": "Global leadership and strategic direction of the Ship Management business, together with crewing, procurement, marine and SeaSafe lifeboat inspection services.",
+  "responsibility": "Global leadership and strategy of the ship management business, together with crewing, procurement, marine and SeaSafe lifeboat inspection services.",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": "Joined Wallem Ship Management in April 2014 to lead Technical Management; total industry experience not stated in results seen.",
+  "experience_note": "Joined Wallem in 2014; total years of experience not stated.",
   "sea_rank": null,
   "career_history": [
    {
-    "company": "Wallem Group",
-    "title": "Managing Director",
+    "company": "V.Group (V.Ships)",
+    "title": "Senior roles (titles not stated)",
     "start_year": null,
     "end_year": null,
-    "note": "Promotion date not shown in results seen."
+    "note": null
+   },
+   {
+    "company": "Teekay",
+    "title": "Senior roles (titles not stated)",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   },
+   {
+    "company": "Marflet Marine",
+    "title": "Senior roles (titles not stated)",
+    "start_year": null,
+    "end_year": null,
+    "note": null
    },
    {
     "company": "Wallem Group",
     "title": "Ship Management Technical Director",
     "start_year": 2014,
     "end_year": null,
-    "note": "Joined April 2014 to lead Technical Management; held until promotion to MD."
+    "note": "Joined 2014; year of promotion to Managing Director not stated on the team page."
+   },
+   {
+    "company": "Wallem Group",
+    "title": "Managing Director, Wallem Ship Management",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   },
+   {
+    "company": "Wallem Group",
+    "title": "Managing Director",
+    "start_year": null,
+    "end_year": null,
+    "note": "Promotion date not shown in results seen."
    }
   ],
-  "education": [],
-  "certifications": [],
+  "education": [
+   "University of Strathclyde, Glasgow - Master's in Marine Technology",
+   "University of Strathclyde, Glasgow - Master's in Technical Management of Ship Operations",
+   "Bachelor's degree in Mechanical Engineering (institution not stated)"
+  ],
+  "certifications": [
+   "Chartered Engineer (Engineering Council UK)",
+   "Member, IMarEST"
+  ],
   "india_connection": {
    "status": "unverified",
-   "evidence": null
+   "evidence": "Wallem team page says he resides in Singapore and has lived and worked in the UK, Spain, Germany, Hong Kong and Singapore; no India link stated."
   },
-  "profile_summary": "Wallem's team page says he joined Wallem Group in 2014 and resides in Singapore; he was Ship Management Technical Director before promotion to Managing Director of Wallem Ship Management.",
+  "profile_summary": "Managing Director of Wallem Ship Management, based in Singapore; joined Wallem in 2014 and was Ship Management Technical Director before promotion. Earlier senior roles at V.Ships, Teekay and Marflet Marine. Chartered Engineer.",
   "linkedin_url": null,
   "sources": [
    {
@@ -25320,7 +26139,11 @@
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
-  "previous_companies": [],
+  "previous_companies": [
+   "Marflet Marine",
+   "Teekay",
+   "V.Group (V.Ships)"
+  ],
   "companies_in_bio": []
  },
  {
@@ -25329,22 +26152,50 @@
   "current_title": "Chief Executive Officer",
   "department": "Management/Leadership",
   "seniority": "C-suite/Director",
-  "office_city": null,
-  "office_country": null,
+  "office_city": "Hong Kong",
+  "office_country": "Hong Kong",
   "vessel_types": [],
   "responsibility": null,
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": "No experience figures stated in the results seen.",
+  "experience_note": "No total experience figure stated (page mentions 8 years at Lloyd's Register and 14 at Ecolab).",
   "sea_rank": null,
   "career_history": [
+   {
+    "company": "Ecolab Inc",
+    "title": "Key account and general management roles",
+    "start_year": null,
+    "end_year": null,
+    "note": "Fourteen years."
+   },
+   {
+    "company": "NSF",
+    "title": "Head of Food & Assurance Divisions",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   },
+   {
+    "company": "SAI Global Assurance",
+    "title": "CEO",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   },
+   {
+    "company": "Lloyd's Register Group",
+    "title": "President Asia Pacific; later CEO of LRQA",
+    "start_year": null,
+    "end_year": null,
+    "note": "Eight years."
+   },
    {
     "company": "Wallem Group",
     "title": "Chief Executive Officer",
     "start_year": 2024,
     "end_year": null,
-    "note": "Start date 1 January 2024 per press report."
+    "note": "Joined January 2024."
    },
    {
     "company": "NSF",
@@ -25354,15 +26205,24 @@
     "note": "Role held at time of appointment announcement (2023)."
    }
   ],
-  "education": [],
+  "education": [
+   "University of Reading",
+   "Royal Military Academy Sandhurst",
+   "Tuck School of Business, Dartmouth College"
+  ],
   "certifications": [],
   "india_connection": {
    "status": "unverified",
-   "evidence": null
+   "evidence": "Wallem team page says he resides in Hong Kong and has lived and worked in London, Sydney, Shanghai and Singapore; no India link stated."
   },
-  "profile_summary": "Appointed by the Wallem Board to succeed John-Kaare Aune as CEO, starting 1 January 2024; listed as Chief Executive Officer on Wallem's About page. Previously Senior Vice President, Global Food and Transportation Divisions at NSF.",
+  "profile_summary": "Chief Executive Officer of Wallem Group, based in Hong Kong; joined January 2024. Previously eight years at Lloyd's Register Group (President Asia Pacific, then CEO of LRQA), CEO of SAI Global Assurance, divisional head at NSF and fourteen years at Ecolab.",
   "linkedin_url": null,
   "sources": [
+   {
+    "url": "https://www.wallem.com/team/john-rowley",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
    {
     "url": "https://ceoworld.biz/2023/10/13/john-rowley-joins-wallem-to-succeed-john-kaare-aune-in-the-role-of-ceo/",
     "type": "press",
@@ -25382,7 +26242,10 @@
   "target_company": true,
   "based_in_india": false,
   "previous_companies": [
-   "NSF"
+   "Ecolab Inc",
+   "Lloyd's Register Group",
+   "NSF",
+   "SAI Global Assurance"
   ],
   "companies_in_bio": []
  },
@@ -25608,6 +26471,47 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Subramanian Rajagopal",
+  "current_company": "Wallem Group",
+  "current_title": "Marine & Safety Director",
+  "department": "Marine/HSEQ",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Group marine and safety function (title only; scope not described in the source).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Wallem press release (8 June 2026) gives name and title only; office and background are not stated."
+  },
+  "profile_summary": "As of June 2026, Marine & Safety Director of Wallem Group, quoted in the company's release on a Wallem-managed bulk carrier rescuing two fishermen. Office location not stated.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.wallem.com/news/wallem-managed-bulk-carrier-rescues-two-filipino-fishermen-from-sinking-vessel",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "subramanian-rajagopal-eca30477",
+  "role_family": "HSEQ / DPA",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Suryansh Srivastava",
   "current_company": "Wallem Group",
   "current_title": "Fleet Manager",
@@ -25691,6 +26595,221 @@
   "as_of": "2026-12-14",
   "id": "virendra-kumar-374685d7",
   "role_family": "Technical Superintendent / Vessel Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Capt. Xerxes Daji",
+  "current_company": "Wallem Group",
+  "current_title": "Regional Director",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures seen. 'Capt' is as published. The mention is in one of the two Kochi reports cited (the search summary did not say which).",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Named as a speaker at Wallem's April 2023 fleet officers' meeting in Kochi, India; region and office are not stated in the summary seen."
+  },
+  "profile_summary": "As of April 2023, listed as 'Regional Director' among Wallem speakers at the company's fleet officers' meeting in Kochi (Marex Media report). Which region and which office are not stated; the role should be re-checked. Details are from a search-result summary; the page itself could not be opened from this session.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://marexmedia.com/wallem-fleet-officers-hosted-at-kochi-meet",
+    "type": "press",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://marexmedia.com/wallem-fleet-officers-meet-held-in-kochi",
+    "type": "press",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "xerxes-daji-b3ced52d",
+  "role_family": "Leadership",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Capt. Yogesh Pasrija",
+  "current_company": "Wallem Group",
+  "current_title": "Acting Global Head of Crewing",
+  "department": "Crewing/Manning",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Global crewing for Wallem Group (title only; scope not described).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures seen. 'Capt' is as published; sea rank not otherwise stated. The Marex mention is in one of the two Kochi reports cited (the search summary did not say which).",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Sources seen give title only (he addressed Wallem's April 2023 fleet officers' meeting in Kochi, India, which is not evidence of where he is based)."
+  },
+  "profile_summary": "Listed on an Informa CrewConnect Global speaker page (undated) as Acting Global Head of Crewing at Wallem Group, and in a Marex Media report of Wallem's April 2023 fleet officers' meeting in Kochi as 'Global Head crewing'. Title may have changed since. Details are from a search-result summary; the page itself could not be opened from this session.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://informaconnect.com/crew-connect-global/speakers/yogesh-pasrija",
+    "type": "conference",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://marexmedia.com/wallem-fleet-officers-hosted-at-kochi-meet",
+    "type": "press",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://marexmedia.com/wallem-fleet-officers-meet-held-in-kochi",
+    "type": "press",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "yogesh-pasrija-145e262f",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Capt. Chinna Ruparaju",
+  "current_company": "Wilhelmsen Ship Management",
+  "current_title": "General Manager, International Maritime Training Centre (IMTC)",
+  "department": "HR/Training",
+  "seniority": "Head/GM",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Heads the Mumbai training centre; member of the crew competence team based in Kuala Lumpur and Mumbai.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated. 'Capt' is as published in the 2022 event page; sea rank not otherwise stated.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Wilhelmsen article (7 April 2023) names him General Manager of the International Maritime Training Center (IMTC); Wilhelmsen's office page places IMTC at Hiranandani Gardens, Powai, Mumbai, and he spoke at a company event in Mumbai in July 2022."
+  },
+  "profile_summary": "As of April 2023, General Manager of Wilhelmsen Ship Management's International Maritime Training Centre (IMTC) in Powai, Mumbai, and part of the group's crew recruitment, competence and retention team. Source is over three years old, so the role should be re-checked.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.wilhelmsen.com/media-news-and-events/industry-perspectives/2023/competency-assurance-in-wilhelmsen-ship-management/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.wilhelmsen.com/contacts-locations/locations/asia/india/sm-office/international-maritime-training-centre/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.wilhelmsen.com/ship-management/esg/inspire-our-children/Career-sharing-session-in-Mumbai/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "chinna-ruparaju-209f3c1d",
+  "role_family": "Training",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Duke Khoo",
+  "current_company": "Wilhelmsen Ship Management",
+  "current_title": "General Manager of Wilhelmsen Ship Management Singapore",
+  "department": "Management/Leadership",
+  "seniority": "Head/GM",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [
+   "Oil Tanker",
+   "Bulk Carrier",
+   "Container"
+  ],
+  "responsibility": "Heads the Singapore ship management office; technical management background in oil tankers, bulk carriers and container ships.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": 14,
+  "experience_note": "Bio says he served at sea until 2012 and then moved ashore (2026-2012 = 14 shore years). Sea years not stated.",
+  "sea_rank": "Chief Engineer",
+  "career_history": [
+   {
+    "company": "Wilhelmsen Ship Management",
+    "title": "Fleet Manager (Singapore)",
+    "start_year": null,
+    "end_year": null,
+    "note": "Years not stated."
+   },
+   {
+    "company": "Wilhelmsen Ship Management",
+    "title": "General Manager, Wilhelmsen Ship Management Singapore",
+    "start_year": null,
+    "end_year": null,
+    "note": "Bio dated January 2024."
+   }
+  ],
+  "education": [
+   "Master of Science in Maritime Studies (institution not stated)"
+  ],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Wilhelmsen bio says he is based in Singapore and worked for ship managers and owners in Singapore and China; no India link stated."
+  },
+  "profile_summary": "As of January 2024, General Manager of Wilhelmsen Ship Management Singapore, promoted from Fleet Manager in the same office. Sailed until 2012 (Chief Engineer), then held technical management posts ashore in Singapore and China.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.wilhelmsen.com/ship-management/our-people/duke-khoo/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.wilhelmsen.com/contacts-locations/locations/asia/singapore/sm-office/wilhelmsen-ship-management-singapore-pte-ltd/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "duke-khoo-35b40851",
+  "role_family": "Fleet / Technical Manager",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -25796,6 +26915,252 @@
   "experience_band": null,
   "target_company": true,
   "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Paal Gunnulfsen",
+  "current_company": "Wilhelmsen Ship Management",
+  "current_title": "General Manager of Wilhelmsen Ship Management Malaysia",
+  "department": "Management/Leadership",
+  "seniority": "Head/GM",
+  "office_city": "Kuala Lumpur",
+  "office_country": "Malaysia",
+  "vessel_types": [
+   "LNG Carrier",
+   "LPG Carrier",
+   "Bulk Carrier"
+  ],
+  "responsibility": "Gas and dry bulk fleet management from Kuala Lumpur; background in marine engineering, naval architecture, technical supervision and newbuilding project management.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "With Wilhelmsen since 2014; total experience not stated. 'Gas' fleet recorded as LNG and LPG because the same site describes the Kuala Lumpur gas group as LNG, LPG and FSRU.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Fleet Management Limited",
+    "title": "Managing Director",
+    "start_year": null,
+    "end_year": 2014,
+    "note": "End year taken from his 2014 start at Wilhelmsen."
+   },
+   {
+    "company": "Wilhelmsen Ship Management",
+    "title": "Vice President, Region Asia",
+    "start_year": 2014,
+    "end_year": null,
+    "note": "Technical management of the region's 130-vessel fleet; dates not stated."
+   },
+   {
+    "company": "Wilhelmsen Ship Management",
+    "title": "General Manager, Wilhelmsen Ship Management Malaysia",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   }
+  ],
+  "education": [
+   "Norwegian technical university - naval architecture"
+  ],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Wilhelmsen bio says he is based in Kuala Lumpur and trained as a naval architect in Norway; no India link stated."
+  },
+  "profile_summary": "General Manager of Wilhelmsen Ship Management Malaysia (Kuala Lumpur), responsible for gas and dry bulk fleet management (bio dated December 2022; still listed on the people page and the Malaysia office page). With Wilhelmsen since 2014; earlier Vice President Region Asia (technical management of about 130 vessels) and before that Managing Director of Hoegh LNG Fleet Management.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.wilhelmsen.com/ship-management/our-people/paal-gunnulfsen/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.wilhelmsen.com/contacts-locations/locations/asia/malaysia/sm-office/wilhelmsen-ship-management-sdn.-bhd",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "paal-gunnulfsen-f56aabe2",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [
+   "Fleet Management Limited"
+  ],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Capt. Panda Soumya Prakash",
+  "current_company": "Wilhelmsen Ship Management",
+  "current_title": "Vice President, Global HSEQ",
+  "department": "Marine/HSEQ",
+  "seniority": "C-suite/Director",
+  "office_city": "Kuala Lumpur",
+  "office_country": "Malaysia",
+  "vessel_types": [],
+  "responsibility": "Develops and implements HSEQ practices across the organisation; regulatory compliance, continuous improvement and safety culture across the fleet.",
+  "total_experience_years": 30,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio says 'over three decades of maritime experience' in sea-going and shore roles; 30 is the stated minimum. Split not stated.",
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [
+   "Master Mariner"
+  ],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Wilhelmsen bio (dated 1 May 2025) says he is based in Kuala Lumpur, Malaysia; nationality, training institute and any India link are not stated."
+  },
+  "profile_summary": "As of May 2025, Vice President of Global HSEQ at Wilhelmsen Ship Management, based in Kuala Lumpur. Former Master Mariner with over three decades of sea-going and shore-based experience.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.wilhelmsen.com/ship-management/our-people/panda-soumya-prakash/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.wilhelmsen.com/ship-management/our-people/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "panda-soumya-prakash-2684945b",
+  "role_family": "HSEQ / DPA",
+  "experience_band": "30+",
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Radoslaw Walczak",
+  "current_company": "Wilhelmsen Ship Management",
+  "current_title": "Vice President Technical",
+  "department": "Technical",
+  "seniority": "C-suite/Director",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": "Operational efficiency of the management offices in Singapore, Malaysia, South Korea, Norway and the US; vessel performance and energy-efficiency initiatives.",
+  "total_experience_years": 20,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio (January 2023) says 'more than 20 years of mariner experience including time at sea'; 20 is the stated minimum.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "DS Tanker GmbH",
+    "title": "Safety and Quality Manager, later General Manager",
+    "start_year": null,
+    "end_year": 2021,
+    "note": "End year taken from Wilhelmsen's 2021 press release announcing his appointment as Vice President Technical (release title only seen)."
+   },
+   {
+    "company": "Wilhelmsen Ship Management",
+    "title": "Vice President Technical",
+    "start_year": 2021,
+    "end_year": null,
+    "note": null
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Wilhelmsen bio says he is based in Singapore and previously worked in Germany; no India link stated."
+  },
+  "profile_summary": "Vice President, Technical at Wilhelmsen Ship Management, based in Singapore (bio dated January 2023; still listed on the people page and the Singapore office page). Previously General Manager of DS Tanker GmbH in Germany, after a shore career in marine safety and quality.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.wilhelmsen.com/ship-management/our-people/radoslaw-walczak/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.wilhelmsen.com/contacts-locations/locations/asia/singapore/sm-office/wilhelmsen-ship-management-singapore-pte-ltd/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "radoslaw-walczak-23efd15f",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": "20-30",
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [
+   "DS Tanker GmbH"
+  ],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Sundeep Dhaliwal",
+  "current_company": "Wilhelmsen Ship Management",
+  "current_title": "General Manager of Wilhelmsen Ship Management USA",
+  "department": "Management/Leadership",
+  "seniority": "Head/GM",
+  "office_city": "Houston",
+  "office_country": "United States",
+  "vessel_types": [
+   "LNG Carrier",
+   "LPG Carrier"
+  ],
+  "responsibility": "Runs the Houston ship management office. Earlier led the gas segment (LNG, LNG bunker vessels, FSRUs, VLECs, LPG) covering technical, safety and marine operations for 30+ gas vessels from Kuala Lumpur.",
+  "total_experience_years": 28,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio (January 2025) says 'over 28 years of experience in gas operations, project leadership, and people management'; 28 is the stated minimum. Sea service covered general cargo, oil tankers, VLCCs, reefers and self-unloading bulk carriers before gas ships.",
+  "sea_rank": "Master",
+  "career_history": [
+   {
+    "company": "Wilhelmsen Ship Management",
+    "title": "Head of LNG, LPG and FSRU group (Kuala Lumpur)",
+    "start_year": null,
+    "end_year": null,
+    "note": "Managed a fleet of over 30 gas vessels; years not stated."
+   },
+   {
+    "company": "Wilhelmsen Ship Management",
+    "title": "General Manager, Wilhelmsen Ship Management USA (Houston)",
+    "start_year": null,
+    "end_year": null,
+    "note": "Start year not stated; bio dated January 2025."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Wilhelmsen bio (dated 1 January 2025) gives Houston as his base and Kuala Lumpur as his previous office; nationality, training institute and any India link are not stated."
+  },
+  "profile_summary": "As of January 2025, General Manager of Wilhelmsen Ship Management in Houston, overseeing the full range of ship management operations. Previously headed the LNG, LPG and FSRU group (over 30 gas vessels) at Wilhelmsen Ship Management in Kuala Lumpur. A former VLGC master with over 28 years in gas operations.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.wilhelmsen.com/ship-management/our-people/sundeep-dhaliwal/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "sundeep-dhaliwal-fa0cbf39",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": "20-30",
+  "target_company": true,
+  "based_in_india": false,
   "previous_companies": [],
   "companies_in_bio": []
  }
