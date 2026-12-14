@@ -252,3 +252,9 @@ def test_contact_data_sites_are_not_accepted_as_sources():
         {"url": "https://www.example.com/team", "type": "company_website"}]})
     assert [s["url"] for s in record["sources"]] == ["https://www.example.com/team"]
     assert any("contact-data" in w for w in warnings)
+
+
+def test_year_ranges_are_not_redacted_as_phone_numbers():
+    text, found = redact_contact_details("Sailed 1996-2007 (11 years); call +91 98765 43210")
+    assert "1996-2007 (11 years)" in text and "98765" not in text
+    assert found == ["phone number"]

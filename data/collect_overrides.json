@@ -1547,8 +1547,7 @@
   "current_title": "Director, Marine HR"
  },
  "Anglo-Eastern|Harald Klein": {
-  "keep": true,
-  "current_title": "COO – Europe"
+  "skip": true
  },
  "Anglo-Eastern|Raghvan Narasimhan": {
   "skip": true
@@ -1627,6 +1626,9 @@
   "department": "HR/Training"
  },
  "Executive Ship Management|Anu Gupta": {
+  "skip": true
+ },
+ "Anglo-Eastern|Ajay Hazari": {
   "skip": true
  }
 }

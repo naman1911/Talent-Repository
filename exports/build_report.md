@@ -1,20 +1,20 @@
 # Build report
 
-Built on 2026-12-14. **607 people** from 833 input records (211 merged as duplicates, 15 rejected, 0 suppressed).
+Built on 2026-12-14. **672 people** from 918 input records (231 merged as duplicates, 15 rejected, 0 suppressed).
 
 ## Coverage
 
-- With total experience in years: 86
-- With career history: 244
-- With a public LinkedIn URL: 83
+- With total experience in years: 91
+- With career history: 272
+- With a public LinkedIn URL: 113
 
 ## By company
 
 | Company | People |
 |---|---:|
+| Anglo-Eastern | 152 |
 | Executive Ship Management | 149 |
 | Synergy Marine Group | 126 |
-| Anglo-Eastern | 87 |
 | Bernhard Schulte Shipmanagement | 71 |
 | Fleet Management Limited | 68 |
 | TORM | 20 |
@@ -38,19 +38,19 @@ Built on 2026-12-14. **607 people** from 833 input records (211 merged as duplic
 
 | Role family | People |
 |---|---:|
-| Leadership | 101 |
-| Fleet / Technical Manager | 101 |
-| Crewing / Marine HR | 92 |
-| HSEQ / DPA | 65 |
-| Technical Superintendent / Vessel Manager | 49 |
-| Marine Superintendent / Manager | 47 |
-| Training | 37 |
-| Operations | 20 |
-| Other | 17 |
-| HR / Admin | 17 |
+| Fleet / Technical Manager | 123 |
+| Leadership | 100 |
+| Crewing / Marine HR | 98 |
+| HSEQ / DPA | 78 |
+| Technical Superintendent / Vessel Manager | 56 |
+| Marine Superintendent / Manager | 50 |
+| Training | 44 |
+| Operations | 26 |
+| HR / Admin | 18 |
+| Other | 16 |
 | Commercial / Chartering | 14 |
+| Newbuilding / Projects / Dry-dock | 10 |
 | Finance / Accounts | 10 |
-| Newbuilding / Projects / Dry-dock | 8 |
 | Purchasing / Procurement | 8 |
 | Vetting | 7 |
 | Insurance / Claims / Legal | 7 |
@@ -61,21 +61,21 @@ Built on 2026-12-14. **607 people** from 833 input records (211 merged as duplic
 
 | Country | People |
 |---|---:|
-| Unknown | 262 |
-| India | 215 |
-| Singapore | 51 |
-| Hong Kong | 17 |
+| Unknown | 282 |
+| India | 229 |
+| Singapore | 61 |
+| Hong Kong | 34 |
 | Philippines | 9 |
 | Cyprus | 9 |
 | Indonesia | 8 |
 | United Arab Emirates | 7 |
-| Germany | 5 |
+| Germany | 6 |
+| United States | 4 |
 | Denmark | 4 |
 | United Kingdom | 3 |
 | Greece | 3 |
+| Australia | 3 |
 | Saudi Arabia | 3 |
-| Australia | 2 |
-| United States | 2 |
 | Malaysia | 2 |
 | Mexico | 1 |
 | China | 1 |
@@ -87,17 +87,17 @@ Built on 2026-12-14. **607 people** from 833 input records (211 merged as duplic
 
 | City | People |
 |---|---:|
-| Unknown | 319 |
-| Mumbai | 102 |
-| Singapore | 51 |
+| Unknown | 344 |
+| Mumbai | 109 |
+| Singapore | 61 |
+| Hong Kong | 34 |
 | Chennai | 32 |
 | Kochi | 18 |
-| Hong Kong | 17 |
 | Lonavala | 14 |
+| Karjat | 8 |
 | Delhi | 7 |
 | Dubai | 6 |
 | Pune | 6 |
-| Karjat | 4 |
 | Limassol | 4 |
 | Kolkata | 3 |
 | Navi Mumbai | 3 |
@@ -112,31 +112,32 @@ Built on 2026-12-14. **607 people** from 833 input records (211 merged as duplic
 
 | Vessel type | People |
 |---|---:|
-| Oil Tanker | 47 |
-| Bulk Carrier | 36 |
-| Chemical Tanker | 26 |
+| Oil Tanker | 50 |
+| Bulk Carrier | 41 |
+| Chemical Tanker | 32 |
 | Container | 18 |
 | LPG Carrier | 16 |
-| LNG Carrier | 12 |
-| Offshore | 12 |
-| Product Tanker | 6 |
+| Offshore | 15 |
+| LNG Carrier | 13 |
+| Product Tanker | 10 |
 | Car Carrier | 5 |
+| Other | 3 |
 
 ## By India connection
 
 | India connection | People |
 |---|---:|
-| unverified | 353 |
-| confirmed | 203 |
-| likely | 51 |
+| unverified | 390 |
+| confirmed | 220 |
+| likely | 62 |
 
 ## By confidence
 
 | Confidence | People |
 |---|---:|
-| high | 300 |
-| medium | 185 |
-| low | 122 |
+| high | 336 |
+| medium | 191 |
+| low | 145 |
 
 ## Input files
 
@@ -147,6 +148,7 @@ Built on 2026-12-14. **607 people** from 833 input records (211 merged as duplic
 | raw/esm.json | 30 |
 | raw/fleet_management.json | 26 |
 | raw/other_managers.json | 19 |
+| raw/r2_anglo_eastern.json | 87 |
 | raw/r2_bsm.json | 18 |
 | raw/r2_esm.json | 106 |
 | raw/r2_fleet.json | 16 |
@@ -155,7 +157,7 @@ Built on 2026-12-14. **607 people** from 833 input records (211 merged as duplic
 | raw/r2_torm_vgroup_osmthome.json | 24 |
 | raw/site_anglo_eastern.json | 10 |
 | raw/site_anglo_eastern_magazine.json | 49 |
-| raw/site_anglo_eastern_news.json | 54 |
+| raw/site_anglo_eastern_news.json | 52 |
 | raw/site_bsm.json | 22 |
 | raw/site_bsm_contacts.json | 11 |
 | raw/site_bsm_news.json | 27 |

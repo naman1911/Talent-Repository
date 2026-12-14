@@ -58,7 +58,8 @@ FORBIDDEN_FIELDS = {
 }
 
 _EMAIL_RE = re.compile(r"[\w.+-]+@[\w-]+\.[\w.-]+")
-_PHONE_RE = re.compile(r"(?<![\w/.-])\+?\d[\d\s().-]{7,}\d(?![\w/-])")
+# A run of digits that looks like a phone number; year ranges ("1996-2007 (11 years)") are left alone.
+_PHONE_RE = re.compile(r"(?<![\w/.-])(?!(?:19|20)\d\d\s*[-–]\s*(?:19|20)\d\d\b)\+?\d[\d\s().-]{7,}\d(?![\w/-])")
 
 
 def _is_phone(text: str) -> bool:
