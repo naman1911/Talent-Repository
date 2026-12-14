@@ -258,3 +258,14 @@ def test_year_ranges_are_not_redacted_as_phone_numbers():
     text, found = redact_contact_details("Sailed 1996-2007 (11 years); call +91 98765 43210")
     assert "1996-2007 (11 years)" in text and "98765" not in text
     assert found == ["phone number"]
+
+
+def test_role_family_ignores_ship_management_in_entity_names():
+    from talent_repo.normalize import role_family
+    # The employer's legal name is not the person's job.
+    assert role_family("Head of Procurement, Dockendale Ship Management Group") == "Purchasing / Procurement"
+    assert role_family("Managing Director, Wallem Ship Management") == "Leadership"
+    assert role_family("Head of Customer Relationship Management") == "Commercial / Chartering"
+    # Running the ship-management function still is.
+    assert role_family("Managing Director and Head – Ship Management") == "Fleet / Technical Manager"
+    assert role_family("General Manager, Ship Management, Greece") == "Fleet / Technical Manager"

@@ -44,22 +44,22 @@ Built on 2026-12-14. **829 people** from 1173 input records (329 merged as dupli
 
 | Role family | People |
 |---|---:|
-| Fleet / Technical Manager | 149 |
+| Fleet / Technical Manager | 132 |
+| Leadership | 120 |
 | Crewing / Marine HR | 119 |
-| Leadership | 110 |
 | HSEQ / DPA | 86 |
 | Technical Superintendent / Vessel Manager | 70 |
 | Training | 64 |
 | Marine Superintendent / Manager | 61 |
-| Operations | 43 |
-| HR / Admin | 23 |
-| Newbuilding / Projects / Dry-dock | 20 |
-| Other | 18 |
-| Commercial / Chartering | 15 |
+| Operations | 44 |
+| HR / Admin | 24 |
+| Newbuilding / Projects / Dry-dock | 21 |
+| Other | 19 |
+| Commercial / Chartering | 16 |
+| Purchasing / Procurement | 13 |
 | Finance / Accounts | 12 |
-| Purchasing / Procurement | 12 |
 | Insurance / Claims / Legal | 9 |
-| IT / Digital | 8 |
+| IT / Digital | 9 |
 | Vetting | 7 |
 | Electrical / Automation Superintendent | 3 |
 
