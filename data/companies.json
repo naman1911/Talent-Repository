@@ -227,5 +227,73 @@
     "segments": ["Oil Tanker", "Bulk Carrier"],
     "website": "https://www.elegantship.com",
     "team_pages": []
+  },
+  {
+    "name": "Hafnia",
+    "slug": "hafnia",
+    "priority": 2,
+    "aliases": ["Hafnia Limited", "Hafnia Tankers", "Hafnia Pools"],
+    "hq": "Singapore",
+    "india_offices": ["Mumbai"],
+    "segments": ["Product Tanker", "Chemical Tanker"],
+    "website": "https://hafnia.com",
+    "team_pages": ["https://hafnia.com/contact/"],
+    "note": "Tanker owner-operator with in-house technical management; BW Maritime's India branch in Mumbai is its crewing office for Indian seafarers."
+  },
+  {
+    "name": "BW Maritime",
+    "slug": "bw-maritime",
+    "priority": 3,
+    "aliases": ["BW Maritime Pte Ltd", "BW Maritime India"],
+    "hq": "Singapore",
+    "india_offices": ["Mumbai"],
+    "segments": ["Product Tanker", "LPG Carrier"],
+    "website": "https://www.bw-group.com",
+    "team_pages": []
+  },
+  {
+    "name": "Zodiac Maritime",
+    "slug": "zodiac",
+    "priority": 3,
+    "aliases": ["Zodiac Maritime Ltd", "Zodiac Maritime India"],
+    "hq": "London",
+    "india_offices": ["Mumbai"],
+    "segments": ["Container", "Bulk Carrier", "Car Carrier", "Oil Tanker"],
+    "website": "https://www.zodiac-maritime.com",
+    "team_pages": []
+  },
+  {
+    "name": "Pacific Basin",
+    "slug": "pacific-basin",
+    "priority": 3,
+    "aliases": ["Pacific Basin Shipping", "Pacific Basin Shipping (HK) Ltd", "Pacific Basin Shipping (HK) Ltd."],
+    "hq": "Hong Kong",
+    "india_offices": [],
+    "segments": ["Bulk Carrier"],
+    "website": "https://www.pacificbasin.com",
+    "team_pages": []
+  },
+  {
+    "name": "Nura Shipco Management",
+    "slug": "nura-shipco",
+    "priority": 3,
+    "aliases": ["Nura Shipco"],
+    "hq": "Singapore",
+    "india_offices": [],
+    "segments": [],
+    "website": "",
+    "team_pages": [],
+    "note": "Ship manager set up in 2026 by former Fleet Management executives."
+  },
+  {
+    "name": "Apeejay Shipping",
+    "slug": "apeejay",
+    "priority": 3,
+    "aliases": ["Apeejay Shipping Ltd", "Apeejay Shipping Limited"],
+    "hq": "Kolkata",
+    "india_offices": ["Kolkata"],
+    "segments": ["Bulk Carrier"],
+    "website": "https://www.apeejayshipping.com",
+    "team_pages": []
   }
 ]

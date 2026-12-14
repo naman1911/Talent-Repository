@@ -975,8 +975,7 @@
   "current_title": "General Manager, New Sourcing"
  },
  "Fleet Management Limited|Kannan Soundarajan": {
-  "keep": true,
-  "current_title": "Executive Director, Technical"
+  "skip": true
  },
  "Fleet Management Limited|Eleanor Cunningham": {
   "keep": true,
@@ -1235,7 +1234,7 @@
  },
  "Bernhard Schulte Shipmanagement|Firoze Mirza": {
   "keep": true,
-  "current_title": "Managing Director, BSM Hong Kong",
+  "current_title": "Chairman, BSM Hong Kong",
   "office_city": "Hong Kong",
   "office_country": "Hong Kong"
  },
@@ -1453,9 +1452,7 @@
   "current_title": "Managing Director, Synergy Marine Services"
  },
  "Synergy Marine Group|Umesh Vinay Shinde": {
-  "keep": true,
-  "current_title": "Managing Director, Synergy Denmark",
-  "office_country": "Denmark"
+  "skip": true
  },
  "Synergy Marine Group|Mathavan Subbiah": {
   "keep": true,
@@ -1508,10 +1505,7 @@
   "office_country": "Germany"
  },
  "Anglo-Eastern|Vikas Trivedi": {
-  "keep": true,
-  "current_title": "Managing Director, Technical (Singapore tanker division)",
-  "office_city": "Singapore",
-  "office_country": "Singapore"
+  "skip": true
  },
  "Anglo-Eastern|Tejvinder Kumar": {
   "keep": true

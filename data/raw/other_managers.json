@@ -466,7 +466,7 @@
  {
   "full_name": "Demetris Chrysostomou",
   "current_company": "Columbia Shipmanagement",
-  "current_title": "CEO, Asia region (Columbia Group)",
+  "current_title": "Deputy CEO, Columbia Group (previously CEO, Asia region)",
   "department": "Management/Leadership",
   "seniority": "C-suite/Director",
   "office_city": null,
@@ -485,7 +485,7 @@
    "status": "unverified",
    "evidence": "Press release says the new Mumbai entity, CSM India, will operate under his leadership as CEO of the Asia region; his own base and nationality are not stated in the sources seen."
   },
-  "profile_summary": "Columbia Group's CEO for the Asia region; the CSM India hub in Mumbai announced in January 2026 (plan to recruit about 220 staff) falls under his responsibility. No India-based head of CSM India was named in the sources seen.",
+  "profile_summary": "Columbia Group's CEO for the Asia region; the CSM India hub in Mumbai announced in January 2026 (plan to recruit about 220 staff) falls under his responsibility. No India-based head of CSM India was named in the sources seen. Splash247 reported on 28 April 2026 that he became deputy CEO of Columbia Group under new chief executive Andreas Hadjipetrou.",
   "linkedin_url": null,
   "sources": [
    {
@@ -500,6 +500,11 @@
    },
    {
     "url": "https://cyprus-mail.com/2026/01/22/columbia-group-announces-strategic-expansion-in-india",
+    "type": "press",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://splash247.com/columbia-confirms-hadjipetrou-as-ceo-after-abrupt-leadership-exit/",
     "type": "press",
     "accessed": "2026-12-14"
    }

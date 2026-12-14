@@ -107,6 +107,13 @@ publications, `r3` from a close reading of the company articles the collectors
 had cached, `r4` from trade-press and conference pages. Records whose page
 could not be opened are marked `low` and say so in the summary.
 
+`r4_appointments.json` also holds Hafnia's staff directory
+(https://hafnia.com/contact/), which lists technical, marine, HSEQ, crewing,
+operations and purchasing staff by office. Only the Mumbai, Singapore and
+Dubai offices were kept; re-read the page to refresh it. Where a trade-press
+report shows that someone has moved, the old record is skipped in
+`data/collect_overrides.json` and the new one is kept.
+
 The cloud environment `talent-repository` allows the company sites plus
 marexmedia.com, new.marexmedia.com, indiaseatradenews.com, informaconnect.com,
 splash247.com, www.marineinsight.com, safety4sea.com, forums.capitallink.com,

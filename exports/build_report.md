@@ -1,36 +1,41 @@
 # Build report
 
-Built on 2026-12-14. **693 people** from 973 input records (265 merged as duplicates, 15 rejected, 0 suppressed).
+Built on 2026-12-14. **826 people** from 1169 input records (328 merged as duplicates, 15 rejected, 0 suppressed).
 
 ## Coverage
 
-- With total experience in years: 97
-- With career history: 289
+- With total experience in years: 104
+- With career history: 320
 - With a public LinkedIn URL: 113
 
 ## By company
 
 | Company | People |
 |---|---:|
-| Anglo-Eastern | 152 |
+| Anglo-Eastern | 151 |
 | Executive Ship Management | 149 |
 | Synergy Marine Group | 131 |
-| Fleet Management Limited | 81 |
-| Bernhard Schulte Shipmanagement | 74 |
+| Hafnia | 83 |
+| Fleet Management Limited | 80 |
+| Bernhard Schulte Shipmanagement | 75 |
+| Wallem Group | 24 |
 | TORM | 20 |
-| OSM Thome | 15 |
-| Wallem Group | 15 |
-| V.Group (V.Ships) | 12 |
-| Scorpio Marine Management | 10 |
-| Wilhelmsen Ship Management | 8 |
-| MOL | 7 |
-| NYK Shipmanagement | 6 |
+| V.Group (V.Ships) | 17 |
+| NYK Shipmanagement | 16 |
+| OSM Thome | 16 |
+| Scorpio Marine Management | 13 |
+| Wilhelmsen Ship Management | 9 |
+| Columbia Shipmanagement | 8 |
+| MOL | 8 |
+| Seaspan Ship Management | 8 |
+| Zodiac Maritime | 4 |
 | MSC Shipmanagement | 3 |
-| Columbia Shipmanagement | 2 |
 | Elegant Marine Services | 2 |
 | Nura Shipco Management | 2 |
+| Pacific Basin | 2 |
+| Apeejay Shipping | 1 |
 | BW Maritime | 1 |
-| Hafnia | 1 |
+| K Line Ship Management | 1 |
 | Maersk Tankers | 1 |
 | NSK Ship Management (India) Pvt Ltd | 1 |
 
@@ -38,88 +43,88 @@ Built on 2026-12-14. **693 people** from 973 input records (265 merged as duplic
 
 | Role family | People |
 |---|---:|
-| Fleet / Technical Manager | 130 |
-| Leadership | 99 |
-| Crewing / Marine HR | 98 |
-| HSEQ / DPA | 78 |
-| Technical Superintendent / Vessel Manager | 55 |
-| Marine Superintendent / Manager | 50 |
-| Training | 49 |
-| Operations | 28 |
-| HR / Admin | 21 |
-| Other | 15 |
-| Newbuilding / Projects / Dry-dock | 15 |
+| Fleet / Technical Manager | 148 |
+| Crewing / Marine HR | 118 |
+| Leadership | 110 |
+| HSEQ / DPA | 86 |
+| Technical Superintendent / Vessel Manager | 70 |
+| Training | 64 |
+| Marine Superintendent / Manager | 61 |
+| Operations | 43 |
+| HR / Admin | 23 |
+| Newbuilding / Projects / Dry-dock | 20 |
+| Other | 18 |
 | Commercial / Chartering | 15 |
-| Finance / Accounts | 10 |
-| Purchasing / Procurement | 8 |
+| Finance / Accounts | 12 |
+| Purchasing / Procurement | 12 |
+| Insurance / Claims / Legal | 8 |
+| IT / Digital | 8 |
 | Vetting | 7 |
-| Insurance / Claims / Legal | 7 |
-| IT / Digital | 7 |
-| Electrical / Automation Superintendent | 1 |
+| Electrical / Automation Superintendent | 3 |
 
 ## By country
 
 | Country | People |
 |---|---:|
-| Unknown | 294 |
-| India | 235 |
-| Singapore | 61 |
-| Hong Kong | 36 |
-| Philippines | 9 |
+| Unknown | 325 |
+| India | 260 |
+| Singapore | 126 |
+| Hong Kong | 37 |
+| United Arab Emirates | 14 |
+| Philippines | 10 |
 | Cyprus | 9 |
 | Indonesia | 8 |
-| United Arab Emirates | 7 |
+| Greece | 6 |
 | Germany | 6 |
 | United States | 4 |
-| Denmark | 4 |
 | United Kingdom | 3 |
-| Greece | 3 |
 | Australia | 3 |
 | Saudi Arabia | 3 |
+| Denmark | 3 |
 | China | 2 |
+| Japan | 2 |
 | Malaysia | 2 |
 | Mexico | 1 |
 | Turkey | 1 |
-| Japan | 1 |
 | Croatia | 1 |
 
 ## By city
 
 | City | People |
 |---|---:|
-| Unknown | 355 |
-| Mumbai | 112 |
-| Singapore | 61 |
-| Hong Kong | 36 |
+| Unknown | 394 |
+| Mumbai | 128 |
+| Singapore | 126 |
+| Hong Kong | 37 |
 | Chennai | 33 |
-| Kochi | 18 |
+| Kochi | 19 |
 | Lonavala | 14 |
+| Dubai | 13 |
 | Karjat | 8 |
 | Delhi | 7 |
 | Pune | 7 |
-| Dubai | 6 |
+| Navi Mumbai | 5 |
+| Kolkata | 4 |
 | Limassol | 4 |
-| Navi Mumbai | 4 |
-| Kolkata | 3 |
+| Athens | 3 |
 | Copenhagen | 3 |
 | Glasgow | 2 |
-| Athens | 2 |
 | Hamburg | 2 |
 | Patna | 2 |
-| Kuala Lumpur | 2 |
+| Tokyo | 2 |
 
 ## By vessel type
 
 | Vessel type | People |
 |---|---:|
-| Oil Tanker | 50 |
-| Bulk Carrier | 43 |
-| Chemical Tanker | 32 |
-| Container | 20 |
+| Oil Tanker | 55 |
+| Bulk Carrier | 47 |
+| Chemical Tanker | 38 |
+| Container | 29 |
+| LPG Carrier | 19 |
+| Product Tanker | 18 |
 | Offshore | 17 |
-| LPG Carrier | 17 |
-| LNG Carrier | 14 |
-| Product Tanker | 10 |
+| LNG Carrier | 16 |
 | Other | 8 |
 | Car Carrier | 5 |
 
@@ -127,17 +132,17 @@ Built on 2026-12-14. **693 people** from 973 input records (265 merged as duplic
 
 | India connection | People |
 |---|---:|
-| unverified | 396 |
-| confirmed | 224 |
-| likely | 73 |
+| unverified | 497 |
+| confirmed | 250 |
+| likely | 79 |
 
 ## By confidence
 
 | Confidence | People |
 |---|---:|
-| high | 374 |
-| medium | 175 |
-| low | 144 |
+| high | 457 |
+| medium | 237 |
+| low | 132 |
 
 ## Input files
 
@@ -158,18 +163,20 @@ Built on 2026-12-14. **693 people** from 973 input records (265 merged as duplic
 | raw/r3_bsm_articles.json | 13 |
 | raw/r3_fleet_articles.json | 29 |
 | raw/r3_synergy_articles.json | 14 |
+| raw/r4_appointments.json | 118 |
+| raw/r4_india_press.json | 81 |
 | raw/site_anglo_eastern.json | 10 |
 | raw/site_anglo_eastern_magazine.json | 49 |
-| raw/site_anglo_eastern_news.json | 52 |
+| raw/site_anglo_eastern_news.json | 51 |
 | raw/site_bsm.json | 22 |
 | raw/site_bsm_contacts.json | 11 |
 | raw/site_bsm_news.json | 26 |
 | raw/site_esm.json | 12 |
 | raw/site_esm_newsletters.json | 70 |
 | raw/site_fleet.json | 23 |
-| raw/site_fleet_news.json | 35 |
+| raw/site_fleet_news.json | 34 |
 | raw/site_synergy.json | 102 |
-| raw/site_synergy_news.json | 9 |
+| raw/site_synergy_news.json | 8 |
 | raw/synergy_india.json | 6 |
 | raw/synergy_overseas.json | 10 |
 | raw/torm.json | 16 |
@@ -185,11 +192,9 @@ Same company, where one record has only a first name or the names differ only by
 
 Either two different people or someone who has moved — check which record is current.
 
-- Kannan Soundarajan: Fleet Management Limited, Nura Shipco Management
 - Rajesh Kumar: Bernhard Schulte Shipmanagement, Fleet Management Limited
 - Ravinder Singh: Executive Ship Management, Synergy Marine Group
 - Thomas Varghese: Executive Ship Management, Synergy Marine Group
-- Vikas Trivedi: Anglo-Eastern, Synergy Marine Group
 
 ## Rejected records
 

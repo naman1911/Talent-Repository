@@ -77,7 +77,6 @@ _OTHER_EMPLOYERS = {
     "Barber Ship Management": ["Barber Ship Management", "Barber International"],
     "Teekay": ["Teekay"],
     "BW Group": ["BW Group", "BW Fleet Management", "BW LPG", "BW Shipping"],
-    "Hafnia": ["Hafnia"],
     "Univan": ["Univan"],
     "Mitsui O.S.K. Lines": ["Mitsui O.S.K.", "Mitsui OSK"],
     "Essar Shipping": ["Essar Shipping"],
