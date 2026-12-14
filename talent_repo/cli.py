@@ -98,6 +98,33 @@ def _cmd_show(args) -> int:
     return 1
 
 
+def _cmd_read(args) -> int:
+    """Print the readable text (or the links) of public pages, for a researcher writing a batch by hand."""
+    import re
+
+    from . import collect
+    from .schema import CONTACT_DATA_SITES
+
+    fetcher = collect.Fetcher()
+    for url in args.urls:
+        print(f"== {url}")
+        if "linkedin.com" in url or CONTACT_DATA_SITES.search(url.split("?")[0]):
+            print("refused: this site is never fetched")
+            continue
+        try:
+            if url.lower().split("?")[0].endswith(".pdf"):
+                body = collect.pdf_to_text(fetcher.get_bytes(url), layout=False)
+            else:
+                html = fetcher.get(url)
+                body = ("\n".join(sorted(set(re.findall(r'(?:href="|<loc>)(https?://[^"<]+)', html))))
+                        if args.links else collect.html_to_text(html))
+        except collect.Blocked as blocked:
+            print(f"blocked: {blocked}")
+            continue
+        print(body + "\n")
+    return 0
+
+
 def _cmd_collect(args) -> int:
     from . import collect
 
@@ -165,6 +192,11 @@ def main(argv=None) -> int:
     collect = sub.add_parser("collect", help="re-read company team pages into data/raw/site_<name>.json")
     collect.add_argument("sites", nargs="*", help="site names (default: all configured)")
     collect.set_defaults(func=_cmd_collect)
+
+    read = sub.add_parser("read", help="print the text of public pages (obeys robots.txt; refuses LinkedIn and contact-data sites)")
+    read.add_argument("urls", nargs="+")
+    read.add_argument("--links", action="store_true", help="print the links on each page instead of its text")
+    read.set_defaults(func=_cmd_read)
 
     sql = sub.add_parser("sql", help="run a read-only SQL query against exports/talent.db")
     sql.add_argument("query")

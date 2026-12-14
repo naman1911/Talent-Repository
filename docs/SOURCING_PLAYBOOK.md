@@ -87,6 +87,32 @@ Maritime Gateway, Sea and Coast, Marex Media), speaker bios (INMARCO,
 CrewConnect, Inmex SMM), and committee lists of IME(I), CMMI, FOSMA, MASSA
 and INSA, which give a name, title and employer.
 
+These are worked by hand (or by a research assistant), not by a collector:
+read the page, write records that follow `docs/SCHEMA.md` into a new file
+under `data/raw/`, then rebuild. To read a page politely from the command
+line:
+
+```bash
+python -m talent_repo read https://splash247.com/?s=ship+management
+```
+
+```bash
+python -m talent_repo read --links https://marexmedia.com/sitemap.xml
+```
+
+It obeys robots.txt, waits between requests, and refuses LinkedIn and
+contact-data sites. The files named `r2_*`, `r3_*` and `r4_*` in `data/raw/`
+were made this way in December 2026: `r2` from search results and company
+publications, `r3` from a close reading of the company articles the collectors
+had cached, `r4` from trade-press and conference pages. Records whose page
+could not be opened are marked `low` and say so in the summary.
+
+The cloud environment `talent-repository` allows the company sites plus
+marexmedia.com, new.marexmedia.com, indiaseatradenews.com, informaconnect.com,
+splash247.com, www.marineinsight.com, safety4sea.com, forums.capitallink.com,
+www.shipmanagementinternational.com, hafnia.com, www.logisticsinsider.in and
+cms.bhandarkarpublications.com. Other sites need adding there first.
+
 ## 3. LinkedIn — through Recruiter, not scraping
 
 The bulk of superintendent-level profiles are only on LinkedIn. Use a
