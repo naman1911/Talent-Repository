@@ -924,7 +924,7 @@
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": null,
+  "experience_note": "No experience figures stated.",
   "sea_rank": "Master",
   "career_history": [],
   "education": [],
@@ -944,6 +944,11 @@
    {
     "url": "https://www.angloeastern.com/news-and-insights/fatigue-at-sea-the-real-nightmares-we-rarely-talk-about/",
     "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://forums.capitallink.com/shipping/2025singapore/index.html",
+    "type": "conference",
     "accessed": "2026-12-14"
    }
   ],
@@ -1349,9 +1354,47 @@
     "start_year": null,
     "end_year": null,
     "note": null
+   },
+   {
+    "company": "Maersk Tankers",
+    "title": "Sea service to Captain; later Managing Director, A.P. Moller Singapore; Manager of Operations, Efficiency & IT, APM Terminals",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   },
+   {
+    "company": "Brigantine Group",
+    "title": "Managing Director",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   },
+   {
+    "company": "OSM Thome",
+    "title": "Managing Director",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   },
+   {
+    "company": "Univan Ship Management",
+    "title": "CEO",
+    "start_year": null,
+    "end_year": 2015,
+    "note": null
+   },
+   {
+    "company": "Anglo-Eastern",
+    "title": "Chief Executive Officer, Anglo-Eastern Univan Group",
+    "start_year": 2015,
+    "end_year": null,
+    "note": "Following the 2015 merger with Univan."
    }
   ],
-  "education": [],
+  "education": [
+   "A.P. Moller–Maersk MAESTRO programme",
+   "Stanford Graduate School of Business — executive leadership programme"
+  ],
   "certifications": [],
   "india_connection": {
    "status": "unverified",
@@ -1425,11 +1468,15 @@
   "based_in_india": false,
   "previous_companies": [
    "Brigantine",
+   "Brigantine Group",
    "Maersk Tankers",
    "OSM Thome",
-   "Univan"
+   "Univan",
+   "Univan Ship Management"
   ],
-  "companies_in_bio": []
+  "companies_in_bio": [
+   "Maersk"
+  ]
  },
  {
   "full_name": "C.N.R. Pillai",
@@ -3306,7 +3353,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "CrewConnect Global speaker bio lists Capt. Mahyar Jokhi as INTERTANKO's Gas Manager, currently seconded from Anglo-Eastern Ship Management as a subject matter expert.",
+  "profile_summary": "CrewConnect Global speaker bio lists Capt. Mahyar Jokhi as INTERTANKO's Gas Manager, currently seconded from Anglo-Eastern Ship Management as a subject matter expert. The conference speaker page this rests on was no longer online in December 2026, so the role is unconfirmed.",
   "linkedin_url": null,
   "sources": [
    {
@@ -3315,7 +3362,7 @@
     "accessed": "2026-12-14"
    }
   ],
-  "confidence": "medium",
+  "confidence": "low",
   "as_of": "2026-12-14",
   "id": "mahyar-jokhi-7589a94b",
   "role_family": "Other",
@@ -3672,7 +3719,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "CrewConnect Global speaker bio lists Capt. Michail Malliaros as General Manager of Anglo Eastern Ship Management Hellas since June 2024; he had been appointed General Manager of Euronav Ship Management Hellas in June 2022.",
+  "profile_summary": "CrewConnect Global speaker bio lists Capt. Michail Malliaros as General Manager of Anglo Eastern Ship Management Hellas since June 2024; he had been appointed General Manager of Euronav Ship Management Hellas in June 2022. The conference speaker page this rests on was no longer online in December 2026, so the role is unconfirmed.",
   "linkedin_url": null,
   "sources": [
    {
@@ -3681,7 +3728,7 @@
     "accessed": "2026-12-14"
    }
   ],
-  "confidence": "medium",
+  "confidence": "low",
   "as_of": "2026-12-14",
   "id": "michail-malliaros-1c84626e",
   "role_family": "Leadership",
@@ -4291,6 +4338,20 @@
     "start_year": 2016,
     "end_year": null,
     "note": "Relocated to Hong Kong in 2016; title dates not stated"
+   },
+   {
+    "company": "Anglo-Eastern",
+    "title": "Senior Manager (marine HR)",
+    "start_year": null,
+    "end_year": null,
+    "note": "Title as given in the Informa Connect interview dated 12 December 2018."
+   },
+   {
+    "company": "Anglo-Eastern",
+    "title": "Chief Commercial Officer",
+    "start_year": null,
+    "end_year": null,
+    "note": "Title on the Marine Insight Summit speaker list."
    }
   ],
   "education": [],
@@ -4345,6 +4406,16 @@
    {
     "url": "https://new.marexmedia.com/2026/05/21/anglo-eastern-strengthens-greece-footprint-with-renewed-leadership-vision/",
     "type": "press",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.marineinsight.com/summit2026",
+    "type": "conference",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://informaconnect.com/niraj-nanda-anglo-eastern-culture-is-the-most-important/",
+    "type": "conference",
     "accessed": "2026-12-14"
    }
   ],
@@ -4539,8 +4610,8 @@
   "current_title": "Executive Chairman",
   "department": "Management/Leadership",
   "seniority": "C-suite/Director",
-  "office_city": null,
-  "office_country": null,
+  "office_city": "Hong Kong",
+  "office_country": "Hong Kong",
   "vessel_types": [],
   "responsibility": null,
   "total_experience_years": null,
@@ -4548,8 +4619,32 @@
   "shore_experience_years": null,
   "experience_note": "No experience figures stated. Title is from an aggregator profile (April 2025). Details taken from public search-result summaries only (source pages could not be opened directly in this session).",
   "sea_rank": null,
-  "career_history": [],
-  "education": [],
+  "career_history": [
+   {
+    "company": "Belgian shipyard (not named)",
+    "title": "Head of engineering department",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   },
+   {
+    "company": "UBEM (Antwerp ship management group)",
+    "title": "Technical Director",
+    "start_year": null,
+    "end_year": 1985,
+    "note": null
+   },
+   {
+    "company": "Anglo-Eastern",
+    "title": "Managing Director, then CEO (over 20 years), then Executive Chairman",
+    "start_year": 1985,
+    "end_year": null,
+    "note": "Led management buyout in 1997; mergers with Denholm Ship Management (2002) and Univan (2015)."
+   }
+  ],
+  "education": [
+   "Ghent University — marine engineering and naval architecture; MBA"
+  ],
   "certifications": [],
   "india_connection": {
    "status": "unverified",
@@ -4576,8 +4671,13 @@
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
-  "previous_companies": [],
-  "companies_in_bio": []
+  "previous_companies": [
+   "Belgian shipyard (not named)",
+   "UBEM (Antwerp ship management group)"
+  ],
+  "companies_in_bio": [
+   "Univan"
+  ]
  },
  {
   "full_name": "Prafful Jha",
@@ -6640,6 +6740,16 @@
     "url": "https://hk.linkedin.com/in/swapnodeep-mondal-a886665b",
     "type": "linkedin_public",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://safety4sea.com/2026-safety4sea-singapore-forum-press-release/",
+    "type": "conference",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://safety4sea.com/from-cargo-fires-to-crew-welfare-cssf-members-share-front-line-lessons-in-singapore/",
+    "type": "press",
+    "accessed": "2026-12-14"
    }
   ],
   "confidence": "high",
@@ -7156,7 +7266,7 @@
   "office_city": null,
   "office_country": null,
   "vessel_types": [],
-  "responsibility": null,
+  "responsibility": "Group-wide Marine HR (crewing): 700+ vessels under technical management, 500 under crew management, 39,000+ active seafarers; initiatives named include a talent matrix programme, app-based crew communications, the Career Care Programme and 'Mission 30' (management-level officers under 30).",
   "total_experience_years": 40,
   "sea_experience_years": null,
   "shore_experience_years": null,
@@ -7176,13 +7286,41 @@
     "start_year": null,
     "end_year": null,
     "note": "Current per speaker bio"
+   },
+   {
+    "company": "Anglo-Eastern",
+    "title": "Third Officer, rising to Captain (sea service)",
+    "start_year": 1986,
+    "end_year": null,
+    "note": "Joined 1986 as third officer; year he came ashore not stated."
+   },
+   {
+    "company": "Anglo-Eastern",
+    "title": "Managing Director, Indian crewing division",
+    "start_year": null,
+    "end_year": 2019,
+    "note": "Expanded the division from 160 to 480 vessels."
+   },
+   {
+    "company": "Anglo-Eastern",
+    "title": "Group Managing Director – Marine HR",
+    "start_year": 2019,
+    "end_year": null,
+    "note": null
+   },
+   {
+    "company": "Maritime Association of Shipowners, Shipmanagers and Agents (MASSA)",
+    "title": "Led the association (industry role)",
+    "start_year": null,
+    "end_year": null,
+    "note": "Also served on various maritime boards; dates not stated."
    }
   ],
   "education": [],
   "certifications": [],
   "india_connection": {
-   "status": "unverified",
-   "evidence": null
+   "status": "confirmed",
+   "evidence": "Speaker bio states he was Managing Director of Anglo-Eastern's Indian crewing division until 2019, led the Indian industry body MASSA and is 'a prominent figure in the Indian maritime industry'. His current base and nationality are not stated."
   },
   "profile_summary": "Listed as Group Managing Director, Marine HR on the company's website.",
   "linkedin_url": null,
@@ -7206,6 +7344,11 @@
     "url": "https://informaconnect.com/crew-connect-global/speakers/vinay-singh/",
     "type": "conference",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.marineinsight.com/anglo-eastern-launches-mission-30-to-empower-young-maritime-leaders/",
+    "type": "press",
+    "accessed": "2026-12-14"
    }
   ],
   "confidence": "high",
@@ -7215,7 +7358,9 @@
   "experience_band": "30+",
   "target_company": true,
   "based_in_india": false,
-  "previous_companies": [],
+  "previous_companies": [
+   "Maritime Association of Shipowners, Shipmanagers and Agents (MASSA)"
+  ],
   "companies_in_bio": []
  },
  {
@@ -7540,11 +7685,11 @@
   "office_city": null,
   "office_country": null,
   "vessel_types": [],
-  "responsibility": null,
+  "responsibility": "Information security, governance, risk and compliance for fleet and shore operations.",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": null,
+  "experience_note": "No experience figures stated.",
   "sea_rank": null,
   "career_history": [],
   "education": [],
@@ -7564,6 +7709,11 @@
    {
     "url": "https://www.angloeastern.com/news-and-insights/anglo-eastern-hosts-manila-conference-2026-delivering-excellence-in-ship-management-with-a-commitment-to-filipino-seafarers-copy-2/",
     "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://safety4sea.com/anglo-eastern-cyber-security-is-no-longer-just-an-it-issue/",
+    "type": "press",
     "accessed": "2026-12-14"
    }
   ],
@@ -9125,9 +9275,9 @@
   "office_country": "India",
   "vessel_types": [],
   "responsibility": "Group-level head of seafarer training and development (HR Marine). Listed as a speaker for CrewConnect Global, Manila, 20-22 October 2026, and on a CrewConnect Europe panel about connectivity.",
-  "total_experience_years": null,
-  "sea_experience_years": null,
-  "shore_experience_years": null,
+  "total_experience_years": 25,
+  "sea_experience_years": 16,
+  "shore_experience_years": 10,
   "experience_note": "No experience figures seen. Styled 'Captain'; sea rank not explicitly stated. Office city left null: the training foundation is in Kochi, while a public profile snippet shows a Mumbai location.",
   "sea_rank": "Master",
   "career_history": [
@@ -9158,10 +9308,22 @@
     "start_year": null,
     "end_year": null,
     "note": "Styled 'General Manager for Training and Development' in articles listed 18 April 2024 and 30 January 2025."
+   },
+   {
+    "company": "Bernhard Schulte Shipmanagement",
+    "title": "Shore-based roles, currently Group General Manager – Training and Development",
+    "start_year": null,
+    "end_year": null,
+    "note": "More than 10 years ashore with BSM; start year not stated."
    }
   ],
-  "education": [],
-  "certifications": [],
+  "education": [
+   "Birla Institute of Technology and Science — degree in Nautical Technology"
+  ],
+  "certifications": [
+   "Certified trainer",
+   "ISO external auditor"
+  ],
   "india_connection": {
    "status": "confirmed",
    "evidence": "BSM's faculty page lists him as Director of BSM Training Foundation in Kochi, and a 2022 BSM article names him Director of India MTC; a public profile snippet shows a Mumbai location."
@@ -9248,13 +9410,18 @@
     "url": "https://indiaseatradenews.com/bernhard-schulte-shipmanagement-launches-bsm-training-foundation-in-india/",
     "type": "press",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.marineinsight.com/bsm-set-to-launch-its-first-methanol-bunkering-simulator/",
+    "type": "press",
+    "accessed": "2026-12-14"
    }
   ],
   "confidence": "high",
   "as_of": "2026-12-14",
   "id": "gurpreet-singh-ahluwalia-bff7cafb",
   "role_family": "Training",
-  "experience_band": null,
+  "experience_band": "20-30",
   "target_company": true,
   "based_in_india": true,
   "previous_companies": [
@@ -10740,7 +10907,7 @@
    "status": "confirmed",
    "evidence": "CrewConnect Global speaker page lists him as General Manager at Bernhard Schulte Shipmanagement India Pvt. Ltd. (the Indian entity)."
   },
-  "profile_summary": "General Manager at Bernhard Schulte Shipmanagement India Pvt. Ltd., listed as a speaker at the CrewConnect Global conference. Speaker page date and functional area were not shown.",
+  "profile_summary": "General Manager at Bernhard Schulte Shipmanagement India Pvt. Ltd., listed as a speaker at the CrewConnect Global conference. Speaker page date and functional area were not shown. The conference speaker page this rests on was no longer online in December 2026, so the role is unconfirmed.",
   "linkedin_url": null,
   "sources": [
    {
@@ -10749,7 +10916,7 @@
     "accessed": "2026-12-14"
    }
   ],
-  "confidence": "medium",
+  "confidence": "low",
   "as_of": "2026-12-14",
   "id": "sanjay-kushwaha-11e66b0e",
   "role_family": "Leadership",
@@ -11563,7 +11730,7 @@
   "office_country": null,
   "vessel_types": [],
   "responsibility": "Maritime HR for Columbia's cruise and passenger fleet.",
-  "total_experience_years": null,
+  "total_experience_years": 20,
   "sea_experience_years": null,
   "shore_experience_years": null,
   "experience_note": "Article is dated 12 March with no year shown; 2025 follows from the 12 May follow-up article, which refers to the AD Ports joint venture that Splash247 dates to March 2025.",
@@ -11596,9 +11763,32 @@
     "start_year": null,
     "end_year": null,
     "note": null
+   },
+   {
+    "company": "Columbia Shipmanagement",
+    "title": "HR/Crewing roles; Director – Maritime HR (Cruise)",
+    "start_year": 2019,
+    "end_year": null,
+    "note": null
+   },
+   {
+    "company": "Princess Cruises",
+    "title": "Senior HR role",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   },
+   {
+    "company": "sea chefs Cruises Ltd",
+    "title": "Senior HR role",
+    "start_year": null,
+    "end_year": null,
+    "note": null
    }
   ],
-  "education": [],
+  "education": [
+   "Cyprus International Institute of Management — Master's, Human Resources Management & Organizational Behavior"
+  ],
   "certifications": [],
   "india_connection": {
    "status": "unverified",
@@ -11611,18 +11801,24 @@
     "url": "https://www.shipmanagementinternational.com/news/columbia-group-appoints-simona-toma-as-chief-of-maritime-hr",
     "type": "press",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://informaconnect.com/crew-connect-global/speakers/anca-preda/",
+    "type": "conference",
+    "accessed": "2026-12-14"
    }
   ],
   "confidence": "medium",
   "as_of": "2026-12-14",
   "id": "anca-preda-652c3c7e",
   "role_family": "HR / Admin",
-  "experience_band": null,
+  "experience_band": "20-30",
   "target_company": true,
   "based_in_india": false,
   "previous_companies": [
    "Princess Cruises",
-   "TUI Cruises / Mein Schiff"
+   "TUI Cruises / Mein Schiff",
+   "sea chefs Cruises Ltd"
   ],
   "companies_in_bio": []
  },
@@ -11681,6 +11877,47 @@
   "as_of": "2026-12-14",
   "id": "andreas-hadjipetrou-7e66936a",
   "role_family": "Leadership",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Andreas Travlos",
+  "current_company": "Columbia Shipmanagement",
+  "current_title": "Technical Fleet Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "The page(s) read state nothing about nationality, Indian training or an India posting."
+  },
+  "profile_summary": "As of 9 October 2026 (17th SAFETY4SEA Athens Forum report), Andreas Travlos is Technical Fleet Manager, Columbia Shipmanagement; on the training and competence panel he pointed to contract predictability, welfare and trusted relationships with shore managers. Office not stated.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://safety4sea.com/2026-safety4sea-athens-forum-press-release/",
+    "type": "conference",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "andreas-travlos-3c19d343",
+  "role_family": "Fleet / Technical Manager",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -11764,6 +12001,47 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Capt. Edwin Rodriguez",
+  "current_company": "Columbia Shipmanagement",
+  "current_title": "QSHE Manager / DPA",
+  "department": "Marine/HSEQ",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "The page(s) read state nothing about nationality, Indian training or an India posting."
+  },
+  "profile_summary": "As of 23 October 2024 (SAFETY4SEA Singapore Forum report), Capt. Edwin Rodriguez is QSHE Manager/DPA at Columbia Shipmanagement and spoke on prioritising seafarer safety. Office not stated; not re-confirmed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://safety4sea.com/2024-safety4sea-singapore-forum/",
+    "type": "conference",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "edwin-rodriguez-d602e3c4",
+  "role_family": "HSEQ / DPA",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Gregory Spourdalakis",
   "current_company": "Columbia Shipmanagement",
   "current_title": "Managing Director, Columbia Shipmanagement Greece",
@@ -11839,6 +12117,52 @@
   "as_of": "2026-12-14",
   "id": "oleksandr-yepikhin-52e6d3e0",
   "role_family": "Training",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Capt. Pankaj Sharma",
+  "current_company": "Columbia Shipmanagement",
+  "current_title": "Group Director, Digital Performance Optimisation, Columbia Group",
+  "department": "IT/Digital",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "The page(s) read state nothing about nationality, Indian training or an India posting."
+  },
+  "profile_summary": "As of 18 March 2026 (7th SAFETY4SEA Limassol Forum report), Capt. Pankaj Sharma is Group Director of Digital Performance Optimization at Columbia Group and joined the sustainable-shipping panel. He was listed as Group Director Digital Performance Optimisation, Columbia Shipmanagement, at Capital Link's October 2023 Operational Excellence in Shipping Forum in Athens.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://safety4sea.com/2026-safety4sea-limassol-forum/",
+    "type": "conference",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://forums.capitallink.com/opexcellence/2023/",
+    "type": "conference",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "pankaj-sharma-030e8e0b",
+  "role_family": "Operations",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -11939,7 +12263,7 @@
   "office_country": null,
   "vessel_types": [],
   "responsibility": "Oversees both crewing and training across Columbia Group, moving its global crewing teams from traditional crew management to a human-resource-management model; leads talent development, DEI and leadership training.",
-  "total_experience_years": null,
+  "total_experience_years": 20,
   "sea_experience_years": null,
   "shore_experience_years": null,
   "experience_note": "No year counts stated. The article says she has 'a strong foundation in technical and seagoing experience' without giving a rank. Article is dated 12 March with no year shown; 2025 follows from the 12 May follow-up article, which refers to the AD Ports joint venture that Splash247 dates to March 2025.",
@@ -11979,6 +12303,34 @@
     "start_year": null,
     "end_year": null,
     "note": null
+   },
+   {
+    "company": "Columbia Shipmanagement",
+    "title": "Chief of Maritime HR",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   },
+   {
+    "company": "OSM Thome",
+    "title": "Senior leadership role",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   },
+   {
+    "company": "SeaTeam Management",
+    "title": "Senior leadership role",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   },
+   {
+    "company": "Maersk Tankers",
+    "title": "Senior leadership role",
+    "start_year": null,
+    "end_year": null,
+    "note": null
    }
   ],
   "education": [],
@@ -12009,19 +12361,25 @@
     "url": "https://www.shipmanagementinternational.com/industry-leaders/celebrating-day-of-the-seafarer-2026-carrying-world-trade-carrying-the-risks",
     "type": "press",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://informaconnect.com/crew-connect-global/speakers/simona-toma/",
+    "type": "conference",
+    "accessed": "2026-12-14"
    }
   ],
   "confidence": "medium",
   "as_of": "2026-12-14",
   "id": "simona-toma-8ee20292",
   "role_family": "HR / Admin",
-  "experience_band": null,
+  "experience_band": "20-30",
   "target_company": true,
   "based_in_india": false,
   "previous_companies": [
    "Maersk Tankers",
    "OSM Thome",
-   "Sea Team Management"
+   "Sea Team Management",
+   "SeaTeam Management"
   ],
   "companies_in_bio": []
  },
@@ -12088,6 +12446,93 @@
   "previous_companies": [
    "Bernhard Schulte Shipmanagement"
   ],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Stylianos Psillakis",
+  "current_company": "Columbia Shipmanagement",
+  "current_title": "Technical Director",
+  "department": "Technical",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "The page(s) read state nothing about nationality, Indian training or an India posting."
+  },
+  "profile_summary": "As of 24 September 2024 (agenda of Capital Link's 14th Annual Operational Excellence in Shipping Forum, Athens), Stylianos Psillakis is Technical Director of Columbia Shipmanagement and was a panellist on safety and sustainability. No biography is given.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://forums.capitallink.com/opexcellence/2024/index.html",
+    "type": "conference",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "stylianos-psillakis-8ef17362",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Varun Iyer Mani",
+  "current_company": "Columbia Shipmanagement",
+  "current_title": "Fleet Operations Director",
+  "department": "Operations",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "The page(s) read state nothing about nationality, Indian training or an India posting."
+  },
+  "profile_summary": "As of 13 November 2026 (6th SAFETY4SEA Singapore Forum report), Varun Iyer Mani is Fleet Operations Director, Columbia Shipmanagement, a panellist on safety culture and learning from accidents; he held the same title at the October 2025 Singapore forum. Office not stated.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://safety4sea.com/2026-safety4sea-singapore-forum-press-release/",
+    "type": "conference",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://safety4sea.com/2025-safety4sea-singapore-forum/",
+    "type": "conference",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "varun-iyer-mani-1f0e0546",
+  "role_family": "Operations",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
   "companies_in_bio": []
  },
  {
@@ -22918,6 +23363,11 @@
     "url": "https://www.fleetship.com/news/fleet-breaks-new-grounds-with-management-of-container-giant-one-intelligence",
     "type": "company_website",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://safety4sea.com/the-caravel-group-marks-20-years-of-fleet-management-in-singapore/",
+    "type": "press",
+    "accessed": "2026-12-14"
    }
   ],
   "confidence": "high",
@@ -23765,18 +24215,31 @@
   "office_city": null,
   "office_country": "Cyprus",
   "vessel_types": [],
-  "responsibility": null,
-  "total_experience_years": null,
-  "sea_experience_years": null,
-  "shore_experience_years": null,
-  "experience_note": null,
-  "sea_rank": null,
-  "career_history": [],
-  "education": [],
-  "certifications": [],
+  "responsibility": "Heads the Marine department of Fleet Management's Cyprus office; DPA and CSO; led the office's management-system certifications (MLC, energy-efficiency, TMSA, information-security and occupational-safety standards, between 2009 and 2019); safety-behaviour and psychological-safety programmes.",
+  "total_experience_years": 32,
+  "sea_experience_years": 13,
+  "shore_experience_years": 19,
+  "experience_note": "Author bio: 'over 30 years in the shipping industry'; began seafaring in 1994 (2026 - 1994 = 32); came ashore and relocated to Cyprus in 2007 (13 years at sea, 19 ashore). Sailed on tankers, bulk carriers and reefers.",
+  "sea_rank": "Master",
+  "career_history": [
+   {
+    "company": "Fleet Management Limited",
+    "title": "Marine department head, DPA and CSO; General Manager, FML Ship Management Ltd., Cyprus",
+    "start_year": 2007,
+    "end_year": null,
+    "note": "Came ashore in 2007 and relocated to Cyprus; played a pivotal role in establishing Fleet Management's Cyprus office. The bio does not say which company he sailed with."
+   }
+  ],
+  "education": [
+   "Master's degree in Financial Management & International Trade, and in Operational Management — universities in India (not named)"
+  ],
+  "certifications": [
+   "Master Mariner",
+   "FICS — Institute of Chartered Shipbrokers"
+  ],
   "india_connection": {
-   "status": "unverified",
-   "evidence": null
+   "status": "likely",
+   "evidence": "Author bio states he holds Master's degrees 'from prestigious universities in India'. He is based in Cyprus; nationality is not stated."
   },
   "profile_summary": "Named with the title “General Manager, QHSE” in a news article on the company’s website dated October 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
@@ -23785,13 +24248,23 @@
     "url": "https://www.fleetship.com/insights/fleet-cyprus-welcomes-indian-maritime-delegation-to-discuss-the-future-of-seafarer-development-",
     "type": "company_website",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://safety4sea.com/cm-understanding-context-and-decision-making-in-maritime-operations/",
+    "type": "press",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://safety4sea.com/2026-safety4sea-limassol-forum/",
+    "type": "conference",
+    "accessed": "2026-12-14"
    }
   ],
   "confidence": "medium",
   "as_of": "2026-12-14",
   "id": "rohit-tandon-2cef631a",
   "role_family": "HSEQ / DPA",
-  "experience_band": null,
+  "experience_band": "30+",
   "target_company": true,
   "based_in_india": false,
   "previous_companies": [],
@@ -24383,10 +24856,46 @@
     "start_year": 1989,
     "end_year": 2005,
     "note": "Master in 2002"
+   },
+   {
+    "company": "The Great Eastern Shipping Co. Ltd.",
+    "title": "Sea service",
+    "start_year": null,
+    "end_year": null,
+    "note": "Named as one of the employers during his 16-year sea career (1989-2005); dates not stated."
+   },
+   {
+    "company": "Anglo-Eastern",
+    "title": "Sea service; Master from 2002",
+    "start_year": null,
+    "end_year": 2005,
+    "note": null
+   },
+   {
+    "company": "Anglo-Eastern",
+    "title": "Quality, Health, Safety and Environment division",
+    "start_year": 2005,
+    "end_year": 2009,
+    "note": null
+   },
+   {
+    "company": "Anglo-Eastern",
+    "title": "Fleet Personnel department",
+    "start_year": 2009,
+    "end_year": null,
+    "note": "Bio says he moved 'to the Fleet Personnel department in 2009'; the year he left AESM for Fleet Management is not stated."
+   },
+   {
+    "company": "Fleet Management Limited",
+    "title": "Director / Executive Director, Fleet Personnel Department",
+    "start_year": 2021,
+    "end_year": null,
+    "note": "Director of the department since 2021."
    }
   ],
   "education": [
-   "Training Ship Jawahar, Mumbai (graduated 1989)"
+   "Training Ship Jawahar, Mumbai (graduated 1989)",
+   "Training Ship Jawahar, Mumbai — graduated 1989"
   ],
   "certifications": [],
   "india_connection": {
@@ -24435,6 +24944,11 @@
     "url": "https://www.shipmanagementinternational.com/news/fleet-management-highlights-need-for-future-ready-maritime-skills-at-crew-connect-global-2026",
     "type": "press",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://informaconnect.com/crew-connect-global/speakers/somasundar-nair/",
+    "type": "conference",
+    "accessed": "2026-12-14"
    }
   ],
   "confidence": "high",
@@ -24445,7 +24959,8 @@
   "target_company": true,
   "based_in_india": false,
   "previous_companies": [
-   "Anglo-Eastern"
+   "Anglo-Eastern",
+   "The Great Eastern Shipping Co. Ltd."
   ],
   "companies_in_bio": [
    "The Great Eastern Shipping Company"
@@ -28100,6 +28615,11 @@
     "url": "https://safety4sea.com/author/shivas-kapoor",
     "type": "press",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://forums.capitallink.com/shipping/2024singapore/",
+    "type": "conference",
+    "accessed": "2026-12-14"
    }
   ],
   "confidence": "high",
@@ -29224,6 +29744,81 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Capt. Vishal Gupta",
+  "current_company": "MOL",
+  "current_title": "Section Head (Quality Assurance), MOL Global Ship Management Pte Ltd.",
+  "department": "Marine/HSEQ",
+  "seniority": "Manager",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": "Quality assurance / marine function of MOL's Singapore ship-management company.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated. Office taken from the employer's name (MOL Ship Management (Singapore) Pte. Ltd.) in the 2024 and 2025 reports.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "MOL",
+    "title": "Senior Manager (Marine/QA Team)",
+    "start_year": null,
+    "end_year": null,
+    "note": "Title in October 2024."
+   },
+   {
+    "company": "MOL",
+    "title": "Deputy General Manager (Quality Assurance)",
+    "start_year": null,
+    "end_year": null,
+    "note": "Title in October 2025."
+   },
+   {
+    "company": "MOL Global Ship Management Pte Ltd.",
+    "title": "Section Head (Quality Assurance)",
+    "start_year": null,
+    "end_year": null,
+    "note": "Title in November 2026."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "The page(s) read state nothing about nationality, Indian training or an India posting."
+  },
+  "profile_summary": "As of 13 November 2026 (6th SAFETY4SEA Singapore Forum report), Capt. Vishal Gupta is Section Head (Quality Assurance) at MOL Global Ship Management Pte Ltd. Earlier forum reports give him as Deputy General Manager (Quality Assurance), MOL Ship Management (Singapore) Pte. Ltd. (October 2025) and Senior Manager (Marine/QA Team) at the same company (October 2024); he speaks on safety leadership, seafarer welfare and reducing onboard paperwork.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://safety4sea.com/2026-safety4sea-singapore-forum-press-release/",
+    "type": "conference",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://safety4sea.com/2025-safety4sea-singapore-forum/",
+    "type": "conference",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://safety4sea.com/2024-safety4sea-singapore-forum/",
+    "type": "conference",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "vishal-gupta-717892f4",
+  "role_family": "HSEQ / DPA",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [
+   "MOL Global Ship Management Pte Ltd."
+  ],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Mahendra Pal Bhasin",
   "current_company": "MSC Shipmanagement",
   "current_title": "Managing Director, MSC Crewing Services Pvt Ltd",
@@ -29659,11 +30254,6 @@
   "profile_summary": "Chief Operating Officer and Managing Director of NYK Shipmanagement (NYKSM), listed among attendees at the April 2026 opening of the NYK group's new seafarer training centre in Navi Mumbai.",
   "linkedin_url": null,
   "sources": [
-   {
-    "url": "https://www.hellenicshippingnews.com/nyk-group-establishes-new-seafarer-training-center-in-india-improving-training-efficiency-and-enhancing-seafarer-capabilities/",
-    "type": "press",
-    "accessed": "2026-12-14"
-   },
    {
     "url": "https://www.marineinsight.com/nyk-group-establishes-new-seafarer-training-center-in-india/",
     "type": "press",
@@ -30850,17 +31440,21 @@
   "department": "Crewing/Manning",
   "seniority": "C-suite/Director",
   "office_city": null,
-  "office_country": null,
+  "office_country": "Cyprus",
   "vessel_types": [],
   "responsibility": "Heads crew management for the OSM Thome group.",
-  "total_experience_years": null,
+  "total_experience_years": 30,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": null,
+  "experience_note": "Bio: 'actively engaged in the industry for 30 years'.",
   "sea_rank": null,
   "career_history": [],
-  "education": [],
-  "certifications": [],
+  "education": [
+   "University of Warwick — MBA"
+  ],
+  "certifications": [
+   "Fellow, Institute of Chartered Shipbrokers"
+  ],
   "india_connection": {
    "status": "unverified",
    "evidence": "Not stated."
@@ -30877,13 +31471,18 @@
     "url": "https://www.shipmanagementinternational.com/news/osm-thome-crewing-chief-calls-for-more-tangible-action-on-gender-diversity-ahead-of-international-womens-day",
     "type": "press",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://informaconnect.com/crew-connect-global/speakers/julia-anastasiou/",
+    "type": "conference",
+    "accessed": "2026-12-14"
    }
   ],
   "confidence": "medium",
   "as_of": "2026-12-14",
   "id": "julia-anastasiou-229e2a84",
   "role_family": "Crewing / Marine HR",
-  "experience_band": null,
+  "experience_band": "30+",
   "target_company": true,
   "based_in_india": false,
   "previous_companies": [],
@@ -30991,6 +31590,142 @@
   "target_company": true,
   "based_in_india": false,
   "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Mary Dela Cruz",
+  "current_company": "OSM Thome",
+  "current_title": "Deputy Managing Director, OSM Thome Philippines",
+  "department": "Crewing/Manning",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": "Philippines",
+  "vessel_types": [],
+  "responsibility": "Contributes to strategic direction of OSM Thome Philippines; crew management, people and organisational development.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [
+   "University of the Philippines — B.A. Psychology"
+  ],
+  "certifications": [
+   "Lean Six Sigma"
+  ],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "The page(s) read state nothing about nationality, Indian training or an India posting."
+  },
+  "profile_summary": "As of the Crew Connect Global speaker page read in December 2026, Mary Joy Dela Cruz is Deputy Managing Director of OSM Thome Philippines, with earlier senior roles in both Crewing Operations and Human Resources.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://informaconnect.com/crew-connect-global/speakers/mary-dela-cruz/",
+    "type": "conference",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "mary-dela-cruz-69efa528",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Pia Meling",
+  "current_company": "OSM Thome",
+  "current_title": "Chief Marine Services Officer",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Marine services division: procurement, catering, medical services, travel, marine insurance, newbuilding supervision, drydocking, repair and conversion, vessel inspections, emissions compliance and energy efficiency.",
+  "total_experience_years": 20,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio: 'more than two decades of leadership' in maritime; no sea service mentioned.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "OSM Thome",
+    "title": "Chief Marine Services Officer",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   },
+   {
+    "company": "OSM Thome",
+    "title": "Managing Director, Evigo",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   },
+   {
+    "company": "Grieg Green",
+    "title": "Managing Director",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   },
+   {
+    "company": "Massterly",
+    "title": "Vice President",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   },
+   {
+    "company": "Wilhelmsen Ship Management",
+    "title": "Area Sales Director, Marine Products",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   },
+   {
+    "company": "Klaveness",
+    "title": "Chartering and commercial management positions",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   }
+  ],
+  "education": [
+   "Norwegian School of Economics — MBA"
+  ],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "The page(s) read state nothing about nationality, Indian training or an India posting."
+  },
+  "profile_summary": "As of the Crew Connect Global speaker page read in December 2026, Pia Meling is Chief Marine Services Officer at OSM Thome; she joined as Managing Director of Evigo (emission reduction and energy efficiency of the managed fleet) and was previously Managing Director of Grieg Green.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://informaconnect.com/crew-connect-global/speakers/pia-meling/",
+    "type": "conference",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "pia-meling-345e0b5e",
+  "role_family": "Leadership",
+  "experience_band": "20-30",
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [
+   "Grieg Green",
+   "Klaveness",
+   "Massterly",
+   "Wilhelmsen Ship Management"
+  ],
   "companies_in_bio": []
  },
  {
@@ -31401,6 +32136,146 @@
   "experience_band": "30+",
   "target_company": true,
   "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Harshavardhan Bhave",
+  "current_company": "Pacific Basin",
+  "current_title": "Director, Fleet",
+  "department": "Technical",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [
+   "Bulk Carrier"
+  ],
+  "responsibility": "Technical and fleet management of Pacific Basin's fleet (117 geared bulk carriers, 120+ shore professionals and 2,000+ seafarers per the 2021 bio); member of Lloyd's and ClassNK technical committees in Hong Kong and the Intercargo technical committee.",
+  "total_experience_years": 31,
+  "sea_experience_years": 11,
+  "shore_experience_years": 20,
+  "experience_note": "Derived from the dated career list in the 2021 bio: marine engineer at sea February 1995 – November 2006 (about 11 years; bio says 'over 10 years' on ships), ashore since November 2006 (20 years to 2026); 2026 - 1995 = 31. The bio's own summary said '30 years of experience' in 2021, which does not match its dates.",
+  "sea_rank": "Chief Engineer",
+  "career_history": [
+   {
+    "company": "Bernhard Schulte Shipmanagement",
+    "title": "Marine Engineer, rising to Chief Engineer (sea service)",
+    "start_year": 1995,
+    "end_year": 2006,
+    "note": "Bulk carriers, oil tankers and container ships."
+   },
+   {
+    "company": "Chellaram Shipping Ltd.",
+    "title": "Technical Superintendent",
+    "start_year": 2006,
+    "end_year": 2010,
+    "note": "5 bulk carriers; newbuilding projects for 4 bulk carriers in Japan and Korea."
+   },
+   {
+    "company": "Chellaram Shipping Ltd.",
+    "title": "Senior Technical Superintendent",
+    "start_year": 2010,
+    "end_year": 2013,
+    "note": "9 bulk carriers and 2 dredgers; 7 newbuilding projects in Japan and Korea."
+   },
+   {
+    "company": "Pacific Basin",
+    "title": "Assistant Fleet Manager",
+    "start_year": 2013,
+    "end_year": 2014,
+    "note": null
+   },
+   {
+    "company": "Pacific Basin",
+    "title": "General Manager Technical",
+    "start_year": 2014,
+    "end_year": 2020,
+    "note": "Fleet of 116 bulk carriers; scrubber project (28 installations in one year)."
+   },
+   {
+    "company": "Pacific Basin",
+    "title": "Director, Fleet",
+    "start_year": 2021,
+    "end_year": null,
+    "note": null
+   }
+  ],
+  "education": [
+   "Marine Engineering and Research Institute (now Indian Maritime University, Kolkata campus) — Graduate Marine Engineer, First Class with distinction, 1994",
+   "University of Chicago Booth — Accelerated Development Program, 2018–2019"
+  ],
+  "certifications": [
+   "First Class Marine Engineer — Ministry of Shipping, India (2000)"
+  ],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "2021 forum bio states a First Class Marine Engineer certificate from the Ministry of Shipping, India (2000) and graduation from the Marine Engineering and Research Institute, now Indian Maritime University Kolkata campus (1994). Office location is not stated."
+  },
+  "profile_summary": "Director, Fleet at Pacific Basin Shipping Ltd since January 2021 – listed under that title ('Harsh Bhave') on the Marine Insight Summit speaker list read in December 2026. His June 2021 Capital Link forum bio describes a technical-shipping professional responsible for the management of 117 geared bulk carriers, leading over 120 shore staff and over 2,000 seafarers; a marine engineering graduate of MERI Kolkata who sailed to Chief Engineer before coming ashore in 2006.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://forums.capitallink.com/opexcellence/2021/bios/bhave.html",
+    "type": "conference",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.marineinsight.com/summit2026",
+    "type": "conference",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "harshavardhan-bhave-5b14d617",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": "30+",
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [
+   "Bernhard Schulte Shipmanagement",
+   "Chellaram Shipping Ltd."
+  ],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Martin Fruergaard",
+  "current_company": "Pacific Basin",
+  "current_title": "Chief Executive Officer",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "The page(s) read state nothing about nationality, Indian training or an India posting."
+  },
+  "profile_summary": "As of 19 November 2024 (agenda of Capital Link's Hong Kong Maritime Forum), Martin Fruergaard is listed as CEO of Pacific Basin. No biography is given.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://forums.capitallink.com/shipping/2024hongkong/",
+    "type": "conference",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "martin-fruergaard-2a727ec9",
+  "role_family": "Leadership",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
   "previous_companies": [],
   "companies_in_bio": []
  },
@@ -36340,7 +37215,7 @@
  {
   "full_name": "Raj Devanand",
   "current_company": "Synergy Marine Group",
-  "current_title": "Managing Director, Synergy Marine Services",
+  "current_title": "COO, Marine Services (previously Managing Director, Synergy Marine Services)",
   "department": "Management/Leadership",
   "seniority": "C-suite/Director",
   "office_city": null,
@@ -36350,7 +37225,7 @@
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": null,
+  "experience_note": "No experience figures stated.",
   "sea_rank": null,
   "career_history": [],
   "education": [],
@@ -36359,12 +37234,17 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Managing Director, Synergy Marine Services” in a news article on the company’s website dated September 2025. The title is as printed there and may have changed since.",
+  "profile_summary": "Named with the title “COO, Marine Services (previously Managing Director, Synergy Marine Services)” in a news article on the company’s website dated September 2025. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
     "url": "https://www.synergymarinegroup.com/blog/eu-ets-compliance-2025-from-compliance-to-confidence/",
     "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.marineinsight.com/synergy-marine-group-named-green-shipping-champion-for-decarbonization-fleet-sustainability/",
+    "type": "press",
     "accessed": "2026-12-14"
    }
   ],
@@ -40573,6 +41453,47 @@
   ]
  },
  {
+  "full_name": "Dimitris Patrikios",
+  "current_company": "V.Group (V.Ships)",
+  "current_title": "Managing Director, V.Ships Greece Ltd.",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": "Greece",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "The page(s) read state nothing about nationality, Indian training or an India posting."
+  },
+  "profile_summary": "As of 14 July 2026 (SAFETY4SEA report of a Crew Welfare Week 2026 panel), Dimitris Patrikios is Managing Director of V.Ships Greece Ltd.; he spoke on crew welfare, noting V.Ships draws on a pool of around 45,000 seafarers.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://safety4sea.com/cm-crew-welfare-week-2026-operational-excellence-and-crew-welfare-are-not-competing-priorities/",
+    "type": "press",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "dimitris-patrikios-84f1676a",
+  "role_family": "Leadership",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Dimple Kambli",
   "current_company": "V.Group (V.Ships)",
   "current_title": "Crew Coordinator",
@@ -41379,6 +42300,47 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Akhil Dhawan",
+  "current_company": "Wallem Group",
+  "current_title": "Director of Procurement and Marine Services",
+  "department": "Purchasing/Procurement",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "The page(s) read state nothing about nationality, Indian training or an India posting."
+  },
+  "profile_summary": "As of 23 October 2024 (SAFETY4SEA Singapore Forum report), Akhil Dhawan is Director of Procurement and Marine Services at Wallem; he spoke on management's role in building crew resilience. Office not stated; not re-confirmed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://safety4sea.com/2024-safety4sea-singapore-forum/",
+    "type": "conference",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "akhil-dhawan-c075329d",
+  "role_family": "Purchasing / Procurement",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Capt. Anurag Mathur",
   "current_company": "Wallem Group",
   "current_title": "Managing Director, Wallem Maritime Solutions",
@@ -41733,6 +42695,47 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Hakirat Singh",
+  "current_company": "Wallem Group",
+  "current_title": "Insurance Manager",
+  "department": "Legal/Insurance/Claims",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "The page(s) read state nothing about nationality, Indian training or an India posting."
+  },
+  "profile_summary": "As of 22 October 2025 (5th SAFETY4SEA Singapore Forum report), Hakirat Singh is Insurance Manager, Wallem Group; he joined a panel on crew welfare, psychological safety and risk management. Office not stated.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://safety4sea.com/2025-safety4sea-singapore-forum/",
+    "type": "conference",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "hakirat-singh-4b4e803b",
+  "role_family": "Insurance / Claims / Legal",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Ioannis Stefanou",
   "current_company": "Wallem Group",
   "current_title": "Managing Director, Wallem Ship Management",
@@ -42021,6 +43024,47 @@
   "as_of": "2026-12-14",
   "id": "longlong-zhang-798cc779",
   "role_family": "Marine Superintendent / Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Luis Benito",
+  "current_company": "Wallem Group",
+  "current_title": "Group Business Development and Marketing Director",
+  "department": "Commercial/Chartering",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "The page(s) read state nothing about nationality, Indian training or an India posting."
+  },
+  "profile_summary": "As of 25 March 2025 (agenda of Capital Link's 7th Annual Singapore Maritime Forum), Luis Benito is Group Business Development and Marketing Director of Wallem Group and spoke on the fleet-optimisation panel. No biography is given.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://forums.capitallink.com/shipping/2025singapore/index.html",
+    "type": "conference",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "luis-benito-b6690e97",
+  "role_family": "Commercial / Chartering",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -42622,6 +43666,11 @@
     "url": "https://marexmedia.com/wallem-fleet-officers-meet-held-in-kochi",
     "type": "press",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://safety4sea.com/cm-crew-welfare-week-2026-operational-excellence-and-crew-welfare-are-not-competing-priorities/",
+    "type": "press",
+    "accessed": "2026-12-14"
    }
   ],
   "confidence": "medium",
@@ -43180,6 +44229,91 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Roine Ahlquist",
+  "current_company": "Wilhelmsen Ship Management",
+  "current_title": "Chief Commercial Officer",
+  "department": "Commercial/Chartering",
+  "seniority": "C-suite/Director",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": "Responsible for achieving fleet growth for Wilhelmsen Ship Management.",
+  "total_experience_years": 25,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio: 'over 25 years of maritime experience'. Sea/shore split not stated.",
+  "sea_rank": "Master",
+  "career_history": [
+   {
+    "company": "Wilhelmsen Ship Management",
+    "title": "Chief Commercial Officer",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   },
+   {
+    "company": "Wilhelmsen Ship Management",
+    "title": "CEO",
+    "start_year": null,
+    "end_year": null,
+    "note": "Tanker arm of Wilhelmsen Ship Management."
+   },
+   {
+    "company": "Tufton Asset Management",
+    "title": "Managing Director",
+    "start_year": null,
+    "end_year": null,
+    "note": "Team overseeing commercial, technical and operational management of 90+ ships."
+   },
+   {
+    "company": "Eastern Pacific Shipping",
+    "title": "Managerial positions",
+    "start_year": null,
+    "end_year": null,
+    "note": "Bio: managerial positions across Asia, Europe and the US with Eastern Pacific Shipping and Zodiac Maritime."
+   },
+   {
+    "company": "Zodiac Maritime",
+    "title": "Managerial positions",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   }
+  ],
+  "education": [
+   "London Business School — MBA (Strategy and Finance)"
+  ],
+  "certifications": [
+   "Master's licence"
+  ],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "The page(s) read state nothing about nationality, Indian training or an India posting."
+  },
+  "profile_summary": "As of the Crew Connect Global speaker page read in December 2026, Roine Ahlquist is Chief Commercial Officer of Wilhelmsen Ship Management (Singapore), responsible for fleet growth; he was previously CEO of Barber Ship Management, Wilhelmsen Ship Management's tanker arm. Based in Singapore, with over 25 years of maritime experience.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://informaconnect.com/crew-connect-global/speakers/roine-ahlquist/",
+    "type": "conference",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "roine-ahlquist-2ffd8003",
+  "role_family": "Commercial / Chartering",
+  "experience_band": "20-30",
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [
+   "Eastern Pacific Shipping",
+   "Tufton Asset Management",
+   "Zodiac Maritime"
+  ],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Sundeep Dhaliwal",
   "current_company": "Wilhelmsen Ship Management",
   "current_title": "General Manager of Wilhelmsen Ship Management USA",
@@ -43330,6 +44464,47 @@
   "confidence": "medium",
   "as_of": "2026-12-14",
   "id": "manan-oberai-53cc9ddf",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Mark Parrotte",
+  "current_company": "Zodiac Maritime",
+  "current_title": "Head of Manning Offices East Asia",
+  "department": "Crewing/Manning",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "The page(s) read state nothing about nationality, Indian training or an India posting."
+  },
+  "profile_summary": "Listed on the Crew Connect Global speaker page (read December 2026) as Head of Manning Offices East Asia at Zodiac Maritime; no biography is published there.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://informaconnect.com/crew-connect-global/speakers/mark-parrotte/",
+    "type": "conference",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "mark-parrotte-faae67d3",
   "role_family": "Crewing / Marine HR",
   "experience_band": null,
   "target_company": true,

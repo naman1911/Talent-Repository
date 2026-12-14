@@ -153,7 +153,7 @@
    "status": "confirmed",
    "evidence": "CrewConnect Global speaker page lists him as General Manager at Bernhard Schulte Shipmanagement India Pvt. Ltd. (the Indian entity)."
   },
-  "profile_summary": "General Manager at Bernhard Schulte Shipmanagement India Pvt. Ltd., listed as a speaker at the CrewConnect Global conference. Speaker page date and functional area were not shown.",
+  "profile_summary": "General Manager at Bernhard Schulte Shipmanagement India Pvt. Ltd., listed as a speaker at the CrewConnect Global conference. Speaker page date and functional area were not shown. The conference speaker page this rests on was no longer online in December 2026, so the role is unconfirmed.",
   "linkedin_url": null,
   "sources": [
    {
@@ -162,7 +162,7 @@
     "accessed": "2026-12-14"
    }
   ],
-  "confidence": "medium",
+  "confidence": "low",
   "as_of": "2026-12-14"
  },
  {

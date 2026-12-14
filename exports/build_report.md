@@ -1,11 +1,11 @@
 # Build report
 
-Built on 2026-12-14. **829 people** from 1173 input records (329 merged as duplicates, 15 rejected, 0 suppressed).
+Built on 2026-12-14. **845 people** from 1206 input records (346 merged as duplicates, 15 rejected, 0 suppressed).
 
 ## Coverage
 
-- With total experience in years: 107
-- With career history: 321
+- With total experience in years: 115
+- With career history: 327
 - With a public LinkedIn URL: 113
 
 ## By company
@@ -18,21 +18,21 @@ Built on 2026-12-14. **829 people** from 1173 input records (329 merged as dupli
 | Hafnia | 83 |
 | Fleet Management Limited | 80 |
 | Bernhard Schulte Shipmanagement | 75 |
-| Wallem Group | 24 |
+| Wallem Group | 27 |
 | TORM | 20 |
+| OSM Thome | 18 |
+| V.Group (V.Ships) | 18 |
 | NYK Shipmanagement | 17 |
-| V.Group (V.Ships) | 17 |
-| OSM Thome | 16 |
+| Columbia Shipmanagement | 13 |
 | Scorpio Marine Management | 13 |
-| Wilhelmsen Ship Management | 9 |
-| Columbia Shipmanagement | 8 |
-| MOL | 8 |
+| Wilhelmsen Ship Management | 10 |
+| MOL | 9 |
 | Seaspan Ship Management | 8 |
-| Zodiac Maritime | 4 |
+| Zodiac Maritime | 5 |
+| Pacific Basin | 4 |
 | MSC Shipmanagement | 3 |
 | Elegant Marine Services | 2 |
 | Nura Shipco Management | 2 |
-| Pacific Basin | 2 |
 | Apeejay Shipping | 1 |
 | BW Maritime | 1 |
 | Dockendale Ship Management | 1 |
@@ -44,21 +44,21 @@ Built on 2026-12-14. **829 people** from 1173 input records (329 merged as dupli
 
 | Role family | People |
 |---|---:|
-| Fleet / Technical Manager | 132 |
-| Leadership | 120 |
-| Crewing / Marine HR | 119 |
-| HSEQ / DPA | 86 |
+| Fleet / Technical Manager | 135 |
+| Leadership | 123 |
+| Crewing / Marine HR | 121 |
+| HSEQ / DPA | 88 |
 | Technical Superintendent / Vessel Manager | 70 |
 | Training | 64 |
 | Marine Superintendent / Manager | 61 |
-| Operations | 44 |
+| Operations | 46 |
 | HR / Admin | 24 |
 | Newbuilding / Projects / Dry-dock | 21 |
 | Other | 19 |
-| Commercial / Chartering | 16 |
-| Purchasing / Procurement | 13 |
+| Commercial / Chartering | 18 |
+| Purchasing / Procurement | 14 |
 | Finance / Accounts | 12 |
-| Insurance / Claims / Legal | 9 |
+| Insurance / Claims / Legal | 10 |
 | IT / Digital | 9 |
 | Vetting | 7 |
 | Electrical / Automation Superintendent | 3 |
@@ -67,15 +67,15 @@ Built on 2026-12-14. **829 people** from 1173 input records (329 merged as dupli
 
 | Country | People |
 |---|---:|
-| Unknown | 327 |
+| Unknown | 337 |
 | India | 260 |
-| Singapore | 126 |
-| Hong Kong | 37 |
+| Singapore | 128 |
+| Hong Kong | 38 |
 | United Arab Emirates | 15 |
-| Philippines | 10 |
-| Cyprus | 9 |
+| Philippines | 11 |
+| Cyprus | 10 |
 | Indonesia | 8 |
-| Greece | 6 |
+| Greece | 7 |
 | Germany | 6 |
 | United States | 4 |
 | United Kingdom | 3 |
@@ -93,10 +93,10 @@ Built on 2026-12-14. **829 people** from 1173 input records (329 merged as dupli
 
 | City | People |
 |---|---:|
-| Unknown | 396 |
+| Unknown | 409 |
 | Mumbai | 128 |
-| Singapore | 126 |
-| Hong Kong | 37 |
+| Singapore | 128 |
+| Hong Kong | 38 |
 | Chennai | 33 |
 | Kochi | 19 |
 | Dubai | 14 |
@@ -119,7 +119,7 @@ Built on 2026-12-14. **829 people** from 1173 input records (329 merged as dupli
 | Vessel type | People |
 |---|---:|
 | Oil Tanker | 55 |
-| Bulk Carrier | 47 |
+| Bulk Carrier | 48 |
 | Chemical Tanker | 38 |
 | Container | 29 |
 | LPG Carrier | 19 |
@@ -133,17 +133,17 @@ Built on 2026-12-14. **829 people** from 1173 input records (329 merged as dupli
 
 | India connection | People |
 |---|---:|
-| unverified | 500 |
-| confirmed | 250 |
-| likely | 79 |
+| unverified | 513 |
+| confirmed | 252 |
+| likely | 80 |
 
 ## By confidence
 
 | Confidence | People |
 |---|---:|
 | high | 457 |
-| medium | 240 |
-| low | 132 |
+| medium | 253 |
+| low | 135 |
 
 ## Input files
 
@@ -167,6 +167,7 @@ Built on 2026-12-14. **829 people** from 1173 input records (329 merged as dupli
 | raw/r4_appointments.json | 118 |
 | raw/r4_india_press.json | 81 |
 | raw/r4_press_extra.json | 4 |
+| raw/r4_speakers.json | 33 |
 | raw/site_anglo_eastern.json | 10 |
 | raw/site_anglo_eastern_magazine.json | 49 |
 | raw/site_anglo_eastern_news.json | 51 |
