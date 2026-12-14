@@ -163,7 +163,10 @@ def extract_title(bio: str, name: str = "") -> str | None:
 def professional_summary(bio: str, limit: int = 1500) -> str:
     """The bio minus sentences about hobbies and family, trimmed to a few sentences."""
     sentences = re.split(r"(?<=[.!?])\s+(?=[A-Z“\"])", bio.strip())
-    kept = [s for s in sentences if not _PERSONAL.search(s)]
+    # Place of birth is not recorded: drop an opening "Born in X," clause, and any other sentence about birth.
+    sentences = [re.sub(r"^Born (?:and (?:raised|brought up) )?in [^,]+,\s*(\w)", lambda m: m.group(1).upper(), s)
+                 for s in sentences]
+    kept = [s for s in sentences if not _PERSONAL.search(s) and not re.search(r"\bborn\b", s, re.I)]
     out = ""
     for sentence in kept:
         if out and len(out) + len(sentence) > limit:

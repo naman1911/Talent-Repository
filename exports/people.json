@@ -20019,6 +20019,13 @@
     "start_year": 2026,
     "end_year": null,
     "note": "Promotion announced February 2026"
+   },
+   {
+    "company": "Fleet Management Limited",
+    "title": "Director, Technical Operations",
+    "start_year": null,
+    "end_year": 2026,
+    "note": "Title in company news of 28 July 2025; promoted to Product Director (Tanker Operations) per the 6 February 2026 announcement."
    }
   ],
   "education": [],
@@ -20042,6 +20049,16 @@
    },
    {
     "url": "https://www.fleetship.com/news/fleet-management-strengthens-board-with-the-promotion-of-five-executives",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/insights/fleet-leaders-expand-industry-roles-across-intercargo-ocimf-and-intertanko",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/news/fleet-out-and-about",
     "type": "company_website",
     "accessed": "2026-12-14"
    }
@@ -20118,6 +20135,47 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Amitabh Gupta",
+  "current_company": "Fleet Management Limited",
+  "current_title": "General Manager, Technical",
+  "department": "Technical",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Technical management; co-led the 'Performance Expectations' session for sea-going officers at the Kochi and Chennai seminars (July 2026). Fleet group and vessel types not stated.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Led a session at Fleet's officer seminars in Kochi and Chennai (company news, 14 July 2026); the article does not say where he is based and states no nationality, institute or certificate."
+  },
+  "profile_summary": "As of July 2026, General Manager, Technical ('GM, Technical') at Fleet Management; with Samrat Bannerji he led the Performance Expectations session at the company's officer seminars in Kochi and Chennai, on seeing vessel performance through the client's eyes. Office and fleet not stated.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/news/officer-seminar-in-kochi-and-chennai",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "amitabh-gupta-56f2beda",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Amrita Nandini Biswas",
   "current_company": "Fleet Management Limited",
   "current_title": "Senior Manager, Corporate Communications",
@@ -20152,6 +20210,47 @@
   "as_of": "2026-12-14",
   "id": "amrita-nandini-biswas-9604bdf8",
   "role_family": "Other",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Anand Vijay",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Technical Leader",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Technical team; led the performance / customer-expectations session for officers at the North India seminars (September 2026). Fleet group and vessel types not stated.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated. 'Technical Leader' is the article's wording and may be a description rather than a formal title.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Led a session at Fleet's officer seminars in Jaipur, Gurgaon and Chandigarh (company article, 30 September 2026); the article does not say where he is based and states no nationality, institute or certificate."
+  },
+  "profile_summary": "As of September 2026, described by Fleet Management as 'Fleet's Technical Leader'; he led the session on performance and customer expectations at the company's World Maritime Day officer seminars in Jaipur, Gurgaon and Chandigarh. Formal job title, office and fleet are not stated.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/insights/world-maritime-day-policy-to-practice-in-action-across-north-india",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "anand-vijay-05d7a2f4",
+  "role_family": "Fleet / Technical Manager",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -20202,48 +20301,140 @@
   "companies_in_bio": []
  },
  {
-  "full_name": "Ashwin Joshi",
+  "full_name": "Ankur Gupta",
   "current_company": "Fleet Management Limited",
-  "current_title": "General Manager, QCD",
-  "department": "Other",
-  "seniority": "Head/GM",
+  "current_title": "Trainer, Fleet Management Training Institute (FMTI)",
+  "department": "HR/Training",
+  "seniority": "Executive/Officer",
   "office_city": null,
   "office_country": null,
   "vessel_types": [],
-  "responsibility": null,
+  "responsibility": "Seafarer training at FMTI; quoted on technology-led, competency-based training (updated courses, practical troubleshooting, simulators, virtual reality).",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": "No experience details retrieved. 'QCD' not expanded in the text seen.",
+  "experience_note": "No experience figures stated.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "The company describes FMTI as 'based in Navi Mumbai with branches in Manila and Dalian' (company news, 15 October 2025); the September 2026 article names him as an FMTI trainer but does not say which centre he works at. No nationality, institute or certificate stated."
+  },
+  "profile_summary": "As of September 2026, a Trainer at Fleet Management Training Institute (FMTI), quoted in the company's article 'Preparing Seafarers for Modern Shipping' on technology-led, competency-based training (updated courses, practical troubleshooting, simulators, virtual reality). Which FMTI centre he teaches at, his sea background and subject area are not stated.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/insights/preparing-seafarers-for-modern-shipping",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/news/investing-in-people-seafarer-development-through-structured-shore-based-programmes",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "ankur-gupta-c7a60aef",
+  "role_family": "Training",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Ankush Kumar",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Senior Manager, Newbuilding",
+  "department": "Newbuilding/Projects",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Newbuilding supervision team (covers building supervision from planning to delivery and technical consultancy, per the article).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated.",
   "sea_rank": null,
   "career_history": [],
   "education": [],
   "certifications": [],
   "india_connection": {
    "status": "unverified",
-   "evidence": "No nationality, Indian institute, Indian CoC or India office stated in the sources seen."
+   "evidence": "The article gives no office, nationality, institute or certificate of competency."
   },
-  "profile_summary": "Named in Fleet Management company material as General Manager, QCD. Name and title surfaced in a search summary over fleetship.com news pages; the exact page among the cited URLs was not pinpointed and no further details were retrieved.",
+  "profile_summary": "As of December 2024, Senior Manager in Fleet Management's Newbuilding team; he was part of the delegation led by Kelly Huang that met the China Association of Plant Engineering Consultants (CAPEC) when Fleet received CAPEC's Class A supervision certificate. Office not stated; the title may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
-    "url": "https://www.fleetship.com/news/fleet-out-and-about-advancing-leadership-collaboration-and-progress-in-the-maritime-industry",
-    "type": "company_website",
-    "accessed": "2026-12-14"
-   },
-   {
-    "url": "https://www.fleetship.com/news/fleet-management-teamwork-autumn",
+    "url": "https://www.fleetship.com/news/fleet-awarded-highest-engineering-supervision-certification",
     "type": "company_website",
     "accessed": "2026-12-14"
    }
   ],
-  "confidence": "low",
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "ankush-kumar-3daac099",
+  "role_family": "Newbuilding / Projects / Dry-dock",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Ashwin Joshi",
+  "current_company": "Fleet Management Limited",
+  "current_title": "General Manager, QCD",
+  "department": "Other",
+  "seniority": "Head/GM",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Heads the Quality Catering Division (QCD): catering standards and training of Chief Cooks, General Stewards and galley staff for Fleet-managed vessels, run from QCD's Mumbai headquarters.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated. QCD is expanded as 'Quality Catering Division' in the company article of 11 August 2026.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "Company news (5 November 2025): QCD hosted a lunch 'at our Borivali headquarters for the India leadership team ... under the guidance of Ashwin Joshi, General Manager, QCD'; company article (11 August 2026) refers to 'QCD headquarters in Mumbai'. His own base is not stated outright."
+  },
+  "profile_summary": "As of November 2025, General Manager of Fleet Management's QCD - the Quality Catering Division, the in-house catering and nutrition team for managed vessels, whose headquarters is in Mumbai. A QCD Diwali lunch for the India leadership team at the Borivali headquarters was held 'under the guidance of Ashwin Joshi, General Manager, QCD'.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/news/fleet-management-teamwork-autumn",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/insights/healthy-cooking-and-eating-fuelling-wellbeing-at-sea",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/news/fleet-out-and-about-advancing-leadership-collaboration-and-progress-in-the-maritime-industry",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
   "as_of": "2026-12-14",
   "id": "ashwin-joshi-fb453898",
   "role_family": "Leadership",
   "experience_band": null,
   "target_company": true,
-  "based_in_india": false,
+  "based_in_india": true,
   "previous_companies": [],
   "companies_in_bio": []
  },
@@ -20391,6 +20582,57 @@
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "David D'Sylva",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Trainer, Fleet Management Training Institute (FMTI)",
+  "department": "HR/Training",
+  "seniority": "Executive/Officer",
+  "office_city": "Navi Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Seafarer training at FMTI using case studies, simulator scenarios and hands-on learning (as quoted in the September 2026 article).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "The company describes FMTI as 'based in Navi Mumbai with branches in Manila and Dalian' (company news, 15 October 2025); he represented Fleet 'from FMTI' at a MASSA workshop held in Mumbai (company news, 30 September 2025). His own base is not stated outright, so the Navi Mumbai office is an inference from these two statements."
+  },
+  "profile_summary": "As of September 2026, a Trainer at Fleet Management Training Institute (FMTI), quoted in the company's article on how FMTI prepares seafarers. In September 2025 he was one of two FMTI staff representing Fleet at a MASSA psychological-safety workshop in Mumbai. Sea background and subject area are not stated.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/insights/preparing-seafarers-for-modern-shipping",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/news/fleet-out-and-about-august---september",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/news/investing-in-people-seafarer-development-through-structured-shore-based-programmes",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "david-d-sylva-49bbb616",
+  "role_family": "Training",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
   "previous_companies": [],
   "companies_in_bio": []
  },
@@ -20548,8 +20790,8 @@
   "full_name": "Divya Nair",
   "current_company": "Fleet Management Limited",
   "current_title": "In-house Clinical Psychologist",
-  "department": "Other",
-  "seniority": "Unknown",
+  "department": "HR/Training",
+  "seniority": "Executive/Officer",
   "office_city": null,
   "office_country": null,
   "vessel_types": [],
@@ -20563,8 +20805,8 @@
   "education": [],
   "certifications": [],
   "india_connection": {
-   "status": "unverified",
-   "evidence": "Fleet news items place her sessions at the ratings seminar in Valsad (May 2026) and the officers' seminar in Chandigarh, both in India; her base office is not stated."
+   "status": "likely",
+   "evidence": "Every appearance in company news over 2025-26 is in India: on stage at ISWAN's India Seminar in Mumbai (December 2025), sessions at seminars in Valsad, Kochi, Chennai, Jaipur, Gurgaon and Chandigarh (2026), and awards collected in Mumbai (Samudra Manthan Awards, November 2026). Her base office is not stated; no nationality or institute stated."
   },
   "profile_summary": "Named by Fleet Management as its in-house clinical psychologist: led a wellbeing session with the Head of Fleet Care at the Valsad ratings seminar (company news, 20 May 2026) and a session on stress and burnout at the North India seminars (company article, 30 September 2026). Office not stated.",
   "linkedin_url": null,
@@ -20578,12 +20820,37 @@
     "url": "https://www.fleetship.com/insights/world-maritime-day-policy-to-practice-in-action-across-north-india",
     "type": "company_website",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/news/fleet-management-awarded-she-company-of-the-year-at-samudra-manthan-awards-2026",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/news/fleet-out-and-about-making-waves-across-maritime-hubs",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/news/officer-seminar-in-kochi-and-chennai",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/insights/world-mental-health-day-2026-turning-awareness-into-action-at-sea",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/news/sailing-together-a-handbook-for-seafarers-families",
+    "type": "company_website",
+    "accessed": "2026-12-14"
    }
   ],
   "confidence": "high",
   "as_of": "2026-12-14",
   "id": "divya-nair-5c9e5120",
-  "role_family": "Other",
+  "role_family": "HR / Admin",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -20799,23 +21066,63 @@
   "current_title": "Founder and Executive Chairman, The Caravel Group",
   "department": "Management/Leadership",
   "seniority": "C-suite/Director",
-  "office_city": null,
-  "office_country": null,
+  "office_city": "Hong Kong",
+  "office_country": "Hong Kong",
   "vessel_types": [
    "Bulk Carrier"
   ],
-  "responsibility": null,
-  "total_experience_years": null,
+  "responsibility": "Leads The Caravel Group as Founder and Executive Chairman, focusing on long-term strategy and oversight; sits on Fleet Management's Board (January 2026 announcement).",
+  "total_experience_years": 58,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": null,
-  "sea_rank": null,
-  "career_history": [],
-  "education": [],
-  "certifications": [],
+  "experience_note": "Derived: company article of 16 October 2026 says he joined T.S. Dufferin 'fifty-eight years ago' (about 1968), so about 58 years in the industry. Master Mariner certification 1976 and move ashore to Hong Kong in 1979 (Splash 247 interview republished by the company, August 2025); sea/shore split not stated as figures. Office: the August 2025 interview took place at Caravel's Wan Chai, Hong Kong headquarters.",
+  "sea_rank": "Master",
+  "career_history": [
+   {
+    "company": "Fleet Management Limited",
+    "title": "Founder; Chairman and Chief Executive Officer, then Executive Chairman",
+    "start_year": 2013,
+    "end_year": null,
+    "note": "Set up Caravel 'twelve years ago' as of August 2025 (about 2013). Styled Chairman and CEO until Angad Banga became Group CEO (announced 19 January 2026); Founder and Executive Chairman since."
+   },
+   {
+    "company": "Fleet Management Limited",
+    "title": "Founder; Chairman",
+    "start_year": 1994,
+    "end_year": null,
+    "note": "Fleet Management was founded in 1994; company news of February 2026 styles him Founder and Executive Chairman of The Caravel Group and Fleet Management Limited."
+   },
+   {
+    "company": "Noble Group",
+    "title": "Early partner; later Vice-Chairman",
+    "start_year": 1989,
+    "end_year": 2013,
+    "note": "Early partner from 1989; vice-chairman after the 1994 listing; end year approximate (left to set up Caravel)."
+   },
+   {
+    "company": "Gulf Group",
+    "title": "Shipping operations (title not stated)",
+    "start_year": 1979,
+    "end_year": null,
+    "note": "Past role: moved to Hong Kong in 1979 to join Gulf Group's shipping operations; end year not stated."
+   },
+   {
+    "company": null,
+    "title": "Deck cadet to Master (employers not stated)",
+    "start_year": 1968,
+    "end_year": 1979,
+    "note": "Joined T.S. Dufferin about 1968 (derived); Master Mariner certification 1976; commanded merchant vessels before moving ashore in 1979."
+   }
+  ],
+  "education": [
+   "Training Ship Dufferin, Mumbai - deck cadet training"
+  ],
+  "certifications": [
+   "Master Mariner (certification 1976)"
+  ],
   "india_connection": {
-   "status": "likely",
-   "evidence": "Company bio mentions India: “‍ In 2011, the President of India, Mrs.”"
+   "status": "confirmed",
+   "evidence": "Company article (16 October 2026): he 'arrived in Mumbai ... to join the training ship T.S. Dufferin' as a deck cadet; the Splash 247 interview republished by the company (6 August 2025) says he 'trained at Training Ship Dufferin, India's oldest maritime academy'. Indian maritime institute stated."
   },
   "profile_summary": "Dr. Harindarpal (“Harry”) Singh Banga founded The Caravel Group in 2013 and has been the driving force behind its establishment, growth, and expansion. He remains actively involved in the Group and serves on the boards of Caravel’s subsidiary companies, including Fleet Management Limited, chairing both subsidiary boards and the Group’s management committees. ‍ He also serves on the Board of Directors of Pacific Basin, one of the world’s leading dry bulk shipping companies, of which The Caravel Group is the largest shareholder. ‍ Prior to founding The Caravel Group, Dr. Banga was Vice Chairman of Noble Group, a global commodity supply‑chain manager listed on the Singapore Stock Exchange, which he co‑founded in 1989. ‍ Dr. Banga founded Fleet Management Limited in 1994 while at Noble Group and later incorporated it into The Caravel Group. Under his leadership, Fleet Management grew from its first vessel into one of the world’s largest independent third‑party ship management companies, and he continues to chair its Board of Directors. ‍ In 2011, the President of India, Mrs. Pratibha Patil, awarded Dr. Banga with the prestigious Pravasi Bharatiya Samman Award in recognition of his exceptional contributions to business, his role in enhancing India's global reputation, and his support for Indian people overseas. ‍ In 2019, Dr. Banga was honored by the Economic Times as the “Most Influential Business Leader of Asia” during the Asian Business Leaders Conclave. In 2020, Dr.",
   "linkedin_url": null,
@@ -20829,16 +21136,44 @@
     "url": "https://www.fleetship.com/news/fleet-management-attends-maritime-cyprus-week-2025",
     "type": "company_website",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/news/behind-every-vessel-why-pride-and-professionalism-matter-to-shipowners",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/insights/splash-247-harry-banga-charts-shippings-intelligent-future",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/news/the-caravel-group-appoints-angad-banga-as-group-chief-executive-officer",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/news/fleet-management-sets-its-sights-on-the-future",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/news/fleet-management-strengthens-board-with-the-promotion-of-five-executives",
+    "type": "company_website",
+    "accessed": "2026-12-14"
    }
   ],
   "confidence": "high",
   "as_of": "2026-12-14",
   "id": "harry-banga-db2f9340",
   "role_family": "Leadership",
-  "experience_band": null,
+  "experience_band": "30+",
   "target_company": true,
   "based_in_india": false,
-  "previous_companies": [],
+  "previous_companies": [
+   "Gulf Group",
+   "Noble Group"
+  ],
   "companies_in_bio": []
  },
  {
@@ -21103,33 +21438,46 @@
   "office_city": "Tokyo",
   "office_country": "Japan",
   "vessel_types": [],
-  "responsibility": null,
-  "total_experience_years": null,
+  "responsibility": "Client relationship management and business development for Ship Management and Newbuilding with Japanese owners (Japan accounts for nearly a third of Fleet's business, per the January 2025 announcement).",
+  "total_experience_years": 36,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": null,
+  "experience_note": "Company news (9 January 2025): 'over 35 years of experience in the shipping industry', so at least about 36 years by end-2026.",
   "sea_rank": null,
-  "career_history": [],
+  "career_history": [
+   {
+    "company": "Fleet Management Limited",
+    "title": "Director and Head of Business Development, Japan",
+    "start_year": 2025,
+    "end_year": null,
+    "note": "Senior appointment announced 9 January 2025 (title as styled in November 2026)."
+   }
+  ],
   "education": [],
   "certifications": [],
   "india_connection": {
    "status": "unverified",
-   "evidence": null
+   "evidence": "Based in Tokyo; no Indian nationality, institute, certificate or India posting is stated."
   },
-  "profile_summary": "Named with the title “Director and Head of Business Development, Japan” in a news article on the company’s website dated November 2026. The title is as printed there and may have changed since.",
+  "profile_summary": "Appointed in January 2025 to lead client relationship management and business development for Ship Management and Newbuilding in Tokyo, Japan; the announcement says he brings over 35 years of shipping-industry experience and was a longstanding partner of Fleet. Styled Director and Head of Business Development Japan as of November 2026.",
   "linkedin_url": null,
   "sources": [
+   {
+    "url": "https://www.fleetship.com/news/fleet-management-limited-expands-its-footprint-in-japan-and-europe",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
    {
     "url": "https://www.fleetship.com/news/fleet-management-expands-relationships-with-japanese-shipowners-reports-kaiji-press-and-japan-maritime-daily",
     "type": "company_website",
     "accessed": "2026-12-14"
    }
   ],
-  "confidence": "medium",
+  "confidence": "high",
   "as_of": "2026-12-14",
   "id": "kazutomi-uchida-6ccac6d0",
   "role_family": "Commercial / Chartering",
-  "experience_band": null,
+  "experience_band": "30+",
   "target_company": true,
   "based_in_india": false,
   "previous_companies": [],
@@ -21389,6 +21737,55 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Luo An",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Dry Operations team (exact title not stated)",
+  "department": "Operations",
+  "seniority": "Unknown",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Oversees operations for twenty vessels in the dry operations team (company article, 23 October 2025).",
+  "total_experience_years": null,
+  "sea_experience_years": 15,
+  "shore_experience_years": null,
+  "experience_note": "Article: moved onshore 'after fifteen years sailing as a Master' - 15 is therefore a minimum for sea time (years in junior ranks are not given). Year of coming ashore not stated, so shore and total years are left blank.",
+  "sea_rank": "Master",
+  "career_history": [
+   {
+    "company": "Fleet Management Limited",
+    "title": "Dry Operations team (exact title not stated)",
+    "start_year": null,
+    "end_year": null,
+    "note": "Joined the dry operations team after 15 years sailing as a Master; oversees operations for 20 vessels (company article, October 2025)."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "The article gives no office, nationality, institute or certificate of competency."
+  },
+  "profile_summary": "As of October 2025, a member of Fleet Management's dry operations team who oversees operations for twenty vessels; the company's ship-to-shore article says he moved ashore after fifteen years sailing as a Master. Exact job title and office are not stated.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/insights/ship-to-shore-navigating-new-horizons",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "luo-an-bdecd762",
+  "role_family": "Operations",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Mahipal Singh Chauhan",
   "current_company": "Fleet Management Limited",
   "current_title": "Marine Superintendent",
@@ -21430,6 +21827,52 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Mandeep Singh",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Trainer, Fleet Management Training Institute (FMTI)",
+  "department": "HR/Training",
+  "seniority": "Executive/Officer",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Seafarer training at FMTI; quoted on technology-led, competency-based training (updated courses, practical troubleshooting, simulators, virtual reality).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "The company describes FMTI as 'based in Navi Mumbai with branches in Manila and Dalian' (company news, 15 October 2025); the September 2026 article names him as an FMTI trainer but does not say which centre he works at. No nationality, institute or certificate stated."
+  },
+  "profile_summary": "As of September 2026, a Trainer at Fleet Management Training Institute (FMTI), quoted in the company's article 'Preparing Seafarers for Modern Shipping' on technology-led, competency-based training (updated courses, practical troubleshooting, simulators, virtual reality). Which FMTI centre he teaches at, his sea background and subject area are not stated.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/insights/preparing-seafarers-for-modern-shipping",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/news/investing-in-people-seafarer-development-through-structured-shore-based-programmes",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "mandeep-singh-a5d5bfa5",
+  "role_family": "Training",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Mike Bradshaw",
   "current_company": "Fleet Management Limited",
   "current_title": "Executive Director, Commercial",
@@ -21445,7 +21888,7 @@
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": null,
+  "experience_note": "No experience figures stated. Current office not stated (the Cyprus-based titles date from 2024-25).",
   "sea_rank": null,
   "career_history": [
    {
@@ -21454,6 +21897,20 @@
     "start_year": 2026,
     "end_year": null,
     "note": "Board appointment effective 1 March 2026"
+   },
+   {
+    "company": "Fleet Management Limited",
+    "title": "Director for Cyprus & Greece",
+    "start_year": null,
+    "end_year": 2026,
+    "note": "Title in company news of September-December 2025 (also 'Director of Fleet Management Limited Cyprus', October 2025)."
+   },
+   {
+    "company": "Fleet Management Limited",
+    "title": "Cyprus Country Director",
+    "start_year": null,
+    "end_year": null,
+    "note": "Earlier title, in company news of 29 November 2024; start and end years not stated."
    }
   ],
   "education": [],
@@ -21484,12 +21941,83 @@
     "url": "https://www.fleetship.com/leadership-our-people/board-of-directors",
     "type": "company_website",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/news/fleet-management-promotes-captain-neelam-pandey",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/news/fleet-out-and-about-august---september",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/insights/strengthening-safety-culture-in-a-changing-maritime-landscape",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/insights/building-a-culture-that-learns-and-lasts",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/news/fleet-out-and-about-autumn",
+    "type": "company_website",
+    "accessed": "2026-12-14"
    }
   ],
   "confidence": "high",
   "as_of": "2026-12-14",
   "id": "mike-bradshaw-0ca58bbf",
   "role_family": "Commercial / Chartering",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "P K Nair",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Trainer, Fleet Management Training Institute (FMTI)",
+  "department": "HR/Training",
+  "seniority": "Executive/Officer",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Seafarer training at FMTI; quoted on connecting theory, regulations and maritime experience with practical capability (case studies, simulator scenarios, hands-on learning).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "The company describes FMTI as 'based in Navi Mumbai with branches in Manila and Dalian' (company news, 15 October 2025); the September 2026 article names him as an FMTI trainer but does not say which centre he works at. No nationality, institute or certificate stated."
+  },
+  "profile_summary": "As of September 2026, a Trainer at Fleet Management Training Institute (FMTI), quoted in the company's article 'Preparing Seafarers for Modern Shipping' on connecting theory, regulations and maritime experience with practical capability (case studies, simulator scenarios, hands-on learning). Which FMTI centre he teaches at, his sea background and subject area are not stated.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/insights/preparing-seafarers-for-modern-shipping",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/news/investing-in-people-seafarer-development-through-structured-shore-based-programmes",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "p-k-nair-2c3cd7af",
+  "role_family": "Training",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -21668,6 +22196,52 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Capt. Raj Kumar Singh",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Trainer, Fleet Management Training Institute (FMTI)",
+  "department": "HR/Training",
+  "seniority": "Executive/Officer",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Seafarer training at FMTI; quoted on practical, learner-centred training for cadets through to senior officers (workshops, simulation, discussion and mentoring).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "The company describes FMTI as 'based in Navi Mumbai with branches in Manila and Dalian' (company news, 15 October 2025); the September 2026 article names him as an FMTI trainer but does not say which centre he works at. No nationality, institute or certificate stated."
+  },
+  "profile_summary": "As of September 2026, a Trainer at Fleet Management Training Institute (FMTI), quoted in the company's article 'Preparing Seafarers for Modern Shipping' on practical, learner-centred training for cadets through to senior officers (workshops, simulation, discussion and mentoring). Which FMTI centre he teaches at, his sea background and subject area are not stated.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/insights/preparing-seafarers-for-modern-shipping",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/news/investing-in-people-seafarer-development-through-structured-shore-based-programmes",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "raj-kumar-singh-baa4955c",
+  "role_family": "Training",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Capt. Raja Sager",
   "current_company": "Fleet Management Limited",
   "current_title": "Director, Project Management Office",
@@ -21693,6 +22267,20 @@
     "start_year": 2025,
     "end_year": null,
     "note": "Started late June 2025"
+   },
+   {
+    "company": "MISC Berhad",
+    "title": "Vice President, HSSE",
+    "start_year": null,
+    "end_year": 2025,
+    "note": "'Most recently' before joining Fleet in June 2025."
+   },
+   {
+    "company": "MISC Berhad",
+    "title": "Managing Director, ship management business",
+    "start_year": null,
+    "end_year": null,
+    "note": "Past role, held before the Vice President, HSSE role (company news, June 2025); years not stated."
    }
   ],
   "education": [],
@@ -21727,7 +22315,9 @@
   "experience_band": "20-30",
   "target_company": true,
   "based_in_india": false,
-  "previous_companies": [],
+  "previous_companies": [
+   "MISC Berhad"
+  ],
   "companies_in_bio": [
    "MISC"
   ]
@@ -21745,7 +22335,7 @@
    "Offshore"
   ],
   "responsibility": "Chief Executive Officer of Fleet Management Limited; member of the Board of Directors.",
-  "total_experience_years": null,
+  "total_experience_years": 42,
   "sea_experience_years": null,
   "shore_experience_years": null,
   "experience_note": "No year counts stated in the sources seen; office city not stated (company HQ is Hong Kong).",
@@ -21764,6 +22354,13 @@
     "start_year": null,
     "end_year": null,
     "note": "Role held before joining Fleet; dates not stated"
+   },
+   {
+    "company": "Fleet Management Limited",
+    "title": "CEO Elect",
+    "start_year": 2024,
+    "end_year": 2024,
+    "note": "Joined on 21 October 2024 as CEO Elect; became Chief Executive Officer on 1 January 2025."
    }
   ],
   "education": [
@@ -21772,11 +22369,12 @@
    "INSEAD - executive programmes in finance and management"
   ],
   "certifications": [
-   "Master Foreign Going Certificate (Ministry of Transport, Malaysia)"
+   "Master Foreign Going Certificate (Ministry of Transport, Malaysia)",
+   "Master Mariner"
   ],
   "india_connection": {
-   "status": "likely",
-   "evidence": "Company bio mentions goa: “‍ A strong advocate for sustainability and D&I initiatives in the maritime industry, he looks forward to collaborating with industry partners to advance our sustainability goals and progress in the co”"
+   "status": "unverified",
+   "evidence": null
   },
   "profile_summary": "Captain Rajalingam (“Raja”) Subramaniam serves as Chief Executive Officer of Fleet Management Limited, a role he assumed on January 1, 2025. ‍ Captain Raja oversees Fleet Management’s global operations, with overall responsibility for its 600+ ships under management and a workforce of 1,300+ employees and 27,000+ seafarers, as well as clients and partners. ‍ Captain Raja brings a wealth of industry experience. He joins the company from MISC Group where he was President & Group CEO, reinforcing the Group’s position as a dominant force in the global shipping and offshore industry. He has served on a number of industry boards including as an Executive Committee member of the International Association of Independent Tanker Owners (INTERTANKO), a Board Member of GARD and Task Force Member of Shaping the Future of the International Chamber of Shipping (ICS). Graduating from the Malaysian Maritime Academy, Captain Raja commenced his seafaring career as a third officer and progressed through the ranks to Master Mariner, before moving into shore-based roles. He holds a Post-Graduate MBA in addition to a Master’s Foreign Going Certificate from the Ministry of Transport Malaysia.",
   "linkedin_url": null,
@@ -21800,13 +22398,23 @@
     "url": "https://www.fleetship.com/leadership-our-people/board-of-directors",
     "type": "company_website",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/news/fleet-management-supports-wista-global-conference-as-gold-sponsor",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/insights/safe-ships-safe-ports-why-crew-welfare-drives-safe-performance",
+    "type": "company_website",
+    "accessed": "2026-12-14"
    }
   ],
   "confidence": "high",
   "as_of": "2026-12-14",
   "id": "rajalingam-subramaniam-dc126c8e",
   "role_family": "Leadership",
-  "experience_band": null,
+  "experience_band": "30+",
   "target_company": true,
   "based_in_india": false,
   "previous_companies": [
@@ -21822,38 +22430,43 @@
   "current_title": "General Manager, New Sourcing",
   "department": "Management/Leadership",
   "seniority": "Head/GM",
-  "office_city": null,
-  "office_country": null,
+  "office_city": "Mumbai",
+  "office_country": "India",
   "vessel_types": [],
   "responsibility": null,
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": null,
+  "experience_note": "No experience figures stated.",
   "sea_rank": null,
   "career_history": [],
   "education": [],
   "certifications": [],
   "india_connection": {
-   "status": "unverified",
-   "evidence": null
+   "status": "likely",
+   "evidence": "Company news (22 July 2026): 'Our Andheri office hosted an exhibition carrom tournament bringing together senior leaders from all departments ... with Rajeev Sarang and Capt. Randhir Mahadik emerging as winners'. His base is not stated outright; no nationality or institute stated."
   },
-  "profile_summary": "Named with the title “General Manager, New Sourcing” in a news article on the company’s website dated November 2026. The title is as printed there and may have changed since.",
+  "profile_summary": "As of 2026, General Manager, New Sourcing at Fleet Management. He was a winner of the senior-leaders' carrom tournament at Fleet's Andheri (Mumbai) office in July 2026 and attended the INTERTANKO Asian Regional Panel's first meeting in India in November 2026 with other Fleet leaders. What 'New Sourcing' covers is not explained in the articles.",
   "linkedin_url": null,
   "sources": [
+   {
+    "url": "https://www.fleetship.com/news/fleet-management-teamwork-community-wellbeing-and-team-spirit",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
    {
     "url": "https://www.fleetship.com/insights/fleet-leaders-expand-industry-roles-across-intercargo-ocimf-and-intertanko",
     "type": "company_website",
     "accessed": "2026-12-14"
    }
   ],
-  "confidence": "medium",
+  "confidence": "high",
   "as_of": "2026-12-14",
   "id": "rajeev-sarang-cd4520a7",
   "role_family": "Leadership",
   "experience_band": null,
   "target_company": true,
-  "based_in_india": false,
+  "based_in_india": true,
   "previous_companies": [],
   "companies_in_bio": []
  },
@@ -21972,29 +22585,29 @@
   "full_name": "Capt. Randhir Mahadik",
   "current_company": "Fleet Management Limited",
   "current_title": "Head of Fleet Care",
-  "department": "Technical",
+  "department": "Crewing/Manning",
   "seniority": "Head/GM",
-  "office_city": null,
-  "office_country": null,
+  "office_city": "Mumbai",
+  "office_country": "India",
   "vessel_types": [],
-  "responsibility": null,
+  "responsibility": "Leads Fleet Care: counselling and psychological support, welfare calls to families (17,000+ a year), family support groups, crisis response and wellbeing training for about 27,000 seafarers; presents wellbeing and pre-employment medical sessions at crew seminars across India.",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": "No experience details retrieved. 'Fleet Care' function not explained in the text seen.",
+  "experience_note": "No experience figures stated. Sea rank taken from the company's statement that Fleet Care is 'a dedicated team led by a master mariner' (October 2026), he being its head.",
   "sea_rank": "Master",
   "career_history": [],
   "education": [],
   "certifications": [],
   "india_connection": {
-   "status": "unverified",
-   "evidence": null
+   "status": "likely",
+   "evidence": "Company news places him repeatedly at Fleet's Mumbai offices: winner of the senior-leaders' carrom tournament at 'our Andheri office' (July 2026), congratulated at the Nautical Institute India West Branch meeting hosted at Fleet's 'Mumbai headquarters' (February 2026), and Fleet's representative at the DG Shipping safety conclave in Mumbai (May 2026). His base is not stated outright; no nationality or institute stated."
   },
-  "profile_summary": "Named with the title “Head of Fleet Care” in a news article on the company’s website dated November 2026. The title is as printed there and may have changed since.",
+  "profile_summary": "As of 2026, Head of Fleet Care (also styled General Manager, Fleet Care and, in May 2026, General Manager, Fleet Personnel Department), leading Fleet Management's seafarer wellbeing and welfare team of two in-house psychologists and more than 15 welfare professionals. The company describes Fleet Care as led by a master mariner. He was congratulated on an appointment as Director at the Nautical Institute India West Branch board meeting hosted at Fleet's Mumbai headquarters (February 2026), is a member of INTERTANKO's HEiC Plus programme, and won a senior-leaders' carrom tournament at Fleet's Andheri office (July 2026).",
   "linkedin_url": null,
   "sources": [
    {
-    "url": "https://www.fleetship.com/insights/fleet-leaders-expand-industry-roles-across-intercargo-ocimf-and-intertanko",
+    "url": "https://www.fleetship.com/news/fleet-management-awarded-she-company-of-the-year-at-samudra-manthan-awards-2026",
     "type": "company_website",
     "accessed": "2026-12-14"
    },
@@ -22004,18 +22617,43 @@
     "accessed": "2026-12-14"
    },
    {
+    "url": "https://www.fleetship.com/news/fleet-out-and-about-meeting-sharing-and-learning-together",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/news/fleet-management-teamwork-community-wellbeing-and-team-spirit",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/insights/seatrade-crew-connect-the-challenge-is-no-longer-attracting-seafarers-it-is-keeping-them-ready",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/insights/world-maritime-day-policy-to-practice-in-action-across-north-india",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/insights/fleet-leaders-expand-industry-roles-across-intercargo-ocimf-and-intertanko",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
     "url": "https://www.fleetship.com/news/fleet-management-teamwork-autumn",
     "type": "company_website",
     "accessed": "2026-12-14"
    }
   ],
-  "confidence": "medium",
+  "confidence": "high",
   "as_of": "2026-12-14",
   "id": "randhir-mahadik-faccdae4",
   "role_family": "Fleet / Technical Manager",
   "experience_band": null,
   "target_company": true,
-  "based_in_india": false,
+  "based_in_india": true,
   "previous_companies": [],
   "companies_in_bio": []
  },
@@ -22034,7 +22672,7 @@
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": null,
+  "experience_note": "No experience figures stated in these articles; he refers to 'my career at sea and in ship management onshore' without years.",
   "sea_rank": "Master",
   "career_history": [
    {
@@ -22050,6 +22688,13 @@
     "start_year": 2026,
     "end_year": null,
     "note": "Promotion announced February 2026"
+   },
+   {
+    "company": "Fleet Management Limited",
+    "title": "Director, Dry Cargo Operations",
+    "start_year": null,
+    "end_year": 2026,
+    "note": "Title in company news of 28 July 2025; promoted to Product Director (Dry Operations) per the 6 February 2026 announcement."
    }
   ],
   "education": [],
@@ -22073,6 +22718,16 @@
    },
    {
     "url": "https://www.fleetship.com/news/fleet-management-strengthens-board-with-the-promotion-of-five-executives",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/insights/fleet-leaders-expand-industry-roles-across-intercargo-ocimf-and-intertanko",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/news/fleet-out-and-about",
     "type": "company_website",
     "accessed": "2026-12-14"
    }
@@ -22339,6 +22994,47 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Samrat Bannerji",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Deputy General Manager, Technical",
+  "department": "Technical",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Technical management; co-led the 'Performance Expectations' session for sea-going officers at the Kochi and Chennai seminars (July 2026). Fleet group and vessel types not stated.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Led a session at Fleet's officer seminars in Kochi and Chennai (company news, 14 July 2026); the article does not say where he is based and states no nationality, institute or certificate."
+  },
+  "profile_summary": "As of July 2026, Deputy General Manager, Technical ('DGM, Technical') at Fleet Management; with Amitabh Gupta he led the Performance Expectations session at the company's officer seminars in Kochi and Chennai. Office and fleet not stated.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/news/officer-seminar-in-kochi-and-chennai",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "samrat-bannerji-44746c34",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Sanjay Kumar",
   "current_company": "Fleet Management Limited",
   "current_title": "Senior Manager (QMS), DPA/CSO",
@@ -22395,7 +23091,7 @@
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": null,
+  "experience_note": "No experience figures stated in these articles.",
   "sea_rank": "Master",
   "career_history": [
    {
@@ -22411,6 +23107,13 @@
     "start_year": 2026,
     "end_year": null,
     "note": "Promotion announced February 2026"
+   },
+   {
+    "company": "Fleet Management Limited",
+    "title": "Director, QHSE",
+    "start_year": null,
+    "end_year": 2026,
+    "note": "Title in company news of 16 July 2025; promoted to Product Director (QHSE) per the 6 February 2026 announcement."
    }
   ],
   "education": [],
@@ -22436,6 +23139,26 @@
     "url": "https://www.fleetship.com/news/fleet-management-strengthens-board-with-the-promotion-of-five-executives",
     "type": "company_website",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/insights/fleet-leaders-expand-industry-roles-across-intercargo-ocimf-and-intertanko",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/news/inside-the-imo-shaping-the-future-of-maritime-safety",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/insights/world-maritime-day-policy-to-practice-in-action-across-north-india",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/insights/onboard-safety-officers-and-five-new-measures-to-strengthen-maritime-safety",
+    "type": "company_website",
+    "accessed": "2026-12-14"
    }
   ],
   "confidence": "high",
@@ -22451,6 +23174,57 @@
   ]
  },
  {
+  "full_name": "Capt. Saurabh Varshney",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Head of Institute, International Maritime Institute (IMI)",
+  "department": "HR/Training",
+  "seniority": "Head/GM",
+  "office_city": "Greater Noida",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Heads the International Maritime Institute (cadet training), which joined The Caravel Group in March 2025.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "International Maritime Institute (IMI), Greater Noida",
+    "title": "Head of Institute",
+    "start_year": null,
+    "end_year": null,
+    "note": "Title as of June 2025 (company news)."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Company news (23 June 2025): 'IMI's Head of Institute Captain Saurabh Varshney presided over the grand ceremony held at IMI Nautical campus located in Knowledge Park III, Greater Noida' - an Indian maritime institute based in India."
+  },
+  "profile_summary": "As of June 2025, Head of Institute at the International Maritime Institute (IMI), Greater Noida - the cadet-training institute that joined The Caravel Group (Fleet Management's parent) in March 2025. He presided over IMI's June 2025 graduation ceremony at the IMI Nautical campus, Knowledge Park III, Greater Noida. Employer is IMI, a Caravel Group company, not Fleet Management itself.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/news/international-maritime-institute-celebrates-the-graduation-class-of-june-2025",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "saurabh-varshney-9a9692f3",
+  "role_family": "HR / Admin",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [
+   "International Maritime Institute (IMI), Greater Noida"
+  ],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Sean McCormack",
   "current_company": "Fleet Management Limited",
   "current_title": "Product Director, Dry Bulk Fleet",
@@ -22461,13 +23235,27 @@
   "vessel_types": [
    "Bulk Carrier"
   ],
-  "responsibility": "Product Director for the dry bulk fleet.",
-  "total_experience_years": null,
+  "responsibility": "Product Director for Fleet Management's Dry Bulk Fleet (Hong Kong).",
+  "total_experience_years": 31,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": null,
+  "experience_note": "Appointment news (16 June 2025): 'over three decades of global maritime expertise', so at least about 31 years by end-2026; sea/shore split not stated.",
   "sea_rank": null,
   "career_history": [
+   {
+    "company": "Orion Global Transport",
+    "title": "General Director",
+    "start_year": null,
+    "end_year": 2025,
+    "note": "'Most recently' before joining Fleet in June 2025; based in Paris."
+   },
+   {
+    "company": "Northern Marine Group",
+    "title": "Ship Management Director; General Manager, Gas Fleet",
+    "start_year": null,
+    "end_year": null,
+    "note": "Past role; responsible for a fleet of over 140 vessels and a 5,700-strong maritime workforce. Years not stated."
+   },
    {
     "company": "Fleet Management Limited",
     "title": "Product Director, Dry Bulk Fleet",
@@ -22480,9 +23268,9 @@
   "certifications": [],
   "india_connection": {
    "status": "unverified",
-   "evidence": "No nationality, Indian institute, Indian CoC or India office stated in the sources seen."
+   "evidence": "The appointment news states no Indian nationality, institute, certificate or India posting."
   },
-  "profile_summary": "Joined Fleet Management on 16 June 2025 as Product Director for the Dry Bulk Fleet in Hong Kong. Career spans sea-going and senior shore-based roles with a focus on technical operations, gas fleet management and organisational leadership. Not listed on the Executive Committee page seen, so current status should be re-checked.",
+  "profile_summary": "As of June 2025, joined Fleet Management on 16 June 2025 as Product Director for the Dry Bulk Fleet in Hong Kong. The announcement credits him with over three decades of sea-going and senior shore-based experience: most recently General Director of Orion Global Transport in Paris, and earlier Ship Management Director and General Manager of the Gas Fleet at Northern Marine Group, responsible for more than 140 vessels and a 5,700-strong workforce.",
   "linkedin_url": null,
   "sources": [
    {
@@ -22491,14 +23279,17 @@
     "accessed": "2026-12-14"
    }
   ],
-  "confidence": "medium",
+  "confidence": "high",
   "as_of": "2026-12-14",
   "id": "sean-mccormack-5a8ba023",
   "role_family": "Fleet / Technical Manager",
-  "experience_band": null,
+  "experience_band": "30+",
   "target_company": true,
   "based_in_india": false,
-  "previous_companies": [],
+  "previous_companies": [
+   "Northern Marine Group",
+   "Orion Global Transport"
+  ],
   "companies_in_bio": []
  },
  {
@@ -22564,29 +23355,47 @@
   "office_city": null,
   "office_country": null,
   "vessel_types": [],
-  "responsibility": null,
+  "responsibility": "Seafarer training with Fleet Management Training Institute / Fleet Personnel Department; speaks for Fleet on training, technology and seafarer wellbeing; mentors women cadets.",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": null,
+  "experience_note": "Former seafarer per company news (31 October 2025); rank and years at sea not stated.",
   "sea_rank": null,
-  "career_history": [],
+  "career_history": [
+   {
+    "company": "Fleet Management Limited",
+    "title": "Maritime trainer, Fleet Management Training Institute; Manager, Training",
+    "start_year": null,
+    "end_year": null,
+    "note": "'Manager, Training' in July 2025; 'Maritime trainer with Fleet Management Training Institute ... a former seafarer herself' in October 2025; 'Manager, Fleet Personnel Department' in February 2026."
+   }
+  ],
   "education": [],
   "certifications": [],
   "india_connection": {
-   "status": "unverified",
-   "evidence": null
+   "status": "likely",
+   "evidence": "Company news describes her as a trainer with Fleet Management Training Institute (which the company says is based in Navi Mumbai), representing Fleet at 'India's Day of the Seafarer celebration' (July 2025) and speaking at 'a National Marine Seminar in Mumbai' (February 2026). Her base is not stated outright; no nationality or institute stated."
   },
-  "profile_summary": "Named with the title “Manager, Training (Fleet Personnel Department)” in a news article on the company’s website dated February 2026. The title is as printed there and may have changed since.",
+  "profile_summary": "As of 2025-26, Manager, Training in Fleet Management's Fleet Personnel Department; the company describes her as 'a Maritime trainer with Fleet Management Training Institute, as well as being a former seafarer herself'. She represented Fleet at India's Day of the Seafarer celebration (2025), mentored cadets at the Maritime SheEO conference during India Maritime Week 2025 and spoke at a National Marine Seminar in Mumbai (early 2026).",
   "linkedin_url": null,
   "sources": [
+   {
+    "url": "https://www.fleetship.com/news/india-maritime-week-2025-future-proofing-the-maritime-workforce",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/news/fleet-out-and-about",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
    {
     "url": "https://www.fleetship.com/news/fleet-out-and-about-advancing-leadership-collaboration-and-progress-in-the-maritime-industry",
     "type": "company_website",
     "accessed": "2026-12-14"
    }
   ],
-  "confidence": "medium",
+  "confidence": "high",
   "as_of": "2026-12-14",
   "id": "shilpa-bali-ca9344bf",
   "role_family": "Crewing / Marine HR",
@@ -22638,13 +23447,59 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Simran Chahal",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Psychologist",
+  "department": "HR/Training",
+  "seniority": "Executive/Officer",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Seafarer mental-health and wellbeing sessions (stress, burnout, mental-health challenges and interpersonal dynamics onboard).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "Represented Fleet in person at a MASSA workshop in Mumbai (company news, 30 September 2025) and led sessions at officer seminars in Jaipur, Gurgaon and Chandigarh (company article, 30 September 2026). Her base office is not stated; no nationality or institute stated."
+  },
+  "profile_summary": "Named by Fleet Management as a psychologist: she represented the company at a MASSA psychological-safety workshop in Mumbai (September 2025) and, with clinical psychologist Divya Nair, led the wellbeing session on stress, burnout and mental health at the officer seminars in Jaipur, Gurgaon and Chandigarh (September 2026). Her exact title and office are not stated.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/insights/world-maritime-day-policy-to-practice-in-action-across-north-india",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/news/fleet-out-and-about-august---september",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "simran-chahal-02a1d5ac",
+  "role_family": "HR / Admin",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Somasundar Nair",
   "current_company": "Fleet Management Limited",
   "current_title": "Executive Director, Fleet Personnel Department",
   "department": "Crewing/Manning",
   "seniority": "C-suite/Director",
-  "office_city": null,
-  "office_country": null,
+  "office_city": "Hong Kong",
+  "office_country": "Hong Kong",
   "vessel_types": [
    "Oil Tanker",
    "Container"
@@ -22713,6 +23568,21 @@
    },
    {
     "url": "https://www.fleetship.com/news/fleet-management-strengthens-board-with-the-promotion-of-five-executives",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/insights/seatrade-crew-connect-the-challenge-is-no-longer-attracting-seafarers-it-is-keeping-them-ready",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/news/captain-deepti-singh-takes-command",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/news/fleet-management-promotes-captain-neelam-pandey",
     "type": "company_website",
     "accessed": "2026-12-14"
    }
@@ -23309,32 +24179,101 @@
   "office_city": null,
   "office_country": "Cyprus",
   "vessel_types": [],
-  "responsibility": null,
+  "responsibility": "Business development with European (Greek and Cypriot) shipowners; opened Fleet's Athens (Glyfada) office.",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": null,
+  "experience_note": "No experience figures stated. Whether he sits in Athens or Cyprus is not settled by the articles (Athens office opening in January 2025; 'Cyprus' in his title in July 2025).",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Fleet Management Limited",
+    "title": "General Manager, Business Development",
+    "start_year": 2024,
+    "end_year": null,
+    "note": "Joined in December 2024 to open the Athens (Glyfada) office."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Works from Fleet's Greece/Cyprus offices; no Indian nationality, institute, certificate or India posting is stated."
+  },
+  "profile_summary": "General Manager, Business Development at Fleet Management. Company news of January 2025 (spelling his name 'Yannis') says he joined in December 2024 to open the new Athens office in Glyfada and support European customers; he was styled 'General Manager, Business Development, Cyprus' in July 2025 and represented Fleet at Athens events (ABS MEPC 84 debrief, ESG Shipping Awards) and Oslo Ocean Days in 2026.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/news/fleet-management-limited-expands-its-footprint-in-japan-and-europe",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/news/fleet-out-and-about",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/news/fleet-out-and-about-meeting-sharing-and-learning-together",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/news/fleet-out-and-about-making-waves-across-maritime-hubs",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/news/fleet-out-and-about-recognising-and-developing-maritime-talent",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "yiannis-maroulis-c22ca1d9",
+  "role_family": "Commercial / Chartering",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Yonglong Zhu",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Technical Manager, Newbuilding",
+  "department": "Newbuilding/Projects",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Newbuilding supervision team (covers building supervision from planning to delivery and technical consultancy, per the article).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated.",
   "sea_rank": null,
   "career_history": [],
   "education": [],
   "certifications": [],
   "india_connection": {
    "status": "unverified",
-   "evidence": null
+   "evidence": "The article gives no office, nationality, institute or certificate of competency."
   },
-  "profile_summary": "Named with the title “General Manager, Business Development (Cyprus)” in a news article on the company’s website dated November 2026. The title is as printed there and may have changed since.",
+  "profile_summary": "As of December 2024, Technical Manager in Fleet Management's Newbuilding team; he was part of the delegation led by Kelly Huang that met the China Association of Plant Engineering Consultants (CAPEC) when Fleet received CAPEC's Class A supervision certificate. Office not stated; the title may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
-    "url": "https://www.fleetship.com/news/fleet-out-and-about-making-waves-across-maritime-hubs",
+    "url": "https://www.fleetship.com/news/fleet-awarded-highest-engineering-supervision-certification",
     "type": "company_website",
     "accessed": "2026-12-14"
    }
   ],
-  "confidence": "medium",
+  "confidence": "high",
   "as_of": "2026-12-14",
-  "id": "yiannis-maroulis-c22ca1d9",
-  "role_family": "Commercial / Chartering",
+  "id": "yonglong-zhu-3d8c7a81",
+  "role_family": "Newbuilding / Projects / Dry-dock",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -25622,7 +26561,7 @@
   "certifications": [],
   "india_connection": {
    "status": "confirmed",
-   "evidence": "Scorpio profile 'Yatin Khamkar: Leading With Trust' describes him as Mumbai-born and pictures him at the Mumbai office."
+   "evidence": "Scorpio profile 'Yatin Khamkar: Leading With Trust' describes him as from Mumbai and pictures him at the Mumbai office."
   },
   "profile_summary": "Joined Scorpio Marine Management in May 2010 as Crew Manager and was promoted to Deputy General Manager of Crewing in January 2025; more than 16 years with the company.",
   "linkedin_url": null,
@@ -27931,7 +28870,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Born in Myanmar, Win has an M.Sc in Maritime Studies from Singapore’s Nanyang Technological University, and is now Synergy’s Managing Director and Head – Ship Management. Having begun his career in a shipyard, for 11 years he sailed on chemical tankers as a marine engineer, then in 2006 he joined Cosmic Ship Management, the predecessor of Synergy Marine Pvt Ltd.",
+  "profile_summary": "Win has an M.Sc in Maritime Studies from Singapore’s Nanyang Technological University, and is now Synergy’s Managing Director and Head – Ship Management. Having begun his career in a shipyard, for 11 years he sailed on chemical tankers as a marine engineer, then in 2006 he joined Cosmic Ship Management, the predecessor of Synergy Marine Pvt Ltd.",
   "linkedin_url": null,
   "sources": [
    {

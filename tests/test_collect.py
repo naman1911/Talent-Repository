@@ -158,3 +158,15 @@ def test_mine_mentions_marks_own_staff_and_leaves_guests_for_review():
     assert found["Kiran Shah"] == ("Senior Vessel Manager", True)
     assert "Sakshi Sahu" not in found
     assert found["Capt. Vinayak Mohla"][1] is True
+
+
+def test_india_evidence_needs_whole_words():
+    from talent_repo.collect import _INDIA_EVIDENCE
+    assert not _INDIA_EVIDENCE.search("he looks forward to shared goals with industry partners")
+    assert _INDIA_EVIDENCE.search("graduated from T.S. Chanakya and later worked in Goa")
+
+
+def test_summary_leaves_out_place_of_birth():
+    from talent_repo.bio import professional_summary
+    text = professional_summary("Born in Myanmar, Win has an M.Sc in Maritime Studies. He was born in 1970. He leads the fleet team.")
+    assert text == "Win has an M.Sc in Maritime Studies. He leads the fleet team."

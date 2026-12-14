@@ -62,7 +62,7 @@ _INDIA_EVIDENCE = re.compile(
     r"\b(DMET|MERI\b|Marine Engineering (?:and )?Research Institute|T\.?S\.? ?(?:Chanakya|Rajendra|Dufferin|Jawahar)|"
     r"LBS College|Indian Maritime University|\bIMU\b|Tolani|IIT\b|IIM\b|Indian Navy|Indian national|"
     r"(?:University|College) of (?:Mumbai|Madras|Delhi|Calcutta|Kerala|Pune)|"
-    r"Mumbai|Chennai|Kochi|Cochin|Kolkata|Delhi|Pune|Bangalore|Hyderabad|Visakhapatnam|Goa|Kerala|\bIndia\b)", re.I)
+    r"Mumbai|Chennai|Kochi|Cochin|Kolkata|Delhi|Pune|Bangalore|Hyderabad|Visakhapatnam|Goa|Kerala|\bIndia\b)\b", re.I)
 
 
 class Blocked(Exception):

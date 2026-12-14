@@ -1,11 +1,11 @@
 # Build report
 
-Built on 2026-12-14. **680 people** from 944 input records (249 merged as duplicates, 15 rejected, 0 suppressed).
+Built on 2026-12-14. **693 people** from 973 input records (265 merged as duplicates, 15 rejected, 0 suppressed).
 
 ## Coverage
 
-- With total experience in years: 93
-- With career history: 283
+- With total experience in years: 97
+- With career history: 289
 - With a public LinkedIn URL: 113
 
 ## By company
@@ -15,8 +15,8 @@ Built on 2026-12-14. **680 people** from 944 input records (249 merged as duplic
 | Anglo-Eastern | 152 |
 | Executive Ship Management | 149 |
 | Synergy Marine Group | 131 |
+| Fleet Management Limited | 81 |
 | Bernhard Schulte Shipmanagement | 74 |
-| Fleet Management Limited | 68 |
 | TORM | 20 |
 | OSM Thome | 15 |
 | Wallem Group | 15 |
@@ -38,18 +38,18 @@ Built on 2026-12-14. **680 people** from 944 input records (249 merged as duplic
 
 | Role family | People |
 |---|---:|
-| Fleet / Technical Manager | 127 |
+| Fleet / Technical Manager | 130 |
 | Leadership | 99 |
 | Crewing / Marine HR | 98 |
 | HSEQ / DPA | 78 |
 | Technical Superintendent / Vessel Manager | 55 |
 | Marine Superintendent / Manager | 50 |
-| Training | 44 |
-| Operations | 27 |
-| HR / Admin | 18 |
-| Other | 16 |
+| Training | 49 |
+| Operations | 28 |
+| HR / Admin | 21 |
+| Other | 15 |
+| Newbuilding / Projects / Dry-dock | 15 |
 | Commercial / Chartering | 15 |
-| Newbuilding / Projects / Dry-dock | 13 |
 | Finance / Accounts | 10 |
 | Purchasing / Procurement | 8 |
 | Vetting | 7 |
@@ -61,10 +61,10 @@ Built on 2026-12-14. **680 people** from 944 input records (249 merged as duplic
 
 | Country | People |
 |---|---:|
-| Unknown | 288 |
-| India | 230 |
+| Unknown | 294 |
+| India | 235 |
 | Singapore | 61 |
-| Hong Kong | 34 |
+| Hong Kong | 36 |
 | Philippines | 9 |
 | Cyprus | 9 |
 | Indonesia | 8 |
@@ -87,10 +87,10 @@ Built on 2026-12-14. **680 people** from 944 input records (249 merged as duplic
 
 | City | People |
 |---|---:|
-| Unknown | 349 |
-| Mumbai | 109 |
+| Unknown | 355 |
+| Mumbai | 112 |
 | Singapore | 61 |
-| Hong Kong | 34 |
+| Hong Kong | 36 |
 | Chennai | 33 |
 | Kochi | 18 |
 | Lonavala | 14 |
@@ -99,8 +99,8 @@ Built on 2026-12-14. **680 people** from 944 input records (249 merged as duplic
 | Pune | 7 |
 | Dubai | 6 |
 | Limassol | 4 |
+| Navi Mumbai | 4 |
 | Kolkata | 3 |
-| Navi Mumbai | 3 |
 | Copenhagen | 3 |
 | Glasgow | 2 |
 | Athens | 2 |
@@ -127,17 +127,17 @@ Built on 2026-12-14. **680 people** from 944 input records (249 merged as duplic
 
 | India connection | People |
 |---|---:|
-| unverified | 394 |
-| confirmed | 222 |
-| likely | 64 |
+| unverified | 396 |
+| confirmed | 224 |
+| likely | 73 |
 
 ## By confidence
 
 | Confidence | People |
 |---|---:|
-| high | 354 |
-| medium | 181 |
-| low | 145 |
+| high | 374 |
+| medium | 175 |
+| low | 144 |
 
 ## Input files
 
@@ -156,6 +156,7 @@ Built on 2026-12-14. **680 people** from 944 input records (249 merged as duplic
 | raw/r2_synergy.json | 17 |
 | raw/r2_torm_vgroup_osmthome.json | 24 |
 | raw/r3_bsm_articles.json | 13 |
+| raw/r3_fleet_articles.json | 29 |
 | raw/r3_synergy_articles.json | 14 |
 | raw/site_anglo_eastern.json | 10 |
 | raw/site_anglo_eastern_magazine.json | 49 |
