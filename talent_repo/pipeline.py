@@ -67,6 +67,68 @@ def _dedupe_key(record: dict) -> tuple:
     return (record["current_company"], key)
 
 
+# Employers that bios mention but that are not target companies in data/companies.json.
+_OTHER_EMPLOYERS = {
+    "The Great Eastern Shipping Company": ["Great Eastern Shipping", "GE Shipping", "GESCO"],
+    "Shipping Corporation of India": ["Shipping Corporation of India", "SCI"],
+    "Maersk": ["Maersk", "A.P. Moller"],
+    "Chevron Shipping": ["Chevron Shipping"],
+    "MISC": ["MISC", "AET Tankers"],
+    "Barber Ship Management": ["Barber Ship Management", "Barber International"],
+    "Teekay": ["Teekay"],
+    "BW Group": ["BW Group", "BW Fleet Management", "BW LPG", "BW Shipping"],
+    "Hafnia": ["Hafnia"],
+    "Univan": ["Univan"],
+    "Mitsui O.S.K. Lines": ["Mitsui O.S.K.", "Mitsui OSK"],
+    "Essar Shipping": ["Essar Shipping"],
+    "Varun Shipping": ["Varun Shipping"],
+    "Mercator": ["Mercator Lines"],
+    "Tolani Shipping": ["Tolani Shipping"],
+    "Chellaram": ["Chellaram"],
+    "Dynacom": ["Dynacom"],
+    "Stolt": ["Stolt Tankers", "Stolt-Nielsen"],
+    "Odfjell": ["Odfjell"],
+    "Shell": ["Shell Shipping", "Shell International", "STASCO"],
+    "Indian Navy": ["Indian Navy"],
+}
+
+
+def _mention_pattern(alias: str) -> re.Pattern:
+    # Case-sensitive: "fleet management" in running text is not the company.
+    body = r"[\s-]+".join(re.escape(part) for part in re.split(r"[\s-]+", alias))
+    return re.compile(rf"(?<![A-Za-z]){body}(?![A-Za-z])")
+
+
+_GENERIC_ALIASES = {"Fleet Management", "Fleet", "Executive", "Elegant", "Columbia"}
+
+
+def companies_in_bio(record: dict, registry: CompanyRegistry) -> list[str]:
+    """Other employers the record's own text names (summary, experience note, career notes).
+
+    A mention is not proof of employment - a bio may name a client - so this is
+    kept apart from previous_companies, which comes from stated career history.
+    """
+    text = " ".join(filter(None, [
+        record.get("profile_summary"), record.get("experience_note"), record.get("responsibility"),
+        *[job.get("note") for job in record["career_history"]],
+        *[job.get("title") for job in record["career_history"]],
+    ]))
+    names = {company["name"]: [company["name"], *company.get("aliases", [])] for company in registry.companies}
+    names.update(_OTHER_EMPLOYERS)
+    # Blank out the current employer's own names first, so a joint venture such
+    # as "MOL Synergy" is not read as a mention of the partner.
+    for alias in sorted(names.get(record["current_company"], []), key=len, reverse=True):
+        text = _mention_pattern(alias).sub(" ", text)
+    found = set()
+    for company, aliases in names.items():
+        if company == record["current_company"] or company in record["previous_companies"]:
+            continue
+        if any(len(alias) >= 3 and alias not in _GENERIC_ALIASES and _mention_pattern(alias).search(text)
+               for alias in aliases):
+            found.add(company)
+    return sorted(found)
+
+
 def _load_aliases(path: Path, registry: CompanyRegistry) -> dict[tuple[str, str], str]:
     """Reviewed "these two spellings are one person" decisions.
 
@@ -155,6 +217,7 @@ def build(raw_dir: Path = RAW_DIR, imports_dir: Path = IMPORTS_DIR,
             job["company"] for job in record["career_history"]
             if job.get("company") and job["company"] != record["current_company"]
         })
+        record["companies_in_bio"] = companies_in_bio(record, registry)
         result.people.append(record)
 
     # Keep ids unique even if two distinct people collide.

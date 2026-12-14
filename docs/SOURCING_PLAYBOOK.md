@@ -15,6 +15,12 @@ python -m talent_repo collect
 python -m talent_repo build
 ```
 
+Reading every source in one go takes about an hour, because the collector
+waits between requests to each site. Pages already read are kept in
+`data/snapshots/`, so a re-run of one source (`python -m talent_repo collect
+fleet`) is quick. Run it from an environment whose network allows the company
+sites; the build itself needs no network.
+
 | Collector | Reads | Yields |
 |---|---|---|
 | `synergy` | "Meet the team" pages for 11 countries | ~100 people with bios: fleet, technical and marine managers, DPAs, crewing, training |

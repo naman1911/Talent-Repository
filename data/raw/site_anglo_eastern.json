@@ -206,7 +206,7 @@
  {
   "full_name": "Vinay Singh",
   "current_company": "Anglo-Eastern",
-  "current_title": "Group Managing Director - Marine HR",
+  "current_title": "Group Managing Director, Marine HR",
   "department": "Crewing/Manning",
   "seniority": "C-suite/Director",
   "office_city": null,
@@ -225,7 +225,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Listed as Group Managing Director - Marine HR on the company's website.",
+  "profile_summary": "Listed as Group Managing Director, Marine HR on the company's website.",
   "linkedin_url": null,
   "sources": [
    {
@@ -235,16 +235,17 @@
    }
   ],
   "confidence": "high",
-  "as_of": "2026-12-14"
+  "as_of": "2026-12-14",
+  "keep": true
  },
  {
   "full_name": "Vikrant Malhotra",
   "current_company": "Anglo-Eastern",
-  "current_title": "Group Managing Director - QHSE",
+  "current_title": "Group Managing Director, QHSE",
   "department": "Marine/HSEQ",
   "seniority": "C-suite/Director",
-  "office_city": null,
-  "office_country": null,
+  "office_city": "Hong Kong",
+  "office_country": "Hong Kong",
   "vessel_types": [],
   "responsibility": null,
   "total_experience_years": null,
@@ -259,7 +260,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Listed as Group Managing Director - QHSE on the company's website.",
+  "profile_summary": "Listed as Group Managing Director, QHSE on the company's website.",
   "linkedin_url": null,
   "sources": [
    {
@@ -269,12 +270,13 @@
    }
   ],
   "confidence": "high",
-  "as_of": "2026-12-14"
+  "as_of": "2026-12-14",
+  "keep": true
  },
  {
   "full_name": "Swapnodeep Mondal",
   "current_company": "Anglo-Eastern",
-  "current_title": "Group Managing Director - Operations & Shared Services",
+  "current_title": "Group Managing Director, Operations and Shared Services",
   "department": "Operations",
   "seniority": "C-suite/Director",
   "office_city": null,
@@ -293,7 +295,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Listed as Group Managing Director - Operations & Shared Services on the company's website.",
+  "profile_summary": "Listed as Group Managing Director, Operations and Shared Services on the company's website.",
   "linkedin_url": null,
   "sources": [
    {
@@ -303,7 +305,8 @@
    }
   ],
   "confidence": "high",
-  "as_of": "2026-12-14"
+  "as_of": "2026-12-14",
+  "keep": true
  },
  {
   "full_name": "Dilip Swarup",

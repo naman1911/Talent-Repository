@@ -1,6 +1,6 @@
 # Build report
 
-Built on 2026-12-14. **471 people** from 626 input records (140 merged as duplicates, 15 rejected, 0 suppressed).
+Built on 2026-12-14. **471 people** from 628 input records (142 merged as duplicates, 15 rejected, 0 suppressed).
 
 ## Coverage
 
@@ -142,8 +142,8 @@ Built on 2026-12-14. **471 people** from 626 input records (140 merged as duplic
 | raw/fleet_management.json | 29 |
 | raw/other_managers.json | 21 |
 | raw/site_anglo_eastern.json | 10 |
-| raw/site_anglo_eastern_magazine.json | 48 |
-| raw/site_anglo_eastern_news.json | 53 |
+| raw/site_anglo_eastern_magazine.json | 49 |
+| raw/site_anglo_eastern_news.json | 54 |
 | raw/site_bsm.json | 22 |
 | raw/site_bsm_news.json | 27 |
 | raw/site_esm.json | 12 |

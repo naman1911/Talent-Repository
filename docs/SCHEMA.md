@@ -30,6 +30,18 @@ Every person in the repository is one JSON object. Files under `data/raw/` and
 | `confidence` | enum | `high` (company page / press release), `medium` (single secondary source), `low` (snippet only, may be stale). |
 | `as_of` | string | ISO date the record was last checked. |
 
+## Fields added by the build
+
+`python -m talent_repo build` adds these to each exported record; they are
+never typed in by hand.
+
+| Field | Meaning |
+|---|---|
+| `role_family` | Coarse grouping of the title (technical, marine/HSEQ, crewing, …). |
+| `previous_companies` | Employers from `career_history` other than the current one. |
+| `companies_in_bio` | Other shipping companies the record's own text names (summary, experience note, career notes). A mention is **not** proof of employment — a bio can name a client or a pool partner — so read the summary before relying on it. |
+| `possible_duplicates` | Other records that may be the same person under a different spelling. |
+
 ## What is deliberately *not* collected
 
 Personal phone numbers, personal e-mail addresses, home addresses, date of

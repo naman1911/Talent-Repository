@@ -221,3 +221,23 @@ def test_same_lone_name_and_title_folds_when_one_source_lacks_the_office(tmp_pat
     result = pipeline.build(raw, imports, tmp_path / "none.json", REGISTRY, tmp_path / "none2.json")
     assert sorted((p["current_title"], p["office_city"]) for p in result.people) == [
         ("Director, Technical", "Singapore"), ("Fleet Manager", None)]
+
+
+def test_companies_named_in_bio_are_listed_apart_from_career_history():
+    from talent_repo.pipeline import companies_in_bio
+    registry = CompanyRegistry.load()
+    record, _ = clean_record({
+        "full_name": "Test Person",
+        "current_company": "Synergy Marine Group",
+        "current_title": "Technical Superintendent",
+        "profile_summary": "Joined MOL Synergy in 2020 after shore roles at Great Eastern Shipping and Maersk. "
+                           "Earlier in fleet management for a tanker owner.",
+        "sources": [{"type": "company_website", "url": "https://example.com/team", "accessed": "2026-12-01"}],
+    })
+    record["current_company"] = registry.canonical(record["current_company"])
+    record["previous_companies"] = ["Maersk"]
+    found = companies_in_bio(record, registry)
+    assert "The Great Eastern Shipping Company" in found
+    assert "MOL" not in found                       # part of the current employer's own name
+    assert "Maersk" not in found                    # already in the stated career history
+    assert "Fleet Management Limited" not in found  # "fleet management" as plain words

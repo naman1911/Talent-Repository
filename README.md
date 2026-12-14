@@ -26,6 +26,7 @@ python -m talent_repo search --role "technical sup" --vessel LNG --india confirm
 
 ```bash
 python -m talent_repo search --company Synergy --city Chennai --min-exp 15
+python -m talent_repo search --worked-at "great eastern"   # career history or named in bio
 ```
 
 ```bash

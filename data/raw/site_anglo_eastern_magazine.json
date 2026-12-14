@@ -1326,6 +1326,40 @@
   "as_of": "2026-12-14"
  },
  {
+  "full_name": "Carsten Ostenfeldt",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Chief Operating Officer",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Chief Operating Officer” in the company’s own publication of Jun 2025. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2025/05/ae-leadership-june-2025.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14"
+ },
+ {
   "full_name": "Dietmar Wertanzl",
   "current_company": "Anglo-Eastern",
   "current_title": "President & CEO, Anglo-Eastern Leisure Management",

@@ -272,6 +272,40 @@
   "as_of": "2026-12-14"
  },
  {
+  "full_name": "Carsten Ostenfeldt",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Chief Operating Officer",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Chief Operating Officer” in a news article on the company’s website dated April 2025. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.angloeastern.com/news-and-insights/man-energy-solutions-and-anglo-eastern-launch-me-gi-training-facility-in-mumbai/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14"
+ },
+ {
   "full_name": "Ajay Hazari",
   "current_company": "Anglo-Eastern",
   "current_title": "Chief Risk Officer",

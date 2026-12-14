@@ -160,7 +160,7 @@ def extract_title(bio: str, name: str = "") -> str | None:
     return sorted(candidates)[0][1]
 
 
-def professional_summary(bio: str, limit: int = 420) -> str:
+def professional_summary(bio: str, limit: int = 1500) -> str:
     """The bio minus sentences about hobbies and family, trimmed to a few sentences."""
     sentences = re.split(r"(?<=[.!?])\s+(?=[A-Z“\"])", bio.strip())
     kept = [s for s in sentences if not _PERSONAL.search(s)]

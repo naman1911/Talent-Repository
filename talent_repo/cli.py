@@ -64,7 +64,8 @@ def _matches(person: dict, args) -> bool:
         return False
     if args.min_exp is not None and (person["total_experience_years"] or 0) < args.min_exp:
         return False
-    if args.worked_at and not any(contains(c, args.worked_at) for c in person["previous_companies"]):
+    past = person["previous_companies"] + person.get("companies_in_bio", [])
+    if args.worked_at and not any(contains(c, args.worked_at) for c in past):
         return False
     if args.text:
         blob = json.dumps(person, ensure_ascii=False).lower()
@@ -153,7 +154,7 @@ def main(argv=None) -> int:
     search.add_argument("--country")
     search.add_argument("--india", help="comma list of confirmed,likely,unverified")
     search.add_argument("--min-exp", type=float, help="minimum total experience in years")
-    search.add_argument("--worked-at", help="previous employer contains this text")
+    search.add_argument("--worked-at", help="past employer (career history, or named in the bio) contains this text")
     search.add_argument("--json", action="store_true")
     search.set_defaults(func=_cmd_search)
 

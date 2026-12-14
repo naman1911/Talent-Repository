@@ -30,6 +30,7 @@ FLAT_COLUMNS = [
     ("experience_note", "Experience note"),
     ("sea_rank", "Sea rank"),
     ("previous_companies", "Previous companies"),
+    ("companies_in_bio", "Other companies named in bio"),
     ("career_history", "Career history"),
     ("education", "Education"),
     ("certifications", "Certifications"),
@@ -69,6 +70,7 @@ def flatten(person: dict) -> dict:
     row = dict(person)
     row["vessel_types"] = "; ".join(person["vessel_types"])
     row["previous_companies"] = "; ".join(person["previous_companies"])
+    row["companies_in_bio"] = "; ".join(person.get("companies_in_bio", []))
     row["career_history"] = career_text(person)
     row["education"] = "; ".join(person["education"])
     row["certifications"] = "; ".join(person["certifications"])

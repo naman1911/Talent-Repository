@@ -91,7 +91,7 @@ footer { color: var(--text-2); font-size: 12px; margin-top: 14px; }
     <label>India connection <select id="f-india"></select></label>
     <label>Confidence <select id="f-confidence"></select></label>
     <label>Min. total experience (yrs) <input id="f-exp" type="number" min="0" max="60" placeholder="any"></label>
-    <label>Previously worked at <input id="f-prev" type="search" placeholder="company name"></label>
+    <label>Past employer (history or bio) <input id="f-prev" type="search" placeholder="e.g. Great Eastern"></label>
     <div class="actions"><button id="reset" type="button">Reset</button><button id="export" type="button">Export CSV</button></div>
   </section>
 
@@ -182,7 +182,7 @@ function filtered() {
       if (want && !getter(p).includes(want)) return false;
     }
     if (!Number.isNaN(minExp) && !((p.total_experience_years ?? -1) >= minExp)) return false;
-    if (prev && !p.previous_companies.some((c) => c.toLowerCase().includes(prev))) return false;
+    if (prev && ![...p.previous_companies, ...(p.companies_in_bio || [])].some((c) => c.toLowerCase().includes(prev))) return false;
     return words.every((w) => p._blob.includes(w));
   });
 }
@@ -275,6 +275,7 @@ function showDetail(p) {
       ${field("Sea experience", p.sea_experience_years != null ? p.sea_experience_years + " years" : "")}
       ${field("Shore experience", p.shore_experience_years != null ? p.shore_experience_years + " years" : "")}
       ${field("Experience note", p.experience_note)}${field("Sea rank", p.sea_rank)}
+      ${field("Other companies named in bio", (p.companies_in_bio || []).join("; "))}
       ${field("India connection", p.india_connection.status + (p.india_connection.evidence ? " — " + p.india_connection.evidence : ""))}
       ${field("Confidence", p.confidence)}${field("Last checked", p.as_of)}
     </dl>
@@ -294,6 +295,7 @@ $("export").addEventListener("click", () => {
     ["City", (p) => p.office_city], ["Country", (p) => p.office_country], ["Vessel types", (p) => p.vessel_types.join("; ")],
     ["Work profile", (p) => p.responsibility], ["Total exp (yrs)", (p) => p.total_experience_years],
     ["Sea rank", (p) => p.sea_rank], ["Previous companies", (p) => p.previous_companies.join("; ")],
+    ["Other companies named in bio", (p) => (p.companies_in_bio || []).join("; ")],
     ["India connection", (p) => p.india_connection.status], ["Summary", (p) => p.profile_summary],
     ["LinkedIn", (p) => p.linkedin_url], ["Sources", (p) => p.sources.map((s) => s.url).join(" ; ")],
     ["Confidence", (p) => p.confidence], ["As of", (p) => p.as_of]];
