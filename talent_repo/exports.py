@@ -257,7 +257,8 @@ def write_report(result: BuildResult, path: Path) -> None:
 
     if result.possible_duplicates:
         lines.extend(["## Possible duplicates to review", "",
-                      "Same company and city, where one record has only a first name.", ""])
+                      "Same company, where one record has only a first name or the names differ only by a middle "
+                      "name or word order. If they are one person, add the pair to `data/aliases.json` and rebuild.", ""])
         lines.extend(f"- {company}: **{a}** vs **{b}**" for company, a, b in result.possible_duplicates)
         lines.append("")
     if result.cross_company:

@@ -24,6 +24,7 @@ ROOT = Path(__file__).resolve().parent.parent
 RAW_DIR = ROOT / "data" / "raw"
 IMPORTS_DIR = ROOT / "data" / "imports"
 SUPPRESSIONS_FILE = ROOT / "data" / "suppressions.json"
+ALIASES_FILE = ROOT / "data" / "aliases.json"
 EXPORTS_DIR = ROOT / "exports"
 
 
@@ -66,6 +67,23 @@ def _dedupe_key(record: dict) -> tuple:
     return (record["current_company"], key)
 
 
+def _load_aliases(path: Path, registry: CompanyRegistry) -> dict[tuple[str, str], str]:
+    """Reviewed "these two spellings are one person" decisions.
+
+    data/aliases.json maps "<company>|<name as it appears>" to the name the
+    record should be filed under, so both inputs merge into one person.
+    """
+    if not path.exists():
+        return {}
+    aliases = {}
+    for key, target in json.loads(path.read_text(encoding="utf-8")).items():
+        if key.startswith("_"):
+            continue
+        company, _, name = key.rpartition("|")
+        aliases[(registry.canonical(company), name_key(name))] = target
+    return aliases
+
+
 def _load_suppressions(path: Path) -> set[tuple[str, str]]:
     if not path.exists():
         return set()
@@ -74,9 +92,11 @@ def _load_suppressions(path: Path) -> set[tuple[str, str]]:
 
 
 def build(raw_dir: Path = RAW_DIR, imports_dir: Path = IMPORTS_DIR,
-          suppressions_file: Path = SUPPRESSIONS_FILE, registry: CompanyRegistry | None = None) -> BuildResult:
+          suppressions_file: Path = SUPPRESSIONS_FILE, registry: CompanyRegistry | None = None,
+          aliases_file: Path = ALIASES_FILE) -> BuildResult:
     registry = registry or CompanyRegistry.load()
     suppressions = _load_suppressions(suppressions_file)
+    aliases = _load_aliases(aliases_file, registry)
     result = BuildResult(people=[])
     by_key: dict[tuple, dict] = {}
 
@@ -91,6 +111,9 @@ def build(raw_dir: Path = RAW_DIR, imports_dir: Path = IMPORTS_DIR,
         for job in record["career_history"]:
             job["company"] = registry.canonical(job["company"])
 
+        alias = aliases.get((record["current_company"], name_key(record["full_name"])))
+        if alias:
+            record["full_name"] = alias
         key = name_key(record["full_name"])
         if not key:
             result.rejected.append((origin, f"{record['full_name']!r}: name has no letters"))
@@ -174,6 +197,21 @@ def _fold_first_name_records(by_key: dict[tuple, dict]) -> int:
             by_key[full_key] = merge_records(full, single)
             del by_key[key]
             folded += 1
+
+    # The same lone name with the same title, where one source gives the
+    # office and the other does not, is one person seen twice.
+    singles = defaultdict(list)
+    for key, record in by_key.items():
+        if " " not in name_key(record["full_name"]) and _title_key(record["current_title"]):
+            singles[(record["current_company"], name_key(record["full_name"]),
+                     _title_key(record["current_title"]))].append(key)
+    for keys in singles.values():
+        cities = {(by_key[k].get("office_city") or "") for k in keys}
+        if len(keys) == 2 and "" in cities:
+            placed, unplaced = sorted(keys, key=lambda k: not by_key[k].get("office_city"))
+            by_key[placed] = merge_records(by_key[placed], by_key[unplaced])
+            del by_key[unplaced]
+            folded += 1
     return folded
 
 
@@ -195,6 +233,15 @@ def _flag_possible_duplicates(result: BuildResult) -> None:
                 same_city = (single.get("office_city") or "").lower() == (full.get("office_city") or "").lower()
                 if name_key(full["full_name"]).split()[0] == first and same_city:
                     result.possible_duplicates.append((company, single["full_name"], full["full_name"]))
+
+        # Full names that share a company and differ only by word order or by
+        # a middle name ("Niladri Pal" / "Niladri Shekhar Pal").
+        tokens = [(r, {t for t in name_key(r["full_name"]).split() if len(t) > 1}) for r in fulls]
+        for i, (a, a_tokens) in enumerate(tokens):
+            for b, b_tokens in tokens[i + 1:]:
+                common = a_tokens & b_tokens
+                if len(common) >= 2 and common in (a_tokens, b_tokens):
+                    result.possible_duplicates.append((company, a["full_name"], b["full_name"]))
 
     result.cross_company = sorted((name, sorted(companies)) for name, companies in by_name.items() if len(companies) > 1)
 

@@ -146,7 +146,7 @@ def _clean_str(value):
 def _clean_title(value):
     """Titles like "Not stated in source (...)" are placeholders, not titles."""
     text = _clean_str(value)
-    if text and re.match(r"(?i)^(not (stated|shown|known|available)|unknown|n/?a|none|title (not|un))", text):
+    if text and re.match(r"(?i)^(not (stated|shown|known|available)|unknown\b|n/?a$|none$|title (not|un))", text):
         return None
     return text
 
@@ -257,6 +257,9 @@ def clean_record(raw: dict) -> tuple[dict, list[str]]:
         warnings.append(f"dropped forbidden fields: {', '.join(forbidden)}")
 
     name = _clean_str(raw.get("full_name"))
+    if name:
+        # "Capt." and "Dr." say something about the person; "Mr./Ms." do not.
+        name = re.sub(r"^(?:Mr|Ms|Mrs|Miss|Shri|Smt)\.?\s+(?=\S)", "", name)
     company = _clean_str(raw.get("current_company"))
     if not name:
         raise ValidationError("missing full_name")

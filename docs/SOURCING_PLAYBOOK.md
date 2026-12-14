@@ -4,18 +4,58 @@ How the repository is filled, in order of data quality.
 
 ## 1. Company-published pages (best)
 
-Team pages, leadership pages, press releases and in-house magazines name
-office staff with titles and often short bios. Known rich sources:
+Team pages, leadership pages and in-house newsletters name office staff with
+titles and often short bios. The collector reads them directly:
+
+```bash
+python -m talent_repo collect
+```
+
+```bash
+python -m talent_repo build
+```
+
+| Collector | Reads | Yields |
+|---|---|---|
+| `synergy` | "Meet the team" pages for 11 countries | ~100 people with bios: fleet, technical and marine managers, DPAs, crewing, training |
+| `bsm` | "Our management" page | Board, group directors, managing directors of each ship management centre |
+| `anglo_eastern` | "Leadership" page | Executive committee: name and position only |
+| `esm` | "About us" department pages | Directors of technical, marine assurance, vetting, HR and crew |
+| `esm_newsletters` | Monthly newsletter PDFs, last 24 months | Office staff named in bylines and captions with a shore title |
+
+How it behaves (`talent_repo/collect.py`):
+
+- It announces itself as a script, obeys `robots.txt` and waits between requests.
+- A page that answers with a bot check, a login wall or an error is reported
+  as *blocked* and skipped. Nothing tries to get past it. At the time of
+  writing `torm.com`, `osmthome.com` and `vgrouplimited.com` answer this way,
+  and `fleetship.com/leadership` is rendered by JavaScript and has no people
+  in its HTML.
+- It never fetches LinkedIn.
+- Bios are parsed only for what they state (years, joining year, vessel
+  types, rank). Sentences about hobbies and family are left out.
+- `data/collect_overrides.json` holds reviewed corrections, keyed
+  `"<company>|<name as printed>"`: a title the prose parser got wrong, a
+  department, or `{"skip": true}`. Titles ending "(as described)" are role
+  descriptions taken from the bio where the page prints no title.
+  Add `@<country>` to the key to target one listing of a person who appears
+  on two pages.
+- Newsletter mining is deliberately narrow: it keeps a name only when a shore
+  title is attached to it by a byline, brackets or a comma. Review the output
+  after each run — guests from other companies and columns that run together
+  in the PDF still slip through — and record each correction in the overrides
+  file so it survives the next run.
+
+To add a company, write an extractor that turns its page into `Card`s and
+register it in `SITES`. Sources worth adding next:
 
 | Company | Source |
 |---|---|
-| Synergy Marine Group | "Meet the team" pages per office (`/about/meet-the-team/<office>/`): India, Chennai, Mumbai, Pune, Cochin, Singapore, Dubai, Philippines, Indonesia, Saudi Arabia, Germany, Copenhagen, USA, Hong Kong; "Fog Horn" newsletter |
-| Fleet Management | `fleetship.com` Board, Executive Committee, `/leaderships/*`, `/careers/people/*`; Fleet News PDFs at `training.fleetship.com/fleetnews/` |
-| BSM | Location pages per ship management centre; "BSM Highlights" magazine |
-| Executive Ship Management | "About Us" team pages; monthly newsletter PDFs `executiveship.com/newsletter_pdf/<mon><yy>.pdf`; "Samundra Spirit" |
-| Anglo-Eastern | "LeaderShip" quarterly magazine PDFs (`assets.angloeastern.com`); AEMA faculty pages (`aema.edu.in`) |
-| TORM | Annual report management pages; careers stories |
-| Scorpio | "Meet our Shorestaff" posts |
+| Fleet Management | Fleet News PDFs at `training.fleetship.com/fleetnews/`; `/careers/people/*` stories |
+| BSM | "BSM Highlights" magazine; location pages per ship management centre |
+| Executive Ship Management | "Samundra Spirit" magazine; newsletter issues before the last 24 months |
+| Anglo-Eastern | "LeaderShip" quarterly PDFs (`assets.angloeastern.com`); AEMA faculty pages |
+| Scorpio | "Meet the team" posts |
 | MOL | "Hello MOLMI" newsletter |
 | Wallem / OSM Thome | "True North" and Thome newsletters |
 

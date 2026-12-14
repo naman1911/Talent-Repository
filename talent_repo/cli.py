@@ -1,4 +1,4 @@
-"""Command line: python -m talent_repo <build|validate|stats|search|show>."""
+"""Command line: python -m talent_repo <build|validate|stats|search|show|collect|sql>."""
 
 from __future__ import annotations
 
@@ -97,6 +97,24 @@ def _cmd_show(args) -> int:
     return 1
 
 
+def _cmd_collect(args) -> int:
+    from . import collect
+
+    sites = args.sites or list(collect.SITES)
+    unknown = [site for site in sites if site not in collect.SITES]
+    if unknown:
+        print(f"Unknown site(s): {', '.join(unknown)}. Known: {', '.join(collect.SITES)}", file=sys.stderr)
+        return 1
+    fetcher = collect.Fetcher()
+    for site in sites:
+        print(f"{site}:")
+        path = collect.collect(site, fetcher)
+        if path:
+            print(f"  wrote {path}")
+    print("Now run: python -m talent_repo build")
+    return 0
+
+
 def _cmd_sql(args) -> int:
     db_path = Path(args.db)
     if not db_path.exists():
@@ -142,6 +160,10 @@ def main(argv=None) -> int:
     show = sub.add_parser("show", help="print one full record by id or name")
     show.add_argument("id")
     show.set_defaults(func=_cmd_show)
+
+    collect = sub.add_parser("collect", help="re-read company team pages into data/raw/site_<name>.json")
+    collect.add_argument("sites", nargs="*", help="site names (default: all configured)")
+    collect.set_defaults(func=_cmd_collect)
 
     sql = sub.add_parser("sql", help="run a read-only SQL query against exports/talent.db")
     sql.add_argument("query")

@@ -1,0 +1,531 @@
+"""Collect staff listings from company websites into research batches.
+
+Rules this collector keeps to:
+
+* It reads only pages the company itself publishes about its staff.
+* It identifies itself as a script (no browser impersonation), obeys
+  robots.txt and waits between requests.
+* If a site answers with a bot challenge, a login wall or an error, the page
+  is reported as blocked and skipped. Nothing here tries to get past one.
+* LinkedIn is never fetched.
+
+Usage: python -m talent_repo collect [site ...]   (see SITES for names)
+"""
+
+from __future__ import annotations
+
+import json
+import re
+import time
+from collections import Counter
+from dataclasses import dataclass, field
+from datetime import date
+from pathlib import Path
+from urllib import robotparser
+from urllib.parse import urlparse
+
+from . import bio as biolib
+from .normalize import infer_seniority, normalize_place, role_family
+
+ROOT = Path(__file__).resolve().parent.parent
+SNAPSHOT_DIR = ROOT / "data" / "snapshots"
+RAW_DIR = ROOT / "data" / "raw"
+OVERRIDES_FILE = ROOT / "data" / "collect_overrides.json"
+
+USER_AGENT = "team-page-reader/0.1 (script; reads public staff pages; obeys robots.txt)"
+DEFAULT_DELAY = 3.0
+_CHALLENGE = re.compile(r"just a moment|checking your browser|attention required|verify you are human|captcha", re.I)
+_REFUSED_HOSTS = ("linkedin.com",)
+
+_FAMILY_DEPARTMENT = {
+    "Technical Superintendent / Vessel Manager": "Technical",
+    "Fleet / Technical Manager": "Technical",
+    "Electrical / Automation Superintendent": "Technical",
+    "Marine Superintendent / Manager": "Marine/HSEQ",
+    "HSEQ / DPA": "Marine/HSEQ",
+    "Vetting": "Marine/HSEQ",
+    "Crewing / Marine HR": "Crewing/Manning",
+    "Training": "HR/Training",
+    "HR / Admin": "HR/Training",
+    "Operations": "Operations",
+    "Commercial / Chartering": "Commercial/Chartering",
+    "Newbuilding / Projects / Dry-dock": "Newbuilding/Projects",
+    "Purchasing / Procurement": "Purchasing/Procurement",
+    "Finance / Accounts": "Finance/Accounts",
+    "IT / Digital": "IT/Digital",
+    "Insurance / Claims / Legal": "Legal/Insurance/Claims",
+    "Leadership": "Management/Leadership",
+}
+
+_INDIA_EVIDENCE = re.compile(
+    r"\b(DMET|MERI\b|Marine Engineering (?:and )?Research Institute|T\.?S\.? ?(?:Chanakya|Rajendra|Dufferin|Jawahar)|"
+    r"LBS College|Indian Maritime University|\bIMU\b|Tolani|IIT\b|IIM\b|Indian Navy|Indian national|"
+    r"(?:University|College) of (?:Mumbai|Madras|Delhi|Calcutta|Kerala|Pune)|"
+    r"Mumbai|Chennai|Kochi|Cochin|Kolkata|Delhi|Pune|Bangalore|Hyderabad|Visakhapatnam|Goa|Kerala|\bIndia\b)", re.I)
+
+
+class Blocked(Exception):
+    """The site refused the request or asked for a browser check. Do not retry around it."""
+
+
+@dataclass
+class Card:
+    """One person as a company page presents them."""
+    name: str
+    title: str | None
+    bio: str
+    office_city: str | None
+    office_country: str | None
+    url: str
+    section: str | None = None
+
+
+@dataclass
+class Fetcher:
+    delay: float = DEFAULT_DELAY
+    snapshot_dir: Path = SNAPSHOT_DIR
+    _robots: dict = field(default_factory=dict)
+    _last: dict = field(default_factory=dict)
+    _session: object = None
+
+    def _http(self):
+        if self._session is None:
+            import requests
+            self._session = requests.Session()
+            self._session.headers["User-Agent"] = USER_AGENT
+        return self._session
+
+    def _rules(self, url: str):
+        parts = urlparse(url)
+        host = f"{parts.scheme}://{parts.netloc}"
+        if host not in self._robots:
+            parser = robotparser.RobotFileParser()
+            try:
+                response = self._http().get(f"{host}/robots.txt", timeout=30)
+                parser.parse(response.text.splitlines() if response.status_code == 200 else [])
+            except Exception:
+                parser.parse([])
+            self._robots[host] = parser
+        return host, self._robots[host]
+
+    def _request(self, url: str):
+        if any(refused in urlparse(url).netloc for refused in _REFUSED_HOSTS):
+            raise Blocked(f"{url}: this collector does not fetch LinkedIn")
+        host, rules = self._rules(url)
+        if not rules.can_fetch(USER_AGENT, url):
+            raise Blocked(f"{url}: disallowed by robots.txt")
+        wait = max(self.delay, float(rules.crawl_delay(USER_AGENT) or 0))
+        elapsed = time.monotonic() - self._last.get(host, 0)
+        if elapsed < wait:
+            time.sleep(wait - elapsed)
+        response = self._http().get(url, timeout=120)
+        self._last[host] = time.monotonic()
+        if response.status_code in (401, 403, 429, 503):
+            raise Blocked(f"{url}: HTTP {response.status_code} / bot check — skipped")
+        if response.status_code != 200:
+            raise Blocked(f"{url}: HTTP {response.status_code}")
+        return response
+
+    def get(self, url: str) -> str:
+        response = self._request(url)
+        if "charset" not in response.headers.get("content-type", "").lower():
+            response.encoding = response.apparent_encoding
+        html = response.text
+        if len(html) < 20000 and _CHALLENGE.search(html[:3000]):
+            raise Blocked(f"{url}: bot check page — skipped")
+        self._snapshot(url, html)
+        return html
+
+    def get_bytes(self, url: str) -> bytes:
+        """For PDFs. Not snapshotted: newsletters run to tens of megabytes."""
+        return self._request(url).content
+
+    def _snapshot(self, url: str, html: str) -> None:
+        parts = urlparse(url)
+        path = self.snapshot_dir / parts.netloc / (re.sub(r"[^A-Za-z0-9._-]+", "_", parts.path.strip("/")) or "index")
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.with_suffix(".html").write_text(html, encoding="utf-8")
+
+
+# --------------------------------------------------------------------------
+# Site extractors: html -> cards
+# --------------------------------------------------------------------------
+
+_SYNERGY_COUNTRIES = {
+    "india": "India", "singapore": "Singapore", "copenhagen": "Denmark", "dubai": "United Arab Emirates",
+    "germany": "Germany", "hongkong": "Hong Kong", "philippines": "Philippines", "usa": "United States",
+    "indonesia": "Indonesia", "saudi-arabia": "Saudi Arabia", "australia": "Australia",
+}
+_SYNERGY_DEFAULT_CITY = {"singapore": "Singapore", "copenhagen": "Copenhagen", "dubai": "Dubai",
+                         "germany": "Hamburg", "hongkong": "Hong Kong"}
+
+
+def synergy_team(html: str, url: str) -> list[Card]:
+    """Synergy "Meet the team" pages: Elementor tabs (one per city) holding person cards."""
+    from bs4 import BeautifulSoup
+
+    soup = BeautifulSoup(html, "html.parser")
+    slug = urlparse(url).path.strip("/").split("/")[-1]
+    country = _SYNERGY_COUNTRIES.get(slug)
+    tabs = {button["aria-controls"]: button.get_text(" ", strip=True)
+            for button in soup.select("[aria-controls^=e-n-tab-content]")}
+    found = []
+    for box in soup.select(".team-text-parent-container"):
+        card = box.parent
+        headings = [h.get_text(" ", strip=True) for h in card.select(".elementor-heading-title")]
+        texts = [re.sub(r"\s+", " ", t.get_text(" ", strip=True)).strip()
+                 for t in card.select(".elementor-widget-text-editor")]
+        texts = [t for t in texts if t]
+        if not headings or not headings[0]:
+            continue
+        section = next((tabs.get(a.get("id")) for a in card.parents if a.get("id", "").startswith("e-n-tab-content")), None)
+        found.append((headings, texts, section))
+
+    # Some cards carry leftover copies of another person's bio from the page
+    # template. A person's own bio is the text shared with the fewest other cards.
+    seen_in = Counter(text for _, texts, _ in found for text in set(texts))
+    cards = []
+    for headings, texts, section in found:
+        text = min(reversed(texts), key=lambda t: seen_in[t]) if texts else ""
+        # Only the India page uses its tabs for cities; elsewhere they name legal entities.
+        city = section if slug == "india" and section not in (None, "MOL") else None
+        cards.append(Card(
+            name=headings[0],
+            title=headings[1] if len(headings) > 1 else None,
+            bio=text,
+            office_city=city or _SYNERGY_DEFAULT_CITY.get(slug),
+            office_country=country,
+            url=url,
+            section=section,
+        ))
+    return cards
+
+
+_BSM_PLACES = [
+    (r"\bIndia\b", "Mumbai", "India"), (r"Singapore", "Singapore", "Singapore"), (r"Hong Kong", "Hong Kong", "Hong Kong"),
+    (r"Cyprus", "Limassol", "Cyprus"), (r"Deutschland|Germany", "Hamburg", "Germany"), (r"Hellas|Greece", None, "Greece"),
+    (r"China", None, "China"), (r"British Isles|\bUK\b", None, "United Kingdom"), (r"Mexico", None, "Mexico"),
+    (r"Poland", None, "Poland"), (r"Philippines", None, "Philippines"),
+]
+
+
+def bsm_management(html: str, url: str) -> list[Card]:
+    """BSM "Our management": board, group directors and ship-management-centre directors."""
+    from bs4 import BeautifulSoup
+
+    soup = BeautifulSoup(html, "html.parser")
+    cards = []
+    for wrapper in soup.select(".team-member-wrapper"):
+        name = wrapper.select_one(".team-member-name")
+        title = wrapper.select_one(".team-member-position")
+        if not name:
+            continue
+        button = wrapper.select_one("button[data-open^=team-member-]:not([data-open*=contact])")
+        modal = soup.find(id=button["data-open"]) if button else None
+        text = modal.select_one(".richtext-container").get_text(" ", strip=True) if modal and modal.select_one(".richtext-container") else ""
+        title_text = title.get_text(" ", strip=True) if title else None
+        panel = next((a.get("id") for a in wrapper.parents if "tabs-panel" in (a.get("class") or [])), None)
+        if panel == "group-directors" and title_text and "director" not in title_text.lower():
+            title_text = f"Group Director – {title_text}"  # this tab prints only the function
+        city = country = None
+        if panel == "ship-management-centre-directors":
+            city, country = next(((c, k) for pattern, c, k in _BSM_PLACES if re.search(pattern, title_text or "")), (None, None))
+        cards.append(Card(name=name.get_text(" ", strip=True), title=title_text, bio=re.sub(r"\s+", " ", text).strip(),
+                          office_city=city, office_country=country, url=url, section=panel))
+    return cards
+
+
+def esm_about(html: str, url: str) -> list[Card]:
+    """ESM "About us" department pages: a card per person with name, bold title and bio."""
+    from bs4 import BeautifulSoup
+
+    soup = BeautifulSoup(html, "html.parser")
+    in_india = "hr_india" in url
+    cards = []
+    for card in soup.select(".card"):
+        name, body = card.select_one(".card-title"), card.select_one(".card-text")
+        if not name or not body or not name.get_text(strip=True):
+            continue
+        # The name heading sometimes carries the title on a second line.
+        parts = [part for part in name.get_text("\n", strip=True).split("\n") if part.strip()]
+        person, heading_title = parts[0], " ".join(parts[1:]) or None
+        strong = body.find("strong")
+        title = heading_title or (strong.get_text(" ", strip=True) if strong else None)
+        text = body.get_text(" ", strip=True)
+        if title and text.startswith(title):
+            text = text[len(title):]
+        cards.append(Card(name=re.sub(r"\s+", " ", person), title=title,
+                          bio=re.sub(r"\s+", " ", text).strip(),
+                          office_city=None, office_country="India" if in_india else None, url=url))
+    return cards
+
+
+def anglo_eastern_leadership(html: str, url: str) -> list[Card]:
+    """Anglo-Eastern executive committee: name and position only, no bios."""
+    from bs4 import BeautifulSoup
+
+    soup = BeautifulSoup(html, "html.parser")
+    cards, seen = [], set()
+    for item in soup.select(".ae-executive-team--item"):
+        name = item.select_one(".ae-executive-team--full-name")
+        position = item.select_one(".ae-executive-team--position")
+        if not name or name.get_text(strip=True) in seen:
+            continue
+        seen.add(name.get_text(strip=True))
+        cards.append(Card(name=name.get_text(" ", strip=True), title=position.get_text(" ", strip=True) if position else None,
+                          bio="", office_city=None, office_country=None, url=url))
+    return cards
+
+
+# --------------------------------------------------------------------------
+# Newsletter mining: bylines and captions that give a name with a shore title
+# --------------------------------------------------------------------------
+
+_HON = r"(?:Mr|Ms|Mrs|Capt|Dr|Er|Prof)\.?"
+_PERSON = r"[A-Z][A-Za-z’'.-]+(?:\s+[A-Z][A-Za-z’'.-]*){0,4}"
+_SHORE_ROLE = (r"(?:Manager|Superintendent|Director|Executive|Head|Faculty|Principal|Dean|Controller|Coordinator|"
+               r"Analyst|Officer|President|Counsel|Accountant|DPA|CSO)")
+_TITLE_WORD = r"(?:[A-Z][A-Za-z&/]*|and|of|&)"
+_SHORE_TITLE = (rf"(?:[A-Z][A-Za-z&/,.\- ]{{0,60}}?)??\b{_SHORE_ROLE}\b"
+                rf"(?:\s*[,–-]\s*{_TITLE_WORD}(?:\s+{_TITLE_WORD}){{0,4}})?")
+_BYLINE_END = rf"(?=[,.;\n]|\s{{2,}}|\s+(?:&|and)\s+{_HON}\s|$)"
+_HONORIFIC_INSIDE = re.compile(rf"\s*(?:,|&|and)?\s*\b{_HON}\s+[A-Z].*$")
+_SEA_RANK = re.compile(r"\b(Chief Engineer|Chief Officer|Second|Third|Fourth|Junior|Master|Cadet|Bosun|Deck Officer|"
+                       r"Electrical Officer|Electro|Trainee|Gas Engineer|Pumpman|Oiler|Cook)\b")
+_BYLINE_PATTERNS = [
+    re.compile(rf"\bBy\s+({_HON}\s*{_PERSON}|{_PERSON}),\s+({_SHORE_TITLE}){_BYLINE_END}", re.M),
+    re.compile(rf"\b({_HON}\s*{_PERSON})\s+\(({_SHORE_TITLE})\)"),
+    re.compile(rf"\b({_HON}\s*{_PERSON}),\s+({_SHORE_TITLE}){_BYLINE_END}", re.M),
+]
+
+
+def mine_bylines(text: str) -> list[tuple[str, str]]:
+    """(name, title) pairs from "By Mr. A B, Technical Manager" / "Ms. C D (Assistant Manager, HSEQA)".
+
+    Deliberately narrow: a title must be attached to the name by a byline,
+    brackets or a comma, and sea ranks are skipped, so crew lists are ignored.
+    """
+    text = re.sub(r"[ \t]{2,}", "  ", text)
+    found: dict[str, str] = {}
+    for pattern in _BYLINE_PATTERNS:
+        for match in pattern.finditer(text):
+            name = re.sub(r"\s+", " ", match.group(1)).strip()
+            name = re.sub(r"\.\s+(?=[A-Z]\.)", ".", name)  # "S. P. Singh" -> "S.P. Singh"
+            name = re.sub(rf"^({_HON[3:-4]})\.?\s*(?=[A-Z])", r"\1. ", name)  # "Mr.S.P. Singh" -> "Mr. S.P. Singh"
+            title = re.sub(r"\s+", " ", match.group(2))
+            title = _HONORIFIC_INSIDE.sub("", title).strip(" ,.–-&")  # the next person's name ran on
+            if not re.search(rf"\b{_SHORE_ROLE}\b", title) or _SEA_RANK.search(title) or len(name.split()) < 2:
+                continue
+            found.setdefault(name, title)
+    return list(found.items())
+
+
+def pdf_to_text(data: bytes) -> str:
+    import shutil
+    import subprocess
+    import tempfile
+
+    with tempfile.NamedTemporaryFile(suffix=".pdf") as handle:
+        handle.write(data)
+        handle.flush()
+        if shutil.which("pdftotext"):
+            return subprocess.run(["pdftotext", "-layout", handle.name, "-"], capture_output=True, text=True,
+                                  errors="replace", check=False).stdout
+        from pypdf import PdfReader
+        return "\n".join(page.extract_text() or "" for page in PdfReader(handle.name).pages)
+
+
+_MONTHS = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"]
+
+
+def collect_newsletters(company: str, url_template: str, issues: list[tuple[int, int]], fetcher: Fetcher,
+                        out_path: Path, log=print) -> Path | None:
+    """Mine monthly newsletter PDFs (newest first); keep each person's most recent mention."""
+    today = date.today().isoformat()
+    overrides = load_overrides()
+    people: dict[str, dict] = {}
+    for year, month in sorted(issues, reverse=True):
+        label = f"{_MONTHS[month - 1].capitalize()} {year}"
+        text = None
+        for stem in (f"{_MONTHS[month - 1]}{year % 100:02d}", f"{_MONTHS[month - 1].capitalize()}{year % 100:02d}"):
+            url = url_template.format(issue=stem)
+            parts = urlparse(url)
+            cache = fetcher.snapshot_dir / parts.netloc / (Path(parts.path).name + ".txt")
+            if cache.exists():
+                text = cache.read_text(encoding="utf-8")
+                break
+            try:
+                data = fetcher.get_bytes(url)
+            except Blocked:
+                continue
+            if data.startswith(b"%PDF"):
+                text = pdf_to_text(data)
+                cache.parent.mkdir(parents=True, exist_ok=True)
+                cache.write_text(text, encoding="utf-8")
+                break
+        if text is None:
+            log(f"  no issue  {label}")
+            continue
+        pairs = mine_bylines(text)
+        log(f"  {len(pairs):4} people  {label}  {url}")
+        for name, title in pairs:
+            from .normalize import name_key
+            key = name_key(name)
+            override = overrides.get(f"{company}|{name}", {})
+            if key in people or override.get("skip"):
+                continue
+            title = override.get("current_title", title)
+            family = role_family(title)
+            people[key] = {
+                "full_name": name, "current_company": company, "current_title": title,
+                "department": _FAMILY_DEPARTMENT.get(family, "Other"), "seniority": infer_seniority(title),
+                "office_city": None, "office_country": None, "vessel_types": [], "responsibility": None,
+                "total_experience_years": None, "sea_experience_years": None, "shore_experience_years": None,
+                "experience_note": None, "sea_rank": "Master" if name.startswith("Capt") else None,
+                "career_history": [], "education": [], "certifications": [],
+                "india_connection": {"status": "unverified", "evidence": None},
+                "profile_summary": f"Named with the title “{title}” in the company newsletter of {label}. "
+                                   "The title is as printed in that issue and may have changed since.",
+                "linkedin_url": None,
+                "sources": [{"url": url, "type": "company_website", "accessed": today}],
+                "confidence": "medium", "as_of": today,
+            }
+    if not people:
+        return None
+    out_path.write_text(json.dumps(list(people.values()), indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    return out_path
+
+
+SITES = {
+    "synergy": {
+        "company": "Synergy Marine Group",
+        "extract": synergy_team,
+        "urls": [f"https://www.synergymarinegroup.com/about/meet-the-team/{slug}/" for slug in _SYNERGY_COUNTRIES],
+    },
+    "bsm": {
+        "company": "Bernhard Schulte Shipmanagement",
+        "extract": bsm_management,
+        "urls": ["https://www.bs-shipmanagement.com/about-us/management/"],
+    },
+    "anglo_eastern": {
+        "company": "Anglo-Eastern",
+        "extract": anglo_eastern_leadership,
+        "urls": ["https://www.angloeastern.com/about-us/leadership/"],
+    },
+    "esm": {
+        "company": "Executive Ship Management",
+        "extract": esm_about,
+        "urls": [f"https://www.executiveship.com/{page}.html" for page in (
+            "aboutus", "aboutus1", "aboutus_leadership2", "aboutus_technical", "aboutus_HSEQA",
+            "aboutus_operation", "aboutus_hr_sg", "aboutus_hr_india", "aboutus_finance")],
+    },
+    "esm_newsletters": {
+        "company": "Executive Ship Management",
+        "newsletter": "https://www.executiveship.com/newsletter_pdf/{issue}.pdf",
+        "months": 24,
+    },
+}
+
+
+# --------------------------------------------------------------------------
+# cards -> records
+# --------------------------------------------------------------------------
+
+def load_overrides(path: Path = OVERRIDES_FILE) -> dict:
+    """Manual corrections keyed by "<company>|<name>" (see docs/SOURCING_PLAYBOOK.md)."""
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+
+
+def card_to_record(card: Card, company: str, overrides: dict | None = None, today: str | None = None) -> dict | None:
+    """Build a record from a card; None when an override says to skip the card."""
+    today = today or date.today().isoformat()
+    override = (overrides or {}).get(f"{company}|{card.name}", {})
+    if override.get("skip"):
+        return None
+    title = override.get("current_title") or card.title or biolib.extract_title(card.bio, card.name)
+    experience = biolib.extract_experience(card.bio)
+    joined = biolib.extract_join_year(card.bio)
+    city, country = normalize_place(card.office_city, card.office_country)
+    family = role_family(title)
+    summary = biolib.professional_summary(card.bio) or (
+        f"Listed as {title} on the company's website." if title else "")
+
+    if country == "India":
+        india = {"status": "confirmed", "evidence": f"Listed on the company's India page ({city or 'city not stated'})"}
+    else:
+        hit = _INDIA_EVIDENCE.search(card.bio)
+        sentence = next((s for s in re.split(r"(?<=[.!?])\s+", card.bio) if hit and hit.group(0) in s), None)
+        india = ({"status": "likely", "evidence": f"Company bio mentions {hit.group(0)}: “{sentence[:200]}”"}
+                 if hit else {"status": "unverified", "evidence": None})
+
+    record = {
+        "full_name": card.name,
+        "current_company": company,
+        "current_title": title,
+        "department": _FAMILY_DEPARTMENT.get(family, "Other"),
+        "seniority": infer_seniority(title),
+        "office_city": city,
+        "office_country": country,
+        "vessel_types": biolib.extract_vessel_types(card.bio),
+        "responsibility": summary.split(". ")[0][:300] if not title else None,
+        "total_experience_years": experience.get("total"),
+        "sea_experience_years": experience.get("sea"),
+        "shore_experience_years": None,
+        "experience_note": experience.get("note"),
+        "sea_rank": biolib.extract_sea_rank(card.name, card.bio),
+        "career_history": ([{"company": company, "title": None, "start_year": joined, "end_year": None,
+                             "note": "Joining year stated in company bio"}] if joined else []),
+        "education": [],
+        "certifications": [],
+        "india_connection": india,
+        "profile_summary": summary,
+        "linkedin_url": None,
+        "sources": [{"url": card.url, "type": "company_website", "accessed": today}],
+        "confidence": "high",
+        "as_of": today,
+    }
+    if card.section == "MOL":
+        record["responsibility"] = (record["responsibility"] or "") + " Listed under the MOL team on the India page."
+        record["responsibility"] = record["responsibility"].strip()
+    record.update({k: v for k, v in override.items() if k != "current_title"})
+    if "department" not in override and family in ("Other", "Unclassified", "Leadership"):
+        record["department"] = _FAMILY_DEPARTMENT.get(role_family(title, None), record["department"])
+    if record["current_title"]:
+        record["responsibility"] = override.get("responsibility")
+    return record
+
+
+def collect(site: str, fetcher: Fetcher | None = None, out_dir: Path = RAW_DIR, log=print) -> Path | None:
+    config = SITES[site]
+    fetcher = fetcher or Fetcher()
+    if "newsletter" in config:
+        today = date.today()
+        index = today.year * 12 + today.month - 1
+        months = [((index - back) // 12, (index - back) % 12 + 1) for back in range(config.get("months", 12))]
+        return collect_newsletters(config["company"], config["newsletter"], months, fetcher,
+                                   out_dir / f"site_{site}.json", log)
+    overrides = load_overrides()
+    records, seen = [], set()
+    for url in config["urls"]:
+        try:
+            html = fetcher.get(url)
+        except Blocked as blocked:
+            log(f"  blocked  {blocked}")
+            continue
+        cards = config["extract"](html, url)
+        log(f"  {len(cards):4} people  {url}")
+        for card in cards:
+            # "<company>|<name>@<country>" targets one listing of a person who is on two pages.
+            scoped = overrides.get(f"{config['company']}|{card.name}@{card.office_country}")
+            if (scoped or {}).get("skip") or card.name.lower() in seen:
+                continue
+            record = card_to_record(card, config["company"], overrides)
+            if record:
+                seen.add(card.name.lower())
+                records.append(record)
+    if not records:
+        log(f"  nothing collected for {site}; existing batch left untouched")
+        return None
+    path = out_dir / f"site_{site}.json"
+    path.write_text(json.dumps(records, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    return path

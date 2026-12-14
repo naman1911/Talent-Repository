@@ -1,0 +1,604 @@
+{
+ "Synergy Marine Group|Asish Sanyal": {
+  "current_title": "Manager, technical team (as described)",
+  "department": "Technical"
+ },
+ "Synergy Marine Group|Krishna Kumar D": {
+  "current_title": "Head of accounting operations (as described)",
+  "department": "Finance/Accounts"
+ },
+ "Synergy Marine Group|Sameer Som Sharma": {
+  "current_title": "Manager, gas carriers (as described)",
+  "department": "Technical",
+  "vessel_types": [
+   "LPG Carrier"
+  ]
+ },
+ "Synergy Marine Group|Capt. Somasekhar Chandrasekar": {
+  "responsibility": "Provides practical solutions to issues raised by clients and onboard staff; focus on safe operations (title not stated)."
+ },
+ "Synergy Marine Group|Capt. Gurusher B. Singh": {
+  "current_title": "Marine Manager – Bulk",
+  "sea_rank": "Master",
+  "education": [
+   "Narottam Morarjee Institute of Shipping — Fellow",
+   "MBA, Shipping and Logistics Management"
+  ]
+ },
+ "Synergy Marine Group|Capt. G.S. Arputharaj": {
+  "current_title": "Designated Person Ashore and Company Security Officer"
+ },
+ "Synergy Marine Group|Capt. Damanjeet Singh Bakshi": {
+  "current_title": "Marine Manager and Designated Person Ashore — Dry Bulk Operations"
+ },
+ "Synergy Marine Group|Capt. Sachin Bagga": {
+  "current_title": "Marine Manager and Designated Person Ashore (Tankers)"
+ },
+ "Synergy Marine Group|Capt. Anurag Gupta": {
+  "current_title": "Marine Manager – LPG and LNG Operations"
+ },
+ "Synergy Marine Group|Raja Krishnan U V": {
+  "current_title": "Technical Head, Ship Management"
+ },
+ "Synergy Marine Group|Natarajan R": {
+  "current_title": "General Manager, Vessel Accounts",
+  "department": "Finance/Accounts"
+ },
+ "Synergy Marine Group|Capt. Sony George Joseph": {
+  "current_title": "Head of Insurance Department"
+ },
+ "Synergy Marine Group|Sivakumar D R": {
+  "current_title": "Fleet Manager",
+  "vessel_types": [
+   "Oil Tanker",
+   "Product Tanker",
+   "Chemical Tanker",
+   "Car Carrier"
+  ]
+ },
+ "Synergy Marine Group|Capt. Govind Azhakath": {
+  "current_title": "Head of Kochi office; operations and QHSE (as described)",
+  "sea_rank": "Master"
+ },
+ "Synergy Marine Group|Suresh P Kurup": {
+  "current_title": "Head of team, Synergy Cochin (as described)",
+  "department": "Technical"
+ },
+ "Synergy Marine Group|Vivek Jain": {
+  "current_title": "Technical Manager",
+  "sea_rank": "Marine Engineer"
+ },
+ "Synergy Marine Group|Akhilesh Kumar": {
+  "current_title": "Crewing Operations (as described)",
+  "department": "Crewing/Manning",
+  "certifications": [
+   "MBA in Shipping"
+  ]
+ },
+ "Synergy Marine Group|Capt. Amit Prakash Sharma": {
+  "current_title": "Manager, MOL tanker manning and recruitment (as described)",
+  "department": "Crewing/Manning"
+ },
+ "Synergy Marine Group|Ranjan Shetty": {
+  "current_title": "Head of manning portfolio (as described)",
+  "department": "Crewing/Manning"
+ },
+ "Synergy Marine Group|Shashank Shivkar": {
+  "current_title": "Crew Operations (as described)",
+  "department": "Crewing/Manning"
+ },
+ "Synergy Marine Group|Ganesh Mudliar": {
+  "current_title": "Crewing — VLCC and LPG vessels, MOL Global Shipmanagement (as described)",
+  "department": "Crewing/Manning",
+  "career_history": [
+   {
+    "company": "MOL",
+    "title": "Crewing",
+    "start_year": 1999,
+    "end_year": null,
+    "note": "Over 16 years, per company bio"
+   },
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2018,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ]
+ },
+ "Synergy Marine Group|Samitinjoy Tewary": {
+  "current_title": "Lead, cost control and budget monitoring — manning (as described)",
+  "department": "Crewing/Manning"
+ },
+ "Synergy Marine Group|Vaibhav Shelar": {
+  "current_title": "Fleet Manager – Crewing",
+  "sea_rank": "Chief Engineer",
+  "department": "Crewing/Manning"
+ },
+ "Synergy Marine Group|Samson Dsouza": {
+  "current_title": "Senior Manager, Crewing Operations — chemical tankers",
+  "department": "Crewing/Manning"
+ },
+ "Synergy Marine Group|Kiran Arora": {
+  "current_title": "Senior Manager – HR Business Partner, Crewing and Training",
+  "department": "HR/Training"
+ },
+ "Synergy Marine Group|Sulabh Nath": {
+  "current_title": "Crewing (technical background), SMRSPL (as described)",
+  "department": "Crewing/Manning",
+  "sea_rank": "Chief Engineer",
+  "education": [
+   "DMET — Marine Engineering, 1993 batch"
+  ],
+  "career_history": [
+   {
+    "company": null,
+    "title": "Seagoing, up to Chief Engineer",
+    "start_year": null,
+    "end_year": 2009,
+    "note": null
+   },
+   {
+    "company": null,
+    "title": "Technical Superintendent, then Technical Fleet Manager (8 years)",
+    "start_year": 2009,
+    "end_year": 2021,
+    "note": "Employer not named in bio"
+   },
+   {
+    "company": "Synergy Marine Group",
+    "title": "Crewing (SMRSPL)",
+    "start_year": 2021,
+    "end_year": null,
+    "note": null
+   }
+  ]
+ },
+ "Synergy Marine Group|Aayaz Juwale": {
+  "current_title": "Manager – Crew Operations"
+ },
+ "Synergy Marine Group|Diwaker Tripathi": {
+  "current_title": "General Manager, QHSE",
+  "career_history": [
+   {
+    "company": "DP World",
+    "title": "QHSE / regulatory affairs / marine administration",
+    "start_year": 2011,
+    "end_year": null,
+    "note": "Order and dates of DP World and Maersk roles not stated"
+   },
+   {
+    "company": "Maersk",
+    "title": "QHSE / regulatory affairs / marine administration",
+    "start_year": null,
+    "end_year": 2021,
+    "note": null
+   },
+   {
+    "company": "Synergy Marine Group",
+    "title": "General Manager, QHSE (Synergy Denmark A/S)",
+    "start_year": 2021,
+    "end_year": null,
+    "note": null
+   }
+  ]
+ },
+ "Synergy Marine Group|Capt. Rachit Gilotra": {
+  "current_title": "Fleet Manager (Bulk), Crewing Operations",
+  "department": "Crewing/Manning"
+ },
+ "Synergy Marine Group|Prasad Janardhanan": {
+  "current_title": "Fleet Manager, Crewing — Dry Bulk",
+  "department": "Crewing/Manning"
+ },
+ "Synergy Marine Group|Capt. Shireesh Lall": {
+  "current_title": "Fleet Manager, Crewing Operations",
+  "department": "Crewing/Manning"
+ },
+ "Synergy Marine Group|Manas Ray": {
+  "current_title": "Technical Manager"
+ },
+ "Synergy Marine Group|Capt. Vikash Kumar Jha": {
+  "current_title": "Head of QHSE"
+ },
+ "Synergy Marine Group|Capt. Kamalakannan": {
+  "current_title": "Assistant Manager, Marine Advanced Simulation Training Department",
+  "department": "HR/Training"
+ },
+ "Synergy Marine Group|R. Balasubramanian": {
+  "current_title": "Trainer, simulator-based training (as described)",
+  "department": "HR/Training"
+ },
+ "Synergy Marine Group|Capt. Satheesh Ramkumar": {
+  "current_title": "Marine Superintendent (Training), MOL Synergy",
+  "department": "HR/Training"
+ },
+ "Synergy Marine Group|Capt. Sidharth Unni": {
+  "current_title": "Trainer, Marine Advanced Simulation Training Department (as described)",
+  "department": "HR/Training",
+  "sea_rank": "Master"
+ },
+ "Synergy Marine Group|Anurag Jha": {
+  "current_title": "Training course developer, simulator-based courses (as described)",
+  "department": "HR/Training"
+ },
+ "Synergy Marine Group|Apurva Madhukar Bhise": {
+  "current_title": "Marine Superintendent – Training",
+  "department": "HR/Training"
+ },
+ "Synergy Marine Group|Sivaselvam Subramani": {
+  "current_title": "Trainer, Marine Advanced Simulation and Training (as described)",
+  "department": "HR/Training"
+ },
+ "Synergy Marine Group|Mohammad Shadab": {
+  "current_title": "Trainer, Bridge Resource Management and Gas Carrier training (as described)",
+  "department": "HR/Training"
+ },
+ "Synergy Marine Group|Chandra Kant Pandey": {
+  "current_title": "Marine Superintendent (Training), MOL Synergy",
+  "department": "HR/Training"
+ },
+ "Synergy Marine Group|Capt. Navneet Chaudhary": {
+  "current_title": "Head of crewing team, Delhi (as described)",
+  "department": "Crewing/Manning",
+  "sea_rank": "Master"
+ },
+ "Synergy Marine Group|Capt. Syed Nazeer Ahamed@India": {
+  "skip": true
+ },
+ "Synergy Marine Group|Rajiv Bhalla@India": {
+  "skip": true
+ },
+ "Synergy Marine Group|Capt. Syed Nazeer Ahamed": {
+  "current_title": "Managing Director, Synergy Indonesia",
+  "sea_rank": "Master",
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": "QHSE team, later QHSE Manager (Chennai)",
+    "start_year": 2014,
+    "end_year": null,
+    "note": "From the company's India team page, which still lists him; joined after 17 years of seafaring"
+   },
+   {
+    "company": "Synergy Marine Group",
+    "title": "Managing Director, Synergy Indonesia",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   }
+  ],
+  "sea_experience_years": 17,
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Also listed on the company's India (Chennai) team page as QHSE Manager"
+  }
+ },
+ "Synergy Marine Group|Rajiv Bhalla": {
+  "current_title": "Technical Director, Synergy Indonesia",
+  "sea_rank": "Chief Engineer",
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": "Technical Superintendent, later Technical Manager (Chennai)",
+    "start_year": 2011,
+    "end_year": null,
+    "note": "From the company's India team page, which still lists him; joined after 14 years of seafaring"
+   },
+   {
+    "company": "Synergy Marine Group",
+    "title": "Technical Director, Synergy Indonesia",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   }
+  ],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Also listed on the company's India (Chennai) team page as Technical Manager"
+  },
+  "sea_experience_years": 14,
+  "total_experience_years": 30,
+  "experience_note": "Indonesia page: “nearly three decades of experience”; India page: joined in 2011 “after 14 years of seafaring”"
+ },
+ "Synergy Marine Group|Jesper Kristensen@Denmark": {
+  "skip": true
+ },
+ "Synergy Marine Group|Capt. Ravinder Singh Kohli@Germany": {
+  "skip": true
+ },
+ "Synergy Marine Group|Nikolaj von Wartburg@Germany": {
+  "skip": true
+ },
+ "Synergy Marine Group|Vikas Trivedi": {
+  "education": [
+   "DMET Kolkata"
+  ],
+  "certifications": [
+   "Class 1 Marine Engineer"
+  ],
+  "vessel_types": [
+   "Oil Tanker",
+   "LNG Carrier",
+   "LPG Carrier"
+  ],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Company bio: “A Class 1 Marine Engineer and DMET Kolkata graduate”"
+  },
+  "department": "Management/Leadership"
+ },
+ "Synergy Marine Group|Ajay Chaudhry": {
+  "sea_rank": "Chief Engineer",
+  "vessel_types": [
+   "Bulk Carrier"
+  ],
+  "department": "Management/Leadership"
+ },
+ "Synergy Marine Group|Capt. Ajith Kumar P": {
+  "current_title": "Managing Director, Synergy Singapore DOC",
+  "sea_rank": "Master"
+ },
+ "Synergy Marine Group|Capt. Anil Tejpal": {
+  "current_title": "Head of Customer Relationship Management (as described)",
+  "department": "Commercial/Chartering",
+  "sea_experience_years": null,
+  "total_experience_years": 40,
+  "experience_note": "Bio states: “worked in the maritime industry for over four decades, firstly at sea and later … ashore”"
+ },
+ "Synergy Marine Group|K S Win": {
+  "current_title": "Managing Director and Head – Ship Management",
+  "education": [
+   "Nanyang Technological University — M.Sc Maritime Studies"
+  ]
+ },
+ "Synergy Marine Group|Capt. RP Singh": {
+  "current_title": "Group Head (Ship Management) and Head, Gas Carriers Division"
+ },
+ "Synergy Marine Group|Capt. Rohit Banta": {
+  "current_title": "Head of Genco Synergy Ship Management"
+ },
+ "Synergy Marine Group|Subodh Borse": {
+  "current_title": "Managing Director — New Building, Conversions, Offshore Projects and Repairs",
+  "department": "Newbuilding/Projects",
+  "education": [
+   "IIT Kharagpur — MTech Ocean Engineering and Naval Architecture",
+   "VJTI Mumbai — BTech Civil Engineering"
+  ]
+ },
+ "Synergy Marine Group|Vivek Gupta": {
+  "responsibility": "Has overseen dry vessel operations and led technical teams across bulk carriers, container ships and PCTCs (title not stated).",
+  "sea_experience_years": null,
+  "total_experience_years": 25
+ },
+ "Synergy Marine Group|Datharam Gambhira": {
+  "current_title": "Technical team lead — chemical tankers to VLCCs (as described)",
+  "department": "Technical",
+  "sea_rank": "Chief Engineer"
+ },
+ "Synergy Marine Group|Madhav Kamath": {
+  "current_title": "Marine Director",
+  "department": "Marine/HSEQ",
+  "career_history": [
+   {
+    "company": "Maersk",
+    "title": "Seagoing (nearly two decades)",
+    "start_year": null,
+    "end_year": 2010,
+    "note": null
+   },
+   {
+    "company": null,
+    "title": "Superintendent, Singapore",
+    "start_year": 2010,
+    "end_year": 2021,
+    "note": "Employer not named in bio"
+   },
+   {
+    "company": "Synergy Marine Group",
+    "title": "Marine Director",
+    "start_year": 2021,
+    "end_year": null,
+    "note": null
+   }
+  ],
+  "vessel_types": [
+   "Oil Tanker",
+   "LPG Carrier",
+   "Container",
+   "Bulk Carrier",
+   "Car Carrier"
+  ]
+ },
+ "Synergy Marine Group|Peter Hawkin": {
+  "current_title": "Synergy Denmark — operations and client leadership (as described)",
+  "department": "Management/Leadership",
+  "sea_rank": "Master",
+  "career_history": [
+   {
+    "company": "Maersk Tankers",
+    "title": "Senior leadership roles",
+    "start_year": null,
+    "end_year": null,
+    "note": "Per company bio; dates not stated"
+   }
+  ]
+ },
+ "Synergy Marine Group|Capt. Ravinder Singh Kohli": {
+  "current_title": "Head of Copenhagen office; European strategy (as described)",
+  "department": "Management/Leadership"
+ },
+ "Synergy Marine Group|Capt. Thomas Varghese": {
+  "current_title": "Head of Dubai office; chemical tanker section (as described)",
+  "department": "Management/Leadership",
+  "education": [
+   "S P Jain School of Global Management — MBA, Finance and Operations"
+  ],
+  "sea_experience_years": null,
+  "total_experience_years": 24
+ },
+ "Synergy Marine Group|Dhirendra Joshi": {
+  "current_title": "Head of ship management operations, Far East (as described)",
+  "department": "Management/Leadership"
+ },
+ "Synergy Marine Group|Aprille Acupinpin": {
+  "current_title": "Welfare services manager, Philippines centre (as described)",
+  "department": "Crewing/Manning"
+ },
+ "Synergy Marine Group|Capt. Krishna Mundath": {
+  "skip": true
+ },
+ "Synergy Marine Group|Ms. Phoebe Baczynski": {
+  "current_title": "Director and Chairman of the Board; Head of Finance and Administration, Synergy Marine Group Operations Inc.",
+  "department": "Finance/Accounts"
+ },
+ "Synergy Marine Group|Anoj Kumar Sarma": {
+  "current_title": "Head of Columbus Shipmanagement Inc. (as described)",
+  "department": "Management/Leadership"
+ },
+ "Synergy Marine Group|Anish Balakrishnan": {
+  "current_title": "Technical Manager, Columbus Shipmanagement Inc. (CSMI)",
+  "office_city": "Makati City"
+ },
+ "Synergy Marine Group|Sanjiv Mishra": {
+  "current_title": "Head of Ship Management Division (as described)",
+  "department": "Technical",
+  "sea_rank": "Marine Engineer"
+ },
+ "Synergy Marine Group|Capt. Sachin Shankar": {
+  "current_title": "Director Marine, PT Synergy Marine Indonesia",
+  "department": "Marine/HSEQ",
+  "sea_rank": "Master",
+  "career_history": [
+   {
+    "company": "Teekay",
+    "title": "Senior role",
+    "start_year": null,
+    "end_year": null,
+    "note": "Per company bio; dates not stated"
+   }
+  ]
+ },
+ "Synergy Marine Group|Capt. Abhijeetam Upaadhyay": {
+  "responsibility": "Marine management, audits, investigations and commercial matters across gas, chemical, oil tanker and dry bulk operations (title not stated)."
+ },
+ "Synergy Marine Group|Andi Zaldiarman Amarala": {
+  "current_title": "Technical Manager",
+  "sea_rank": "Chief Engineer"
+ },
+ "Synergy Marine Group|Capt. Yazad Boomla": {
+  "current_title": "Head of business development and partnerships, GCC and MENA (as described)",
+  "department": "Commercial/Chartering",
+  "office_city": "Dubai",
+  "office_country": "United Arab Emirates"
+ },
+ "Synergy Marine Group|Capt. Johnathon Willis": {
+  "current_title": "Regional Operations Manager, Australia and New Zealand",
+  "vessel_types": []
+ },
+ "Synergy Marine Group|Capt. Austin Kirkconnell": {
+  "current_title": "QSHE Manager, Synergy Ship Arabia"
+ },
+ "Synergy Marine Group|Hariprasad N": {
+  "department": "Technical"
+ },
+ "Synergy Marine Group|Nikolaj von Wartburg": {
+  "sea_experience_years": null,
+  "total_experience_years": 30,
+  "career_history": [
+   {
+    "company": "Maersk",
+    "title": null,
+    "start_year": null,
+    "end_year": null,
+    "note": "Sea-going and senior shore roles with Maersk, TORM and Hapag-Lloyd, per company bio; dates not stated"
+   },
+   {
+    "company": "TORM",
+    "title": null,
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   },
+   {
+    "company": "Hapag-Lloyd",
+    "title": null,
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   }
+  ]
+ },
+ "Synergy Marine Group|Lars Gruenitz": {
+  "department": "Commercial/Chartering"
+ },
+ "Synergy Marine Group|Maneesh Pradhan": {
+  "career_history": [
+   {
+    "company": "Anglo-Eastern",
+    "title": "Managing Director, India",
+    "start_year": null,
+    "end_year": 2023,
+    "note": "Named as Anglo-Eastern's India managing director in February 2023 press (hellenicshippingnews.com/?p=970294); a different MD was named by November 2023"
+   }
+  ]
+ },
+ "Executive Ship Management|Mr. Antony M. D’Souza": {
+  "skip": true
+ },
+ "Executive Ship Management|Capt. Farhan Ali": {
+  "skip": true
+ },
+ "Executive Ship Management|Mr. Stephen McMeeking": {
+  "skip": true
+ },
+ "Executive Ship Management|Mr Li Yusong": {
+  "skip": true
+ },
+ "Executive Ship Management|Mr. Li Yusong": {
+  "skip": true
+ },
+ "Executive Ship Management|Mr. Romeo Piccio": {
+  "skip": true
+ },
+ "Executive Ship Management|Capt. Niren": {
+  "skip": true
+ },
+ "Executive Ship Management|Ms. Ruchita Nayak": {
+  "skip": true
+ },
+ "Executive Ship Management|Mr. Rajnish Patil Mr. Sandeep Harne": {
+  "skip": true
+ },
+ "Executive Ship Management|Mr. Pramesh Yadav": {
+  "skip": true
+ },
+ "Executive Ship Management|Mr. Prabu": {
+  "skip": true
+ },
+ "Executive Ship Management|Mr. Sandeep Kumar": {
+  "skip": true
+ },
+ "Executive Ship Management|Mr. Shyam Jagannathan": {
+  "skip": true
+ },
+ "Executive Ship Management|Capt. VR Krishnan": {
+  "skip": true
+ },
+ "Executive Ship Management|Mr. B.S. Teeka": {
+  "current_title": "CEO, Executive Group"
+ },
+ "Executive Ship Management|Ms. Sikha Singh": {
+  "current_title": "Deputy CEO, Executive Group"
+ },
+ "Executive Ship Management|Mr. Nikhil C J": {
+  "current_title": "Manning Superintendent"
+ },
+ "Executive Ship Management|Capt. Vikram Kakar": {
+  "current_title": "Dean, Nautical, SIMS"
+ },
+ "Executive Ship Management|Capt. Sumit Bhagat": {
+  "current_title": "Assistant General Manager; DPA"
+ }
+}

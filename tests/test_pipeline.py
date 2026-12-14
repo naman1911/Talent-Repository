@@ -187,3 +187,37 @@ def test_exports_are_written_and_queryable(tmp_path):
     assert "</script><b>" not in html          # embedded data cannot close the script tag
     assert "Capt. Asha Rao" in paths["csv"].read_text(encoding="utf-8-sig")
     assert "1 people" in paths["report"].read_text()
+
+
+def test_title_starting_with_na_is_kept_and_plain_honorifics_are_dropped():
+    record, _ = clean_record(person(full_name="Ms. Asha Rao", current_title="Nautical Faculty"))
+    assert record["current_title"] == "Nautical Faculty"
+    assert record["full_name"] == "Asha Rao"
+    assert clean_record(person(full_name="Capt. Asha Rao"))[0]["full_name"] == "Capt. Asha Rao"
+    assert clean_record(person(current_title="N/A"))[0]["current_title"] is None
+
+
+def test_aliases_merge_two_spellings_and_similar_names_are_flagged(tmp_path):
+    raw, imports = write_inputs(tmp_path, [
+        person(full_name="Niladri Pal", confidence="medium"),
+        person(full_name="Niladri Shekhar Pal", confidence="medium"),
+        person(full_name="Kumar Shashank"),
+        person(full_name="Shashank Kumar"),
+    ])
+    aliases = tmp_path / "aliases.json"
+    aliases.write_text(json.dumps({"_readme": "x", "Synergy|Niladri Pal": "Niladri Shekhar Pal"}))
+    result = pipeline.build(raw, imports, tmp_path / "none.json", REGISTRY, aliases)
+    names = sorted(p["full_name"] for p in result.people)
+    assert names == ["Kumar Shashank", "Niladri Shekhar Pal", "Shashank Kumar"]
+    assert [(a, b) for _, a, b in result.possible_duplicates] == [("Kumar Shashank", "Shashank Kumar")]
+
+
+def test_same_lone_name_and_title_folds_when_one_source_lacks_the_office(tmp_path):
+    raw, imports = write_inputs(tmp_path, [
+        person(full_name="Srinivasan", current_title="Director, Technical", office_city="Singapore"),
+        person(full_name="Srinivasan", current_title="Director, Technical", office_city=None),
+        person(full_name="Srinivasan", current_title="Fleet Manager", office_city=None),
+    ])
+    result = pipeline.build(raw, imports, tmp_path / "none.json", REGISTRY, tmp_path / "none2.json")
+    assert sorted((p["current_title"], p["office_city"]) for p in result.people) == [
+        ("Director, Technical", "Singapore"), ("Fleet Manager", None)]

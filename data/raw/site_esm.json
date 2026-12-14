@@ -1,0 +1,442 @@
+[
+ {
+  "full_name": "S. P. Singh",
+  "current_company": "Executive Ship Management",
+  "current_title": "Managing Director",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": 17,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “17 years in accordance with his experiences and requirement of the co”",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Over a decade and half of sailing experiences and an equally long and illustrious years of service on shore as part of the management team of ESM, Mr. S.P. Singh is an integral part of ESM’s history and growth. Joining the company as a Technical Superintendent, Mr. Singh has progressed in various roles within the company during last 17 years in accordance with his experiences and requirement of the company.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/aboutus_leadership2.html",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Arvind Saxena",
+  "current_company": "Executive Ship Management",
+  "current_title": "Assistant Managing Director",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Chief Engineer",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "One of the first veteran and Chief Engineers from ESM fleet to join onshore, Arvind Saxena brings his expertise in managing the operations as well as the technical support departments of ESM. As Engineer per excellence, with a keen eye on providing a flawless operation to our ship owners, Mr. Saxena also assists the Managing Director in overall management of the company.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/aboutus_leadership2.html",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Gaurav Dwivedi",
+  "current_company": "Executive Ship Management",
+  "current_title": "Director, Technical",
+  "department": "Technical",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [
+   "Chemical Tanker",
+   "Bulk Carrier"
+  ],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": 14,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “14 years of sailing experience and since has completed over a decade ons”",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Gaurav Dwivedi joined ESM with over 14 years of sailing experience and since has completed over a decade onshore at ESM/Executive group. As part of his tenure with the Group, Gaurav also spent a stint with the ship repair business in Arc Marine and honed his technical and management skill along the way.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/aboutus_technical.html",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Jitendra Kumar",
+  "current_company": "Executive Ship Management",
+  "current_title": "Director, Technical",
+  "department": "Technical",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": 20,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “two decades of experience in the industry and has held various position”",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Jitendra Kumar holds over two decades of experience in the industry and has held various positions within the Executive Group of companies, including, a teaching faculty role in the Group’s maritime training institute arm (SIMS). In his current role as an Director, Technical, he brings in multifaceted management skills to guide his team, driving top quality technical management performance and operations.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/aboutus_technical.html",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Srinivasan",
+  "current_company": "Executive Ship Management",
+  "current_title": "Director, Technical",
+  "department": "Technical",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [
+   "LPG Carrier",
+   "Chemical Tanker",
+   "Oil Tanker",
+   "Bulk Carrier"
+  ],
+  "responsibility": null,
+  "total_experience_years": 30,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “three decades in the industry, Srinivasan leads the Technical fleet at ES”",
+  "sea_rank": "Chief Engineer",
+  "career_history": [
+   {
+    "company": "Executive Ship Management",
+    "title": null,
+    "start_year": 2004,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "With a career spanning around three decades in the industry, Srinivasan leads the Technical fleet at ESM in achieving top quality standards in performance, maintenance and operations. Joining ESM-managed vessel as a Second Engineer in 2004, he rose through the ranks as Chief Engineer and subsequently moved ashore in the Technical department at Singapore.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/aboutus_technical.html",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Arvind Karandikar",
+  "current_company": "Executive Ship Management",
+  "current_title": "Director, Marine Assurance",
+  "department": "Marine/HSEQ",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [
+   "Offshore"
+  ],
+  "responsibility": null,
+  "total_experience_years": 35,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “35 years of his experience in the industry”",
+  "sea_rank": "Master",
+  "career_history": [
+   {
+    "company": "Executive Ship Management",
+    "title": null,
+    "start_year": 2012,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Capt. Karandikar joined Executive Ship Management, Singapore in 2012 and has been in the forefront of reviewing and streamlining HSEQA procedures as well as setting up voluntary Environmental Compliance program. He has been an integral part of developing new IT Platform for the organization lending over 35 years of his experience in the industry.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/aboutus_HSEQA.html",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Vijay Cherukuri",
+  "current_company": "Executive Ship Management",
+  "current_title": "Assistant Director, HSEQA",
+  "department": "Marine/HSEQ",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Vijay Cherukuri joined onboard ESM managed vessel as a Senior Officer and subsequently grew in ranks and responsibilities. Joining onshore at the corporate office in Singapore, he has been instrumental in setting up systems and his team members are the passionate custodians of HSEQA processes within ESM.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/aboutus_HSEQA.html",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Diwakar Bhambri",
+  "current_company": "Executive Ship Management",
+  "current_title": "Director, Vetting & Operations",
+  "department": "Marine/HSEQ",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [
+   "Chemical Tanker"
+  ],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": 16,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “16 years, Capt”; “two years”",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "With a sailing experience of 16 years, Capt. Diwakar moved ashore to ESM’s corporate office in Singapore after sailing onboard ESM-managed vessels for two years. Bringing a rich experience in oil and chemical tankers, he joined as a Marine Superintendent and has grown in various roles since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/aboutus_operation.html",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Thomas Varghese",
+  "current_company": "Executive Ship Management",
+  "current_title": "Assistant Director, Compliance Projects & Training",
+  "department": "Marine/HSEQ",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [
+   "Chemical Tanker"
+  ],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "A sailing Master in ESM managed vessels, Capt. Thomas joined as Marine Superintendent onshore at its corporate office in Singapore. Bringing his chemical tanker experience and knowledge to the Company, he has grown in various roles.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/aboutus_operation.html",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Lancy D’Souza",
+  "current_company": "Executive Ship Management",
+  "current_title": "Director, HR & Crew",
+  "department": "Crewing/Manning",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": 20,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “two decades and a previous sailing experiences early in his marine care”",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Lancy Dsouza leads the HR & Crewing operations of Executive Ship Management, at its head office in Singapore. With a rich onshore experience of over two decades and a previous sailing experiences early in his marine career, Mr.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/aboutus_hr_sg.html",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Sumit Sahni",
+  "current_company": "Executive Ship Management",
+  "current_title": "Director",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (city not stated)"
+  },
+  "profile_summary": "Sumit Sahni transitioned from sailing in managed ships to onshore operations with ESM. A passionate mariner, Sumit progressed from managing ESM Delhi as a Superintendent to taking charge as General Manager in the Mumbai office. In his current role he manages the manning operations of ESM India.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/aboutus_hr_india.html",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Anil Arora",
+  "current_company": "Executive Ship Management",
+  "current_title": "Director",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": "India",
+  "vessel_types": [
+   "Bulk Carrier"
+  ],
+  "responsibility": null,
+  "total_experience_years": 20,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “two decades, he is now based in Mumbai providing support to all stakeho”",
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (city not stated)"
+  },
+  "profile_summary": "A bulk carrier specialist, Captain Anil Arora joined ESM managed vessel as a Chief Officer and eventually took over command as Master. Completing a five-year sailing journey with the company, he initially joined onshore in Crewing at the Mumbai office before moving to ESM’s corporate office in Singapore as Assistant General Manager, Crewing for few years.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/aboutus_hr_india.html",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ }
+]

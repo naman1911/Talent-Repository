@@ -1,0 +1,4095 @@
+[
+ {
+  "full_name": "Salil Lothe",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Chief Technology Officer",
+  "department": "IT/Digital",
+  "seniority": "C-suite/Director",
+  "office_city": "Chennai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Chennai)"
+  },
+  "profile_summary": "Salil Lothe is Group Chief Technology Officer at Synergy Marine Group, heading the organisation’s AI-first digital transformation. He is shaping how AI and digital capabilities become part of the operating core of Synergy’s global ship management business, enabling its shift from managing ships to navigating for value, with the ambition of becoming the world’s most trusted ship management partner.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Abhishek Kumar",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Fleet Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": "Chennai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2012,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Chennai)"
+  },
+  "profile_summary": "Abhishek began his career at Synergy as a Technical Superintendent in 2012. Presently Fleet Manager, he administers a fleet of 25 ships, ensuring minimal downtime and total regulatory compliance. Abhishek believes that openness, honesty and freedom to express oneself in the workplace are the significant advantages of working at Synergy.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. Anurag Gupta",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Marine Manager – LPG and LNG Operations",
+  "department": "Marine/HSEQ",
+  "seniority": "Manager",
+  "office_city": "Chennai",
+  "office_country": "India",
+  "vessel_types": [
+   "LNG Carrier",
+   "LPG Carrier"
+  ],
+  "responsibility": null,
+  "total_experience_years": 20,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “two decades of maritime experience, Anurag is Synergy’s Marine Manager”",
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Chennai)"
+  },
+  "profile_summary": "With two decades of maritime experience, Anurag is Synergy’s Marine Manager for LPG and LNG operations and is responsible for quality systems, ISM Code compliance and third party compliance on Synergy vessels.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Asish Sanyal",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Manager, technical team (as described)",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": "Chennai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": 25,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “25 years of experience in the maritime industry”",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Chennai)"
+  },
+  "profile_summary": "A physics graduate from presidency college, Kolkata, Ashish has close to 25 years of experience in the maritime industry. He manages the technical team and has shown great resilience in tough situations. His eye for detail, coupled with calculative decision-making skills have proven instrumental in Synergy’s growth.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. Damanjeet Singh Bakshi",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Marine Manager and Designated Person Ashore — Dry Bulk Operations",
+  "department": "Marine/HSEQ",
+  "seniority": "Manager",
+  "office_city": "Chennai",
+  "office_country": "India",
+  "vessel_types": [
+   "Bulk Carrier"
+  ],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": 26,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “26 years of seagoing experience on bulk carriers and is currently Synerg”",
+  "sea_rank": "Master",
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2013,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Chennai)"
+  },
+  "profile_summary": "Damanjeet has 26 years of seagoing experience on bulk carriers and is currently Synergy’s Marine Manager and Designated Person Ashore — Dry Bulk Operations. He joined the company in 2013 and transferred to a shore role a year later.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Daniel Christopher",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Technical Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": "Chennai",
+  "office_country": "India",
+  "vessel_types": [
+   "Oil Tanker",
+   "Container"
+  ],
+  "responsibility": null,
+  "total_experience_years": 17,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “17 years of maritime experience, Daniel joined Synergy in 2013”",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2013,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Chennai)"
+  },
+  "profile_summary": "As a Technical Manager Daniel supervises 20 vessels, including tankers and container ships, and is involved in piloting next-generation digital solutions. As part of 17 years of maritime experience, Daniel joined Synergy in 2013.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. G.S. Arputharaj",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Designated Person Ashore and Company Security Officer",
+  "department": "Marine/HSEQ",
+  "seniority": "Manager",
+  "office_city": "Chennai",
+  "office_country": "India",
+  "vessel_types": [
+   "Container"
+  ],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": 15,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “fifteen years experience on container vessels, Arputharaj came ashore in 2”",
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Chennai)"
+  },
+  "profile_summary": "After fifteen years experience on container vessels, Arputharaj came ashore in 2013 and has developed in various roles within the Group.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Hariprasad N",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Head – Technical",
+  "department": "Technical",
+  "seniority": "Head/GM",
+  "office_city": "Chennai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": 30,
+  "sea_experience_years": 14,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “three decades of experience in the maritime industry, including 14 years”; “14 years at sea”",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Chennai)"
+  },
+  "profile_summary": "Hariprasad has three decades of experience in the maritime industry, including 14 years at sea. Having been with Synergy for over ten years he is now the Head – Technical, in charge of the technical staff who oversee the entire administration of Synergy’s vessels.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Krishna Kumar D",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Head of accounting operations (as described)",
+  "department": "Finance/Accounts",
+  "seniority": "Head/GM",
+  "office_city": "Chennai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Chennai)"
+  },
+  "profile_summary": "Krishnakumar overlooks the accounting operations for Synergy. His key strength lies in treasury and controlling cost through analysis of business drivers. Krishna strongly believes that understanding a business is the fundamental key to excel. It needs an eye for financial facts and decision support systems.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Natarajan R",
+  "current_company": "Synergy Marine Group",
+  "current_title": "General Manager, Vessel Accounts",
+  "department": "Finance/Accounts",
+  "seniority": "Head/GM",
+  "office_city": "Chennai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": 34,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “34 years of maritime experience”",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2014,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Chennai)"
+  },
+  "profile_summary": "As General Manager, Natarajan leads the Vessel Accounts Team. He has been a part of Synergy since 2014, amid 34 years of maritime experience. He admires the company’s people-oriented leadership for creating an environment conducive to innovation and success. Committed to local community service, Natarajan is also a firm believer in the generation of clean energy from water resources.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Raja Krishnan U V",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Technical Head, Ship Management",
+  "department": "Technical",
+  "seniority": "Head/GM",
+  "office_city": "Chennai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": 30,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “30 years of experience, he is also involved with new projects and the de”",
+  "sea_rank": "Marine Engineer",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Chennai)"
+  },
+  "profile_summary": "As Technical Head of ship management, UVR is responsible for technical management and corporate affairs. As a marine engineer with 30 years of experience, he is also involved with new projects and the development and implementation of the company’s business strategies.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Rajesh Inigo",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Technical Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": "Chennai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": 12,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “twelve years of sailing”",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2012,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Chennai)"
+  },
+  "profile_summary": "Rajesh joined Synergy in 2012 after twelve years of sailing. As Technical Manager, he is accountable for ensuring an efficient and safe work environment, and an optimal level of maintenance by complying with applicable technical standards. Rajesh is a firm believer that Synergy’s goals are well-aligned with protecting the world’s ecosystems.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. Sachin Bagga",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Marine Manager and Designated Person Ashore (Tankers)",
+  "department": "Marine/HSEQ",
+  "seniority": "Manager",
+  "office_city": "Chennai",
+  "office_country": "India",
+  "vessel_types": [
+   "Chemical Tanker",
+   "Oil Tanker"
+  ],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": 17,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “17 years on oil and chemical tankers before joining Synergy as a Mari”",
+  "sea_rank": "Master",
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2015,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Chennai)"
+  },
+  "profile_summary": "Sachin sailed for 17 years on oil and chemical tankers before joining Synergy as a Marine Superintendent in 2015. As a Marine Manager and Designated Person Ashore (Tankers), he now leads a committed tanker operations team. While working with Synergy he managed to complete his Business Management at IIT Chennai, which helped him enhance his positive team spirit and people management skills.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Sameer Som Sharma",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Manager, gas carriers (as described)",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": "Chennai",
+  "office_country": "India",
+  "vessel_types": [
+   "LPG Carrier"
+  ],
+  "responsibility": null,
+  "total_experience_years": 30,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “three decades of experience, Sameer is responsible for managing gas carri”",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2014,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Chennai)"
+  },
+  "profile_summary": "A result-oriented and committed professional with three decades of experience, Sameer is responsible for managing gas carriers at Synergy. He joined in 2014, when the first gas carrier pool was established. Sameer finds the Synergy experience rewarding for its work-life balance, adherence to high values and ethics and the ‘SMART’ workforce.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. Sarath Kumar A",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Head – New Projects",
+  "department": "Newbuilding/Projects",
+  "seniority": "Head/GM",
+  "office_city": "Chennai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": 15,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “15 years of seagoing service and is now Head – New Projects at Synergy”",
+  "sea_rank": "Master",
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2009,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Chennai)"
+  },
+  "profile_summary": "Sarath is a Master with 15 years of seagoing service and is now Head – New Projects at Synergy. Responsible for implementing new projects, he joined Synergy in 2009 and held various roles, including ship management.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Sivakumar D R",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Fleet Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": "Chennai",
+  "office_country": "India",
+  "vessel_types": [
+   "Oil Tanker",
+   "Product Tanker",
+   "Chemical Tanker",
+   "Car Carrier"
+  ],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": 15,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “15 years at sea, and in his own words Synergy has given him an except”",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2012,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Chennai)"
+  },
+  "profile_summary": "He came ashore in 2009 after 15 years at sea, and in his own words Synergy has given him an exceptional platform from which to demonstrate and refine his skills in order to advance in this profession.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. Somasekhar Chandrasekar",
+  "current_company": "Synergy Marine Group",
+  "current_title": null,
+  "department": "Other",
+  "seniority": "Unknown",
+  "office_city": "Chennai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Provides practical solutions to issues raised by clients and onboard staff; focus on safe operations (title not stated).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Chennai)"
+  },
+  "profile_summary": "Somasekhar believes that safe operations are the key to be a top-class ship manager. His core responsibility lies in offering easy implementable practical solutions to the issues from clients and onboard staff. He is also a sports enthusiast who believes in fair play.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. Sony George Joseph",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Head of Insurance Department",
+  "department": "Legal/Insurance/Claims",
+  "seniority": "Head/GM",
+  "office_city": "Chennai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Master",
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2013,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Chennai)"
+  },
+  "profile_summary": "In a maritime career spanning twenty-five years, Sony has been working with Synergy since 2013 after moving into shore roles in 2010. As Head of the Insurance Department, his responsibilities include arranging insurance coverage for people, the environment, ships, machinery, and cargo.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. Gurusher B. Singh",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Marine Manager – Bulk",
+  "department": "Marine/HSEQ",
+  "seniority": "Manager",
+  "office_city": "Chennai",
+  "office_country": "India",
+  "vessel_types": [
+   "Bulk Carrier"
+  ],
+  "responsibility": null,
+  "total_experience_years": 30,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “30 years of maritime experience, Capt”",
+  "sea_rank": "Master",
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2017,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [
+   "Narottam Morarjee Institute of Shipping — Fellow",
+   "MBA, Shipping and Logistics Management"
+  ],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Chennai)"
+  },
+  "profile_summary": "With over 30 years of maritime experience, Capt. Gurusher has sailed across all classes of bulk carriers, including Cape size vessels and self-unloaders, serving as Master for a decade. A Fellow of the Narottam Morarjee Institute of Shipping and an MBA in Shipping and Logistics Management, he has also dedicated several years to maritime training.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. Govind Azhakath",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Head of Kochi office; operations and QHSE (as described)",
+  "department": "Marine/HSEQ",
+  "seniority": "Head/GM",
+  "office_city": "Kochi",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": 18,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “18 years at sea, with the last five in command, Govind’s experience a”",
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Kochi)"
+  },
+  "profile_summary": "After 18 years at sea, with the last five in command, Govind’s experience ashore includes consulting P&I Clubs, banks and regulatory authorities.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Joseph Peter",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Technical Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": "Kochi",
+  "office_country": "India",
+  "vessel_types": [
+   "Bulk Carrier"
+  ],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": 20,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “20 years at sea on general cargo ships, bulk and timber carriers and”",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2011,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Kochi)"
+  },
+  "profile_summary": "Now a Fleet and also Technical Manager at Synergy, Joseph had served 20 years at sea on general cargo ships, bulk and timber carriers and passenger vessels. He joined Synergy as a Technical Superintendent in 2011 and firmly believes that his excellent relationships with colleagues are due to the welcoming workplace environment.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. Kushal Bhattacharyya",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Marine Manager",
+  "department": "Marine/HSEQ",
+  "seniority": "Manager",
+  "office_city": "Kochi",
+  "office_country": "India",
+  "vessel_types": [
+   "Bulk Carrier"
+  ],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": 35,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “35 years, and since 2016 he has been a Marine Manager in Synergy’s b”",
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Kochi)"
+  },
+  "profile_summary": "Kushal’s seafaring career spans 35 years, and since 2016 he has been a Marine Manager in Synergy’s bulk carrier operations. He cherishes his time at Synergy, where his daily work is demanding and thoroughly enjoyable, in a vibrant atmosphere with outstanding team cooperation.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Suresh P Kurup",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Head of team, Synergy Cochin (as described)",
+  "department": "Technical",
+  "seniority": "Head/GM",
+  "office_city": "Kochi",
+  "office_country": "India",
+  "vessel_types": [
+   "Chemical Tanker",
+   "Oil Tanker",
+   "Bulk Carrier",
+   "Container"
+  ],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": 16,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “sixteen years of maritime service on bulk carriers, tankers, chemical tankers”; “four years of new building experience, and has worked with Synergy since 2”",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Kochi)"
+  },
+  "profile_summary": "Presently heading the team at Synergy Cochin, Suresh has about sixteen years of maritime service on bulk carriers, tankers, chemical tankers, containers, and LNGs. He also has four years of new building experience, and has worked with Synergy since 2010. Suresh finds Synergy’s open and amicable work atmosphere both inspiring and progressive.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Vivek Jain",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Technical Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": "Kochi",
+  "office_country": "India",
+  "vessel_types": [
+   "Bulk Carrier"
+  ],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": 16,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “16 years at sea as a Marine Engineer, working on gas and bulk carrier”",
+  "sea_rank": "Marine Engineer",
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2014,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Kochi)"
+  },
+  "profile_summary": "Vivek began his career with Synergy in 2014 as a Technical Superintendent and has served as the company’s Technical Manager since 2020. He spent 16 years at sea as a Marine Engineer, working on gas and bulk carriers. He believes Synergy’s team spirit has brought out the best in him, personally and professionally.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Maneesh Pradhan",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Chief Operating Officer - Crewing",
+  "department": "Crewing/Manning",
+  "seniority": "C-suite/Director",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": 30,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “30 years of experience, he came ashore in 2004, establishing a crewing b”",
+  "sea_rank": "Marine Engineer",
+  "career_history": [
+   {
+    "company": "Anglo-Eastern",
+    "title": "Managing Director, India",
+    "start_year": null,
+    "end_year": 2023,
+    "note": "Named as Anglo-Eastern's India managing director in February 2023 press (hellenicshippingnews.com/?p=970294); a different MD was named by November 2023"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Mumbai)"
+  },
+  "profile_summary": "A marine engineer with 30 years of experience, he came ashore in 2004, establishing a crewing branch office for a large Hong Kong-based manager before moving to Mumbai as MD in 2019. Chairing India’s Maritime Association of Shipowners, Ship managers and Agents, he drives collaboration on employment, training, and seafarer welfare.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Akhilesh Kumar",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Crewing Operations (as described)",
+  "department": "Crewing/Manning",
+  "seniority": "Unknown",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [
+   "MBA in Shipping"
+  ],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Mumbai)"
+  },
+  "profile_summary": "Akhilesh started at sea in 2001, and when he came ashore he first served as an Internal Auditor and then a Marine Pilot, before moving into Crewing Operations.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. Amit Prakash Sharma",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Manager, MOL tanker manning and recruitment (as described)",
+  "department": "Crewing/Manning",
+  "seniority": "Manager",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [
+   "LPG Carrier",
+   "Oil Tanker"
+  ],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": 20,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “two decades at sea, mostly on gas tankers of various types, Amit comman”",
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Mumbai)"
+  },
+  "profile_summary": "Having spent two decades at sea, mostly on gas tankers of various types, Amit commanded VLEC (Ethane) vessels before coming onshore. He is currently managing MOL Tanker manning and recruitment. Amit finds Synergy’s workplace sufficiently collaborative and motivating in having entrusted him with this management responsibility.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. Rachit Gilotra",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Fleet Manager (Bulk), Crewing Operations",
+  "department": "Crewing/Manning",
+  "seniority": "Manager",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [
+   "Bulk Carrier"
+  ],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Mumbai)"
+  },
+  "profile_summary": "Captain Rachit Gilotra began his maritime career in 2000 and joined Synergy as a sailing Master in 2017. He came ashore in 2021 and is currently a bulker Fleet Manager in Crewing Operations.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Ranjan Shetty",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Head of manning portfolio (as described)",
+  "department": "Crewing/Manning",
+  "seniority": "Head/GM",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": 7,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “seven years and worked ashore in manning, also for seven years”",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2018,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Mumbai)"
+  },
+  "profile_summary": "Handling over 40 vessels, Ranjan manages Synergy’s entire manning portfolio. Before joining in 2018 he sailed for seven years and worked ashore in manning, also for seven years. Synergy’s core values and work culture make Ranjan proud of the organisation, and he seeks to broaden his knowledge of ship management in the areas of business development and chartering.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. Shireesh Lall",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Fleet Manager, Crewing Operations",
+  "department": "Crewing/Manning",
+  "seniority": "Manager",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [
+   "Chemical Tanker"
+  ],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Master",
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2021,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Mumbai)"
+  },
+  "profile_summary": "Shireesh is Fleet Manager for Crewing Operations at Synergy, and responsible for the Fairfield Chemical Carriers and MOL Chemical Tankers pools. Alongside a decade of seagoing experience, he has served ashore since 2006. Shireesh joined Synergy in 2021 and finds teamwork, mutual respect, good leadership and high ethical standards very welcoming.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Shashank Shivkar",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Crew Operations (as described)",
+  "department": "Crewing/Manning",
+  "seniority": "Unknown",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": 15,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “15 years of experience in ship manning and crew management”",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2023,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Mumbai)"
+  },
+  "profile_summary": "Shashank began his career in the shipping industry in 2009 and brings over 15 years of experience in ship manning and crew management. He joined the Synergy Marine Group in 2023 and supports crew operations across planning, compliance and stakeholder coordination. With a strong operational focus, he contributes to reliable crewing processes that support fleet performance and organisational objectives.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Ganesh Mudliar",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Crewing — VLCC and LPG vessels, MOL Global Shipmanagement (as described)",
+  "department": "Crewing/Manning",
+  "seniority": "Unknown",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [
+   "LPG Carrier",
+   "Oil Tanker"
+  ],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "MOL",
+    "title": "Crewing",
+    "start_year": 1999,
+    "end_year": null,
+    "note": "Over 16 years, per company bio"
+   },
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2018,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Mumbai)"
+  },
+  "profile_summary": "With a background in commerce, Ganesh began his crewing career in 1999 with MOL, where he spent over 16 years before brief tenures with other leading operators. He joined Synergy in 2018 and currently oversees VLCC and LPG vessels for MOL Global Shipmanagement. He values ethical practices, long-term relationships with seafarers and a collaborative work environment.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Prasad Janardhanan",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Fleet Manager, Crewing — Dry Bulk",
+  "department": "Crewing/Manning",
+  "seniority": "Manager",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [
+   "Bulk Carrier"
+  ],
+  "responsibility": null,
+  "total_experience_years": 25,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “25 years in the shipping industry, he brings deep crewing expertise a”",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Mumbai)"
+  },
+  "profile_summary": "Prasad has been associated with Synergy since 2021 and currently serves as Fleet Manager for dry bulk operations. He is responsible for manning operations for two major clients, overseeing a fleet of over 30 vessels.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Samitinjoy Tewary",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Lead, cost control and budget monitoring — manning (as described)",
+  "department": "Crewing/Manning",
+  "seniority": "Manager",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2019,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Mumbai)"
+  },
+  "profile_summary": "A management graduate and former banker, Samitinjoy joined Synergy in 2019 and leads cost control and budget monitoring for manning operations across the fleet. He brings analytical rigour and a collaborative mindset to his role.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Vaibhav Shelar",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Fleet Manager – Crewing",
+  "department": "Crewing/Manning",
+  "seniority": "Manager",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": 17,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “17 years of seagoing experience, having sailed as Chief Engineer before”",
+  "sea_rank": "Chief Engineer",
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2025,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Mumbai)"
+  },
+  "profile_summary": "Vaibhav Shelar is a Marine Engineer with 17 years of seagoing experience, having sailed as Chief Engineer before transitioning ashore in 2022. He joined Synergy in 2025 and currently serves as Fleet Manager – Crewing, overseeing crew planning and deployment. Known for his professionalism and strong work ethic, he values teamwork and continuous training.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Samson Dsouza",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Senior Manager, Crewing Operations — chemical tankers",
+  "department": "Crewing/Manning",
+  "seniority": "Manager",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [
+   "Chemical Tanker"
+  ],
+  "responsibility": null,
+  "total_experience_years": 20,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “two decades of experience in manning and crewing operations, Samson joi”",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2024,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Mumbai)"
+  },
+  "profile_summary": "With over two decades of experience in manning and crewing operations, Samson joined Synergy in 2024 as Senior Manager, bringing deep expertise in chemical tanker fleets. He is responsible for crewing operations across Synergy’s chemical tanker portfolio. A strong advocate of a seafarer-first approach, he aligns closely with Synergy’s values and work culture.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Kiran Arora",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Senior Manager – HR Business Partner, Crewing and Training",
+  "department": "HR/Training",
+  "seniority": "C-suite/Director",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": 15,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “15 years of HR experience, she works closely with leadership teams to al”",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2022,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Mumbai)"
+  },
+  "profile_summary": "Kiran joined Synergy Marine Group in 2022 and serves as Senior Manager – HR Business Partner for the Crewing and Training business. With over 15 years of HR experience, she works closely with leadership teams to align people practices with operational and business priorities.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Sulabh Nath",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Crewing (technical background), SMRSPL (as described)",
+  "department": "Crewing/Manning",
+  "seniority": "Unknown",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Chief Engineer",
+  "career_history": [
+   {
+    "company": null,
+    "title": "Seagoing, up to Chief Engineer",
+    "start_year": null,
+    "end_year": 2009,
+    "note": null
+   },
+   {
+    "company": null,
+    "title": "Technical Superintendent, then Technical Fleet Manager (8 years)",
+    "start_year": 2009,
+    "end_year": 2021,
+    "note": "Employer not named in bio"
+   },
+   {
+    "company": "Synergy Marine Group",
+    "title": "Crewing (SMRSPL)",
+    "start_year": 2021,
+    "end_year": null,
+    "note": null
+   }
+  ],
+  "education": [
+   "DMET — Marine Engineering, 1993 batch"
+  ],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Mumbai)"
+  },
+  "profile_summary": "Sulabh is a Marine Engineer from the DMET 1993 batch. Until 2009, he served in various seagoing positions, including Chief Engineer, gaining extensive operational experience. He then commenced his shore career as a Technical Superintendent and later served as Technical Fleet Manager for eight years.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Aayaz Juwale",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Manager – Crew Operations",
+  "department": "Crewing/Manning",
+  "seniority": "Manager",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": 25,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “25 years of shore-based experience in crewing operations, Aayaz began hi”",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2021,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Mumbai)"
+  },
+  "profile_summary": "With over 25 years of shore-based experience in crewing operations, Aayaz began his crewing journey in 2001. He joined Synergy in 2021 and currently serves as Manager – Crew Operations. A strong believer in teamwork, collaboration and continuous learning, he focuses on turning challenges into solutions while supporting organisational growth.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Diwaker Tripathi",
+  "current_company": "Synergy Marine Group",
+  "current_title": "General Manager, QHSE",
+  "department": "Marine/HSEQ",
+  "seniority": "Head/GM",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [
+   "Product Tanker",
+   "Oil Tanker",
+   "Bulk Carrier",
+   "Container"
+  ],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "DP World",
+    "title": "QHSE / regulatory affairs / marine administration",
+    "start_year": 2011,
+    "end_year": null,
+    "note": "Order and dates of DP World and Maersk roles not stated"
+   },
+   {
+    "company": "Maersk",
+    "title": "QHSE / regulatory affairs / marine administration",
+    "start_year": null,
+    "end_year": 2021,
+    "note": null
+   },
+   {
+    "company": "Synergy Marine Group",
+    "title": "General Manager, QHSE (Synergy Denmark A/S)",
+    "start_year": 2021,
+    "end_year": null,
+    "note": null
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Mumbai)"
+  },
+  "profile_summary": "Diwaker began his maritime career in 2001, sailing on oil and product tankers, container vessels and bulk carriers. He moved ashore in 2011 and subsequently held roles at DP World and Maersk in QHSE, regulatory affairs and marine administration. He joined Synergy Denmark A/S in 2021 and serves as General Manager, QHSE, focusing on marine standards and regulatory compliance for tankers.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Pramod Sharma",
+  "current_company": "Synergy Marine Group",
+  "current_title": "General Manager – Marine and Deputy Designated Person Ashore",
+  "department": "Marine/HSEQ",
+  "seniority": "Head/GM",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [
+   "Chemical Tanker"
+  ],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Mumbai)"
+  },
+  "profile_summary": "Pramod is General Manager – Marine and Deputy Designated Person Ashore (DDPA), with seagoing and shore-based experience in oil and chemical tanker operations. His work focuses on Marine Operations, safety, regulatory compliance, marine assurance and continuous improvement.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Manas Ray",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Technical Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": "Pune",
+  "office_country": "India",
+  "vessel_types": [
+   "Oil Tanker"
+  ],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": 14,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “14 years of seagoing experience and transferred to shore in 2010”",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2014,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Pune)"
+  },
+  "profile_summary": "Manas joined Synergy in 2014, and as a Technical Manager he oversees the maintenance of 26 tankers. He has 14 years of seagoing experience and transferred to shore in 2010. Manas attributes advancement at Synergy to the friendliness of its employees, team collaboration and initiatives to upgrade skill sets. He is very keen on fitness, with tennis his passion.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. Vikash Kumar Jha",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Head of QHSE",
+  "department": "Marine/HSEQ",
+  "seniority": "Head/GM",
+  "office_city": "Pune",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Master",
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2017,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Pune)"
+  },
+  "profile_summary": "Head of Synergy’s QHSE department, Vikash first went to sea in 1996. He joined Synergy in 2017 and became a QHSE Superintendent in 2018. He finds life at Synergy very enjoyable, with great work ethics and a wholly supportive atmosphere that ensures both physical and also psychological safety.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. Vinod Nair",
+  "current_company": "Synergy Marine Group",
+  "current_title": "DPA/Marine Manager",
+  "department": "Marine/HSEQ",
+  "seniority": "Manager",
+  "office_city": "Pune",
+  "office_country": "India",
+  "vessel_types": [
+   "Chemical Tanker",
+   "Product Tanker"
+  ],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Pune)"
+  },
+  "profile_summary": "He first went out to sea in 1997 and sailed exclusively on chemical tankers. Synergy’s safe and positive work environment enables him to engage his passion for contributing to its progress.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. Kamalakannan",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Assistant Manager, Marine Advanced Simulation Training Department",
+  "department": "HR/Training",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": 26,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “26 years of maritime experience”",
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (city not stated)"
+  },
+  "profile_summary": "Kamalakannan has 26 years of maritime experience. He was appointed Marine Superintendent at Synergy’s Marine Advanced Simulation Training Department in 2014 and is now an Assistant Manager there, supervising all training and regularly updating course content.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "R. Balasubramanian",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Trainer, simulator-based training (as described)",
+  "department": "HR/Training",
+  "seniority": "Unknown",
+  "office_city": null,
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": 30,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “three decades of experience, Balasubramanian is a qualified marine engine”",
+  "sea_rank": "Marine Engineer",
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2014,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (city not stated)"
+  },
+  "profile_summary": "With three decades of experience, Balasubramanian is a qualified marine engineer (with both steam and motor certification), quality auditor and trainer. Balasubramanian describes Synergy as a great workplace, due to agility, an open environment and the right blend of experience.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Dr Sairam K",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Senior Technical Superintendent",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": null,
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": 27,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “27 years of seagoing and shoreside expertise in combustion, energy, fuel”",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2016,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (city not stated)"
+  },
+  "profile_summary": "As part of 27 years of seagoing and shoreside expertise in combustion, energy, fuels, and training, Sairam joined Synergy in 2016, where he found purpose, passion and fulfilment. He is now a Senior Technical Superintendent at one of Synergy’s training centres, where his responsibilities include developing modules and simulator scenarios, and has a keen interest in astrology and tuning cars.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. Satheesh Ramkumar",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Marine Superintendent (Training), MOL Synergy",
+  "department": "HR/Training",
+  "seniority": "Superintendent",
+  "office_city": null,
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": 20,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “two decades of maritime experience, Satheesh joined MOL Synergy as a Ma”",
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (city not stated)"
+  },
+  "profile_summary": "With over two decades of maritime experience, Satheesh joined MOL Synergy as a Marine Superintendent. His expertise helps ensure that our seafarers are trained to operate in line with Synergy’s industry-leading standards. He especially finds it easy to move the needle with Synergy’s supportive management.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Gokulnath Anandakumar",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Electrical Superintendent",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": null,
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (city not stated)"
+  },
+  "profile_summary": "An Electrical Superintendent at MOL Synergy Marine since 2023, Gokulnath draws on extensive shipboard experience as an Electro Technical Officer to prepare seafarers for modern vessel operations. His expertise spans electrical systems, electronic engines, and simulator-based learning.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. Sidharth Unni",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Trainer, Marine Advanced Simulation Training Department (as described)",
+  "department": "HR/Training",
+  "seniority": "Unknown",
+  "office_city": null,
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": 20,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “two decades of maritime experience to Synergy’s Marine Advanced Simulat”",
+  "sea_rank": "Master",
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2024,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (city not stated)"
+  },
+  "profile_summary": "Capt. Sidharth brings nearly two decades of maritime experience to Synergy’s Marine Advanced Simulation Training Department, which he joined in 2024. Having risen through the ranks from Second Officer to Master, he now designs and delivers immersive training programmes that build resilience and leadership among seafarers.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Anurag Jha",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Training course developer, simulator-based courses (as described)",
+  "department": "HR/Training",
+  "seniority": "Unknown",
+  "office_city": null,
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": 30,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “three decades of experience, Anurag is a mechanical engineer who transiti”",
+  "sea_rank": "Marine Engineer",
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2021,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (city not stated)"
+  },
+  "profile_summary": "A marine professional with nearly three decades of experience, Anurag is a mechanical engineer who transitioned to marine engineering early in his career. He has served as a Class Surveyor, Auditor, and Technical Superintendent before joining Synergy in 2021.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Apurva Madhukar Bhise",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Marine Superintendent – Training",
+  "department": "HR/Training",
+  "seniority": "Superintendent",
+  "office_city": null,
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": 20,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “20 years of maritime experience, Apurva joined Synergy in 2024 as a Mari”",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2024,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (city not stated)"
+  },
+  "profile_summary": "With over 20 years of maritime experience, Apurva joined Synergy in 2024 as a Marine Superintendent – Training. His focus lies in shaping training programmes that help seafarers excel at sea and uphold Synergy’s commitment to continuous learning. Known for his calm leadership and mentoring spirit, he values the culture of camaraderie and professionalism that defines Synergy’s work environment.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Sivaselvam Subramani",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Trainer, Marine Advanced Simulation and Training (as described)",
+  "department": "HR/Training",
+  "seniority": "Unknown",
+  "office_city": null,
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": 18,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “18 years of maritime experience, including 11 years with Synergy Marine”",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (city not stated)"
+  },
+  "profile_summary": "With 18 years of maritime experience, including 11 years with Synergy Marine Group across diverse vessel types, Sivaselvam has grown alongside the organisation and developed a deep understanding of ship operations. He joined MOL Synergy Marine India Pvt. Ltd. (Marine Advanced Simulation and Training) in August 2024 to share his technical expertise and sea experience with the next generation of seafarers.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Mohammad Shadab",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Trainer, Bridge Resource Management and Gas Carrier training (as described)",
+  "department": "HR/Training",
+  "seniority": "Unknown",
+  "office_city": null,
+  "office_country": "India",
+  "vessel_types": [
+   "LPG Carrier"
+  ],
+  "responsibility": null,
+  "total_experience_years": 20,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “20 years of maritime experience, Mohammad Shadab brings strong operation”",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2025,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (city not stated)"
+  },
+  "profile_summary": "With over 20 years of maritime experience, Mohammad Shadab brings strong operational insight and leadership to Synergy’s Marine Advanced Simulation Training Department, which he joined in April 2025. He specialises in Bridge Resource Management and Gas Carrier training, focusing on practical knowledge, safety culture, and continuous improvement.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Chandra Kant Pandey",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Marine Superintendent (Training), MOL Synergy",
+  "department": "HR/Training",
+  "seniority": "Superintendent",
+  "office_city": null,
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": 20,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “two decades of maritime experience, Chandra Kant joined MOL Synergy as”",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (city not stated)"
+  },
+  "profile_summary": "With nearly two decades of maritime experience, Chandra Kant joined MOL Synergy as a Marine Superintendent, bringing a strong focus on aligning training with both Synergy’s standards and evolving industry requirements. A firm believer in the principle that knowledge is power, he actively promotes continuous upskilling among seafarers.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. Navneet Chaudhary",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Head of crewing team, Delhi (as described)",
+  "department": "Crewing/Manning",
+  "seniority": "Head/GM",
+  "office_city": "Delhi",
+  "office_country": "India",
+  "vessel_types": [
+   "Oil Tanker"
+  ],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": 12,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “12 years’ command experience on large ocean-going crude tankers, he jo”",
+  "sea_rank": "Master",
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2019,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Delhi)"
+  },
+  "profile_summary": "Navneet Chaudhary leads Synergy’s crewing team in Delhi, bringing senior seafaring experience and a strong QHSE foundation to the role. A former Master Mariner with 12 years’ command experience on large ocean-going crude tankers, he joined Synergy in 2019.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. Rajesh Unni",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Founder",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "The Founder of Synergy Marine Group, Capt. Unni’s illustrious maritime career spans more than 30 years. Renowned for his innovative and forward-thinking leadership on sustainability, diversity and technology, and his ability to forge thought and technical partnerships with like-minded companies. A passionate marathoner, Captain Unni is a vocal supporter of shipping’s net zero emissions ambition by 2050.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/singapore/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Jesper Kristensen",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Group CEO",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Jesper Kristensen is the Group CEO of Synergy Marine Group, leading its next phase of global growth and operational transformation. With 34 years at Unifeeder, including 17 as Group CEO, he brings deep expertise in shipping and customer-focused operations. Jesper is focused on safety, scale, and capability-building.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/singapore/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Ajay Chaudhry",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Co-CEO – Ship Management",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [
+   "Bulk Carrier"
+  ],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Chief Engineer",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "A former Chief Engineer with sailing experience on tankers, bulkers, and container ships, Ajay is Co-Chief Executive Officer – Ship Management, overseeing Synergy’s dry cargo fleet. He joined Synergy after 22 years ashore, including time as a Class Surveyor and holding senior leadership roles in Singapore and Hong Kong. He values Synergy’s work culture, structure, and digital mindset.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/singapore/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Vikas Trivedi",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Co-CEO – Ship Management",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [
+   "Oil Tanker",
+   "LNG Carrier",
+   "LPG Carrier"
+  ],
+  "responsibility": null,
+  "total_experience_years": 20,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “two decades of senior Leadership experience in technical operations and”",
+  "sea_rank": "Marine Engineer",
+  "career_history": [],
+  "education": [
+   "DMET Kolkata"
+  ],
+  "certifications": [
+   "Class 1 Marine Engineer"
+  ],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Company bio: “A Class 1 Marine Engineer and DMET Kolkata graduate”"
+  },
+  "profile_summary": "Leading the Tanker and Gas Carrier division. A Class 1 Marine Engineer and DMET Kolkata graduate, he brings over two decades of senior Leadership experience in technical operations and global fleet management. He has spearheaded initiatives in alternative fuels and safety, and actively contributes to industry committees focused on decarbonisation, regulatory evolution, and maritime workforce transformation.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/singapore/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Wee Keng Kwa",
+  "current_company": "Synergy Marine Group",
+  "current_title": "CFO",
+  "department": "Finance/Accounts",
+  "seniority": "C-suite/Director",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": 20,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “20 years of expertise in financial strategy, corporate governance, and o”",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Wee Keng Kwa has been the Chief Financial Officer of Synergy Marine Group since April 2023, bringing over 20 years of expertise in financial strategy, corporate governance, and operational efficiency. Previously, as CFO of Pacific International Lines, he led financial transformations and overcame global business challenges.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/singapore/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Lars Gruenitz",
+  "current_company": "Synergy Marine Group",
+  "current_title": "CCO",
+  "department": "Commercial/Chartering",
+  "seniority": "Unknown",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [
+   "Bulk Carrier"
+  ],
+  "responsibility": null,
+  "total_experience_years": 20,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “two decades of maritime experience across technical, operational and co”",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Lars Gruenitz is Chief Commercial Officer at Synergy Marine Group, leading customer engagement and market development across regions. He brings over two decades of maritime experience across technical, operational and commercial roles with organisations including Proteus Energy, Norstar Ship Management, Berge Bulk and Thome Ship Management.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/singapore/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. Ajith Kumar P",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Managing Director, Synergy Singapore DOC",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": 20,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “two decades of seafaring”",
+  "sea_rank": "Master",
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2007,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Ajith became a Master amid two decades of seafaring. Now, Managing Director of Synergy’s Singapore DOC, he joined as a QHSE Superintendent in 2007. Ajith credits his professional success to the company’s utmost faith in him and working with the most excellent teammates anywhere.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/singapore/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Anand Sashidharan",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Group General Counsel",
+  "department": "Legal/Insurance/Claims",
+  "seniority": "Unknown",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Anand brings extensive expertise spanning litigation and non-litigation domains. His diverse practice areas include mergers and acquisitions (M&As), arbitration, corporate advisory, commercial law, employment contracts, intellectual property (IP), and other legal services. Anand’s well-rounded experience enables him to navigate complex legal frameworks and deliver strategic solutions.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/singapore/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Andrew Hoad",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Chief Commercial Officer",
+  "department": "Commercial/Chartering",
+  "seniority": "C-suite/Director",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [
+   "Container"
+  ],
+  "responsibility": null,
+  "total_experience_years": 36,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “36 years of experience in the maritime industry, spanning container ship”",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Andrew has been the Chief Commercial Officer (CCO) of Synergy since April 2024. He brings 36 years of experience in the maritime industry, spanning container shipping and port management. His previous roles include serving as CEO of Asia Pacific for DP World and as Chief Network Officer for its global logistics network. Andrew is a graduate of Cambridge University.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/singapore/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. Anil Tejpal",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Head of Customer Relationship Management (as described)",
+  "department": "Commercial/Chartering",
+  "seniority": "Head/GM",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": 40,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “worked in the maritime industry for over four decades, firstly at sea and later … ashore”",
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Anil has worked in the maritime industry for over four decades, firstly at sea and later gaining much experience in management roles ashore. Harnessing his passion for business development, he leads the Customer Relationship Management team at Synergy. Very much a team player and a key motivator, Anil considers that organic growth flourishes within Synergy’s work atmosphere.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/singapore/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "K S Win",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Managing Director and Head – Ship Management",
+  "department": "Technical",
+  "seniority": "C-suite/Director",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [
+   "Chemical Tanker"
+  ],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": 11,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “11 years he sailed on chemical tankers as a marine engineer, then in”",
+  "sea_rank": "Marine Engineer",
+  "career_history": [],
+  "education": [
+   "Nanyang Technological University — M.Sc Maritime Studies"
+  ],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Born in Myanmar, Win has an M.Sc in Maritime Studies from Singapore’s Nanyang Technological University, and is now Synergy’s Managing Director and Head – Ship Management. Having begun his career in a shipyard, for 11 years he sailed on chemical tankers as a marine engineer, then in 2006 he joined Cosmic Ship Management, the predecessor of Synergy Marine Pvt Ltd.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/singapore/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. RP Singh",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Group Head (Ship Management) and Head, Gas Carriers Division",
+  "department": "Technical",
+  "seniority": "Head/GM",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [
+   "LPG Carrier",
+   "Oil Tanker"
+  ],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Master",
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2014,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Singh has been in the marine industry since 1986, and has sailed on tankers and worked ashore in QHSE, operations and management. He joined Synergy in 2014 and is currently the Group Head (Ship Management) and Head, Gas Carriers Division. Synergy’s easy atmosphere allows him to think freely, and he is a staunch supporter of underprivileged students.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/singapore/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. Rohit Banta",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Head of Genco Synergy Ship Management",
+  "department": "Technical",
+  "seniority": "Head/GM",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": 33,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “33 years of Maritime experience and serves as the Head of Genco Synergy”",
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Rohit has over 33 years of Maritime experience and serves as the Head of Genco Synergy Ship management along with being the Synergy Marine Groups Global Wellness Ambassador. He has been with Synergy since its inception and helped set up their various offices globally.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/singapore/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Sajikumar KS",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Technical Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [
+   "Oil Tanker",
+   "Bulk Carrier",
+   "Container",
+   "Car Carrier"
+  ],
+  "responsibility": null,
+  "total_experience_years": 20,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “two decades as a marine engineer on container and ro-ro vessels, tanker”",
+  "sea_rank": "Marine Engineer",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "After two decades as a marine engineer on container and ro-ro vessels, tankers, bulkers and self unloaders, Sajikumar came ashore in 2010, joining Synergy as a Technical Superintendent. A Technical Manager since 2014, he believes that being with Synergy has sustained his own professional growth, in valuing the vital human elements.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/singapore/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Umesh Iyengar",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Technical Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": 20,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “20 years at sea, including five as Chief Engineer, Umesh joined Syner”",
+  "sea_rank": "Chief Engineer",
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2012,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "After 20 years at sea, including five as Chief Engineer, Umesh joined Synergy as a Technical Superintendent in 2012. Now a Technical Manager, he leads an expert team of superintendents, and believes that Synergy’s vibrant and passionate teams have helped him grow both professionally and personally over the years.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/singapore/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Subodh Borse",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Managing Director — New Building, Conversions, Offshore Projects and Repairs",
+  "department": "Newbuilding/Projects",
+  "seniority": "C-suite/Director",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [
+   "Offshore"
+  ],
+  "responsibility": null,
+  "total_experience_years": 20,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “20 years of experience spanning Asia, the Far East and Latin America, Su”",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [
+   "IIT Kharagpur — MTech Ocean Engineering and Naval Architecture",
+   "VJTI Mumbai — BTech Civil Engineering"
+  ],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "Company bio mentions IIT: “He earned an MTech in Ocean Engineering and Naval Architecture from IIT Kharagpur and a BTech in Civil Engineering from VJTI Mumbai.”"
+  },
+  "profile_summary": "Subodh, Managing Director at Synergy Marine Group, leads the New Building, Conversions, Offshore Projects and Repairs Upgrades functions. He earned an MTech in Ocean Engineering and Naval Architecture from IIT Kharagpur and a BTech in Civil Engineering from VJTI Mumbai.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/singapore/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Vivek Gupta",
+  "current_company": "Synergy Marine Group",
+  "current_title": null,
+  "department": "Other",
+  "seniority": "Unknown",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [
+   "Bulk Carrier",
+   "Container",
+   "Car Carrier"
+  ],
+  "responsibility": "Has overseen dry vessel operations and led technical teams across bulk carriers, container ships and PCTCs (title not stated).",
+  "total_experience_years": 25,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “25 years in the maritime industry, Vivek has held both shipboard and”",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "With over 25 years in the maritime industry, Vivek has held both shipboard and shore-based roles, working across a wide range of vessel types including bulk carriers, container ships, and PCTCs. He has overseen dry vessel operations, led high-performing technical teams, and introduced innovative solutions such as digital platforms for vessel inspections and VR-based training for seafarers.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/singapore/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Rohit Talwar",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Director – Marine Standards & QSHE",
+  "department": "Marine/HSEQ",
+  "seniority": "C-suite/Director",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": 30,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “three decades of experience, he previously held senior leadership roles”",
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Rohit Talwar is the Director – Marine Standards & QSHE at Synergy Marine Group, leading the organisation’s drive for stronger safety culture, resilient operations, and operational excellence. Master Mariner with nearly three decades of experience, he previously held senior leadership roles, shaping global strategies in risk management, governance, and fleet-standardisation.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/singapore/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Datharam Gambhira",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Technical team lead — chemical tankers to VLCCs (as described)",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [
+   "Chemical Tanker",
+   "Oil Tanker"
+  ],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": 14,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “14 years at sea, rising to the rank of Chief Engineer, before moving”",
+  "sea_rank": "Chief Engineer",
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2021,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Datharam spent 14 years at sea, rising to the rank of Chief Engineer, before moving ashore in 2011. He joined Synergy in 2021 and leads a team managing vessels ranging from parcel chemical tankers to very large crude carriers (VLCCs). He considers joining Synergy one of his best career decisions, valuing the opportunities to contribute his expertise and grow both professionally and personally.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/singapore/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Madhav Kamath",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Marine Director",
+  "department": "Marine/HSEQ",
+  "seniority": "C-suite/Director",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [
+   "Oil Tanker",
+   "LPG Carrier",
+   "Container",
+   "Bulk Carrier",
+   "Car Carrier"
+  ],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": 20,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “two decades at sea with Maersk, serving on oil and gas tankers, contain”",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Maersk",
+    "title": "Seagoing (nearly two decades)",
+    "start_year": null,
+    "end_year": 2010,
+    "note": null
+   },
+   {
+    "company": null,
+    "title": "Superintendent, Singapore",
+    "start_year": 2010,
+    "end_year": 2021,
+    "note": "Employer not named in bio"
+   },
+   {
+    "company": "Synergy Marine Group",
+    "title": "Marine Director",
+    "start_year": 2021,
+    "end_year": null,
+    "note": null
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Madhav spent nearly two decades at sea with Maersk, serving on oil and gas tankers, container vessels, bulk carriers and car carriers. He moved ashore in 2010 as a Superintendent in Singapore and joined Synergy in 2021. As Marine Director, he leads the Marine Operations and QHSE team. He is interested in technological developments and their practical application in shipping.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/singapore/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Peter Hawkin",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Synergy Denmark — operations and client leadership (as described)",
+  "department": "Management/Leadership",
+  "seniority": "Manager",
+  "office_city": "Copenhagen",
+  "office_country": "Denmark",
+  "vessel_types": [
+   "Oil Tanker"
+  ],
+  "responsibility": null,
+  "total_experience_years": 35,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “35 years of experience in global maritime operations”",
+  "sea_rank": "Master",
+  "career_history": [
+   {
+    "company": "Maersk Tankers",
+    "title": "Senior leadership roles",
+    "start_year": null,
+    "end_year": null,
+    "note": "Per company bio; dates not stated"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Peter is a Master Mariner with over 35 years of experience in global maritime operations. He has held senior leadership roles at Maersk Tankers and key technical and commercial roles in major ship management companies, where he led strategic initiatives across fleet management and commercial operations.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/copenhagen/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. Ravinder Singh Kohli",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Head of Copenhagen office; European strategy (as described)",
+  "department": "Management/Leadership",
+  "seniority": "Head/GM",
+  "office_city": "Copenhagen",
+  "office_country": "Denmark",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": 16,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “16 years at sea, he has contributed significantly to Synergy’s global”",
+  "sea_rank": "Master",
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2008,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Since joining the company in 2008 after 16 years at sea, he has contributed significantly to Synergy’s global growth. A long-distance runner, Ravinder is also a keen epicure.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/copenhagen/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Nikolaj von Wartburg",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Head of Europe",
+  "department": "Management/Leadership",
+  "seniority": "Head/GM",
+  "office_city": "Copenhagen",
+  "office_country": "Denmark",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": 30,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “three decades of maritime experience across sea-going and senior shore-ba”",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Maersk",
+    "title": null,
+    "start_year": null,
+    "end_year": null,
+    "note": "Sea-going and senior shore roles with Maersk, TORM and Hapag-Lloyd, per company bio; dates not stated"
+   },
+   {
+    "company": "TORM",
+    "title": null,
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   },
+   {
+    "company": "Hapag-Lloyd",
+    "title": null,
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Nikolaj von Wartburg is Head of Europe at Synergy Marine Group, strengthening customer engagement and regional coordination across the continent. He brings over three decades of maritime experience across sea-going and senior shore-based roles with Maersk, TORM and Hapag-Lloyd. Having worked extensively from an owner’s perspective, he values disciplined operations, transparency and collaboration.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/copenhagen/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. Thomas Varghese",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Head of Dubai office; chemical tanker section (as described)",
+  "department": "Management/Leadership",
+  "seniority": "Head/GM",
+  "office_city": "Dubai",
+  "office_country": "United Arab Emirates",
+  "vessel_types": [
+   "Chemical Tanker"
+  ],
+  "responsibility": null,
+  "total_experience_years": 24,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “24 years of maritime experience, including sailing and managing chemical”",
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [
+   "S P Jain School of Global Management — MBA, Finance and Operations"
+  ],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Presently the head of Synergy’s Dubai office, Thomas is also responsible for the group’s chemical tanker section. He has over 24 years of maritime experience, including sailing and managing chemical tankers from shore. Thomas has earned an MBA specialising in Finance and Operations from S P Jain School of Global Management. He believes adaptable leadership is the key to sustainability.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/dubai/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Karthik Varadarajan",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Technical Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": "Dubai",
+  "office_country": "United Arab Emirates",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Chief Engineer",
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2019,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Karthik began his maritime career in 2006 and joined Synergy Marine Group in 2019 as a Chief Engineer. He currently serves as Technical Manager, leading the technical teams based in Dubai and Dammam. Guided by a belief in teamwork, transparency and continuous improvement, Karthik focuses on delivering practical, value-driven support to vessel owners while fostering collaboration across teams.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/dubai/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Dhirendra Joshi",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Head of ship management operations, Far East (as described)",
+  "department": "Management/Leadership",
+  "seniority": "Head/GM",
+  "office_city": "Hong Kong",
+  "office_country": "Hong Kong",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": 25,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “25 years of experience, Dhirendra joined Synergy in 2016”",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2016,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "A maritime professional with over 25 years of experience, Dhirendra joined Synergy in 2016. A people person and a keen learner, he is responsible for ship management operations in the Far East, and is very much in tune with the company’s core values.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/hongkong/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Aprille Acupinpin",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Welfare services manager, Philippines centre (as described)",
+  "department": "Crewing/Manning",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": "Philippines",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Aprille manages the welfare services for Philippines center. She strongly believes wisdom is knowing right from wrong. She believes understanding and responsibility is what is needed to treat people and carry on business rightfully with dignity and honesty.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/philippines/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Edwin Socrates Edep",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Technical Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": "Philippines",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Chief Engineer",
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2012,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Edwin’s seafaring career began in 1983 and he became a Chief Engineer in 2002. He has been with Synergy since 2012 and is currently a Technical Manager, deriving a great sense of accomplishment from habitual analysis of complex data and drawing logical and purposive conclusions.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/philippines/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. Rolando Dungo Caoile",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Marine Manager",
+  "department": "Marine/HSEQ",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": "Philippines",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Master",
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2013,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "A Marine Manager at Synergygroup Operations Inc, Rolando has sailed since 1980 and served as a Master since 2004. He believes that Synergy’s leadership is very approachable, and that this is a major factor in the company’s resounding success.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/philippines/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Ms. Phoebe Baczynski",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Director and Chairman of the Board; Head of Finance and Administration, Synergy Marine Group Operations Inc.",
+  "department": "Finance/Accounts",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": "Philippines",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": 27,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “27 years of experience in maritime management and finance, Ms”",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "With 27 years of experience in maritime management and finance, Ms. Phoebe Baczynski serves as a Director and Chairman of the Board at Synergy Marine Group Operations Inc., Philippines. She also heads Finance and Administration, overseeing financial operations, HR, and governance frameworks.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/philippines/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Anoj Kumar Sarma",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Head of Columbus Shipmanagement Inc. (as described)",
+  "department": "Management/Leadership",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": "Philippines",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": 18,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “18 years sea-going career before coming ashore in 2011”",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "Company bio mentions Chennai: “Having started with Synergy Maritime in Chennai, he then helped establish Synergy Navis in Pune and now heads Columbus Shipmanagement Inc.”"
+  },
+  "profile_summary": "Anoj sailed with Synergy in 2010 as part of his 18 years sea-going career before coming ashore in 2011. Having started with Synergy Maritime in Chennai, he then helped establish Synergy Navis in Pune and now heads Columbus Shipmanagement Inc. He champions Synergy’s “iSTEER” values, emphasising mentorship and knowledge-sharing while ensuring safe, reliable, energy-efficient, and cost-effective operations.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/philippines/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Anish Balakrishnan",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Technical Manager, Columbus Shipmanagement Inc. (CSMI)",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": "Makati City",
+  "office_country": "Philippines",
+  "vessel_types": [
+   "Container"
+  ],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": 12,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “twelve years as an engineer on container vessels Anish came ashore as a S”",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": null,
+    "start_year": 2017,
+    "end_year": null,
+    "note": "Joining year stated in company bio"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "After twelve years as an engineer on container vessels Anish came ashore as a Superintendent in 2015 and joined Synergy as a Technical Superintendent in 2017. Now, as part of sustained professional and personal growth, he is Technical Manager for CSMI in Makati City.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/philippines/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Sanjiv Mishra",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Head of Ship Management Division (as described)",
+  "department": "Technical",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": "United States",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": 30,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “three decades of industry experience, Sanjiv heads Synergy’s Ship Managem”",
+  "sea_rank": "Marine Engineer",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "A marine engineer with over three decades of industry experience, Sanjiv heads Synergy’s Ship Management Division. He has been a key member of Synergy since 2015, with a vital role in mentoring superintendents and managers in ship management, and overseeing successful implementation of new ventures. Sanjiv believes that taking care of small details allows the big picture to fall into place.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/usa/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. Syed Nazeer Ahamed",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Managing Director, Synergy Indonesia",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": "Indonesia",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": 17,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Master",
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": "QHSE team, later QHSE Manager (Chennai)",
+    "start_year": 2014,
+    "end_year": null,
+    "note": "From the company's India team page, which still lists him; joined after 17 years of seafaring"
+   },
+   {
+    "company": "Synergy Marine Group",
+    "title": "Managing Director, Synergy Indonesia",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Also listed on the company's India (Chennai) team page as QHSE Manager"
+  },
+  "profile_summary": "Syed Nazeer Ahamed is Managing Director of Synergy Indonesia, where he leads the Group’s operations and growth across the country. A former Master Mariner, he has held leadership roles spanning vessel operations, QHSE and business management.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/indonesia/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Rajiv Bhalla",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Technical Director, Synergy Indonesia",
+  "department": "Technical",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": "Indonesia",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": 30,
+  "sea_experience_years": 14,
+  "shore_experience_years": null,
+  "experience_note": "Indonesia page: “nearly three decades of experience”; India page: joined in 2011 “after 14 years of seafaring”",
+  "sea_rank": "Chief Engineer",
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": "Technical Superintendent, later Technical Manager (Chennai)",
+    "start_year": 2011,
+    "end_year": null,
+    "note": "From the company's India team page, which still lists him; joined after 14 years of seafaring"
+   },
+   {
+    "company": "Synergy Marine Group",
+    "title": "Technical Director, Synergy Indonesia",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Also listed on the company's India (Chennai) team page as Technical Manager"
+  },
+  "profile_summary": "Rajiv Bhalla serves as Technical Director at Synergy Indonesia. A marine engineer with nearly three decades of experience, he has progressed from Chief Engineer at sea to senior leadership roles ashore. His career has spanned technical management, compliance and customer-facing responsibilities, bringing broad operational insight to fleet management and shipowner support.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/indonesia/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. Sachin Shankar",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Director Marine, PT Synergy Marine Indonesia",
+  "department": "Marine/HSEQ",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": "Indonesia",
+  "vessel_types": [
+   "Oil Tanker"
+  ],
+  "responsibility": null,
+  "total_experience_years": 30,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “three decades of experience across tanker operations, marine insurance an”",
+  "sea_rank": "Master",
+  "career_history": [
+   {
+    "company": "Teekay",
+    "title": "Senior role",
+    "start_year": null,
+    "end_year": null,
+    "note": "Per company bio; dates not stated"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Capt. Sachin Shankar brings over three decades of experience across tanker operations, marine insurance and corporate leadership. Having sailed to Master and held senior roles at Synergy and Teekay, he is known for his steady approach to risk and operations. He currently serves as Director Marine at PT Synergy Marine Indonesia, where he works closely with teams to strengthen safety and operational consistency.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/indonesia/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Sanjeev Kumar Thakur",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Fleet Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": "Indonesia",
+  "vessel_types": [
+   "Oil Tanker",
+   "Bulk Carrier"
+  ],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Chief Engineer",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Sanjeev Kumar Thakur is a Fleet Manager with extensive experience across tanker and bulk carrier operations. Beginning his career at sea as a Chief Engineer, he later moved into technical, performance and QHSE roles ashore. He is known for his structured approach to fleet management, continuous improvement and mentoring the next generation of maritime professionals.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/indonesia/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Andi Zaldiarman Amarala",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Technical Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": "Indonesia",
+  "vessel_types": [
+   "Offshore"
+  ],
+  "responsibility": null,
+  "total_experience_years": 35,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “35 years of experience across the shipping and offshore energy sectors”",
+  "sea_rank": "Chief Engineer",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Andi Zaldiarman Amarala brings more than 35 years of experience across the shipping and offshore energy sectors. A former Chief Engineer, he has worked on newbuilding programmes, vessel conversions and major offshore projects in Indonesia. As Technical Manager, he supports fleet performance, maintenance and operational reliability across a diverse range of vessel types.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/indonesia/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. Khalid Nawaz",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Marine Manager",
+  "department": "Marine/HSEQ",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": "Indonesia",
+  "vessel_types": [
+   "Oil Tanker"
+  ],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": 18,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “18 years at sea and a decade ashore, he brings extensive experience i”",
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Capt. Khalid Nawaz is Marine Manager at Synergy Indonesia. After 18 years at sea and a decade ashore, he brings extensive experience in tanker operations, marine assurance and fleet support. He works closely with vessel teams and customers to support safe operations, vetting readiness and continuous improvement across the fleet.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/indonesia/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. Abhijeetam Upaadhyay",
+  "current_company": "Synergy Marine Group",
+  "current_title": null,
+  "department": "Other",
+  "seniority": "Unknown",
+  "office_city": null,
+  "office_country": "Indonesia",
+  "vessel_types": [
+   "Chemical Tanker",
+   "Oil Tanker",
+   "Bulk Carrier"
+  ],
+  "responsibility": "Marine management, audits, investigations and commercial matters across gas, chemical, oil tanker and dry bulk operations (title not stated).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Capt. Abhijeetam Upaadhyay has extensive experience across gas, chemical, oil tanker and dry bulk operations. His career has spanned both seagoing and shore-based roles, including marine management, audits, investigations and commercial matters. He brings a practical perspective to safety, compliance and operational performance across complex vessel portfolios.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/indonesia/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. Arya Pattanaik",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Manager, QHSE",
+  "department": "Marine/HSEQ",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": "Indonesia",
+  "vessel_types": [
+   "LNG Carrier",
+   "LPG Carrier",
+   "Oil Tanker"
+  ],
+  "responsibility": null,
+  "total_experience_years": 25,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “25 years of experience across LNG, LPG and tanker operations, he has dev”",
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Capt. Arya Pattanaik serves as Manager, QHSE at Synergy Indonesia. With more than 25 years of experience across LNG, LPG and tanker operations, he has developed expertise in marine assurance, risk management and safety leadership. He works closely with vessel and shore teams to strengthen operational standards and promote a culture of continuous improvement.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/indonesia/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Srinivasa Rao",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Managing Director",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": "Saudi Arabia",
+  "vessel_types": [
+   "Offshore"
+  ],
+  "responsibility": null,
+  "total_experience_years": 30,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “30 years of marine and offshore experience, with a track record in deliv”",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "Company bio mentions India: “Srinivasa Rao brings 30 years of marine and offshore experience, with a track record in delivering major offshore vessel projects across Europe, Latin America, the Middle East and India.”"
+  },
+  "profile_summary": "Srinivasa Rao brings 30 years of marine and offshore experience, with a track record in delivering major offshore vessel projects across Europe, Latin America, the Middle East and India. A Fellow of The Institution of Engineers (India), MBA and certified PMP, he combines strategic leadership with practical marine expertise to strengthen Synergy Ship Arabia’s growth, performance and regional industry presence.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/saudi-arabia/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. Austin Kirkconnell",
+  "current_company": "Synergy Marine Group",
+  "current_title": "QSHE Manager, Synergy Ship Arabia",
+  "department": "Marine/HSEQ",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": "Saudi Arabia",
+  "vessel_types": [
+   "Offshore"
+  ],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Austin Kirkconnell is a marine and offshore professional with experience across seagoing and shoreside roles since 2005. His career has progressed from Chief Officer and Master to Marine Safety Officer and Port Captain. As QSHE Manager at Synergy Ship Arabia, he supports safe, compliant and efficient offshore operations, with a strong focus on quality, safety leadership and operational discipline.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/saudi-arabia/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Sivabalan",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Technical Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": "Saudi Arabia",
+  "vessel_types": [
+   "Offshore"
+  ],
+  "responsibility": null,
+  "total_experience_years": 20,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “20 years of experience across shipbuilding, ship repair, fleet operation”",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Sivabalan is a Mechanical Engineer with more than 20 years of experience across shipbuilding, ship repair, fleet operations and technical maintenance. His expertise includes offshore vessel management, dry-docking, vessel upgrades and asset reliability.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/saudi-arabia/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. Yazad Boomla",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Head of business development and partnerships, GCC and MENA (as described)",
+  "department": "Commercial/Chartering",
+  "seniority": "C-suite/Director",
+  "office_city": "Dubai",
+  "office_country": "United Arab Emirates",
+  "vessel_types": [
+   "Chemical Tanker",
+   "Oil Tanker"
+  ],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": 16,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “16 years with a Hong Kong-based ship management company before moving”",
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Yazad sailed for 16 years with a Hong Kong-based ship management company before moving ashore in 2016 to join Synergy. He has since led teams of marine superintendents managing chemical and oil tanker operations and values Synergy’s culture of psychological safety that fosters accountability and growth. Based in Dubai since 2023, he leads business development and partnerships across the GCC and MENA regions.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/saudi-arabia/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. Johnathon Willis",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Regional Operations Manager, Australia and New Zealand",
+  "department": "Operations",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": "Australia",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": 14,
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “14 years of seafaring he came ashore in 2020 before being chosen to lead”",
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Johnathon is Regional Operations Manager for Synergy in Australia and New Zealand. After 14 years of seafaring he came ashore in 2020 before being chosen to lead the Group’s expansion into Australia.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/about/meet-the-team/australia/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ }
+]

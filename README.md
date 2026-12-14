@@ -39,9 +39,12 @@ All inputs live under `data/`; everything in `exports/` is generated.
 1. **Recruiter CSV** — copy `data/imports/TEMPLATE.csv`, fill it in (or drop in
    a LinkedIn Recruiter / Sales Navigator export unchanged; common column
    names are recognised) and save it in `data/imports/`.
-2. **Research batch** — a JSON array of records following `docs/SCHEMA.md`,
+2. **Company websites** — `python -m talent_repo collect` re-reads the team
+   pages and newsletters it knows (Synergy, BSM, ESM, Anglo-Eastern) into
+   `data/raw/site_*.json`. Run it from a network that can reach those sites.
+3. **Research batch** — a JSON array of records following `docs/SCHEMA.md`,
    saved in `data/raw/`.
-3. **Rebuild**:
+4. **Rebuild**:
 
 ```bash
 python -m talent_repo build
@@ -51,6 +54,10 @@ The build validates every record, rejects any without a source URL or a role,
 strips contact details, normalises company names (`data/companies.json`),
 merges duplicates, and rewrites the exports. `exports/build_report.md` lists
 rejected records, possible duplicates and people who appear at two companies.
+
+When the report lists two spellings of one person ("Niladri Pal" /
+"Niladri Shekhar Pal"), add the pair to `data/aliases.json` and rebuild; the
+two records then merge.
 
 To remove someone, see *Removal requests* in `docs/DATA_GOVERNANCE.md`.
 
@@ -70,17 +77,20 @@ To remove someone, see *Removal requests* in `docs/DATA_GOVERNANCE.md`.
 
 ```
 data/companies.json      target companies, aliases, offices, team-page URLs
-data/raw/*.json          research batches (one file per company / sweep)
+data/raw/*.json          research batches; site_*.json come from the collector
+data/collect_overrides.json  reviewed corrections applied by the collector
 data/imports/*.csv       recruiter and LinkedIn Recruiter imports
 data/suppressions.json   people who must not be held
-talent_repo/             pipeline: schema, normalisation, build, exports, CLI
+data/aliases.json        reviewed "these two spellings are one person" decisions
+talent_repo/             pipeline: schema, normalisation, collector, build, exports, CLI
 exports/                 generated: explorer, Excel, CSV, JSON, report
 docs/                    schema, data governance, sourcing playbook
 tests/                   pytest suite
 ```
 
-Requires Python 3.10+. `pip install -r requirements.txt` adds Excel export and
-the test runner; the pipeline itself uses only the standard library.
+Requires Python 3.10+. `pip install -r requirements.txt` adds Excel export,
+the website collector's dependencies and the test runner; building and
+searching use only the standard library.
 
 ```bash
 python -m pytest -q

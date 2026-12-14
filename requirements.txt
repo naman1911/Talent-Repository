@@ -1,3 +1,6 @@
-# The pipeline itself needs only the Python 3.10+ standard library.
-openpyxl>=3.1      # Excel export (skipped if missing)
-pytest>=8          # tests
+# Building and searching need only the Python 3.10+ standard library.
+openpyxl>=3.1         # Excel export (skipped if missing)
+requests>=2.31        # website collector
+beautifulsoup4>=4.12  # website collector
+pypdf>=4              # newsletter PDFs when pdftotext is not installed
+pytest>=8             # tests
