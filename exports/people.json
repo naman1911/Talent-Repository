@@ -66,11 +66,11 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Marine Director, Operations and Vetting” in the company’s own publication of Mar 2025. The title is as printed there and may have changed since.",
+  "profile_summary": "Named with the title “Marine Director, Operations and Vetting” in the company’s own publication of Mar 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
-    "url": "https://assets.angloeastern.com/assets/2025/03/ae-leadership-mar-2025.pdf",
+    "url": "https://assets.angloeastern.com/assets/2026/02/AE-LeaderShip-March-2026_Issue-41.pdf",
     "type": "company_website",
     "accessed": "2026-12-14"
    }
@@ -2870,6 +2870,86 @@
   "previous_companies": []
  },
  {
+  "full_name": "Abhishek Tandon",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Technical Manager, Fleet Performance Centre",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Technical Manager, Fleet Performance Centre” in a news article on the company’s website (published since late 2023; the page itself is undated). The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/352/cii-is-here-to-stay/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "abhishek-tandon-80e02ef2",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Alexander Senteris",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Emission Compliance Manager",
+  "department": "Marine/HSEQ",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Emission Compliance Manager” in a news article on the company’s website (published since late 2023; the page itself is undated). The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/385/eu-ets-its-time-to-act/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "alexander-senteris-4379c418",
+  "role_family": "HSEQ / DPA",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
   "full_name": "Andreas Solomonides",
   "current_company": "Bernhard Schulte Shipmanagement",
   "current_title": "Managing Director (BSM Cyprus)",
@@ -2935,6 +3015,46 @@
   "previous_companies": []
  },
  {
+  "full_name": "Anil Jacob",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Head of Fleet Performance",
+  "department": "Technical",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Head of Fleet Performance” in a news article on the company’s website (published since late 2023; the page itself is undated). The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/468/expanding-into-the-extremes-bsm-cruise-services-and-expedition-ship-management/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "anil-jacob-037cba49",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
   "full_name": "Capt. Anil Kumar Singh",
   "current_company": "Bernhard Schulte Shipmanagement",
   "current_title": "Fleet Personnel Manager",
@@ -2975,6 +3095,46 @@
   "previous_companies": []
  },
  {
+  "full_name": "Anup Chechani",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Manager of Performance and Decarbonization",
+  "department": "Operations",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Manager of Performance and Decarbonization” in a news article on the company’s website (published since late 2023; the page itself is undated). The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/433/bsm-becomes-one-of-the-major-contributors-to-intertankos-ghg-benchmarking-tool-None/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "anup-chechani-a2ce48de",
+  "role_family": "Operations",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
   "full_name": "Carolin Lier",
   "current_company": "Bernhard Schulte Shipmanagement",
   "current_title": "Fleet Personnel Officer",
@@ -3009,6 +3169,46 @@
   "as_of": "2026-12-14",
   "id": "carolin-lier-ca64c83c",
   "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Christophe Ceard",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Managing Director, BSM Yachting",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Managing Director, BSM Yachting” in a news article on the company’s website (published since late 2023; the page itself is undated). The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/386/unlocking-operational-synergies-between-yachting-and-commercial-shipping/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "christophe-ceard-14c2397e",
+  "role_family": "Leadership",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -3095,6 +3295,46 @@
   "previous_companies": []
  },
  {
+  "full_name": "Drazen Predovan",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Marine Operations Manager, Pronav (BSM group)",
+  "department": "Marine/HSEQ",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Marine Operations Manager, Pronav (BSM group)” in a news article on the company’s website (published since late 2023; the page itself is undated). The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/448/pronav-welcomes-first-fsru-to-its-managed-lng-fleet-None/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "drazen-predovan-81dccb7e",
+  "role_family": "Marine Superintendent / Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
   "full_name": "Elena Pantazidou",
   "current_company": "Bernhard Schulte Shipmanagement",
   "current_title": "Chief People Officer",
@@ -3136,6 +3376,11 @@
   "sources": [
    {
     "url": "https://www.bs-shipmanagement.com/about-us/management/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/481/leadership-changes-across-bsms-people-functions/",
     "type": "company_website",
     "accessed": "2026-12-14"
    },
@@ -3183,6 +3428,11 @@
     "url": "https://www.bs-shipmanagement.com/about-us/management/",
     "type": "company_website",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/467/mentoring-for-performance-how-bsms-cadet-programme-delivers-long-term-value-for-owners/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
    }
   ],
   "confidence": "high",
@@ -3221,6 +3471,11 @@
   "sources": [
    {
     "url": "https://www.bs-shipmanagement.com/about-us/management/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/497/bsm-expands-offshore-services-with-strategic-investment-in-offshorecrew-None/",
     "type": "company_website",
     "accessed": "2026-12-14"
    }
@@ -3269,6 +3524,46 @@
   "as_of": "2026-12-14",
   "id": "fatma-farukh-abdi-shakur-d283296b",
   "role_family": "Technical Superintendent / Vessel Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Firoze Mirza",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Managing Director, BSM Hong Kong",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": "Hong Kong",
+  "office_country": "Hong Kong",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Managing Director, BSM Hong Kong” in a news article on the company’s website (published since late 2023; the page itself is undated). The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/458/bernhard-schulte-shipmanagement-takes-delivery-of-first-methanol-dual-fuel-bulk-carrier/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "firoze-mirza-3e7b8797",
+  "role_family": "Leadership",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -3325,6 +3620,46 @@
   "as_of": "2026-12-14",
   "id": "frank-lasse-5515c4a6",
   "role_family": "HSEQ / DPA",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Frank Oertel",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Managing Director, BSM Cruise Services",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Managing Director, BSM Cruise Services” in a news article on the company’s website (published since late 2023; the page itself is undated). The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/468/expanding-into-the-extremes-bsm-cruise-services-and-expedition-ship-management/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "frank-oertel-a6283ebb",
+  "role_family": "Leadership",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -3421,6 +3756,46 @@
   "previous_companies": []
  },
  {
+  "full_name": "Capt. Gurpreet Singh Ahluwalia",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Group General Manager, Training and Development",
+  "department": "HR/Training",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Group General Manager, Training and Development” in a news article on the company’s website (published since late 2023; the page itself is undated). The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/428/bsm-expands-its-maritime-training-opportunities-in-india/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "gurpreet-singh-ahluwalia-bff7cafb",
+  "role_family": "Training",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
   "full_name": "Habeeb Mohammed",
   "current_company": "Bernhard Schulte Shipmanagement",
   "current_title": "Group Director – Finance",
@@ -3489,6 +3864,11 @@
     "url": "https://www.bs-shipmanagement.com/about-us/management/",
     "type": "company_website",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/456/the-schulte-group-mourns-dr-heinrich-schulte/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
    }
   ],
   "confidence": "high",
@@ -3537,6 +3917,11 @@
     "accessed": "2026-12-14"
    },
    {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/391/bsms-smart-academy-innovates-maritime-education/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
     "url": "https://www.cbinsights.com/company/bernhard-schulte-shipmanagement/people",
     "type": "other",
     "accessed": "2026-12-14"
@@ -3547,6 +3932,46 @@
   "id": "jeroen-deelen-3f2894ba",
   "role_family": "Leadership",
   "experience_band": "15-20",
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Johann Schulte",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Chief Commercial Officer",
+  "department": "Commercial/Chartering",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Chief Commercial Officer” in a news article on the company’s website (published since late 2023; the page itself is undated). The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/471/bsm-enters-lco2-carrier-segment-with-management-of-northern-purpose/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "johann-schulte-d8dbccdc",
+  "role_family": "Commercial / Chartering",
+  "experience_band": null,
   "target_company": true,
   "based_in_india": false,
   "previous_companies": []
@@ -3616,6 +4041,86 @@
   "previous_companies": [
    "Evergas Ship Management"
   ]
+ },
+ {
+  "full_name": "Lennart Swoboda",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Head of Autonomy",
+  "department": "Management/Leadership",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Head of Autonomy” in a news article on the company’s website (published since late 2023; the page itself is undated). The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/357/our-goal-is-not-to-develop-ghost-ships/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "lennart-swoboda-329a23cb",
+  "role_family": "Leadership",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Martin Mac Mahon",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Environmental Compliance Manager",
+  "department": "Marine/HSEQ",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Environmental Compliance Manager” in a news article on the company’s website (published since late 2023; the page itself is undated). The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/433/bsm-becomes-one-of-the-major-contributors-to-intertankos-ghg-benchmarking-tool-None/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "martin-mac-mahon-34c897eb",
+  "role_family": "HSEQ / DPA",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
  },
  {
   "full_name": "Martin Roolvink",
@@ -3841,6 +4346,11 @@
     "accessed": "2026-12-14"
    },
    {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/446/lost-in-signal-the-challenge-of-gnss-disruptions/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
     "url": "https://www.linkedin.com/in/nicholas-rich-918b0639/",
     "type": "linkedin_public",
     "accessed": "2026-12-14"
@@ -3850,6 +4360,46 @@
   "as_of": "2026-12-14",
   "id": "nicholas-rich-1bff4cb0",
   "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Nick Topham",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Managing Director, BSM Germany",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": "Germany",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Managing Director, BSM Germany” in a news article on the company’s website (published since late 2023; the page itself is undated). The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/447/charting-the-course-to-ammonia-as-fuel/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "nick-topham-ddfc1a10",
+  "role_family": "Leadership",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -4024,6 +4574,46 @@
   "previous_companies": []
  },
  {
+  "full_name": "Ramkrishnan Vellur",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Group Manager, Central Maintenance Support",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Group Manager, Central Maintenance Support” in a news article on the company’s website (published since late 2023; the page itself is undated). The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/465/seven-figures-at-stake-getting-dry-docking-right/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "ramkrishnan-vellur-db673b16",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
   "full_name": "Raymond Peter",
   "current_company": "Bernhard Schulte Shipmanagement",
   "current_title": "Managing Director (BSM Singapore)",
@@ -4123,6 +4713,46 @@
   "previous_companies": []
  },
  {
+  "full_name": "Rohit Shekhar",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Nautical Manager, Fleet Performance Centre",
+  "department": "Marine/HSEQ",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Nautical Manager, Fleet Performance Centre” in a news article on the company’s website (published since late 2023; the page itself is undated). The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/352/cii-is-here-to-stay/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "rohit-shekhar-4ca14f96",
+  "role_family": "Marine Superintendent / Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
   "full_name": "Capt. Sanjay Kushwaha",
   "current_company": "Bernhard Schulte Shipmanagement",
   "current_title": "General Manager",
@@ -4176,7 +4806,7 @@
   "sea_experience_years": null,
   "shore_experience_years": null,
   "experience_note": "Press report says he joined BSM as a cadet in 1995, i.e. about 31 years with the group as of 2026; sea/shore split not stated. A DG Shipping (India) committee-member page uses the prefix 'Capt' in its URL slug; rank not otherwise confirmed.",
-  "sea_rank": null,
+  "sea_rank": "Master",
   "career_history": [
    {
     "company": "Bernhard Schulte Shipmanagement",
@@ -4225,6 +4855,11 @@
   "sources": [
    {
     "url": "https://www.bs-shipmanagement.com/about-us/management/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/353/bsm-opens-new-crew-service-centre-in-sri-lanka/",
     "type": "company_website",
     "accessed": "2026-12-14"
    },
@@ -4293,6 +4928,11 @@
   "sources": [
    {
     "url": "https://www.bs-shipmanagement.com/about-us/management/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/493/the-winners-will-not-be-the-companies-with-the-most-ai/",
     "type": "company_website",
     "accessed": "2026-12-14"
    }
@@ -4466,6 +5106,11 @@
     "url": "https://www.bs-shipmanagement.com/about-us/management/",
     "type": "company_website",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/481/leadership-changes-across-bsms-people-functions/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
    }
   ],
   "confidence": "high",
@@ -4601,6 +5246,11 @@
     "accessed": "2026-12-14"
    },
    {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/487/bsm-appoints-andreas-solomonides-to-lead-bsm-cyprus-and-bsm-hellas/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
     "url": "https://www.bs-shipmanagement.com/en/ship-management-centres/bsm-hellas",
     "type": "company_website",
     "accessed": "2026-12-14"
@@ -4615,6 +5265,86 @@
   "as_of": "2026-12-14",
   "id": "theophanis-theophanous-4d661972",
   "role_family": "Leadership",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Thorge Linne",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Fleet Director, BSM Germany",
+  "department": "Technical",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": "Germany",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Fleet Director, BSM Germany” in a news article on the company’s website (published since late 2023; the page itself is undated). The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/465/seven-figures-at-stake-getting-dry-docking-right/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "thorge-linne-80eb8634",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Tim Mauersberger",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Senior Business Analyst, Maritime Energy Centre (Schulte Group)",
+  "department": "Other",
+  "seniority": "Executive/Officer",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Senior Business Analyst, Maritime Energy Centre (Schulte Group)” in a news article on the company’s website (published since late 2023; the page itself is undated). The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/article/427/pioneering-lco2-tanker-is-taking-shape/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "tim-mauersberger-d8324364",
+  "role_family": "Other",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -5488,11 +6218,6 @@
     "url": "https://www.zaubacorp.com/EXECUTIVE-SHIP-MANAGEMENT-PRIVATE-LIMITED-U74140MH1998PTC115191",
     "type": "registry",
     "accessed": "2026-12-14"
-   },
-   {
-    "url": "https://www.executiveship.com/newsletter_pdf/jun26.pdf",
-    "type": "company_website",
-    "accessed": "2026-12-14"
    }
   ],
   "confidence": "high",
@@ -6069,6 +6794,46 @@
   "id": "jitendra-kumar-f0d72182",
   "role_family": "Fleet / Technical Manager",
   "experience_band": "20-30",
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "John Ridgeway",
+  "current_company": "Executive Ship Management",
+  "current_title": "CEO, M",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “CEO, M” in the company’s own publication of Aug 2024. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/aug24.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "john-ridgeway-3580f406",
+  "role_family": "Leadership",
+  "experience_band": null,
   "target_company": true,
   "based_in_india": false,
   "previous_companies": []
@@ -7692,7 +8457,7 @@
     "accessed": "2026-12-14"
    },
    {
-    "url": "https://www.executiveship.com/newsletter_pdf/jun26.pdf",
+    "url": "https://www.executiveship.com/newsletter_pdf/dec26.pdf",
     "type": "company_website",
     "accessed": "2026-12-14"
    }
@@ -8709,7 +9474,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Director, Fleet Personnel Department” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "profile_summary": "Named with the title “Director, Fleet Personnel Department” in a news article on the company’s website dated November 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -8749,11 +9514,11 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Country Head, Fleet Management Philippines” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "profile_summary": "Named with the title “Country Head, Fleet Management Philippines” in a news article on the company’s website dated November 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
-    "url": "https://www.fleetship.com/insights/seatrade-crew-connect-the-challenge-is-no-longer-attracting-seafarers-it-is-keeping-them-ready",
+    "url": "https://www.fleetship.com/news/fleet-management-brings-family-support-programme-to-iloilo",
     "type": "company_website",
     "accessed": "2026-12-14"
    }
@@ -8939,11 +9704,6 @@
     "accessed": "2026-12-14"
    },
    {
-    "url": "https://www.fleetship.com/news/fleet-management-fleet-signs-the-impa-save-pledge-to-reduce-environmental-footprint-of-plastic-bottles",
-    "type": "company_website",
-    "accessed": "2026-12-14"
-   },
-   {
     "url": "https://www.fleetship.com/leadership-our-people/executive-committee",
     "type": "company_website",
     "accessed": "2026-12-14"
@@ -8980,7 +9740,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Senior Manager, Corporate Communications” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "profile_summary": "Named with the title “Senior Manager, Corporate Communications” in a news article on the company’s website dated March 2023. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -9171,7 +9931,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Manager, Tanker Operations” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "profile_summary": "Named with the title “Manager, Tanker Operations” in a news article on the company’s website dated September 2025. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -9211,11 +9971,11 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “General Manager, Corporate Communications, The Caravel Group” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "profile_summary": "Named with the title “General Manager, Corporate Communications, The Caravel Group” in a news article on the company’s website dated October 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
-    "url": "https://www.fleetship.com/news/fleet-management-supports-wista-global-conference-as-gold-sponsor",
+    "url": "https://www.fleetship.com/news/ics-secretary-general-at-wista-2026-seafarers-security-and-future-talent",
     "type": "company_website",
     "accessed": "2026-12-14"
    }
@@ -9316,9 +10076,9 @@
   "certifications": [],
   "india_connection": {
    "status": "confirmed",
-   "evidence": "Placed at the company's India office by a news article on the company’s website"
+   "evidence": "Placed at the company's India office by a news article on the company’s website dated December 2026"
   },
-  "profile_summary": "Named with the title “Chief Operating Officer, Fleet Management India” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "profile_summary": "Named with the title “Chief Operating Officer, Fleet Management India” in a news article on the company’s website dated December 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -9358,7 +10118,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Administrative Head, Fleet Ship Management (Shanghai) Dalian Branch” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "profile_summary": "Named with the title “Administrative Head, Fleet Ship Management (Shanghai) Dalian Branch” in a news article on the company’s website dated September 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -9398,7 +10158,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “General Manager, Sustainability, The Caravel Group” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "profile_summary": "Named with the title “General Manager, Sustainability, The Caravel Group” in a news article on the company’s website dated September 2025. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -9438,7 +10198,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “General Manager, Corporate Communications” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "profile_summary": "Named with the title “General Manager, Corporate Communications” in a news article on the company’s website dated July 2023. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -9608,7 +10368,7 @@
     "accessed": "2026-12-14"
    },
    {
-    "url": "https://www.fleetship.com/news/fleet-management-expands-its-growth-training-and-innovation-hub-in-the-philippines",
+    "url": "https://www.fleetship.com/news/fleet-management-attends-maritime-cyprus-week-2025",
     "type": "company_website",
     "accessed": "2026-12-14"
    }
@@ -9764,7 +10524,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Executive Director, Technical” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "profile_summary": "Named with the title “Executive Director, Technical” in a news article on the company’s website dated June 2025. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -9849,7 +10609,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Director and Head of Business Development, Japan” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "profile_summary": "Named with the title “Director and Head of Business Development, Japan” in a news article on the company’s website dated November 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -9913,7 +10673,7 @@
     "accessed": "2026-12-14"
    },
    {
-    "url": "https://www.fleetship.com/news/fleet-awarded-highest-engineering-supervision-certification",
+    "url": "https://www.fleetship.com/news/fleet-management-limited-and-jiangmen-nanyang-ship-engineering-co-partner-to-deliver-100-vessels",
     "type": "company_website",
     "accessed": "2026-12-14"
    },
@@ -10007,7 +10767,7 @@
     "accessed": "2026-12-14"
    },
    {
-    "url": "https://www.fleetship.com/insights/fleet-explores-ammonia-as-a-marine-fuel-in-singapore",
+    "url": "https://www.fleetship.com/insights/maritime-industry-leaders-to-explore-ammonia-as-marine-fuel-on-the-us-west-coast",
     "type": "company_website",
     "accessed": "2026-12-14"
    },
@@ -10055,7 +10815,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Assistant General Manager, HSSEQ” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "profile_summary": "Named with the title “Assistant General Manager, HSSEQ” in a news article on the company’s website dated July 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -10095,11 +10855,11 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “General Manager, QHSE; Global Head of Security and Company Security Officer” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "profile_summary": "Named with the title “General Manager, QHSE; Global Head of Security and Company Security Officer” in a news article on the company’s website dated May 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
-    "url": "https://www.fleetship.com/insights/navigating-safely-in-high-risk-areas",
+    "url": "https://www.fleetship.com/news/fleet-out-and-about-meeting-sharing-and-learning-together",
     "type": "company_website",
     "accessed": "2026-12-14"
    }
@@ -10334,11 +11094,11 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Director, Gas” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "profile_summary": "Named with the title “Director, Gas” in a news article on the company’s website dated May 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
-    "url": "https://www.fleetship.com/news/fleet-management-supports-japans-first-ship-to-ship-methanol-bunkering",
+    "url": "https://www.fleetship.com/news/fleet-out-and-about-meeting-sharing-and-learning-together",
     "type": "company_website",
     "accessed": "2026-12-14"
    }
@@ -10374,7 +11134,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Senior Vice President, Business Development” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "profile_summary": "Named with the title “Senior Vice President, Business Development” in a news article on the company’s website dated November 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -10509,6 +11269,11 @@
     "accessed": "2026-12-14"
    },
    {
+    "url": "https://www.fleetship.com/insights/manila-times-fleet-management-strengthens-its-foothold-in-the-philippines",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
     "url": "https://www.fleetship.com/news/fleet-management-limited-appoints-chief-executive-officer",
     "type": "company_website",
     "accessed": "2026-12-14"
@@ -10552,7 +11317,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “General Manager, New Sourcing” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "profile_summary": "Named with the title “General Manager, New Sourcing” in a news article on the company’s website dated November 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -10659,7 +11424,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “General Manager, Technical” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "profile_summary": "Named with the title “General Manager, Technical” in a news article on the company’s website dated February 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -10699,7 +11464,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Head of Fleet Care” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "profile_summary": "Named with the title “Head of Fleet Care” in a news article on the company’s website dated November 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -10899,7 +11664,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Manager, Tanker Operations” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "profile_summary": "Named with the title “Manager, Tanker Operations” in a news article on the company’s website dated February 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -10979,7 +11744,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “General Manager, QHSE” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "profile_summary": "Named with the title “General Manager, QHSE” in a news article on the company’s website dated October 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -11017,9 +11782,9 @@
   "certifications": [],
   "india_connection": {
    "status": "confirmed",
-   "evidence": "Placed at the company's India office by a news article on the company’s website"
+   "evidence": "Placed at the company's India office by a news article on the company’s website dated May 2026"
   },
-  "profile_summary": "Named with the title “Deputy General Manager, Fleet Personnel Department (leads the Kochi office)” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "profile_summary": "Named with the title “Deputy General Manager, Fleet Personnel Department (leads the Kochi office)” in a news article on the company’s website dated May 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -11230,11 +11995,11 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Manager, Training (Fleet Personnel Department)” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "profile_summary": "Named with the title “Manager, Training (Fleet Personnel Department)” in a news article on the company’s website dated February 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
-    "url": "https://www.fleetship.com/news/fleet-out-and-about",
+    "url": "https://www.fleetship.com/news/fleet-out-and-about-advancing-leadership-collaboration-and-progress-in-the-maritime-industry",
     "type": "company_website",
     "accessed": "2026-12-14"
    }
@@ -11270,7 +12035,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “General Manager, Manning” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "profile_summary": "Named with the title “General Manager, Manning” in a news article on the company’s website dated January 2025. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -11283,46 +12048,6 @@
   "as_of": "2026-12-14",
   "id": "siddhartha-gopalkrishna-1e660eb5",
   "role_family": "Crewing / Marine HR",
-  "experience_band": null,
-  "target_company": true,
-  "based_in_india": false,
-  "previous_companies": []
- },
- {
-  "full_name": "Capt. Soma",
-  "current_company": "Fleet Management Limited",
-  "current_title": "Executive Director",
-  "department": "Management/Leadership",
-  "seniority": "C-suite/Director",
-  "office_city": null,
-  "office_country": null,
-  "vessel_types": [],
-  "responsibility": null,
-  "total_experience_years": null,
-  "sea_experience_years": null,
-  "shore_experience_years": null,
-  "experience_note": null,
-  "sea_rank": "Master",
-  "career_history": [],
-  "education": [],
-  "certifications": [],
-  "india_connection": {
-   "status": "unverified",
-   "evidence": null
-  },
-  "profile_summary": "Named with the title “Executive Director” in a news article on the company’s website. The title is as printed there and may have changed since.",
-  "linkedin_url": null,
-  "sources": [
-   {
-    "url": "https://www.fleetship.com/news/fleet-management-promotes-captain-neelam-pandey",
-    "type": "company_website",
-    "accessed": "2026-12-14"
-   }
-  ],
-  "confidence": "medium",
-  "as_of": "2026-12-14",
-  "id": "soma-e230ff8c",
-  "role_family": "Leadership",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -11486,7 +12211,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Assistant General Manager, Fleet Personnel Department” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "profile_summary": "Named with the title “Assistant General Manager, Fleet Personnel Department” in a news article on the company’s website dated May 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -11526,7 +12251,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Deputy Manager, Fleet Care” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "profile_summary": "Named with the title “Deputy Manager, Fleet Care” in a news article on the company’s website dated January 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -11677,9 +12402,9 @@
   "certifications": [],
   "india_connection": {
    "status": "confirmed",
-   "evidence": "Placed at the company's India office by a news article on the company’s website"
+   "evidence": "Placed at the company's India office by a news article on the company’s website dated September 2025"
   },
-  "profile_summary": "Named with the title “Senior Manager, Training, Fleet Management Training Institute” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "profile_summary": "Named with the title “Senior Manager, Training, Fleet Management Training Institute” in a news article on the company’s website dated September 2025. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -11719,7 +12444,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “General Manager, Fleet Management Training Institute” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "profile_summary": "Named with the title “General Manager, Fleet Management Training Institute” in a news article on the company’s website dated September 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -11759,11 +12484,11 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “General Manager, Business Development (Cyprus)” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "profile_summary": "Named with the title “General Manager, Business Development (Cyprus)” in a news article on the company’s website dated November 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
-    "url": "https://www.fleetship.com/news/fleet-management-limited-expands-its-footprint-in-japan-and-europe",
+    "url": "https://www.fleetship.com/news/fleet-out-and-about-making-waves-across-maritime-hubs",
     "type": "company_website",
     "accessed": "2026-12-14"
    }
@@ -13355,6 +14080,11 @@
     "accessed": "2026-12-14"
    },
    {
+    "url": "https://www.synergymarinegroup.com/press-release/oceanus-1-cable-laying-vessel-taiwan/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
     "url": "https://www.synergymarinegroup.com/press-release/synergy-co-ceo-vikas-trivedi-ship-management/",
     "type": "company_website",
     "accessed": "2026-12-14"
@@ -14864,6 +15594,11 @@
     "accessed": "2026-12-14"
    },
    {
+    "url": "https://www.synergymarinegroup.com/press-release/karadeniz-lngt-turkiye-fsru/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
     "url": "https://www.synergymarinegroup.com/synergy-marine-appoints-jesper-kristensen-as-group-ceo/",
     "type": "company_website",
     "accessed": "2026-12-14"
@@ -15549,6 +16284,46 @@
   ]
  },
  {
+  "full_name": "Mathavan Subbiah",
+  "current_company": "Synergy Marine Group",
+  "current_title": "CEO, Marine Services and Corporate Functions",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “CEO, Marine Services and Corporate Functions” in a news article on the company’s website dated March 2025. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/press-release/synergy-marine-appoints-jesper-kristensen-as-group-ceo/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "mathavan-subbiah-38a804f4",
+  "role_family": "Leadership",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
   "full_name": "Mohammad Shadab",
   "current_company": "Synergy Marine Group",
   "current_title": "Trainer, Bridge Resource Management and Gas Carrier training (as described)",
@@ -16029,6 +16804,46 @@
   "previous_companies": []
  },
  {
+  "full_name": "Raj Devanand",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Managing Director, Synergy Marine Services",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Managing Director, Synergy Marine Services” in a news article on the company’s website dated September 2025. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/blog/eu-ets-compliance-2025-from-compliance-to-confidence/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "raj-devanand-576a24bf",
+  "role_family": "Leadership",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
   "full_name": "Raja Krishnan U V",
   "current_company": "Synergy Marine Group",
   "current_title": "Technical Head, Ship Management",
@@ -16307,6 +17122,46 @@
   "experience_band": null,
   "target_company": true,
   "based_in_india": true,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Ravinder Singh",
+  "current_company": "Synergy Marine Group",
+  "current_title": "General Manager",
+  "department": "Management/Leadership",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “General Manager” in a news article on the company’s website dated October 2026. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/blog/ym-willpower-lng-simops-bunkering-shanghai-cargo-operations/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "ravinder-singh-b8ed0bb5",
+  "role_family": "Leadership",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
   "previous_companies": []
  },
  {
@@ -17846,6 +18701,46 @@
   "previous_companies": []
  },
  {
+  "full_name": "Tommy Thomassen",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Chief Operating Officer (Tankers)",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Chief Operating Officer (Tankers)” in a news article on the company’s website dated April 2023. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/press-release/synergy-group-wins-prestigious-tanker-operator-award/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "tommy-thomassen-34b2dd80",
+  "role_family": "Leadership",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
   "full_name": "Umesh Iyengar",
   "current_company": "Synergy Marine Group",
   "current_title": "Technical Manager",
@@ -17888,6 +18783,46 @@
   "as_of": "2026-12-14",
   "id": "umesh-iyengar-5b1ff753",
   "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Umesh Vinay Shinde",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Managing Director, Synergy Denmark",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": "Denmark",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Managing Director, Synergy Denmark” in a news article on the company’s website dated February 2025. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/press-release/synergy-marine-mercy-ships-expand-healthcare-welfare/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "umesh-vinay-shinde-712e736a",
+  "role_family": "Leadership",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -17984,6 +18919,11 @@
   "sources": [
    {
     "url": "https://www.synergymarinegroup.com/about/meet-the-team/singapore/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.synergymarinegroup.com/press-release/scilal-synergy-marine-mou-maritime-training-india/",
     "type": "company_website",
     "accessed": "2026-12-14"
    },
@@ -18106,6 +19046,46 @@
   "experience_band": null,
   "target_company": true,
   "based_in_india": true,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Vishal Srivastava",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Head – Corporate Communications",
+  "department": "Other",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Head – Corporate Communications” in a news article on the company’s website dated April 2025. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/press-release/rajesh-unni-honoured-maritime-varuna-award-2025/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "vishal-srivastava-74da95d8",
+  "role_family": "Other",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
   "previous_companies": []
  },
  {

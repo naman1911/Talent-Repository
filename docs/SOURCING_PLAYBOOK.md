@@ -20,6 +20,8 @@ python -m talent_repo build
 | `synergy` | "Meet the team" pages for 11 countries | ~100 people with bios: fleet, technical and marine managers, DPAs, crewing, training |
 | `bsm` | "Our management" page | Board, group directors, managing directors of each ship management centre |
 | `anglo_eastern` | "Leadership" page | Executive committee: name and position only |
+| `fleet` | Leadership pages and "meet our people" interviews listed in the site map | Board, executive committee and product directors with bios; staff interviews |
+| `fleet_news`, `synergy_news`, `bsm_news`, `anglo_eastern_news` | News and insight articles on each company's site | Managers quoted or named with a title: crewing, QHSE, technical, training |
 | `anglo_eastern_magazine` | LeaderShip magazine PDFs (issue links listed in `collect.py`) | Fleet directors and managers, vessel managers, Marine HR, QHSE and training staff named in articles |
 | `esm` | "About us" department pages | Directors of technical, marine assurance, vetting, HR and crew |
 | `esm_newsletters` | Monthly newsletter PDFs, last 36 months | Office staff named in bylines and captions with a shore title |
@@ -29,9 +31,9 @@ How it behaves (`talent_repo/collect.py`):
 - It announces itself as a script, obeys `robots.txt` and waits between requests.
 - A page that answers with a bot check, a login wall or an error is reported
   as *blocked* and skipped. Nothing tries to get past it. At the time of
-  writing `torm.com`, `osmthome.com` and `vgrouplimited.com` answer this way,
-  and `fleetship.com/leadership` is rendered by JavaScript and has no people
-  in its HTML.
+  writing `torm.com`, `osmthome.com` and `vgrouplimited.com` answer this way.
+  (`fleetship.com/leadership` shows no people in its HTML, but each leader has
+  a page of their own listed in the site map, which is what `fleet` reads.)
 - It never fetches LinkedIn.
 - Bios are parsed only for what they state (years, joining year, vessel
   types, rank). Sentences about hobbies and family are left out.

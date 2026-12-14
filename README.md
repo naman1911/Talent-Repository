@@ -40,7 +40,8 @@ All inputs live under `data/`; everything in `exports/` is generated.
    a LinkedIn Recruiter / Sales Navigator export unchanged; common column
    names are recognised) and save it in `data/imports/`.
 2. **Company websites** — `python -m talent_repo collect` re-reads the team
-   pages, newsletters and magazines it knows (Synergy, BSM, ESM, Anglo-Eastern) into
+   pages, newsletters, magazines and news articles it knows (Synergy, Fleet, BSM,
+   ESM, Anglo-Eastern) into
    `data/raw/site_*.json`. Run it from a network that can reach those sites.
 3. **Research batch** — a JSON array of records following `docs/SCHEMA.md`,
    saved in `data/raw/`.

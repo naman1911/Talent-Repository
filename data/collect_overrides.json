@@ -942,30 +942,9 @@
   "keep": true,
   "current_title": "General Manager, QHSE; Global Head of Security and Company Security Officer"
  },
- "Fleet Management Limited|Yannis Maroulis": {
-  "keep": true,
-  "full_name": "Yiannis Maroulis",
-  "current_title": "General Manager, Business Development (Cyprus)",
-  "office_country": "Cyprus"
- },
  "Fleet Management Limited|Prakash Chandra": {
   "keep": true,
   "current_title": "Director, Gas"
- },
- "Fleet Management Limited|Event Shilpa Bali": {
-  "keep": true,
-  "full_name": "Shilpa Bali",
-  "current_title": "Manager, Training (Fleet Personnel Department)"
- },
- "Fleet Management Limited|Shanghai Qi Kai": {
-  "keep": true,
-  "full_name": "Qi Kai",
-  "current_title": "Senior Vice President, Business Development"
- },
- "Fleet Management Limited|Seminar Rajul Sharma": {
-  "keep": true,
-  "full_name": "Rajul Sharma",
-  "current_title": "General Manager, Technical"
  },
  "Fleet Management Limited|Sajan Thommachi": {
   "keep": true,
@@ -1160,9 +1139,6 @@
  "Fleet Management Limited|Kong Prakash Chandra": {
   "skip": true
  },
- "Fleet Management Limited|Training Shilpa Bali": {
-  "skip": true
- },
  "Fleet Management Limited|Sushant Singh Bathia": {
   "skip": true
  },
@@ -1213,6 +1189,287 @@
   "full_name": "Angad Banga"
  },
  "Fleet Management Limited|Angad Banga": {
+  "skip": true
+ },
+ "Fleet Management Limited|Shilpa Bali": {
+  "keep": true,
+  "current_title": "Manager, Training (Fleet Personnel Department)"
+ },
+ "Fleet Management Limited|Qi Kai": {
+  "keep": true,
+  "current_title": "Senior Vice President, Business Development"
+ },
+ "Fleet Management Limited|Rajul Sharma": {
+  "keep": true,
+  "current_title": "General Manager, Technical"
+ },
+ "Fleet Management Limited|Ajit Natu": {
+  "skip": true
+ },
+ "Fleet Management Limited|Yiannis Maroulis": {
+  "keep": true,
+  "current_title": "General Manager, Business Development (Cyprus)",
+  "office_country": "Cyprus"
+ },
+ "Fleet Management Limited|Yannis Maroulis": {
+  "skip": true
+ },
+ "Anglo-Eastern|Sanjeev Verma": {
+  "skip": true
+ },
+ "Anglo-Eastern|Marc Buchholz": {
+  "skip": true
+ },
+ "Anglo-Eastern|Martin Rowe": {
+  "keep": true
+ },
+ "Bernhard Schulte Shipmanagement|Frank Oertel": {
+  "keep": true,
+  "current_title": "Managing Director, BSM Cruise Services"
+ },
+ "Bernhard Schulte Shipmanagement|Thorge Linne": {
+  "keep": true,
+  "current_title": "Fleet Director, BSM Germany",
+  "office_country": "Germany"
+ },
+ "Bernhard Schulte Shipmanagement|Firoze Mirza": {
+  "keep": true,
+  "current_title": "Managing Director, BSM Hong Kong",
+  "office_city": "Hong Kong",
+  "office_country": "Hong Kong"
+ },
+ "Bernhard Schulte Shipmanagement|Nick Topham": {
+  "keep": true,
+  "current_title": "Managing Director, BSM Germany",
+  "office_country": "Germany"
+ },
+ "Bernhard Schulte Shipmanagement|Christophe Ceard": {
+  "keep": true,
+  "current_title": "Managing Director, BSM Yachting"
+ },
+ "Bernhard Schulte Shipmanagement|Gurpreet Singh Ahluwalia": {
+  "keep": true,
+  "current_title": "Group General Manager, Training and Development"
+ },
+ "Bernhard Schulte Shipmanagement|Anil Jacob": {
+  "keep": true,
+  "current_title": "Head of Fleet Performance"
+ },
+ "Bernhard Schulte Shipmanagement|Rohit Shekhar": {
+  "keep": true,
+  "current_title": "Nautical Manager, Fleet Performance Centre"
+ },
+ "Bernhard Schulte Shipmanagement|Abhishek Tandon": {
+  "keep": true,
+  "current_title": "Technical Manager, Fleet Performance Centre"
+ },
+ "Bernhard Schulte Shipmanagement|Ramkrishnan Vellur": {
+  "keep": true,
+  "current_title": "Group Manager, Central Maintenance Support"
+ },
+ "Bernhard Schulte Shipmanagement|Drazen Predovan": {
+  "keep": true,
+  "current_title": "Marine Operations Manager, Pronav (BSM group)"
+ },
+ "Bernhard Schulte Shipmanagement|Tim Mauersberger": {
+  "keep": true,
+  "current_title": "Senior Business Analyst, Maritime Energy Centre (Schulte Group)"
+ },
+ "Bernhard Schulte Shipmanagement|Javier Zahn": {
+  "skip": true
+ },
+ "Bernhard Schulte Shipmanagement|Yannis Petrakis": {
+  "skip": true
+ },
+ "Bernhard Schulte Shipmanagement|Technical Superintendent": {
+  "skip": true
+ },
+ "Bernhard Schulte Shipmanagement|Johan Ekvall": {
+  "skip": true
+ },
+ "Bernhard Schulte Shipmanagement|Min Jung": {
+  "skip": true
+ },
+ "Synergy Marine Group|Bryan Chang": {
+  "skip": true
+ },
+ "Synergy Marine Group|Katsuya Abe": {
+  "skip": true
+ },
+ "Synergy Marine Group|Som Raj": {
+  "skip": true
+ },
+ "Synergy Marine Group|Dave Gibson": {
+  "skip": true
+ },
+ "Synergy Marine Group|Division Vikas Trivedi": {
+  "skip": true
+ },
+ "Synergy Marine Group|Eli Feiglin": {
+  "skip": true
+ },
+ "Synergy Marine Group|Finance Kiran Shet": {
+  "skip": true
+ },
+ "Synergy Marine Group|Kiran Shet": {
+  "skip": true
+ },
+ "Synergy Marine Group|Gauthier Bily": {
+  "skip": true
+ },
+ "Synergy Marine Group|Giles Heimann": {
+  "skip": true
+ },
+ "Synergy Marine Group|Gwen Salley": {
+  "skip": true
+ },
+ "Synergy Marine Group|Laurent Olmeta": {
+  "skip": true
+ },
+ "Synergy Marine Group|Mathilde Poncelet": {
+  "skip": true
+ },
+ "Synergy Marine Group|Mehmet Katmer": {
+  "skip": true
+ },
+ "Synergy Marine Group|Sherman Yeo": {
+  "skip": true
+ },
+ "Synergy Marine Group|Sukumar Verma": {
+  "skip": true
+ },
+ "Synergy Marine Group|Teo Eng Dih": {
+  "skip": true
+ },
+ "Synergy Marine Group|Offshore Ajay Chaudhry": {
+  "skip": true
+ },
+ "Synergy Marine Group|Ong Kim Pong": {
+  "skip": true
+ },
+ "Synergy Marine Group|Orhan Remzi Karadeniz": {
+  "skip": true
+ },
+ "Synergy Marine Group|Rajesh Gopalakrishnan": {
+  "skip": true
+ },
+ "Synergy Marine Group|Susan James": {
+  "skip": true
+ },
+ "Synergy Marine Group|Susanne Justesen": {
+  "skip": true
+ },
+ "Synergy Marine Group|Voices Mikael Skov": {
+  "skip": true
+ },
+ "Synergy Marine Group|Mikael Skov": {
+  "skip": true
+ },
+ "Synergy Marine Group|William Wallace": {
+  "skip": true
+ },
+ "Synergy Marine Group|Oldendorff William Wallace": {
+  "skip": true
+ },
+ "Synergy Marine Group|Svein Tore Holsether": {
+  "skip": true
+ },
+ "Synergy Marine Group|Antonis Vrondissis": {
+  "skip": true
+ },
+ "Synergy Marine Group|Amitabh Kumar": {
+  "skip": true
+ },
+ "Synergy Marine Group|Mike Holliday": {
+  "skip": true
+ },
+ "Synergy Marine Group|Margi Van Gogh": {
+  "skip": true
+ },
+ "Synergy Marine Group|Lot M Casquejo": {
+  "skip": true
+ },
+ "Synergy Marine Group|Kristian Teleki": {
+  "skip": true
+ },
+ "Synergy Marine Group|Johannah Christensen": {
+  "skip": true
+ },
+ "Synergy Marine Group|Jeremy Weir": {
+  "skip": true
+ },
+ "Synergy Marine Group|Jane Fraser": {
+  "skip": true
+ },
+ "Synergy Marine Group|Jan Fransen": {
+  "skip": true
+ },
+ "Synergy Marine Group|Jan Dieleman": {
+  "skip": true
+ },
+ "Synergy Marine Group|Henriette Hallberg Thygesen": {
+  "skip": true
+ },
+ "Synergy Marine Group|Fluid Contamination Control": {
+  "skip": true
+ },
+ "Synergy Marine Group|Faustine Delasalle": {
+  "skip": true
+ },
+ "Synergy Marine Group|Aparna Joshi": {
+  "skip": true
+ },
+ "Synergy Marine Group|Dexter Jeremiah": {
+  "skip": true
+ },
+ "Synergy Marine Group|Andrew Bester": {
+  "skip": true
+ },
+ "Synergy Marine Group|Alvin Gan": {
+  "skip": true
+ },
+ "Synergy Marine Group|Allard Castelein": {
+  "skip": true
+ },
+ "Executive Ship Management|Mr. John Ridgeway": {
+  "skip": true
+ },
+ "Anglo-Eastern|Alexander Saverys": {
+  "skip": true
+ },
+ "Anglo-Eastern|Osher Perry": {
+  "skip": true
+ },
+ "Fleet Management Limited|Compliant Vebjorn Lid": {
+  "skip": true
+ },
+ "Fleet Management Limited|Vebjorn Lid": {
+  "skip": true
+ },
+ "Bernhard Schulte Shipmanagement|Chief Financial Officer": {
+  "skip": true
+ },
+ "Synergy Marine Group|Raj Devanand": {
+  "keep": true,
+  "current_title": "Managing Director, Synergy Marine Services"
+ },
+ "Synergy Marine Group|Umesh Vinay Shinde": {
+  "keep": true,
+  "current_title": "Managing Director, Synergy Denmark",
+  "office_country": "Denmark"
+ },
+ "Synergy Marine Group|Mathavan Subbiah": {
+  "keep": true,
+  "current_title": "CEO, Marine Services and Corporate Functions"
+ },
+ "Synergy Marine Group|Ravinder Singh": {
+  "keep": true,
+  "current_title": "General Manager"
+ },
+ "Fleet Management Limited|Soma": {
+  "skip": true
+ },
+ "Synergy Marine Group|Rajesh Unni": {
   "skip": true
  }
 }

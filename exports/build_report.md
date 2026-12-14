@@ -1,6 +1,6 @@
 # Build report
 
-Built on 2026-12-14. **427 people** from 536 input records (94 merged as duplicates, 15 rejected, 0 suppressed).
+Built on 2026-12-14. **450 people** from 572 input records (107 merged as duplicates, 15 rejected, 0 suppressed).
 
 ## Coverage
 
@@ -12,11 +12,11 @@ Built on 2026-12-14. **427 people** from 536 input records (94 merged as duplica
 
 | Company | People |
 |---|---:|
-| Synergy Marine Group | 107 |
-| Executive Ship Management | 87 |
+| Synergy Marine Group | 113 |
+| Executive Ship Management | 88 |
 | Anglo-Eastern | 65 |
-| Fleet Management Limited | 60 |
-| Bernhard Schulte Shipmanagement | 38 |
+| Fleet Management Limited | 59 |
+| Bernhard Schulte Shipmanagement | 55 |
 | TORM | 14 |
 | OSM Thome | 12 |
 | Wallem Group | 12 |
@@ -33,16 +33,16 @@ Built on 2026-12-14. **427 people** from 536 input records (94 merged as duplica
 
 | Role family | People |
 |---|---:|
-| Fleet / Technical Manager | 82 |
-| Leadership | 81 |
+| Leadership | 91 |
+| Fleet / Technical Manager | 86 |
 | Crewing / Marine HR | 64 |
-| HSEQ / DPA | 42 |
-| Marine Superintendent / Manager | 30 |
+| HSEQ / DPA | 44 |
+| Marine Superintendent / Manager | 32 |
+| Training | 23 |
 | Technical Superintendent / Vessel Manager | 23 |
-| Training | 22 |
-| Other | 14 |
-| Operations | 14 |
-| Commercial / Chartering | 12 |
+| Other | 16 |
+| Operations | 15 |
+| Commercial / Chartering | 13 |
 | Finance / Accounts | 10 |
 | Newbuilding / Projects / Dry-dock | 7 |
 | HR / Admin | 7 |
@@ -56,18 +56,18 @@ Built on 2026-12-14. **427 people** from 536 input records (94 merged as duplica
 
 | Country | People |
 |---|---:|
-| Unknown | 223 |
+| Unknown | 242 |
 | India | 108 |
 | Singapore | 37 |
-| Hong Kong | 10 |
+| Hong Kong | 11 |
 | Philippines | 9 |
 | Cyprus | 8 |
 | Indonesia | 8 |
 | United Arab Emirates | 4 |
+| Germany | 4 |
+| Denmark | 4 |
 | Greece | 3 |
 | Saudi Arabia | 3 |
-| Denmark | 3 |
-| Germany | 2 |
 | Australia | 2 |
 | Mexico | 1 |
 | China | 1 |
@@ -81,11 +81,11 @@ Built on 2026-12-14. **427 people** from 536 input records (94 merged as duplica
 
 | City | People |
 |---|---:|
-| Unknown | 275 |
+| Unknown | 297 |
 | Mumbai | 45 |
 | Singapore | 37 |
 | Chennai | 21 |
-| Hong Kong | 10 |
+| Hong Kong | 11 |
 | Kochi | 10 |
 | Pune | 6 |
 | Karjat | 4 |
@@ -120,7 +120,7 @@ Built on 2026-12-14. **427 people** from 536 input records (94 merged as duplica
 
 | India connection | People |
 |---|---:|
-| unverified | 291 |
+| unverified | 314 |
 | confirmed | 113 |
 | likely | 23 |
 
@@ -128,8 +128,8 @@ Built on 2026-12-14. **427 people** from 536 input records (94 merged as duplica
 
 | Confidence | People |
 |---|---:|
+| medium | 192 |
 | high | 182 |
-| medium | 169 |
 | low | 76 |
 
 ## Input files
@@ -144,20 +144,30 @@ Built on 2026-12-14. **427 people** from 536 input records (94 merged as duplica
 | raw/site_anglo_eastern.json | 10 |
 | raw/site_anglo_eastern_magazine.json | 48 |
 | raw/site_bsm.json | 22 |
+| raw/site_bsm_news.json | 27 |
 | raw/site_esm.json | 12 |
-| raw/site_esm_newsletters.json | 71 |
+| raw/site_esm_newsletters.json | 72 |
 | raw/site_fleet.json | 23 |
-| raw/site_fleet_news.json | 36 |
+| raw/site_fleet_news.json | 35 |
 | raw/site_synergy.json | 102 |
+| raw/site_synergy_news.json | 9 |
 | raw/synergy_india.json | 6 |
 | raw/synergy_overseas.json | 10 |
 | raw/torm.json | 17 |
 | raw/vships_wallem_thome.json | 35 |
 
+## Possible duplicates to review
+
+Same company, where one record has only a first name or the names differ only by a middle name or word order. If they are one person, add the pair to `data/aliases.json` and rebuild.
+
+- Bernhard Schulte Shipmanagement: **Capt. Gurpreet Singh** vs **Capt. Gurpreet Singh Ahluwalia**
+- Synergy Marine Group: **Ravinder Singh** vs **Capt. Ravinder Singh Kohli**
+
 ## Same name at more than one company
 
 Either two different people or someone who has moved — check which record is current.
 
+- Ravinder Singh: Executive Ship Management, Synergy Marine Group
 - Thomas Varghese: Executive Ship Management, Synergy Marine Group
 
 ## Rejected records

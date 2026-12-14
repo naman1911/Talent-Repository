@@ -338,13 +338,13 @@ def bsm_articles(min_id: int = 350):
 _HON = r"(?:Mr|Ms|Mrs|Capt|Dr|Er|Prof)\.?"
 _PERSON = r"[A-Z][A-Za-z’'.-]+(?:\s+[A-Z][A-Za-z’'.-]*){0,4}"
 _SHORE_ROLE = (r"(?:Manager|Superintendent|Director|Executive|Head|Faculty|Principal|Dean|Controller|Coordinator|"
-               r"Analyst|Officer|President|Counsel|Accountant|DPA|CSO)")
+               r"Analyst|Officer|President|Counsel|Accountant|DPA|CSO|(?:Co-)?C[EOFTIC]O)")
 _TITLE_WORD = r"(?:[A-Z][A-Za-z&/]*|and|of|&)"
 _SHORE_TITLE = (rf"(?:[A-Z][A-Za-z&/,.\- ]{{0,60}}?)??\b{_SHORE_ROLE}\b"
                 rf"(?:\s*[,–-]\s*{_TITLE_WORD}(?:\s+{_TITLE_WORD}){{0,4}})?")
 _BYLINE_END = rf"(?=[,.;\n]|\s{{2,}}|\s+(?:&|and)\s+{_HON}\s|$)"
 _HONORIFIC_INSIDE = re.compile(rf"\s*(?:,|&|and)?\s*\b{_HON}\s+[A-Z].*$")
-_SEA_RANK = re.compile(r"\b(Chief Engineer|Chief Officer|Second|Third|Fourth|Junior|Master|Cadet|Bosun|Deck Officer|"
+_SEA_RANK = re.compile(r"\b(Chief Engineer|Chief Officer|First Officer|Second|Third|Fourth|Junior|Master|Cadet|Bosun|Deck Officer|"
                        r"Electrical Officer|Electro|Trainee|Gas Engineer|Pumpman|Oiler|Cook)\b")
 _BYLINE_PATTERNS = [
     re.compile(rf"\bBy\s+({_HON}\s*{_PERSON}|{_PERSON}),\s+({_SHORE_TITLE}){_BYLINE_END}", re.M),
@@ -386,6 +386,10 @@ _FREE_TITLE = (rf"(?:[A-Z][A-Za-z&/\- ]{{0,40}}?)??\b{_SHORE_ROLE}\b(?:\s+{_SHOR
                r"(?:\s+(?:of|for|–|-)\s+[A-Z][A-Za-z&]+(?:\s+(?:[A-Z&][A-Za-z&]*|and|of)){0,4})?"
                rf"(?:,\s+{_FUNCTION}(?:\s+(?:&|and)\s+{_FUNCTION})?(?![A-Za-z]))?"
                r"(?:\s*\((?:[A-Z][A-Za-z ]+)\))?")
+_NOT_A_NAME = re.compile(
+    r"(?:By|Contact|Outlook|Group|Seminar|Conference|Event|Forum|Training|Operations|Compliance|Quotes|With|For|"
+    r"Chairman|President|Director|Manager|Singapore|Athens|Norway|Cyprus|Bahrain|Shanghai|Kong|Mumbai|Manila|Dubai|"
+    r"India|Greece|Japan|London|Hamburg|Limassol|Zhanjiang)\s")
 _AE = r"Anglo-?\s?Eastern|AE[A-Z]{0,3}\b"
 
 
@@ -415,6 +419,8 @@ def mine_mentions(text: str, publisher: str = _AE) -> list[tuple[str, str, bool]
     for pattern in patterns:
         for match in pattern.finditer(flat):
             name, own, title = match.group(1), match.group(2), match.group(3).strip(" ,–-")
+            while _NOT_A_NAME.match(name) and len(name.split()) > 2:  # a heading or place ran into the name
+                name = name.split(" ", 1)[1]
             name = re.sub(r"^(Capt|Mr|Ms|Mrs|Dr)\.?\s+", r"\1. ", re.sub(r"^Captain\s+", "Capt. ", name))
             if _SEA_RANK.search(re.sub(r"Cadet (?=Recruitment|Training|Programme)", "", title)) or _SEA_RANK.search(name):
                 continue
@@ -482,6 +488,27 @@ def monthly_issues(url_template: str, months: int) -> list[tuple[str, list[str]]
     return issues
 
 
+_MONTH_NAMES = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october",
+                "november", "december"]
+_ARTICLE_DATE = re.compile(r"\b(?:(\d{1,2})\s+([A-Z][a-z]{2,8})\.?,?\s+(20\d\d)|([A-Z][a-z]{2,8})\.?\s+(\d{1,2}),\s+(20\d\d))\b")
+
+
+def article_date(text: str) -> date | None:
+    """The publication date printed at the top of an article, if there is one."""
+    head = text[:500]  # further down, dates belong to the story or to links to other articles
+    published = re.search(r"Published:?\s*", head)
+    for match in _ARTICLE_DATE.finditer(head, published.end() if published else 0):
+        day, month, year = (match.group(1), match.group(2), match.group(3)) if match.group(1) else (
+            match.group(5), match.group(4), match.group(6))
+        number = next((i for i, name in enumerate(_MONTH_NAMES, 1) if name.startswith(month.lower()[:3])), None)
+        if number:
+            try:
+                return date(int(year), number, int(day))
+            except ValueError:
+                continue
+    return None
+
+
 def _known_names(company: str, raw_dir: Path, skip: Path) -> set[str]:
     """Name keys already on file for a company from other batches."""
     from .normalize import name_key
@@ -499,7 +526,8 @@ def _known_names(company: str, raw_dir: Path, skip: Path) -> set[str]:
 def collect_newsletters(company: str, issues: list[tuple[str, list[str]]], fetcher: Fetcher, out_path: Path,
                         log=print, prose: bool = False, publisher: str = _AE,
                         where: str = "the company’s own publication of {label}",
-                        known: set[str] = frozenset()) -> Path | None:
+                        known: set[str] = frozenset(), article_max_age: int | None = None,
+                        undated: str | None = None) -> Path | None:
     """Mine newsletter PDFs (newest first); keep each person's most recent mention.
 
     prose=False reads bylines and captions (mine_bylines). prose=True reads
@@ -509,6 +537,7 @@ def collect_newsletters(company: str, issues: list[tuple[str, list[str]]], fetch
     today = date.today().isoformat()
     overrides = load_overrides()
     people: dict[str, dict] = {}
+    seen_on: dict[str, date | None] = {}
     for label, urls in issues:
         text = None
         for url in urls:
@@ -532,6 +561,15 @@ def collect_newsletters(company: str, issues: list[tuple[str, list[str]]], fetch
         if text is None:
             log(f"  no issue  {label}")
             continue
+        source, published = where.format(label=label), None
+        if undated:  # web articles on a site that prints no date on the article itself
+            source = undated
+        elif article_max_age is not None:  # web articles: date each one, leave out the old ones
+            published = article_date(text)
+            if published and published.year < date.today().year - article_max_age:
+                continue
+            source = (f"a news article on the company’s website dated {published:%B %Y}" if published
+                      else "an undated news article on the company’s website")
         if prose:
             mentions = mine_mentions(text, publisher)
             pairs = [(name, title) for name, title, own_staff in mentions
@@ -547,8 +585,11 @@ def collect_newsletters(company: str, issues: list[tuple[str, list[str]]], fetch
             from .normalize import name_key
             key = name_key(name)
             override = _override(overrides, company, name)
-            if key in people or override.get("skip"):
+            if override.get("skip"):
                 continue
+            if key in people and not (published and (seen_on.get(key) or date.max) < published):
+                continue  # issues come newest first; articles come in any order, so the later date wins
+            seen_on[key] = published
             title = override.get("current_title", title)
             family = role_family(title)
             in_india = override.get("office_country") == "India"
@@ -561,9 +602,9 @@ def collect_newsletters(company: str, issues: list[tuple[str, list[str]]], fetch
                 "experience_note": None, "sea_rank": "Master" if name.startswith("Capt") else None,
                 "career_history": [], "education": [], "certifications": [],
                 "india_connection": (
-                    {"status": "confirmed", "evidence": f"Placed at the company's India office by {where.format(label=label)}"}
+                    {"status": "confirmed", "evidence": f"Placed at the company's India office by {source}"}
                     if in_india else {"status": "unverified", "evidence": None}),
-                "profile_summary": f"Named with the title “{title}” in {where.format(label=label)}. "
+                "profile_summary": f"Named with the title “{title}” in {source}. "
                                    "The title is as printed there and may have changed since.",
                 "linkedin_url": None,
                 "sources": [{"url": url, "type": "company_website", "accessed": today}],
@@ -618,6 +659,7 @@ SITES = {
         "company": "Bernhard Schulte Shipmanagement",
         "publisher": r"BSM\b|Bernhard Schulte|Schulte Group",
         "articles": bsm_articles(),
+        "undated": "a news article on the company’s website (published since late 2023; the page itself is undated)",
     },
     "fleet_news": {
         "company": "Fleet Management Limited",
@@ -722,7 +764,8 @@ def collect(site: str, fetcher: Fetcher | None = None, out_dir: Path = RAW_DIR, 
             return None
         out_path = out_dir / f"site_{site}.json"
         return collect_newsletters(config["company"], issues, fetcher, out_path, log, prose=True,
-                                   publisher=config["publisher"], where="a news article on the company’s website",
+                                   publisher=config["publisher"], article_max_age=config.get("max_age_years", 3),
+                                   undated=config.get("undated"),
                                    known=_known_names(config["company"], out_dir, out_path))
     if "newsletter" in config or "issues" in config:
         issues = config.get("issues") or monthly_issues(config["newsletter"], config.get("months", 12))
