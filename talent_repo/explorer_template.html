@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GE Shipping — Talent Repository</title>
+<style>
+:root {
+  color-scheme: light;
+  --page: #f6f7f9; --surface: #ffffff; --surface-2: #f0f2f5; --border: #dde1e7;
+  --text: #191919; --text-2: #5f6671; --accent: #257de0; --accent-soft: #e4effc; --track: #e9ecf1;
+  --ok: #0b7a2a; --warn: #9a6200; --mute: #6b7280;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --page: #121315; --surface: #1b1d20; --surface-2: #24272b; --border: #33373d;
+    --text: #efefef; --text-2: #a3a9b3; --accent: #338ced; --accent-soft: #1c3350; --track: #2a2e33;
+    --ok: #4cc46a; --warn: #e0a63a; --mute: #9aa1ab;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; font: 14px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--page); color: var(--text); }
+header { padding: 18px 24px 8px; }
+h1 { font-size: 20px; margin: 0 0 2px; }
+header p { margin: 0; color: var(--text-2); font-size: 13px; }
+main { padding: 8px 24px 40px; max-width: 1500px; }
+.filters { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 8px; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 12px; }
+.filters label { display: flex; flex-direction: column; font-size: 11px; color: var(--text-2); gap: 3px; }
+.filters .wide { grid-column: span 2; }
+input, select, button { font: inherit; color: var(--text); background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 6px 8px; min-width: 0; }
+button { cursor: pointer; background: var(--surface-2); }
+button:hover { border-color: var(--accent); }
+.actions { display: flex; gap: 8px; align-items: end; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 12px 0; }
+.tile { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
+.tile .label { font-size: 12px; color: var(--text-2); }
+.tile .value { font-size: 26px; font-weight: 600; }
+.charts { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 10px; margin-bottom: 12px; }
+.chart { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
+.chart h2 { font-size: 13px; margin: 0 0 8px; font-weight: 600; }
+.bar-row { display: grid; grid-template-columns: minmax(110px, 42%) 1fr 36px; gap: 8px; align-items: center; padding: 3px 4px; border-radius: 4px; cursor: pointer; font-size: 12px; border: 0; background: none; width: 100%; text-align: left; }
+.bar-row:hover, .bar-row:focus-visible { background: var(--surface-2); }
+.bar-row .name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bar-row .track { height: 10px; background: var(--track); border-radius: 0 4px 4px 0; }
+.bar-row .fill { height: 10px; background: var(--accent); border-radius: 0 4px 4px 0; min-width: 2px; }
+.bar-row .num { text-align: right; font-variant-numeric: tabular-nums; color: var(--text-2); }
+.table-wrap { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; overflow: auto; max-height: 75vh; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+th { position: sticky; top: 0; background: var(--surface-2); cursor: pointer; white-space: nowrap; font-weight: 600; font-size: 12px; user-select: none; }
+th[aria-sort="ascending"]::after { content: " ▲"; } th[aria-sort="descending"]::after { content: " ▼"; }
+tbody tr { cursor: pointer; } tbody tr:hover { background: var(--accent-soft); }
+td.num { text-align: right; font-variant-numeric: tabular-nums; }
+.pill { display: inline-block; padding: 1px 7px; border-radius: 999px; font-size: 11px; border: 1px solid var(--border); color: var(--text-2); white-space: nowrap; }
+.pill.confirmed, .pill.high { color: var(--ok); border-color: var(--ok); }
+.pill.likely, .pill.medium { color: var(--warn); border-color: var(--warn); }
+.muted { color: var(--mute); }
+.empty { padding: 40px; text-align: center; color: var(--text-2); }
+dialog { border: 1px solid var(--border); border-radius: 12px; background: var(--surface); color: var(--text); width: min(760px, 94vw); max-height: 88vh; padding: 0; }
+dialog::backdrop { background: rgba(0,0,0,.45); }
+.detail { padding: 20px 24px 24px; overflow: auto; max-height: 88vh; }
+.detail h2 { margin: 0; font-size: 20px; }
+.detail .sub { color: var(--text-2); margin-bottom: 12px; }
+.detail h3 { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--text-2); margin: 16px 0 4px; }
+.detail dl { display: grid; grid-template-columns: 150px 1fr; gap: 4px 12px; margin: 0; }
+.detail dt { color: var(--text-2); } .detail dd { margin: 0; }
+.detail ul { margin: 0; padding-left: 18px; } .detail a { color: var(--accent); word-break: break-all; }
+.detail .close { float: right; }
+.count-line { display: flex; justify-content: space-between; align-items: center; margin: 4px 2px 8px; color: var(--text-2); font-size: 13px; }
+footer { color: var(--text-2); font-size: 12px; margin-top: 14px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>GE Shipping — Talent Repository</h1>
+  <p>Shore-based professionals at ship managers and owners, mapped from public sources. Built __BUILT_ON__. Internal recruitment use only.</p>
+</header>
+<main>
+  <section class="filters" aria-label="Filters">
+    <label class="wide">Search name, title, summary, career
+      <input id="q" type="search" placeholder="e.g. LNG superintendent, DMET, vetting">
+    </label>
+    <label>Company <select id="f-company"></select></label>
+    <label>Role family <select id="f-role"></select></label>
+    <label>Department <select id="f-dept"></select></label>
+    <label>Seniority <select id="f-seniority"></select></label>
+    <label>Country <select id="f-country"></select></label>
+    <label>City <select id="f-city"></select></label>
+    <label>Vessel type <select id="f-vessel"></select></label>
+    <label>India connection <select id="f-india"></select></label>
+    <label>Confidence <select id="f-confidence"></select></label>
+    <label>Min. total experience (yrs) <input id="f-exp" type="number" min="0" max="60" placeholder="any"></label>
+    <label>Previously worked at <input id="f-prev" type="search" placeholder="company name"></label>
+    <div class="actions"><button id="reset" type="button">Reset</button><button id="export" type="button">Export CSV</button></div>
+  </section>
+
+  <section class="tiles" id="tiles"></section>
+  <section class="charts">
+    <div class="chart"><h2>People by company</h2><div id="chart-company"></div></div>
+    <div class="chart"><h2>People by role family</h2><div id="chart-role"></div></div>
+    <div class="chart"><h2>People by vessel type handled</h2><div id="chart-vessel"></div></div>
+  </section>
+
+  <div class="count-line"><span id="count"></span><span>Click a row for the full profile and sources · click a bar to filter</span></div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr>
+        <th data-key="full_name">Name</th><th data-key="current_title">Title</th><th data-key="current_company">Company</th>
+        <th data-key="role_family">Role family</th><th data-key="location">Location</th><th data-key="vessels">Vessel types</th>
+        <th data-key="total_experience_years">Exp (yrs)</th><th data-key="india">India</th><th data-key="confidence">Confidence</th>
+      </tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <div class="empty" id="empty" hidden>No people match these filters.</div>
+  </div>
+  <footer>“India connection” is recorded only from stated evidence (office location, institute, CoC, nationality stated in a source) and never inferred from a name. Confidence: high = company page or press release; medium = one secondary source; low = search snippet, may be stale.</footer>
+</main>
+<dialog id="dialog"><div class="detail" id="detail"></div></dialog>
+
+<script>
+const PEOPLE = /*__DATA__*/[];
+
+const $ = (id) => document.getElementById(id);
+const esc = (value) => String(value ?? "").replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
+const safeUrl = (url) => (/^https?:\/\//i.test(url || "") ? url : null);
+const location_ = (p) => [p.office_city, p.office_city === p.office_country ? null : p.office_country].filter(Boolean).join(", ");
+
+for (const p of PEOPLE) {
+  p._blob = JSON.stringify([p.full_name, p.current_title, p.current_company, p.responsibility, p.profile_summary,
+    p.sea_rank, p.education, p.certifications, p.career_history, p.office_city, p.office_country, p.vessel_types,
+    p.experience_note]).toLowerCase();
+}
+
+const FILTERS = [
+  ["f-company", (p) => [p.current_company]],
+  ["f-role", (p) => [p.role_family]],
+  ["f-dept", (p) => [p.department]],
+  ["f-seniority", (p) => [p.seniority]],
+  ["f-country", (p) => [p.office_country || "Unknown"]],
+  ["f-city", (p) => [p.office_city || "Unknown"]],
+  ["f-vessel", (p) => p.vessel_types],
+  ["f-india", (p) => [p.india_connection.status]],
+  ["f-confidence", (p) => [p.confidence]],
+];
+
+function tally(people, getter) {
+  const counts = new Map();
+  for (const p of people) for (const v of getter(p)) if (v) counts.set(v, (counts.get(v) || 0) + 1);
+  return [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+}
+
+for (const [id, getter] of FILTERS) {
+  const select = $(id);
+  select.innerHTML = '<option value="">All</option>' +
+    tally(PEOPLE, getter).map(([v, n]) => `<option value="${esc(v)}">${esc(v)} (${n})</option>`).join("");
+  select.addEventListener("change", render);
+}
+for (const id of ["q", "f-exp", "f-prev"]) $(id).addEventListener("input", render);
+$("reset").addEventListener("click", () => {
+  document.querySelectorAll(".filters select, .filters input").forEach((el) => { el.value = ""; });
+  render();
+});
+
+let sortKey = "current_company", sortDir = 1;
+const SORTERS = {
+  location: location_, vessels: (p) => p.vessel_types.join(", "), india: (p) => p.india_connection.status,
+};
+document.querySelectorAll("th").forEach((th) => th.addEventListener("click", () => {
+  sortDir = sortKey === th.dataset.key ? -sortDir : 1;
+  sortKey = th.dataset.key;
+  render();
+}));
+
+function filtered() {
+  const words = $("q").value.toLowerCase().split(/\s+/).filter(Boolean);
+  const minExp = parseFloat($("f-exp").value);
+  const prev = $("f-prev").value.toLowerCase().trim();
+  return PEOPLE.filter((p) => {
+    for (const [id, getter] of FILTERS) {
+      const want = $(id).value;
+      if (want && !getter(p).includes(want)) return false;
+    }
+    if (!Number.isNaN(minExp) && !((p.total_experience_years ?? -1) >= minExp)) return false;
+    if (prev && !p.previous_companies.some((c) => c.toLowerCase().includes(prev))) return false;
+    return words.every((w) => p._blob.includes(w));
+  });
+}
+
+function bars(targetId, people, getter, filterId, limit) {
+  const data = tally(people, getter).slice(0, limit);
+  const max = data.length ? data[0][1] : 1;
+  $(targetId).innerHTML = data.length ? data.map(([name, n]) =>
+    `<button class="bar-row" type="button" data-filter="${filterId}" data-value="${esc(name)}" title="${esc(name)}: ${n} people — click to filter">
+       <span class="name">${esc(name)}</span>
+       <span class="track"><span class="fill" style="display:block;width:${(n / max * 100).toFixed(1)}%"></span></span>
+       <span class="num">${n}</span></button>`).join("") : '<div class="muted">No data</div>';
+}
+document.addEventListener("click", (event) => {
+  const bar = event.target.closest(".bar-row");
+  if (!bar) return;
+  const select = $(bar.dataset.filter);
+  select.value = select.value === bar.dataset.value ? "" : bar.dataset.value;
+  render();
+});
+
+function render() {
+  const people = filtered();
+  const value = (p) => (SORTERS[sortKey] ? SORTERS[sortKey](p) : p[sortKey]);
+  people.sort((a, b) => {
+    const x = value(a), y = value(b);
+    if (x == null || x === "") return 1;
+    if (y == null || y === "") return -1;
+    return (typeof x === "number" && typeof y === "number" ? x - y : String(x).localeCompare(String(y))) * sortDir;
+  });
+  document.querySelectorAll("th").forEach((th) => {
+    if (th.dataset.key === sortKey) th.setAttribute("aria-sort", sortDir > 0 ? "ascending" : "descending");
+    else th.removeAttribute("aria-sort");
+  });
+
+  const tiles = [
+    ["People shown", people.length],
+    ["Companies", new Set(people.map((p) => p.current_company)).size],
+    ["India connection confirmed", people.filter((p) => p.india_connection.status === "confirmed").length],
+    ["Superintendents and fleet managers", people.filter((p) => /Superintendent|Fleet/.test(p.role_family)).length],
+    ["With experience in years", people.filter((p) => p.total_experience_years != null).length],
+  ];
+  $("tiles").innerHTML = tiles.map(([label, v]) =>
+    `<div class="tile"><div class="label">${label}</div><div class="value">${v.toLocaleString()}</div></div>`).join("");
+
+  bars("chart-company", people, (p) => [p.current_company], "f-company", 12);
+  bars("chart-role", people, (p) => [p.role_family], "f-role", 12);
+  bars("chart-vessel", people, (p) => p.vessel_types, "f-vessel", 12);
+
+  $("count").textContent = `${people.length.toLocaleString()} of ${PEOPLE.length.toLocaleString()} people`;
+  $("empty").hidden = people.length > 0;
+  $("rows").innerHTML = people.map((p) => `<tr data-id="${esc(p.id)}">
+    <td><strong>${esc(p.full_name)}</strong></td>
+    <td>${esc(p.current_title) || '<span class="muted">—</span>'}</td>
+    <td>${esc(p.current_company)}</td>
+    <td>${esc(p.role_family)}</td>
+    <td>${esc(location_(p)) || '<span class="muted">—</span>'}</td>
+    <td>${esc(p.vessel_types.join(", ")) || '<span class="muted">—</span>'}</td>
+    <td class="num">${p.total_experience_years ?? '<span class="muted">—</span>'}</td>
+    <td><span class="pill ${esc(p.india_connection.status)}">${esc(p.india_connection.status)}</span></td>
+    <td><span class="pill ${esc(p.confidence)}">${esc(p.confidence)}</span></td></tr>`).join("");
+}
+
+$("rows").addEventListener("click", (event) => {
+  const row = event.target.closest("tr");
+  if (row) showDetail(PEOPLE.find((p) => p.id === row.dataset.id));
+});
+
+function showDetail(p) {
+  const field = (label, value) => (value || value === 0 ? `<dt>${label}</dt><dd>${esc(value)}</dd>` : "");
+  const list = (items) => `<ul>${items.map((item) => `<li>${item}</li>`).join("")}</ul>`;
+  const career = p.career_history.map((job) => {
+    const years = job.start_year || job.end_year ? ` (${job.start_year || "?"}–${job.end_year || "present"})` : "";
+    return `${esc(job.title || "Role not stated")} — ${esc(job.company || "?")}${years}${job.note ? ` · <span class="muted">${esc(job.note)}</span>` : ""}`;
+  });
+  const sources = p.sources.map((s) => {
+    const url = safeUrl(s.url);
+    return `${url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(url)}</a>` : esc(s.url)} <span class="muted">(${esc(s.type)}${s.accessed ? ", " + esc(s.accessed) : ""})</span>`;
+  });
+  const linkedin = safeUrl(p.linkedin_url);
+  $("detail").innerHTML = `
+    <button class="close" type="button" id="close">Close</button>
+    <h2>${esc(p.full_name)}</h2>
+    <div class="sub">${esc(p.current_title || "Title not stated")} · ${esc(p.current_company)}</div>
+    ${p.profile_summary ? `<p>${esc(p.profile_summary)}</p>` : ""}
+    <dl>
+      ${field("Role family", p.role_family)}${field("Department", p.department)}${field("Seniority", p.seniority)}
+      ${field("Location", location_(p))}${field("Vessel types", p.vessel_types.join(", "))}
+      ${field("Work profile", p.responsibility)}${field("Total experience", p.total_experience_years != null ? p.total_experience_years + " years" : "")}
+      ${field("Sea experience", p.sea_experience_years != null ? p.sea_experience_years + " years" : "")}
+      ${field("Shore experience", p.shore_experience_years != null ? p.shore_experience_years + " years" : "")}
+      ${field("Experience note", p.experience_note)}${field("Sea rank", p.sea_rank)}
+      ${field("India connection", p.india_connection.status + (p.india_connection.evidence ? " — " + p.india_connection.evidence : ""))}
+      ${field("Confidence", p.confidence)}${field("Last checked", p.as_of)}
+    </dl>
+    ${linkedin ? `<h3>LinkedIn</h3><a href="${esc(linkedin)}" target="_blank" rel="noopener noreferrer">${esc(linkedin)}</a>` : ""}
+    ${career.length ? `<h3>Career history</h3>${list(career)}` : ""}
+    ${p.education.length ? `<h3>Education</h3>${list(p.education.map(esc))}` : ""}
+    ${p.certifications.length ? `<h3>Certifications</h3>${list(p.certifications.map(esc))}` : ""}
+    <h3>Sources</h3>${list(sources)}`;
+  $("close").addEventListener("click", () => $("dialog").close());
+  $("dialog").showModal();
+}
+$("dialog").addEventListener("click", (event) => { if (event.target === $("dialog")) $("dialog").close(); });
+
+$("export").addEventListener("click", () => {
+  const cols = [["Name", (p) => p.full_name], ["Title", (p) => p.current_title], ["Company", (p) => p.current_company],
+    ["Role family", (p) => p.role_family], ["Department", (p) => p.department], ["Seniority", (p) => p.seniority],
+    ["City", (p) => p.office_city], ["Country", (p) => p.office_country], ["Vessel types", (p) => p.vessel_types.join("; ")],
+    ["Work profile", (p) => p.responsibility], ["Total exp (yrs)", (p) => p.total_experience_years],
+    ["Sea rank", (p) => p.sea_rank], ["Previous companies", (p) => p.previous_companies.join("; ")],
+    ["India connection", (p) => p.india_connection.status], ["Summary", (p) => p.profile_summary],
+    ["LinkedIn", (p) => p.linkedin_url], ["Sources", (p) => p.sources.map((s) => s.url).join(" ; ")],
+    ["Confidence", (p) => p.confidence], ["As of", (p) => p.as_of]];
+  const cell = (v) => { let s = String(v ?? ""); if (/^[=+\-@]/.test(s)) s = "'" + s; return '"' + s.replace(/"/g, '""') + '"'; };
+  const csv = [cols.map(([h]) => cell(h)).join(",")].concat(filtered().map((p) => cols.map(([, get]) => cell(get(p))).join(","))).join("\r\n");
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(new Blob(["﻿" + csv], { type: "text/csv" }));
+  link.download = "talent_shortlist.csv";
+  link.click();
+  URL.revokeObjectURL(link.href);
+});
+
+render();
+</script>
+</body>
+</html>

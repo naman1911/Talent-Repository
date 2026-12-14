@@ -1,0 +1,231 @@
+[
+  {
+    "name": "Synergy Marine Group",
+    "slug": "synergy",
+    "priority": 1,
+    "aliases": ["Synergy", "Synergy Marine", "Synergy Maritime", "Synergy Maritime Pvt Ltd", "Synergy Navis", "Synergy Oceanic", "Synergy Ship Management", "Synergy Denmark", "MOL Synergy", "Synergy Group"],
+    "hq": "Singapore",
+    "india_offices": ["Chennai", "Mumbai", "Pune", "Kochi", "Delhi NCR"],
+    "segments": ["Oil Tanker", "Chemical Tanker", "LNG Carrier", "LPG Carrier", "Bulk Carrier", "Container", "Car Carrier"],
+    "website": "https://www.synergymarinegroup.com",
+    "team_pages": [
+      "https://www.synergymarinegroup.com/about/meet-the-team/india/",
+      "https://www.synergymarinegroup.com/about/meet-the-team/chennai/",
+      "https://www.synergymarinegroup.com/about/meet-the-team/mumbai/",
+      "https://www.synergymarinegroup.com/about/meet-the-team/pune/",
+      "https://www.synergymarinegroup.com/about/meet-the-team/cochin/",
+      "https://www.synergymarinegroup.com/about/meet-the-team/singapore/",
+      "https://www.synergymarinegroup.com/about/meet-the-team/dubai/"
+    ]
+  },
+  {
+    "name": "Fleet Management Limited",
+    "slug": "fleet-management",
+    "priority": 1,
+    "aliases": ["Fleet Management", "Fleet Management Ltd", "Fleet Management Ltd.", "FLEET", "FML", "Fleet Ship Management", "Fleet Management India", "Fleet Management India Pvt Ltd", "Fleet Management India Private Limited", "Caravel Group"],
+    "hq": "Hong Kong",
+    "india_offices": ["Mumbai", "Chennai", "Kochi", "Delhi NCR"],
+    "segments": ["Oil Tanker", "Chemical Tanker", "LNG Carrier", "LPG Carrier", "Bulk Carrier", "Container", "Car Carrier"],
+    "website": "https://www.fleetship.com",
+    "team_pages": []
+  },
+  {
+    "name": "Bernhard Schulte Shipmanagement",
+    "slug": "bsm",
+    "priority": 1,
+    "aliases": ["BSM", "Bernhard Schulte", "Bernhard Schulte Shipmanagement (India)", "BSM India", "Bernhard Schulte Shipmanagement India", "Bernhard Schulte Shipmanagement (India) Pvt Ltd", "Schulte Group", "BSM Singapore", "Bernhard Schulte Shipmanagement (Singapore)"],
+    "hq": "Hamburg / Limassol",
+    "india_offices": ["Mumbai", "Chennai", "Kochi", "Delhi NCR", "Kolkata"],
+    "segments": ["Oil Tanker", "Chemical Tanker", "LNG Carrier", "LPG Carrier", "Bulk Carrier", "Container"],
+    "website": "https://www.bs-shipmanagement.com",
+    "team_pages": []
+  },
+  {
+    "name": "Executive Ship Management",
+    "slug": "esm",
+    "priority": 1,
+    "aliases": ["ESM", "Executive Ship Management Pte Ltd", "Executive Ship Management Pte. Ltd.", "Executive Group", "ESM India", "Executive Shipping Services", "Samundra Institute of Maritime Studies", "SIMS"],
+    "hq": "Singapore",
+    "india_offices": ["Mumbai", "Lonavala (SIMS)", "Chandigarh", "Chennai", "Delhi NCR", "Kochi", "Kolkata", "Patna"],
+    "segments": ["Oil Tanker", "Product Tanker", "Chemical Tanker", "LNG Carrier", "LPG Carrier", "Bulk Carrier", "Container"],
+    "website": "https://www.executiveship.com",
+    "team_pages": []
+  },
+  {
+    "name": "Anglo-Eastern",
+    "slug": "anglo-eastern",
+    "priority": 1,
+    "note": "Assumed to be the 'ASM' in the brief (Anglo-Eastern Ship Management). Confirm with HR.",
+    "aliases": ["Anglo Eastern", "Anglo-Eastern Ship Management", "Anglo Eastern Ship Management", "Anglo-Eastern Univan Group", "Anglo-Eastern Ship Management (India)", "Anglo-Eastern Ship Management India", "AESM", "ASM", "Anglo-Eastern Group", "Anglo-Eastern Maritime Academy", "Anglo-Eastern Maritime Training Centre", "Anglo-Eastern Shipmanagement"],
+    "hq": "Hong Kong",
+    "india_offices": ["Mumbai", "Delhi NCR", "Chennai", "Kochi", "Kolkata", "Karjat (AEMA)"],
+    "segments": ["Oil Tanker", "Chemical Tanker", "LNG Carrier", "LPG Carrier", "Bulk Carrier", "Container", "Car Carrier", "Offshore"],
+    "website": "https://www.angloeastern.com",
+    "team_pages": []
+  },
+  {
+    "name": "TORM",
+    "slug": "torm",
+    "priority": 1,
+    "aliases": ["TORM A/S", "TORM plc", "TORM Shipping India", "TORM Shipping India Pvt Ltd", "TORM Shipping (India)", "TORM Shipping India Private Limited", "Torm"],
+    "hq": "Copenhagen",
+    "india_offices": ["Mumbai"],
+    "segments": ["Product Tanker", "Chemical Tanker"],
+    "website": "https://www.torm.com",
+    "team_pages": []
+  },
+  {
+    "name": "V.Group (V.Ships)",
+    "slug": "vships",
+    "priority": 2,
+    "aliases": ["V.Group", "V.Ships", "V Ships", "VShips", "V.Ships India", "V.Ships India Pvt Ltd", "V. Ships"],
+    "hq": "London",
+    "india_offices": ["Mumbai", "Chennai", "Kochi", "Delhi NCR"],
+    "segments": ["Oil Tanker", "Chemical Tanker", "LNG Carrier", "Bulk Carrier", "Container", "Offshore"],
+    "website": "https://vgrouplimited.com",
+    "team_pages": []
+  },
+  {
+    "name": "Wallem Group",
+    "slug": "wallem",
+    "priority": 2,
+    "aliases": ["Wallem", "Wallem Shipmanagement", "Wallem Ship Management", "Wallem Shipmanagement India", "Wallem Shipmanagement (India)", "Wallem Shipmanagement (India) Pvt Ltd"],
+    "hq": "Hong Kong",
+    "india_offices": ["Mumbai", "Delhi NCR", "Chennai", "Kochi", "Kolkata"],
+    "segments": ["Oil Tanker", "Chemical Tanker", "Bulk Carrier", "Container", "Car Carrier"],
+    "website": "https://www.wallem.com",
+    "team_pages": []
+  },
+  {
+    "name": "OSM Thome",
+    "slug": "osm-thome",
+    "priority": 2,
+    "aliases": ["Thome", "Thome Group", "Thome Ship Management", "Thome Ship Management Pte Ltd", "OSM", "OSM Maritime", "OSM Thome India", "OSM Maritime Group"],
+    "hq": "Singapore / Arendal",
+    "india_offices": ["Mumbai", "Chennai"],
+    "segments": ["Oil Tanker", "Chemical Tanker", "LNG Carrier", "Bulk Carrier", "Offshore", "Car Carrier"],
+    "website": "https://osmthome.com",
+    "team_pages": []
+  },
+  {
+    "name": "MSC Shipmanagement",
+    "slug": "msc",
+    "priority": 2,
+    "aliases": ["MSC", "MSC Shipmanagement Ltd", "MSC Crewing Services", "MSC Crewing Services Pvt Ltd", "MSC Ship Management", "Mediterranean Shipping Company"],
+    "hq": "Limassol",
+    "india_offices": ["Mumbai", "Chennai", "Delhi NCR", "Kochi", "Kolkata"],
+    "segments": ["Container", "Car Carrier"],
+    "website": "https://www.msc.com",
+    "team_pages": []
+  },
+  {
+    "name": "Scorpio Marine Management",
+    "slug": "scorpio",
+    "priority": 2,
+    "aliases": ["Scorpio", "Scorpio Group", "Scorpio Marine Management (India)", "Scorpio Marine Management India", "Scorpio Ship Management", "Scorpio Tankers"],
+    "hq": "Monaco",
+    "india_offices": ["Mumbai"],
+    "segments": ["Product Tanker", "Bulk Carrier"],
+    "website": "https://www.scorpiogroup.net",
+    "team_pages": []
+  },
+  {
+    "name": "Maersk Tankers",
+    "slug": "maersk-tankers",
+    "priority": 2,
+    "aliases": ["Maersk Tankers India", "Maersk Tankers India Pvt Ltd", "Maersk Fleet Management and Technology", "Maersk", "A.P. Moller - Maersk", "Maersk Line"],
+    "hq": "Copenhagen",
+    "india_offices": ["Mumbai"],
+    "segments": ["Product Tanker", "Container"],
+    "website": "https://maersktankers.com",
+    "team_pages": []
+  },
+  {
+    "name": "Wilhelmsen Ship Management",
+    "slug": "wilhelmsen",
+    "priority": 2,
+    "aliases": ["Wilhelmsen", "WSM", "Wilhelmsen Ship Management India", "Wilhelmsen Ship Management (India)", "Barber Ship Management"],
+    "hq": "Singapore / Lysaker",
+    "india_offices": ["Mumbai"],
+    "segments": ["LNG Carrier", "Car Carrier", "Bulk Carrier", "Container", "Offshore"],
+    "website": "https://www.wilhelmsen.com",
+    "team_pages": []
+  },
+  {
+    "name": "Columbia Shipmanagement",
+    "slug": "columbia",
+    "priority": 3,
+    "aliases": ["Columbia", "CSM", "Columbia Group", "Columbia Shipmanagement India", "Columbia Ship Management"],
+    "hq": "Limassol",
+    "india_offices": ["Mumbai"],
+    "segments": ["Oil Tanker", "Chemical Tanker", "Bulk Carrier", "Container"],
+    "website": "https://www.columbia-shipmanagement.com",
+    "team_pages": []
+  },
+  {
+    "name": "Eastern Pacific Shipping",
+    "slug": "eps",
+    "priority": 3,
+    "aliases": ["EPS", "Eastern Pacific Shipping Pte Ltd", "Eastern Pacific Shipping India", "Eastern Pacific"],
+    "hq": "Singapore",
+    "india_offices": ["Mumbai"],
+    "segments": ["Oil Tanker", "Chemical Tanker", "LPG Carrier", "Bulk Carrier", "Container", "Car Carrier"],
+    "website": "https://www.epshipping.com.sg",
+    "team_pages": []
+  },
+  {
+    "name": "Seaspan Ship Management",
+    "slug": "seaspan",
+    "priority": 3,
+    "aliases": ["Seaspan", "Seaspan Corporation", "Seaspan Crew Management India", "Seaspan Ship Management India"],
+    "hq": "Hong Kong / Vancouver",
+    "india_offices": ["Mumbai"],
+    "segments": ["Container", "Car Carrier"],
+    "website": "https://www.seaspancorp.com",
+    "team_pages": []
+  },
+  {
+    "name": "MOL",
+    "slug": "mol",
+    "priority": 3,
+    "aliases": ["Mitsui O.S.K. Lines", "MOL Maritime India", "MOL Maritime (India)", "MOL Tankship Management", "MOLTANK", "MOL Chemical Tankers", "MOL Ship Management"],
+    "hq": "Tokyo",
+    "india_offices": ["Mumbai"],
+    "segments": ["Oil Tanker", "Chemical Tanker", "LNG Carrier", "Car Carrier", "Bulk Carrier"],
+    "website": "https://www.mol.co.jp",
+    "team_pages": []
+  },
+  {
+    "name": "NYK Shipmanagement",
+    "slug": "nyk",
+    "priority": 3,
+    "aliases": ["NYK", "NYK Line", "NYK Shipmanagement Pte Ltd", "NYK Ship Management", "NYK-Fil", "NYK India"],
+    "hq": "Singapore / Tokyo",
+    "india_offices": ["Mumbai"],
+    "segments": ["LNG Carrier", "Car Carrier", "Bulk Carrier", "Container", "Oil Tanker"],
+    "website": "https://www.nyksm.com.sg",
+    "team_pages": []
+  },
+  {
+    "name": "K Line Ship Management",
+    "slug": "kline",
+    "priority": 3,
+    "aliases": ["K Line", "\"K\" Line", "\"K\" Line Ship Management", "K Line Ship Management India", "KLSM", "K Line India"],
+    "hq": "Tokyo / Singapore",
+    "india_offices": ["Mumbai"],
+    "segments": ["Car Carrier", "Bulk Carrier", "LNG Carrier", "Oil Tanker"],
+    "website": "https://www.kline.co.jp",
+    "team_pages": []
+  },
+  {
+    "name": "Elegant Marine Services",
+    "slug": "elegant",
+    "priority": 3,
+    "aliases": ["Elegant Marine", "Elegant Marine Services Pvt Ltd", "Elegant Ship Management"],
+    "hq": "Mumbai",
+    "india_offices": ["Mumbai"],
+    "segments": ["Oil Tanker", "Bulk Carrier"],
+    "website": "https://www.elegantship.com",
+    "team_pages": []
+  }
+]

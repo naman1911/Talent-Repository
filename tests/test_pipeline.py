@@ -1,0 +1,189 @@
+import json
+import sqlite3
+
+import pytest
+
+from talent_repo import exports, importers, pipeline
+from talent_repo.normalize import CompanyRegistry, merge_records, name_key, normalize_place, role_family
+from talent_repo.schema import ValidationError, clean_record, redact_contact_details
+
+REGISTRY = CompanyRegistry([
+    {"name": "Synergy Marine Group", "aliases": ["Synergy", "Synergy Maritime"]},
+    {"name": "Bernhard Schulte Shipmanagement", "aliases": ["BSM", "BSM India"]},
+])
+
+
+def person(**overrides):
+    record = {
+        "full_name": "Capt. Asha Rao",
+        "current_company": "Synergy Maritime Pvt Ltd",
+        "current_title": "Marine Superintendent",
+        "department": "Marine",
+        "office_city": "Cochin",
+        "vessel_types": ["VLCC", "chemical tankers"],
+        "total_experience_years": "22 years",
+        "india_connection": {"status": "confirmed", "evidence": "Based in Kochi office, India"},
+        "sources": [{"url": "https://example.com/team", "type": "company_website", "accessed": "2026-12-14"}],
+        "confidence": "high",
+        "as_of": "2026-12-14",
+    }
+    record.update(overrides)
+    return record
+
+
+def write_inputs(tmp_path, records, csv_text=None):
+    raw, imports = tmp_path / "raw", tmp_path / "imports"
+    raw.mkdir()
+    imports.mkdir()
+    (raw / "batch.json").write_text(json.dumps(records))
+    if csv_text:
+        (imports / "manual.csv").write_text(csv_text)
+    return raw, imports
+
+
+def test_clean_record_coerces_fields():
+    record, warnings = clean_record(person())
+    assert record["department"] == "Marine/HSEQ"
+    assert record["vessel_types"] == ["Oil Tanker", "Chemical Tanker"]
+    assert record["total_experience_years"] == 22
+    assert warnings == []
+
+
+def test_unsourced_record_is_rejected():
+    with pytest.raises(ValidationError, match="no source URL"):
+        clean_record(person(sources=[]))
+
+
+def test_india_connection_without_evidence_is_downgraded():
+    record, warnings = clean_record(person(india_connection={"status": "confirmed"}))
+    assert record["india_connection"]["status"] == "unverified"
+    assert any("evidence" in warning for warning in warnings)
+
+
+def test_contact_details_are_redacted_but_year_arithmetic_is_not():
+    text, found = redact_contact_details("Call +91 98200 12345 or mail a.b@example.com")
+    assert "98200" not in text and "@" not in text
+    assert found == ["e-mail address", "phone number"]
+    assert redact_contact_details("graduated 1989 (2026-1989 = 37 total)")[1] == []
+
+
+def test_placeholder_title_is_not_a_title():
+    record, _ = clean_record(person(current_title="Not stated in source (contact page)"))
+    assert record["current_title"] is None
+
+
+def test_name_key_strips_honorifics_and_post_nominals():
+    assert name_key("Capt. Asha Rao, FNI") == name_key("asha rao") == "asha rao"
+
+
+def test_company_aliases_resolve():
+    assert REGISTRY.canonical("Synergy Maritime Pvt. Ltd.") == "Synergy Marine Group"
+    assert REGISTRY.canonical("BSM India – Mumbai SMC") == "Bernhard Schulte Shipmanagement"
+    assert REGISTRY.canonical("Some Other Shipping") == "Some Other Shipping"
+
+
+def test_normalize_place():
+    assert normalize_place("Cochin", None) == ("Kochi", "India")
+    assert normalize_place(None, "Hong Kong SAR, China") == (None, "Hong Kong")
+
+
+@pytest.mark.parametrize("title, department, family", [
+    ("Senior Technical Superintendent", None, "Technical Superintendent / Vessel Manager"),
+    ("Vessel Manager", None, "Technical Superintendent / Vessel Manager"),
+    ("Fleet Group Manager", None, "Fleet / Technical Manager"),
+    ("Director, Technical", "Technical", "Fleet / Technical Manager"),
+    ("DPA / Marine Manager", None, "HSEQ / DPA"),
+    ("Marine Superintendent", None, "Marine Superintendent / Manager"),
+    ("Crewing Manager", None, "Crewing / Marine HR"),
+    ("Vetting Superintendent", None, "Vetting"),
+    ("Managing Director", "Management/Leadership", "Leadership"),
+])
+def test_role_family(title, department, family):
+    assert role_family(title, department) == family
+
+
+def test_merge_prefers_higher_confidence_and_unions_sources():
+    low, _ = clean_record(person(current_title="Marine Supt", confidence="low", vessel_types=["LNG"],
+                                 sources=[{"url": "https://example.com/snippet"}]))
+    high, _ = clean_record(person())
+    merged = merge_records(low, high)
+    assert merged["current_title"] == "Marine Superintendent"
+    assert merged["vessel_types"] == ["Oil Tanker", "Chemical Tanker", "LNG Carrier"]
+    assert len(merged["sources"]) == 2
+
+
+def test_build_dedupes_rejects_and_suppresses(tmp_path):
+    raw, imports = write_inputs(tmp_path, [
+        person(),
+        person(full_name="Asha Rao", confidence="low", sea_rank="Master"),      # duplicate of the first
+        person(full_name="No Source", sources=[]),                              # rejected
+        person(full_name="No Role", current_title=None),                        # rejected
+        person(full_name="Opted Out"),                                          # suppressed
+        person(full_name="Ravi", office_city="Chennai"),                        # first names only merge when
+        person(full_name="Ravi", office_city="Mumbai"),                         # office and title agree
+    ])
+    suppressions = tmp_path / "suppressions.json"
+    suppressions.write_text(json.dumps([{"full_name": "Opted Out", "company": "Synergy Marine Group"}]))
+
+    result = pipeline.build(raw, imports, suppressions, REGISTRY)
+
+    names = sorted(p["full_name"] for p in result.people)
+    assert names == ["Capt. Asha Rao", "Ravi", "Ravi"]
+    assert result.merged == 1 and result.suppressed == 1 and len(result.rejected) == 2
+    asha = next(p for p in result.people if "Asha" in p["full_name"])
+    assert asha["current_company"] == "Synergy Marine Group"
+    assert asha["sea_rank"] == "Master"                 # filled in from the duplicate
+    assert asha["office_city"] == "Kochi" and asha["based_in_india"]
+    assert len({p["id"] for p in result.people}) == 3
+
+
+def test_first_name_record_folds_into_matching_full_name(tmp_path):
+    raw, imports = write_inputs(tmp_path, [
+        person(full_name="Shireesh", current_title="Fleet Manager - Crewing Operations", total_experience_years=18),
+        person(full_name="Shireesh Lall", current_title="Fleet Manager, Crewing Operations", total_experience_years=None),
+        person(full_name="Shireesh Menon", current_title="Technical Superintendent"),
+    ])
+    result = pipeline.build(raw, imports, tmp_path / "none.json", REGISTRY)
+    assert sorted(p["full_name"] for p in result.people) == ["Shireesh Lall", "Shireesh Menon"]
+    lall = next(p for p in result.people if p["full_name"] == "Shireesh Lall")
+    assert lall["total_experience_years"] == 18
+
+
+def test_csv_import_accepts_recruiter_style_headers(tmp_path):
+    csv_text = (
+        "First Name,Last Name,Headline,Company,Location,LinkedIn Profile URL,Vessel Type,Previous Companies\n"
+        "Vikram,Nair,Technical Superintendent,BSM India,\"Mumbai, Maharashtra, India\","
+        "https://www.linkedin.com/in/example,LNG; LPG,Anglo-Eastern | Second Engineer | 2010-2016\n"
+    )
+    raw, imports = write_inputs(tmp_path, [], csv_text)
+    result = pipeline.build(raw, imports, tmp_path / "none.json", REGISTRY)
+    (vikram,) = result.people
+    assert vikram["full_name"] == "Vikram Nair"
+    assert vikram["current_company"] == "Bernhard Schulte Shipmanagement"
+    assert (vikram["office_city"], vikram["office_country"]) == ("Mumbai", "India")
+    assert vikram["vessel_types"] == ["LNG Carrier", "LPG Carrier"]
+    assert vikram["career_history"][0]["start_year"] == 2010
+    assert vikram["previous_companies"] == ["Anglo-Eastern"]
+    assert vikram["sources"][0]["type"] == "linkedin_public"
+
+
+def test_parse_career_history():
+    jobs = importers.parse_career_history("Synergy | TSI | 2012-2018; BSM | Fleet Manager | 2018-")
+    assert [(j["company"], j["start_year"], j["end_year"]) for j in jobs] == [("Synergy", 2012, 2018), ("BSM", 2018, None)]
+
+
+def test_exports_are_written_and_queryable(tmp_path):
+    raw, imports = write_inputs(tmp_path, [person(profile_summary="</script><b>x</b>")])
+    result = pipeline.build(raw, imports, tmp_path / "none.json", REGISTRY)
+    paths = exports.write_all(result, tmp_path / "out")
+
+    db = sqlite3.connect(paths["sqlite"])
+    assert db.execute("SELECT count(*) FROM people").fetchone() == (1,)
+    assert db.execute("SELECT full_name FROM people_fts WHERE people_fts MATCH 'superintendent'").fetchall()
+    assert db.execute("SELECT count(*) FROM vessel_types").fetchone() == (2,)
+
+    html = paths["explorer"].read_text()
+    assert "Capt. Asha Rao" in html
+    assert "</script><b>" not in html          # embedded data cannot close the script tag
+    assert "Capt. Asha Rao" in paths["csv"].read_text(encoding="utf-8-sig")
+    assert "1 people" in paths["report"].read_text()

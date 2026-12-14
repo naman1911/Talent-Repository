@@ -1,0 +1,3 @@
+# The pipeline itself needs only the Python 3.10+ standard library.
+openpyxl>=3.1      # Excel export (skipped if missing)
+pytest>=8          # tests
