@@ -426,8 +426,12 @@
   ]
  },
  "Synergy Marine Group|Capt. Ravinder Singh Kohli": {
-  "current_title": "Head of Copenhagen office; European strategy (as described)",
-  "department": "Management/Leadership"
+  "current_title": "Head of Copenhagen and Hamburg offices; European strategy (as described)",
+  "department": "Management/Leadership",
+  "sea_experience_years": 16,
+  "shore_experience_years": 18,
+  "total_experience_years": 34,
+  "experience_note": "Company bio: joined in 2008 “after 16 years at sea” (2026-2008 = 18 years ashore). The Denmark page says he runs the Copenhagen office, the Germany page the Hamburg office."
  },
  "Synergy Marine Group|Capt. Thomas Varghese": {
   "current_title": "Head of Dubai office; chemical tanker section (as described)",
@@ -1617,5 +1621,9 @@
  },
  "Anglo-Eastern|October": {
   "skip": true
+ },
+ "Bernhard Schulte Shipmanagement|Capt. Gurpreet Singh Ahluwalia": {
+  "current_title": "Group General Manager, Training and Development; Director, BSM Training Foundation",
+  "department": "HR/Training"
  }
 }

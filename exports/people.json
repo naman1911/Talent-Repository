@@ -1365,6 +1365,90 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Johar Parakandy",
+  "current_company": "Anglo-Eastern",
+  "current_title": "General Manager Technical / DPA / CSO",
+  "department": "Technical",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [
+   "Oil Tanker",
+   "Product Tanker",
+   "Bulk Carrier"
+  ],
+  "responsibility": "GM Technical with DPA and CSO duties. Vessel types are from his earlier TORM and BSM superintendent roles; his current fleet is not stated.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Shore roles shown from before 2012 (BSM Mumbai) onward; no totals stated. Start year at Anglo-Eastern not shown.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Anglo-Eastern",
+    "title": "General Manager Technical / DPA / CSO",
+    "start_year": null,
+    "end_year": null,
+    "note": "Start year not shown."
+   },
+   {
+    "company": "TORM",
+    "title": "Senior Vessel Manager",
+    "start_year": 2015,
+    "end_year": 2020,
+    "note": "April 2015 - January 2020."
+   },
+   {
+    "company": "TORM",
+    "title": "Sr Manager Fleet Management",
+    "start_year": null,
+    "end_year": null,
+    "note": "Mumbai; years not shown."
+   },
+   {
+    "company": "TORM",
+    "title": "Technical Superintendent",
+    "start_year": 2012,
+    "end_year": 2014,
+    "note": "Mumbai; July 2012 - January 2014; Aframax and LR2 product tankers."
+   },
+   {
+    "company": "Bernhard Schulte Shipmanagement",
+    "title": null,
+    "start_year": null,
+    "end_year": 2012,
+    "note": "Mumbai; VLCCs, Aframaxes and bulk carriers; title and start not shown."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Headline names his employer as Anglo Eastern Ship Management India Private Limited, and the snippet places his earlier TORM and BSM roles in Mumbai."
+  },
+  "profile_summary": "General Manager Technical / DPA / CSO at Anglo Eastern Ship Management India Private Limited. Previously with TORM in Mumbai: Technical Superintendent (July 2012 - January 2014, Aframax and LR2 product tankers), Sr Manager Fleet Management, then Senior Vessel Manager (April 2015 - January 2020); before that at Bernhard Schulte Shipmanagement, Mumbai (VLCCs, Aframaxes, bulk carriers). Undated. Search-result snippet of a public LinkedIn profile; the page itself was not opened.",
+  "linkedin_url": "https://www.linkedin.com/in/johar-parakandy/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/johar-parakandy/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "johar-parakandy-ae20d587",
+  "role_family": "HSEQ / DPA",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [
+   "Bernhard Schulte Shipmanagement",
+   "TORM"
+  ],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "John Bosco Moniz",
   "current_company": "Anglo-Eastern",
   "current_title": "Head of Global Security Desk and Risk Assurance Services",
@@ -4050,6 +4134,88 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Ajay Srivastava",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Human Resources professional (exact title not shown)",
+  "department": "HR/Training",
+  "seniority": "Unknown",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Shore HR role at Bernhard Schulte Shipmanagement; exact title and scope not shown in the snippet.",
+  "total_experience_years": 16,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Profile text says 'With over 16 years of experience in human resources management'; the snippet is undated, so the figure is as written, not recalculated.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "Public profile is on the India (in.) subdomain and gives Mumbai Metropolitan Region as location with Bernhard Schulte Shipmanagement as employer."
+  },
+  "profile_summary": "HR professional at Bernhard Schulte Shipmanagement in the Mumbai region, stating over 16 years in human resources management. Exact job title not visible. Seen only as a public search-result snippet in December 2026 (undated; page not opened, no login used), so the title may be stale.",
+  "linkedin_url": "https://in.linkedin.com/in/ajay-srivastava-8a646b8",
+  "sources": [
+   {
+    "url": "https://in.linkedin.com/in/ajay-srivastava-8a646b8",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "ajay-srivastava-892978e8",
+  "role_family": "HR / Admin",
+  "experience_band": "15-20",
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Akshay Pagare",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Technical Officer",
+  "department": "Technical",
+  "seniority": "Executive/Officer",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Technical Officer at Bernhard Schulte Shipmanagement India (ship management centre support role); vessels handled not shown.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures shown in the snippet.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Snippet text: 'I am currently employed as a Technical Officer at Bernhard Schulte Shipmanagement India', with location Mumbai Metropolitan Region."
+  },
+  "profile_summary": "States he is currently a Technical Officer at Bernhard Schulte Shipmanagement India, Mumbai Metropolitan Region. Seen only as a public search-result snippet in December 2026 (undated; page not opened, no login used), so the title may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/akshay-pagare-a2766114b/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/akshay-pagare-a2766114b/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "akshay-pagare-24149bfe",
+  "role_family": "Technical Superintendent / Vessel Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Alexander Senteris",
   "current_company": "Bernhard Schulte Shipmanagement",
   "current_title": "Emission Compliance Manager",
@@ -4087,6 +4253,47 @@
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Capt. Amit Dutt",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Crew Service Centre Head (India-Kolkata)",
+  "department": "Crewing/Manning",
+  "seniority": "Head/GM",
+  "office_city": "Kolkata",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Kolkata)"
+  },
+  "profile_summary": "Listed as Crew Service Centre Head (India-Kolkata) on the company's website.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.bs-shipmanagement.com/contact-us/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "amit-dutt-cdceee92",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
   "previous_companies": [],
   "companies_in_bio": []
  },
@@ -4162,28 +4369,33 @@
   "current_title": "Head of Fleet Performance",
   "department": "Technical",
   "seniority": "Head/GM",
-  "office_city": null,
-  "office_country": null,
+  "office_city": "Kochi",
+  "office_country": "India",
   "vessel_types": [],
-  "responsibility": null,
+  "responsibility": "Responsible for the overall performance of the BSM-managed fleet, including fuel optimisation, digitalisation and decarbonisation goals, per profile snippet.",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": null,
+  "experience_note": "No experience figures shown in the snippet.",
   "sea_rank": null,
   "career_history": [],
   "education": [],
   "certifications": [],
   "india_connection": {
-   "status": "unverified",
-   "evidence": null
+   "status": "likely",
+   "evidence": "Search snippet of his public profile describes him as Head of Fleet Performance based in Kochi, Kerala; no statement of nationality, institute or CoC was seen."
   },
   "profile_summary": "Named with the title “Head of Fleet Performance” in a news article on the company’s website (published since late 2023; the page itself is undated). The title is as printed there and may have changed since.",
-  "linkedin_url": null,
+  "linkedin_url": "https://www.linkedin.com/in/anil-jacob-4655341a/",
   "sources": [
    {
     "url": "https://www.bs-shipmanagement.com/media-centre/article/468/expanding-into-the-extremes-bsm-cruise-services-and-expedition-ship-management/",
     "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.linkedin.com/in/anil-jacob-4655341a/",
+    "type": "linkedin_public",
     "accessed": "2026-12-14"
    }
   ],
@@ -4193,7 +4405,7 @@
   "role_family": "Fleet / Technical Manager",
   "experience_band": null,
   "target_company": true,
-  "based_in_india": false,
+  "based_in_india": true,
   "previous_companies": [],
   "companies_in_bio": []
  },
@@ -4203,21 +4415,29 @@
   "current_title": "Fleet Personnel Manager",
   "department": "Crewing/Manning",
   "seniority": "Manager",
-  "office_city": null,
-  "office_country": null,
+  "office_city": "Mumbai",
+  "office_country": "India",
   "vessel_types": [],
   "responsibility": "Fleet personnel (crewing) manager, per public search listing; fleet and office not shown.",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": null,
+  "experience_note": "Snippet shows 'Fleet Personnel Manager, Jan 2023 - Present, 2 years 3 months', i.e. the snippet dates from about April 2025. No other experience figures shown. Styled 'Capt'; sea rank not explicitly stated.",
   "sea_rank": null,
-  "career_history": [],
+  "career_history": [
+   {
+    "company": "Bernhard Schulte Shipmanagement",
+    "title": "Fleet Personnel Manager",
+    "start_year": 2023,
+    "end_year": null,
+    "note": "Jan 2023 - Present, Mumbai, Maharashtra, India, per search snippet"
+   }
+  ],
   "education": [],
   "certifications": [],
   "india_connection": {
-   "status": "unverified",
-   "evidence": null
+   "status": "confirmed",
+   "evidence": "Search snippet of his public profile shows the current role as 'Fleet Personnel Manager, Bernhard Schulte Shipmanagement, Jan 2023 - Present, Mumbai, Maharashtra, India'."
   },
   "profile_summary": "Listed as Fleet Personnel Manager at Bernhard Schulte Shipmanagement. Seen only as a public search-result listing (page not opened; no login used).",
   "linkedin_url": "https://www.linkedin.com/in/capt-anil-kumar-singh-a0569617/",
@@ -4234,7 +4454,58 @@
   "role_family": "Crewing / Marine HR",
   "experience_band": null,
   "target_company": true,
-  "based_in_india": false,
+  "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Capt. Antony Augustine",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Course In-charge, BSM Training Foundation",
+  "department": "HR/Training",
+  "seniority": "Manager",
+  "office_city": "Kochi",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Course In-charge at BSM Training Foundation, BSM's DG Shipping-approved STCW training centre in Kochi, per the foundation's faculty page.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures shown; the faculty page gives names and roles only. Styled 'Captain' on the page; sea rank not explicitly stated, so left null.",
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "BSM's own faculty page lists him as Course In-charge at BSM Training Foundation, the company's training centre in Kochi, India."
+  },
+  "profile_summary": "Listed as Course In-charge, BSM Training Foundation on the company's website.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.bs-shipmanagement.com/training-foundation/our-faculty/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://bs-shipmanagement.com/training-foundation/our-faculty/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://indiaseatradenews.com/bernhard-schulte-shipmanagement-launches-bsm-training-foundation-in-india/",
+    "type": "press",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "antony-augustine-27b0498d",
+  "role_family": "Training",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
   "previous_companies": [],
   "companies_in_bio": []
  },
@@ -4276,6 +4547,47 @@
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Capt. Bharat Bhushan Khanduja",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Branch Office Manager, CSC Delhi Office",
+  "department": "Crewing/Manning",
+  "seniority": "Manager",
+  "office_city": "Delhi",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Runs BSM's Crew Service Centre branch office in Delhi; profile says he is responsible for branding, recruitment and retention of staff from North India.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Snippet text reads 'twelve [years] of experience in recruitment, manning & retaining staff' but the wording was garbled in the result, so no figure is recorded. Styled 'Capt'; sea rank not explicitly stated.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Profile title reads 'Branch Office Manager CSC Delhi Office - Bernhard Schulte Shipmanagement' and says he is responsible for recruitment from North India."
+  },
+  "profile_summary": "Branch Office Manager of Bernhard Schulte Shipmanagement's Crew Service Centre Delhi office, covering recruitment, manning and retention for North India. Seen only as a public search-result snippet in December 2026 (undated; page not opened, no login used), so the title may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/capt-bharat-bhushan-khanduja-043211b/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/capt-bharat-bhushan-khanduja-043211b/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "bharat-bhushan-khanduja-965cedce",
+  "role_family": "HR / Admin",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
   "previous_companies": [],
   "companies_in_bio": []
  },
@@ -4437,6 +4749,90 @@
   "as_of": "2026-12-14",
   "id": "deepak-kantilal-degadwala-f51b12af",
   "role_family": "Leadership",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Dr. Delna Shroff",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Superintendent, Mental Health and Wellness",
+  "department": "HR/Training",
+  "seniority": "Superintendent",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Superintendent for seafarer mental health and wellness at Bernhard Schulte Shipmanagement, per profile snippet. Scope not shown.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures shown in the snippet.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "Public profile snippet gives a Mumbai location with the BSM role; no statement of nationality or Indian qualification was seen."
+  },
+  "profile_summary": "Listed as Superintendent, Mental Health and Wellness at Bernhard Schulte Shipmanagement with a Mumbai location. Seen only as a public search-result snippet in December 2026 (undated; page not opened, no login used), so the title may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/dr-delna-shroff-63795461/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/dr-delna-shroff-63795461/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "delna-shroff-306d4843",
+  "role_family": "HR / Admin",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Dinesh Agarwal",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Fleet Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": "Hong Kong",
+  "office_country": "Hong Kong",
+  "vessel_types": [],
+  "responsibility": "Fleet Manager at Bernhard Schulte Shipmanagement, Hong Kong; fleet and vessel types not shown.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures shown in the snippet.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [
+   "DMET (Directorate of Marine Engineering Training, India) — as listed in profile snippet; degree and year not shown"
+  ],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Public profile snippet lists his education as DMET, the Indian marine engineering institute, with location Hong Kong SAR."
+  },
+  "profile_summary": "Listed as Fleet Manager at Bernhard Schulte Shipmanagement in Hong Kong, with DMET shown as education. Seen only as a public search-result snippet in December 2026 (undated; page not opened, no login used), so the title may be stale.",
+  "linkedin_url": "https://hk.linkedin.com/in/dineshagarwal2",
+  "sources": [
+   {
+    "url": "https://hk.linkedin.com/in/dineshagarwal2",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "dinesh-agarwal-4ef2a494",
+  "role_family": "Fleet / Technical Manager",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -4866,28 +5262,48 @@
  {
   "full_name": "Capt. Gurpreet Singh Ahluwalia",
   "current_company": "Bernhard Schulte Shipmanagement",
-  "current_title": "Group General Manager, Training and Development",
+  "current_title": "Group General Manager, Training and Development; Director, BSM Training Foundation",
   "department": "HR/Training",
-  "seniority": "Head/GM",
+  "seniority": "C-suite/Director",
   "office_city": null,
-  "office_country": null,
+  "office_country": "India",
   "vessel_types": [],
   "responsibility": "Group-level head of seafarer training and development (HR Marine). Listed as a speaker for CrewConnect Global, Manila, 20-22 October 2026, and on a CrewConnect Europe panel about connectivity.",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": null,
+  "experience_note": "No experience figures seen. Styled 'Captain'; sea rank not explicitly stated. Office city left null: the training foundation is in Kochi, while a public profile snippet shows a Mumbai location.",
   "sea_rank": "Master",
-  "career_history": [],
+  "career_history": [
+   {
+    "company": "BSM Training Foundation (Kochi)",
+    "title": "Director",
+    "start_year": null,
+    "end_year": null,
+    "note": "Per undated BSM Training Foundation faculty page"
+   },
+   {
+    "company": "Bernhard Schulte Shipmanagement",
+    "title": "Director, India Maritime Training Centre",
+    "start_year": null,
+    "end_year": null,
+    "note": "Title as given in a 2022 BSM article on the new MTC Kochi"
+   }
+  ],
   "education": [],
   "certifications": [],
   "india_connection": {
-   "status": "unverified",
-   "evidence": null
+   "status": "confirmed",
+   "evidence": "BSM's faculty page lists him as Director of BSM Training Foundation in Kochi, and a 2022 BSM article names him Director of India MTC; a public profile snippet shows a Mumbai location."
   },
-  "profile_summary": "Named with the title “Group General Manager, Training and Development” in a news article on the company’s website (published since late 2023; the page itself is undated). The title is as printed there and may have changed since.",
-  "linkedin_url": null,
+  "profile_summary": "Listed as Group General Manager, Training and Development; Director, BSM Training Foundation on the company's website.",
+  "linkedin_url": "https://www.linkedin.com/in/gurpreet-singh-ahluwalia-97a6b0103/",
   "sources": [
+   {
+    "url": "https://www.bs-shipmanagement.com/training-foundation/our-faculty/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
    {
     "url": "https://www.bs-shipmanagement.com/media-centre/article/428/bsm-expands-its-maritime-training-opportunities-in-india/",
     "type": "company_website",
@@ -4907,16 +5323,33 @@
     "url": "https://informaconnect.com/crewconnect-europe-conference/agenda/2",
     "type": "conference",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.linkedin.com/in/gurpreet-singh-ahluwalia-97a6b0103/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://bs-shipmanagement.com/training-foundation/our-faculty/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.bs-shipmanagement.com/media-centre/bsm-highlights/new-mtc-kochi-incorporating-smart-technologies-into-seafarer-training/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
    }
   ],
-  "confidence": "medium",
+  "confidence": "high",
   "as_of": "2026-12-14",
   "id": "gurpreet-singh-ahluwalia-bff7cafb",
   "role_family": "Training",
   "experience_band": null,
   "target_company": true,
-  "based_in_india": false,
-  "previous_companies": [],
+  "based_in_india": true,
+  "previous_companies": [
+   "BSM Training Foundation (Kochi)"
+  ],
   "companies_in_bio": []
  },
  {
@@ -5003,6 +5436,47 @@
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Indu Nair",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Human Resources professional (exact title not shown)",
+  "department": "HR/Training",
+  "seniority": "Unknown",
+  "office_city": null,
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Shore HR role at Bernhard Schulte Shipmanagement (India) Pvt. Ltd.; exact title and scope not shown in the snippet.",
+  "total_experience_years": 19,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Profile text says 'An HR professional of total 19 years of work experience in various specialties of HR'; the snippet is undated, so the figure is as written.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Profile title names the employer as Bernhard Schulte Shipmanagement (India) Pvt. Ltd. and gives the location as Maharashtra."
+  },
+  "profile_summary": "HR professional at Bernhard Schulte Shipmanagement (India) Pvt. Ltd., Maharashtra, stating 19 years of HR experience. Exact job title and city not visible. Seen only as a public search-result snippet in December 2026 (undated; page not opened, no login used), so the title may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/indu-nair-78191550/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/indu-nair-78191550/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "indu-nair-644eb014",
+  "role_family": "HR / Admin",
+  "experience_band": "15-20",
+  "target_company": true,
+  "based_in_india": true,
   "previous_companies": [],
   "companies_in_bio": []
  },
@@ -5209,6 +5683,88 @@
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "M. S. Ranganathan",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Crew Service Centre Head (India-Kochi)",
+  "department": "Crewing/Manning",
+  "seniority": "Head/GM",
+  "office_city": "Kochi",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Kochi)"
+  },
+  "profile_summary": "Listed as Crew Service Centre Head (India-Kochi) on the company's website.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.bs-shipmanagement.com/contact-us/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "m-s-ranganathan-46156ce7",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Madhup Chandrashekhar",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Crew Service Centre Head (India-Patna)",
+  "department": "Crewing/Manning",
+  "seniority": "Head/GM",
+  "office_city": "Patna",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Patna)"
+  },
+  "profile_summary": "Listed as Crew Service Centre Head (India-Patna) on the company's website.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.bs-shipmanagement.com/contact-us/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "madhup-chandrashekhar-bdc1ae4b",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
   "previous_companies": [],
   "companies_in_bio": []
  },
@@ -5443,6 +5999,129 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Munish Kanwar",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Crew Service Centre Manager (India-New Delhi)",
+  "department": "Crewing/Manning",
+  "seniority": "Manager",
+  "office_city": "Delhi",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Delhi)"
+  },
+  "profile_summary": "Listed as Crew Service Centre Manager (India-New Delhi) on the company's website.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.bs-shipmanagement.com/contact-us/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "munish-kanwar-e744cedf",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Neha Ghadge",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Assistant Fleet Personnel Officer",
+  "department": "Crewing/Manning",
+  "seniority": "Executive/Officer",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Assistant fleet personnel (crewing) officer at Bernhard Schulte Shipmanagement; office and fleet not shown.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures shown.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Profile title reads 'Assistant Fleet Personnel Officer - Bernhard Schulte Shipmanagement'. Office location was not visible, so the India link is unverified. Seen only as a public search-result snippet in December 2026 (undated; page not opened, no login used), so the title may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/neha-ghadge-99977a1ab/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/neha-ghadge-99977a1ab/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "neha-ghadge-e1d157d0",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Neha Nidhi",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Crew Manager and Fleet Personnel Officer (Recruitment)",
+  "department": "Crewing/Manning",
+  "seniority": "Executive/Officer",
+  "office_city": "Kolkata",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Seafarer recruitment and crew management for Bernhard Schulte Shipmanagement; the snippet showed her sharing BSM vacancy posts. Fleet and ranks handled not shown.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Snippet calls her 'experienced' but gives no figure.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "Public profile snippet/metadata places her in Kolkata, West Bengal, with Bernhard Schulte Shipmanagement as employer; a business-directory listing for BSM India names Kolkata among its manning offices."
+  },
+  "profile_summary": "Profile describes an 'Experienced Crew Manager and Fleet Personnel Officer (Recruitment)' at Bernhard Schulte Shipmanagement, located in Kolkata. Seen only as a public search-result snippet in December 2026 (undated; page not opened, no login used), so the title may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/neha-nidhi-5ba180228/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/neha-nidhi-5ba180228/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "neha-nidhi-cbc79384",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Nicholas Rich",
   "current_company": "Bernhard Schulte Shipmanagement",
   "current_title": "Group Director – Fleet Management",
@@ -5584,6 +6263,47 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Pankaj Kumar Rai",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Fleet Director",
+  "department": "Technical",
+  "seniority": "C-suite/Director",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Describes himself as an experienced Fleet Director at Bernhard Schulte Shipmanagement; fleet size and vessel types not shown in the snippet.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures shown in the snippet.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "Public profile snippet gives his location as Mumbai with Bernhard Schulte Shipmanagement as current employer; no statement of nationality, institute or CoC was seen."
+  },
+  "profile_summary": "Profile headline text reads 'Experienced Fleet Director with a demonstrated history of working in the maritime…', employer Bernhard Schulte Shipmanagement, location Mumbai. Seen only as a public search-result snippet in December 2026 (undated; page not opened, no login used), so the title may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/pankaj-kumar-rai-2a3a4a5a/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/pankaj-kumar-rai-2a3a4a5a/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "pankaj-kumar-rai-6a66ff62",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Paritosh Dube",
   "current_company": "Bernhard Schulte Shipmanagement",
   "current_title": "Marine Expert",
@@ -5715,6 +6435,103 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Rajesh Kumar",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Head of Central Purchase Team",
+  "department": "Purchasing/Procurement",
+  "seniority": "Head/GM",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Heads BSM's Central Purchase Team. Earlier Senior Technical Superintendent at BSM Mumbai, in charge of engineering, logistic and technical matters of vessels onboard and ashore.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No totals stated. Dates for the earlier role (2017 to 2019) come from the search summary of the same profile; start of the purchasing role not shown.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Bernhard Schulte Shipmanagement",
+    "title": "Head of Central Purchase Team",
+    "start_year": null,
+    "end_year": null,
+    "note": "Current per profile headline; start date not shown"
+   },
+   {
+    "company": "Bernhard Schulte Shipmanagement",
+    "title": "Senior Technical Superintendent",
+    "start_year": 2017,
+    "end_year": 2019,
+    "note": "Mumbai; per search summary of the same profile"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "Search summary of the profile places both the Head of Central Purchase Team role and the earlier Senior Technical Superintendent role (2017 to 2019) at BSM in Mumbai; no statement of nationality, institute or CoC was seen."
+  },
+  "profile_summary": "Profile headline reads 'Head of Central Purchase Team at BSM'; the search summary also shows a 2017 to 2019 Senior Technical Superintendent role at BSM Mumbai. Very common name: match on the profile URL, not the name. Seen only as a public search-result snippet in December 2026 (undated; page not opened, no login used), so the title may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/cerajeshkumar/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/cerajeshkumar/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "rajesh-kumar-60b4643f",
+  "role_family": "Purchasing / Procurement",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Rajiv Kunnekat",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Crew Service Centre Head (India-Chennai)",
+  "department": "Crewing/Manning",
+  "seniority": "Head/GM",
+  "office_city": "Chennai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Chennai)"
+  },
+  "profile_summary": "Listed as Crew Service Centre Head (India-Chennai) on the company's website.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.bs-shipmanagement.com/contact-us/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "rajiv-kunnekat-7ddbe4a4",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Ramkrishnan Vellur",
   "current_company": "Bernhard Schulte Shipmanagement",
   "current_title": "Group Manager, Central Maintenance Support",
@@ -5803,20 +6620,20 @@
   "companies_in_bio": []
  },
  {
-  "full_name": "Rohan Heranjal",
+  "full_name": "Capt. Rohan Heranjal",
   "current_company": "Bernhard Schulte Shipmanagement",
-  "current_title": "Director, CSC India",
+  "current_title": "Director - Crew Service Centre (India-Mumbai)",
   "department": "Crewing/Manning",
   "seniority": "C-suite/Director",
-  "office_city": null,
+  "office_city": "Mumbai",
   "office_country": "India",
   "vessel_types": [],
   "responsibility": "Named to take over as Director of BSM's Crew Service Centre (CSC) India when Sankalp Shukla became Managing Director of BSM India on 1 January 2025.",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": null,
-  "sea_rank": null,
+  "experience_note": "No experience figures seen. Styled 'Capt.' on the contact page; sea rank not explicitly stated.",
+  "sea_rank": "Master",
   "career_history": [
    {
     "company": "Bernhard Schulte Shipmanagement",
@@ -5830,11 +6647,16 @@
   "certifications": [],
   "india_connection": {
    "status": "confirmed",
-   "evidence": "Press report on the BSM India appointments says he takes over the role of Director CSC India (BSM's Indian crew service centre)."
+   "evidence": "Listed on the company's India page (Mumbai)"
   },
-  "profile_summary": "Director of BSM's Crew Service Centre India, announced alongside the January 2025 change of Managing Director at BSM India. No biography details were available in the sources seen.",
+  "profile_summary": "Listed as Director - Crew Service Centre (India-Mumbai) on the company's website.",
   "linkedin_url": null,
   "sources": [
+   {
+    "url": "https://www.bs-shipmanagement.com/contact-us/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
    {
     "url": "https://indiashippingnews.com/?p=56338",
     "type": "press",
@@ -5846,7 +6668,7 @@
     "accessed": "2026-12-14"
    }
   ],
-  "confidence": "medium",
+  "confidence": "high",
   "as_of": "2026-12-14",
   "id": "rohan-heranjal-44cc6a52",
   "role_family": "Crewing / Marine HR",
@@ -5939,6 +6761,47 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Sanjay Misra",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Branch Office Manager, Crew Service Centre (Goa)",
+  "department": "Crewing/Manning",
+  "seniority": "Manager",
+  "office_city": "Goa",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the company's India page (Goa)"
+  },
+  "profile_summary": "Listed as Branch Office Manager, Crew Service Centre (Goa) on the company's website.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.bs-shipmanagement.com/contact-us/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "sanjay-misra-ff39006b",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Sankalp Shukla",
   "current_company": "Bernhard Schulte Shipmanagement",
   "current_title": "Managing Director (BSM India)",
@@ -6001,6 +6864,11 @@
   "sources": [
    {
     "url": "https://www.bs-shipmanagement.com/about-us/management/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.bs-shipmanagement.com/contact-us/",
     "type": "company_website",
     "accessed": "2026-12-14"
    },
@@ -6279,21 +7147,21 @@
   "current_title": "Senior Fleet Personnel Officer",
   "department": "Crewing/Manning",
   "seniority": "Executive/Officer",
-  "office_city": null,
-  "office_country": null,
+  "office_city": "Mumbai",
+  "office_country": "India",
   "vessel_types": [],
   "responsibility": "Senior fleet personnel officer; the search listing shows a shared vacancy for a Marine Superintendent in Mumbai for a BSM client.",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": null,
+  "experience_note": "No experience figures shown. The same snippet carried a post about a promotion to Assistant IT Manager at BSM; it was not clear whether that post is hers, so the title is left as listed.",
   "sea_rank": null,
   "career_history": [],
   "education": [],
   "certifications": [],
   "india_connection": {
-   "status": "unverified",
-   "evidence": null
+   "status": "likely",
+   "evidence": "Search snippet of her public profile shows a Mumbai location with the Bernhard Schulte Shipmanagement role; no statement of nationality or Indian qualification was seen."
   },
   "profile_summary": "Listed as Senior Fleet Personnel Officer at Bernhard Schulte Shipmanagement. Seen only as a public search-result listing (page not opened; no login used).",
   "linkedin_url": "https://www.linkedin.com/in/suparna-kunnath-6b91b063/",
@@ -6310,7 +7178,7 @@
   "role_family": "Crewing / Marine HR",
   "experience_band": null,
   "target_company": true,
-  "based_in_india": false,
+  "based_in_india": true,
   "previous_companies": [],
   "companies_in_bio": []
  },
@@ -6338,7 +7206,9 @@
     "note": "Jan 2023 - Present per search listing"
    }
   ],
-  "education": [],
+  "education": [
+   "Garware Institute of Career Education and Development — as listed in profile snippet; course and year not shown"
+  ],
   "certifications": [],
   "india_connection": {
    "status": "likely",
@@ -6548,6 +7418,57 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Capt. Vinod Naveen",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Principal, BSM Training Foundation",
+  "department": "HR/Training",
+  "seniority": "Head/GM",
+  "office_city": "Kochi",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Principal of BSM Training Foundation, BSM's DG Shipping-approved STCW training centre in Kochi, per the foundation's faculty page. Courses and team size not shown.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures shown; the faculty page gives names and roles only. Styled 'Captain' on the page; sea rank not explicitly stated, so left null.",
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "BSM's own faculty page lists him as Principal of BSM Training Foundation, the company's training centre in Kochi, India."
+  },
+  "profile_summary": "Listed as Principal, BSM Training Foundation on the company's website.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.bs-shipmanagement.com/training-foundation/our-faculty/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://bs-shipmanagement.com/training-foundation/our-faculty/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://indiaseatradenews.com/bernhard-schulte-shipmanagement-launches-bsm-training-foundation-in-india/",
+    "type": "press",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "vinod-naveen-28c894e5",
+  "role_family": "Training",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Yiannis Sykas",
   "current_company": "Bernhard Schulte Shipmanagement",
   "current_title": "Chief Strategy Officer",
@@ -6687,6 +7608,49 @@
   "based_in_india": true,
   "previous_companies": [],
   "companies_in_bio": []
+ },
+ {
+  "full_name": "Shivram Shetty",
+  "current_company": "Elegant Marine Services",
+  "current_title": "FPD (Fleet Personnel Department)",
+  "department": "Crewing/Manning",
+  "seniority": "Unknown",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Works in the Fleet Personnel Department of Elegant Marine Services, the India crewing agent of Fleet Management Limited; grade not shown.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures shown.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "Search-result headline reads 'FPD - ELEGANT MARINE SERVICES PVT LTD, MUMBAI, INDIA'; shown only in a LinkedIn snippet."
+  },
+  "profile_summary": "Search-result headline reads 'FPD - ELEGANT MARINE SERVICES PVT LTD, MUMBAI, INDIA'. Exact job title and dates not shown. From a public LinkedIn search-result snippet only; the profile page was not opened.",
+  "linkedin_url": "https://www.linkedin.com/in/shivram-shetty-3609b434/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/shivram-shetty-3609b434/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "shivram-shetty-890042f1",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": [
+   "Fleet Management Limited"
+  ]
  },
  {
   "full_name": "Capt. Abhishek Singh",
@@ -10783,6 +11747,96 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Abin Joseph",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Manager, Technical Team",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Manager in the Technical Team with responsibility for several vessels (as described in the company article).",
+  "total_experience_years": null,
+  "sea_experience_years": 13,
+  "shore_experience_years": null,
+  "experience_note": "Company article (23 Oct 2025) says he spent thirteen years at sea before moving ashore; year of coming ashore not stated, so shore/total years left blank.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Fleet Management Limited",
+    "title": "Manager, Technical Team",
+    "start_year": null,
+    "end_year": null,
+    "note": "Moved ashore after 13 years at sea (company article, October 2025)"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "The company article does not state office city, nationality, institute or CoC."
+  },
+  "profile_summary": "Profiled in Fleet Management's own article on moving from ship to shore (23 October 2025) as “now a Manager in the Technical Team”, who spent thirteen years at sea before choosing a shore-based career and now has responsibility for several vessels. Office not stated.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/insights/ship-to-shore-navigating-new-horizons",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "abin-joseph-bf949017",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Adarsh Deshmukh",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Deputy General Manager",
+  "department": "Other",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Deputy General Manager at Fleet Management Limited; department not shown (the profile surfaced in searches for fleet personnel and vessel management roles in India).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures shown.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Profile surfaced on LinkedIn's India subdomain in searches for Mumbai roles; no office, nationality, institute or CoC shown."
+  },
+  "profile_summary": "Search-result headline reads 'DGM FML' and the extract describes a Deputy General Manager at Fleet Management Limited. Department, office and dates not shown. From a public LinkedIn search-result snippet only; the profile page was not opened.",
+  "linkedin_url": "https://in.linkedin.com/in/adarsh-deshmukh-48b35948",
+  "sources": [
+   {
+    "url": "https://in.linkedin.com/in/adarsh-deshmukh-48b35948",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "adarsh-deshmukh-10865ce0",
+  "role_family": "Leadership",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Aditi Garg",
   "current_company": "Fleet Management Limited",
   "current_title": "Group Legal Director",
@@ -11399,6 +12453,52 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Divya Nair",
+  "current_company": "Fleet Management Limited",
+  "current_title": "In-house Clinical Psychologist",
+  "department": "Other",
+  "seniority": "Unknown",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Runs seafarer wellbeing, stress and burnout sessions at Fleet's crew seminars, working with the Fleet Care team.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Fleet news items place her sessions at the ratings seminar in Valsad (May 2026) and the officers' seminar in Chandigarh, both in India; her base office is not stated."
+  },
+  "profile_summary": "Named by Fleet Management as its in-house clinical psychologist: led a wellbeing session with the Head of Fleet Care at the Valsad ratings seminar (company news, 20 May 2026) and a session on stress and burnout at the North India seminars (company article, 30 September 2026). Office not stated.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/news/ratings-seminar-in-valsad-practical-learning-to-support-safe-operations",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/insights/world-maritime-day-policy-to-practice-in-action-across-north-india",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "divya-nair-5c9e5120",
+  "role_family": "Other",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Eleanor Cunningham",
   "current_company": "Fleet Management Limited",
   "current_title": "General Manager, Sustainability, The Caravel Group",
@@ -11693,6 +12793,47 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Jagjit Kaur Mann",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Personnel Executive",
+  "department": "Crewing/Manning",
+  "seniority": "Executive/Officer",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Personnel executive in fleet personnel (crewing); scope not shown.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures shown.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "Search extract describes a Personnel Executive at Fleet Management Limited based in Mumbai; shown only in a LinkedIn snippet."
+  },
+  "profile_summary": "Search-result headline reads 'Personel Executive - Fleet Management Limited' (spelling as shown), with a Mumbai base. Undated. From a public LinkedIn search-result snippet only; the profile page was not opened.",
+  "linkedin_url": "https://www.linkedin.com/in/jagjit-kaur-mann-93407070/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/jagjit-kaur-mann-93407070/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "jagjit-kaur-mann-4eb471ba",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Jagjit Singh",
   "current_company": "Fleet Management Limited",
   "current_title": "Executive Director, Tankers",
@@ -11766,6 +12907,55 @@
   "id": "jagjit-singh-c7cc3bf6",
   "role_family": "Leadership",
   "experience_band": "20-30",
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Jasvinder Keer",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Vessel Manager, Technical Team",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Vessel Manager in the Technical Team, managing multiple vessels (as described in the company article).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Company article: “over a decade at sea as a Chief Engineer”; no exact figures.",
+  "sea_rank": "Chief Engineer",
+  "career_history": [
+   {
+    "company": "Fleet Management Limited",
+    "title": "Vessel Manager, Technical Team",
+    "start_year": null,
+    "end_year": null,
+    "note": "Joined the Technical Team ashore after sailing as Chief Engineer (company article, October 2025)"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "The company article does not state office city, nationality, institute or CoC; he is quoted on adapting to international cultures and ways of working."
+  },
+  "profile_summary": "Profiled in Fleet Management's own article on moving from ship to shore (23 October 2025): “With over a decade at sea as a Chief Engineer, Mr. Jasvinder Keer joined Fleet’s Technical Team as a Vessel Manager”, managing multiple vessels. Office not stated.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/insights/ship-to-shore-navigating-new-horizons",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14",
+  "id": "jasvinder-keer-497215c8",
+  "role_family": "Technical Superintendent / Vessel Manager",
+  "experience_band": null,
   "target_company": true,
   "based_in_india": false,
   "previous_companies": [],
@@ -12195,6 +13385,47 @@
   "experience_band": null,
   "target_company": true,
   "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Mahipal Singh Chauhan",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Marine Superintendent",
+  "department": "Marine/HSEQ",
+  "seniority": "Superintendent",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Marine Superintendent; scope not shown.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures shown.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No office, nationality, institute or CoC shown in the snippet."
+  },
+  "profile_summary": "Search-result headline shows Fleet Management Limited as employer and the extract lists a Marine Superintendent role there with no further detail; the title was matched to this profile by its position in the result list and should be confirmed. Undated. From a public LinkedIn search-result snippet only; the profile page was not opened.",
+  "linkedin_url": "https://www.linkedin.com/in/mahipal-singh-chauhan-049803160/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/mahipal-singh-chauhan-049803160/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "mahipal-singh-chauhan-7a094f14",
+  "role_family": "Marine Superintendent / Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
   "previous_companies": [],
   "companies_in_bio": []
  },
@@ -13108,6 +14339,47 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Sanjay Kumar",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Senior Manager (QMS), DPA/CSO",
+  "department": "Marine/HSEQ",
+  "seniority": "Manager",
+  "office_city": "Navi Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Senior manager in the quality and safety (QMS) function, acting as Designated Person Ashore and Company Security Officer.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures shown.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "Search extract of the profile places the DPA/CSO role in Navi Mumbai; shown only in a LinkedIn snippet."
+  },
+  "profile_summary": "Search-result headline reads 'Senior Manager (QMS) DPA/CSO - Fleet Management Limited'; the extract places the role in Navi Mumbai. Undated. A common name, so check against the profile URL before merging with anyone else. From a public LinkedIn search-result snippet only; the profile page was not opened.",
+  "linkedin_url": "https://www.linkedin.com/in/sanjay-kumar-8065ab74/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/sanjay-kumar-8065ab74/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "sanjay-kumar-c01368d1",
+  "role_family": "HSEQ / DPA",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Sathya Mandravanan",
   "current_company": "Fleet Management Limited",
   "current_title": "Product Director, QHSE",
@@ -13547,6 +14819,55 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Suvro Saha",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Technical Superintendent",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": "Hong Kong",
+  "office_country": "Hong Kong",
+  "vessel_types": [],
+  "responsibility": "Technical Superintendent (vessel types and fleet not shown in the snippet).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures shown.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Fleet Management Limited",
+    "title": "Technical Superintendent",
+    "start_year": null,
+    "end_year": null,
+    "note": "Location shown as Hong Kong SAR"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Snippet shows a Hong Kong SAR location; no nationality, institute or CoC shown."
+  },
+  "profile_summary": "Search-result title reads 'Technical Superintendent - Fleet Management Limited', with a Hong Kong SAR location. Undated. From a public LinkedIn search-result snippet only; the profile page was not opened.",
+  "linkedin_url": "https://www.linkedin.com/in/suvro-saha-1a941454/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/suvro-saha-1a941454/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "suvro-saha-e1e1553b",
+  "role_family": "Technical Superintendent / Vessel Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Tejashri Kishore",
   "current_company": "Fleet Management Limited",
   "current_title": "Deputy Manager, Fleet Care",
@@ -13641,6 +14962,180 @@
   "id": "tony-reynolds-9572d385",
   "role_family": "HR / Admin",
   "experience_band": "20-30",
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Utpal Kant",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Environment & Energy Superintendent",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Environment and energy superintendent role; scope not shown.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures shown.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Fleet Management Limited",
+    "title": "Environment & Energy Superintendent",
+    "start_year": null,
+    "end_year": null,
+    "note": "Extract describes a move from ship to shore roles"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No office, nationality, institute or CoC shown in the snippet."
+  },
+  "profile_summary": "Search extract describes an Environment & Energy Superintendent at Fleet Management Limited who moved from ship to shore roles; the title was matched to this profile by its position in the result list and should be confirmed. Undated. From a public LinkedIn search-result snippet only; the profile page was not opened.",
+  "linkedin_url": "https://www.linkedin.com/in/utpal-kant-3b906129/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/utpal-kant-3b906129/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "utpal-kant-bb7db47e",
+  "role_family": "Technical Superintendent / Vessel Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Vichitra Kumar",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Senior Manager (Marine Operations - LNGC)",
+  "department": "Marine/HSEQ",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [
+   "LNG Carrier",
+   "Chemical Tanker",
+   "Oil Tanker"
+  ],
+  "responsibility": "Marine operations for LNG carriers, earlier chemical and oil tankers, including SIRE and PSC preparation and audits.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Snippet shows Marine Superintendent at Fleet from 2014, i.e. about 12 shore years to 2026 if continuous; not entered as a figure because later dates were not shown.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Fleet Management Limited",
+    "title": "Senior Manager (Marine Operations - LNGC)",
+    "start_year": null,
+    "end_year": null,
+    "note": "Current title in search-result headline"
+   },
+   {
+    "company": "Fleet Management Limited",
+    "title": "Marine Manager",
+    "start_year": 2016,
+    "end_year": null,
+    "note": "After the Marine Superintendent role; end date not shown"
+   },
+   {
+    "company": "Fleet Management Limited",
+    "title": "Marine Superintendent",
+    "start_year": 2014,
+    "end_year": 2016,
+    "note": null
+   }
+  ],
+  "education": [
+   "Delhi University (course not shown in the snippet)"
+  ],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "Search extract of the profile lists a Delhi University education; office location not shown."
+  },
+  "profile_summary": "Search-result headline reads 'Senior Manager (Marine Operations - LNGC) - Fleet Management Limited'; the extract shows a progression at Fleet from Marine Superintendent (2014-2016) to Marine Manager and Senior Manager, earlier seagoing service with other operators, and a Delhi University education. The career details were matched to this profile by its position in the result list. An older FMTI page names a Capt. Vichitra Kumar as Principal; not confirmed to be the same person. From a public LinkedIn search-result snippet only; the profile page was not opened.",
+  "linkedin_url": "https://www.linkedin.com/in/vichitra-kumar-87397950/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/vichitra-kumar-87397950/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "vichitra-kumar-94fd718b",
+  "role_family": "Marine Superintendent / Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Vijay Sharma",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Senior Technical Superintendent",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": "Hong Kong",
+  "office_country": "Hong Kong",
+  "vessel_types": [],
+  "responsibility": "Senior Technical Superintendent (vessel types and fleet not shown in the snippet).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures shown.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Fleet Management Limited",
+    "title": "Senior Technical Superintendent",
+    "start_year": 2022,
+    "end_year": null,
+    "note": "Snippet: Jun 2022 - Present, Hong Kong SAR"
+   },
+   {
+    "company": "Fleet Management Limited",
+    "title": "Technical Superintendent",
+    "start_year": null,
+    "end_year": 2022,
+    "note": "Earlier title shown in the snippet; dates not shown"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Snippet shows Hong Kong SAR as the role location; no nationality, institute or CoC shown."
+  },
+  "profile_summary": "Snippet shows Senior Technical Superintendent at Fleet Management Limited since June 2022 in Hong Kong SAR, earlier Technical Superintendent at the same company (snippet appears to date from about August 2025). From a public LinkedIn search-result snippet only; the profile page was not opened.",
+  "linkedin_url": "https://www.linkedin.com/in/vijay-sharma-6790682b/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/vijay-sharma-6790682b/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "vijay-sharma-3af6b870",
+  "role_family": "Technical Superintendent / Vessel Manager",
+  "experience_band": null,
   "target_company": true,
   "based_in_india": false,
   "previous_companies": [],
@@ -13749,21 +15244,29 @@
   "current_title": "General Manager, Fleet Management Training Institute",
   "department": "Technical",
   "seniority": "Head/GM",
-  "office_city": null,
-  "office_country": null,
+  "office_city": "Navi Mumbai",
+  "office_country": "India",
   "vessel_types": [],
-  "responsibility": null,
+  "responsibility": "General Manager and Dean (head of institute) of Fleet Management Training Institute; also listed as head of the nautical department.",
   "total_experience_years": null,
-  "sea_experience_years": null,
-  "shore_experience_years": null,
-  "experience_note": null,
+  "sea_experience_years": 26,
+  "shore_experience_years": 14,
+  "experience_note": "FMTI profile: 26-year seafaring career; joined FMTI in 2012 (2026-2012 = 14 shore years, derived). Total not entered because any gap between the two is not stated.",
   "sea_rank": "Master",
-  "career_history": [],
+  "career_history": [
+   {
+    "company": "Fleet Management Limited",
+    "title": "General Manager and Dean",
+    "start_year": 2012,
+    "end_year": null,
+    "note": "Joined FMTI in 2012 and rose to Dean / Head of Institute"
+   }
+  ],
   "education": [],
   "certifications": [],
   "india_connection": {
-   "status": "unverified",
-   "evidence": null
+   "status": "confirmed",
+   "evidence": "FMTI team page lists him as General Manager and Dean; FMTI's campus is in Nerul, Navi Mumbai, India."
   },
   "profile_summary": "Named with the title “General Manager, Fleet Management Training Institute” in a news article on the company’s website dated September 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
@@ -13772,12 +15275,71 @@
     "url": "https://www.fleetship.com/insights/preparing-seafarers-for-modern-shipping",
     "type": "company_website",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://training.fleetship.com/about/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://training.fleetship.com/about/capt-viraf-chichgar/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
    }
   ],
   "confidence": "medium",
   "as_of": "2026-12-14",
   "id": "viraf-chichgar-9d47f4a3",
   "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Viresh Kumar",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Technical Superintendent",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": "Hong Kong",
+  "office_country": "Hong Kong",
+  "vessel_types": [],
+  "responsibility": "Technical Superintendent (vessel types and fleet not shown in the snippet).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures shown.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Fleet Management Limited",
+    "title": "Technical Superintendent",
+    "start_year": null,
+    "end_year": null,
+    "note": "Location shown as Hong Kong SAR"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Snippet shows a Hong Kong SAR location; no nationality, institute or CoC shown."
+  },
+  "profile_summary": "Search-result title reads 'Technical Superintendent - Fleet Management Limited', with a Hong Kong SAR location. Undated. From a public LinkedIn search-result snippet only; the profile page was not opened.",
+  "linkedin_url": "https://www.linkedin.com/in/viresh-kumar-96658032/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/viresh-kumar-96658032/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "viresh-kumar-e09a0601",
+  "role_family": "Technical Superintendent / Vessel Manager",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -14165,6 +15727,71 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Vikram Shamanna",
+  "current_company": "NSK Ship Management (India) Pvt Ltd",
+  "current_title": "Technical Superintendent",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": "Chennai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Sea service with V.Ships 2011-2016 and shore role from November 2016 per snippet; totals not stated, so none entered.",
+  "sea_rank": "Second Engineer",
+  "career_history": [
+   {
+    "company": "NSK Ship Management (India) Pvt Ltd",
+    "title": "Technical Superintendent",
+    "start_year": null,
+    "end_year": null,
+    "note": "Per result headline; start year not shown."
+   },
+   {
+    "company": "V.Group (V.Ships)",
+    "title": "Technical Superintendent",
+    "start_year": 2016,
+    "end_year": null,
+    "note": "From November 2016; end year not shown in snippet."
+   },
+   {
+    "company": "V.Group (V.Ships)",
+    "title": "Second Engineer",
+    "start_year": 2011,
+    "end_year": 2016,
+    "note": "Chennai."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Snippet gives him as based in Chennai, with V.Ships roles in Chennai."
+  },
+  "profile_summary": "Chennai-based Technical Superintendent. The result headline names NSK Ship Management (India) Pvt Ltd, while the snippet text lists a Technical Superintendent role at V.Ships Ship Management (India) from November 2016 and, before it, Second Engineer with V.Ships in Chennai (2011-2016) - so the current employer needs checking. Undated. Search-result snippet of a public LinkedIn profile; the page itself was not opened.",
+  "linkedin_url": "https://www.linkedin.com/in/vikram-shamanna-0a5b8b1a/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/vikram-shamanna-0a5b8b1a/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "vikram-shamanna-bae8cdce",
+  "role_family": "Technical Superintendent / Vessel Manager",
+  "experience_band": null,
+  "target_company": false,
+  "based_in_india": true,
+  "previous_companies": [
+   "V.Group (V.Ships)"
+  ],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Anubhav Garg",
   "current_company": "NYK Shipmanagement",
   "current_title": "Chief Operating Officer and Managing Director",
@@ -14293,6 +15920,127 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Aga Nagarajan",
+  "current_company": "Nura Shipco Management",
+  "current_title": "Head of Nura Shipco Management (exact title not given in the extract)",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": "Leads Nura Shipco Management, a Singapore ship manager set up in January 2026 with Nura International Shipping as partner; it holds its own Document of Compliance and reportedly manages four owned ships with five or six more planned.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Press says he spent nearly three decades at Fleet Management; no start year given, so no figure entered.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Nura Shipco Management",
+    "title": "Head (exact title not given)",
+    "start_year": 2026,
+    "end_year": null,
+    "note": "Company set up January 2026"
+   },
+   {
+    "company": "Fleet Management Limited",
+    "title": "Executive Director (among other roles)",
+    "start_year": null,
+    "end_year": null,
+    "note": "Nearly three decades at Fleet Management per Splash247; dates not stated"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Press extracts state a Singapore operation and a long Fleet Management career; no nationality, institute or CoC stated."
+  },
+  "profile_summary": "As of about May 2026, Splash247 reports that former Fleet Management executive director Aga Nagarajan launched Nura Shipco Management in Singapore after nearly three decades at Fleet. Read via search-engine extracts of the articles; the pages were not opened.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://splash247.com/fleet-management-stalwart-unveils-new-singapore-operation/",
+    "type": "press",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://splash247.com/nura-shipco-not-the-retiring-type-of-manager",
+    "type": "press",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "aga-nagarajan-512488ad",
+  "role_family": "Leadership",
+  "experience_band": null,
+  "target_company": false,
+  "based_in_india": false,
+  "previous_companies": [
+   "Fleet Management Limited"
+  ],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Kannan Soundarajan",
+  "current_company": "Nura Shipco Management",
+  "current_title": "Chief Operating Officer",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Chief Operating Officer of Nura Shipco Management, a Singapore-based ship manager launched in 2026; his own base is not stated.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Nura Shipco Management",
+    "title": "Chief Operating Officer",
+    "start_year": 2026,
+    "end_year": null,
+    "note": "Joined after leaving Fleet Management"
+   },
+   {
+    "company": "Fleet Management Limited",
+    "title": "Executive Director",
+    "start_year": null,
+    "end_year": 2026,
+    "note": "Splash247: recently stepped down as executive director at Fleet Management"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Press extracts do not state nationality, institute, CoC or his office location."
+  },
+  "profile_summary": "As of about May 2026, Splash247 reports that Kannan Soundararajan (spelling in the press) recently stepped down as an executive director at Fleet Management and joined Nura Shipco Management as chief operating officer. This is the person held as Executive Director, Technical at Fleet Management Limited. Read via a search-engine extract; the page was not opened.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://splash247.com/fleet-management-stalwart-unveils-new-singapore-operation/",
+    "type": "press",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "kannan-soundarajan-f4a54d37",
+  "role_family": "Leadership",
+  "experience_band": null,
+  "target_company": false,
+  "based_in_india": false,
+  "previous_companies": [
+   "Fleet Management Limited"
+  ],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Amit Kumar",
   "current_company": "OSM Thome",
   "current_title": "Head of Crewing",
@@ -14301,11 +16049,11 @@
   "office_city": "Singapore",
   "office_country": "Singapore",
   "vessel_types": [],
-  "responsibility": null,
+  "responsibility": "Heads crewing at OSM Thome from Singapore; fleet and headcount not stated.",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": "Snippet dates the role from December 2023; total experience not stated.",
+  "experience_note": "Shore roles shown from 2008 (Wallem Group, Mumbai); no total stated, so none entered.",
   "sea_rank": null,
   "career_history": [
    {
@@ -14313,16 +16061,37 @@
     "title": "Head of Crewing",
     "start_year": 2023,
     "end_year": null,
-    "note": "Dec 2023 - present per snippet; Singapore."
+    "note": "Singapore; from December 2023."
+   },
+   {
+    "company": "OSM Thome",
+    "title": "Project Manager, Marine HR",
+    "start_year": null,
+    "end_year": null,
+    "note": "Years not shown."
+   },
+   {
+    "company": "V.Group (V.Ships)",
+    "title": "Quality Lead",
+    "start_year": 2018,
+    "end_year": 2020,
+    "note": "December 2018 - November 2020; crew management system, budgets, cadet planning."
+   },
+   {
+    "company": "Wallem Group",
+    "title": "Marine HR",
+    "start_year": 2008,
+    "end_year": 2014,
+    "note": "Mumbai."
    }
   ],
   "education": [],
   "certifications": [],
   "india_connection": {
-   "status": "unverified",
-   "evidence": null
+   "status": "likely",
+   "evidence": "Snippet states he worked in Marine HR at Wallem Group in Mumbai from 2008 to 2014; current base is Singapore. Nationality not stated."
   },
-  "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Head of crewing - OSM Thome'; snippet shows the role as December 2023 to present, Singapore.",
+  "profile_summary": "Head of Crewing at OSM Thome, Singapore, since December 2023 (snippet dated about March 2025). Earlier Project Manager, Marine HR at Thome Group; Quality Lead at V.Ships (December 2018 - November 2020, covering the crew management system, budgets and cadet planning); and Marine HR at Wallem Group in Mumbai (2008-2014). Search-result snippet of a public LinkedIn profile; the page itself was not opened.",
   "linkedin_url": "https://www.linkedin.com/in/amitkumarmaritime/",
   "sources": [
    {
@@ -14338,6 +16107,50 @@
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
+  "previous_companies": [
+   "V.Group (V.Ships)",
+   "Wallem Group"
+  ],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Amreen Khan",
+  "current_company": "OSM Thome",
+  "current_title": "HR / Talent Acquisition (exact title truncated in snippet)",
+  "department": "HR/Training",
+  "seniority": "Unknown",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Recruitment for OSM Thome's India office and sea/shore vacancies, judging by the vacancies she posts.",
+  "total_experience_years": 14,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Headline: '14 years' experience in Talent...' (truncated, undated).",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Snippet gives her as an HR professional at OSM Thome, Mumbai."
+  },
+  "profile_summary": "HR professional at OSM Thome, Mumbai, who posts the company's India vacancies; headline says 14 years' experience in talent (rest of headline truncated). Undated. Search-result snippet of a public LinkedIn profile; the page itself was not opened.",
+  "linkedin_url": "https://in.linkedin.com/in/amreen-khan-4377a5213",
+  "sources": [
+   {
+    "url": "https://in.linkedin.com/in/amreen-khan-4377a5213",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "amreen-khan-1b638f93",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": "10-15",
+  "target_company": true,
+  "based_in_india": true,
   "previous_companies": [],
   "companies_in_bio": []
  },
@@ -14348,22 +16161,22 @@
   "department": "Marine/HSEQ",
   "seniority": "Manager",
   "office_city": null,
-  "office_country": null,
+  "office_country": "India",
   "vessel_types": [],
   "responsibility": null,
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": "No experience figures shown in snippet.",
+  "experience_note": "No experience figures stated.",
   "sea_rank": null,
   "career_history": [],
   "education": [],
   "certifications": [],
   "india_connection": {
-   "status": "unverified",
-   "evidence": null
+   "status": "likely",
+   "evidence": "Search summary says the Group Marine Health & Safety Manager at OSM Thome Group is 'based in India'; the match to him rests on the job title in the result, so not marked confirmed."
   },
-  "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Group Marine Health & Safety Manager - OSM Thome'; location not explicitly attributed.",
+  "profile_summary": "Group Marine Health & Safety Manager at OSM Thome Group; the search summary describes the holder of that title as based in India (name not repeated in the summary; matched by the unique job title in the result). City not stated. Undated. Search-result snippet of a public LinkedIn profile; the page itself was not opened.",
   "linkedin_url": "https://www.linkedin.com/in/anant-nath-128ab1a8/",
   "sources": [
    {
@@ -14378,7 +16191,7 @@
   "role_family": "HSEQ / DPA",
   "experience_band": null,
   "target_company": true,
-  "based_in_india": false,
+  "based_in_india": true,
   "previous_companies": [],
   "companies_in_bio": []
  },
@@ -14599,22 +16412,32 @@
   "office_city": "Singapore",
   "office_country": "Singapore",
   "vessel_types": [
-   "Bulk Carrier"
+   "Bulk Carrier",
+   "Chemical Tanker",
+   "Oil Tanker"
   ],
-  "responsibility": "Vessel manager in the Thome Bulk Division.",
+  "responsibility": "Vessel manager for Capesize bulk carriers and chemical/oil tankers.",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": "No experience figures shown; headline still says 'Thome Group' so the profile may pre-date the OSM Thome merger.",
-  "sea_rank": null,
-  "career_history": [],
+  "experience_note": "No experience figures stated.",
+  "sea_rank": "Chief Engineer",
+  "career_history": [
+   {
+    "company": "OSM Thome",
+    "title": "Vessel Manager",
+    "start_year": 2020,
+    "end_year": null,
+    "note": "From January 2020."
+   }
+  ],
   "education": [],
   "certifications": [],
   "india_connection": {
    "status": "unverified",
-   "evidence": null
+   "evidence": "Snippet states no nationality, India office or Indian qualification."
   },
-  "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Vessel Manager - Thome Group'; snippet describes a Vessel Manager role in the Thome Bulk Division, based in Singapore.",
+  "profile_summary": "Vessel Manager at Thome Group since January 2020, covering Capesize bulk carriers and chemical/oil tankers; a former chief engineer with earlier superintendent and technical superintendent roles at other shipping firms. The search summary did not repeat his name; it is matched by the unique 'Vessel Manager - Thome Group' result. Undated. Search-result snippet of a public LinkedIn profile; the page itself was not opened.",
   "linkedin_url": "https://www.linkedin.com/in/pratap-pillai-8365032a/",
   "sources": [
    {
@@ -14675,6 +16498,49 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Rasika Shahani",
+  "current_company": "OSM Thome",
+  "current_title": "Crewing Executive",
+  "department": "Crewing/Manning",
+  "seniority": "Executive/Officer",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [
+   "Offshore"
+  ],
+  "responsibility": "Cadet recruitment for offshore vessels; crew certification, verification and documentation.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Snippet gives her as Crewing Executive at OSM Thome in Mumbai."
+  },
+  "profile_summary": "Crewing Executive at OSM Thome in Mumbai; manages cadet recruitment for offshore vessels and crew certification, verification and documentation in the E-Crew system. Undated. Search-result snippet of a public LinkedIn profile; the page itself was not opened.",
+  "linkedin_url": "https://www.linkedin.com/in/rasika-shahani-503b6a209/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/rasika-shahani-503b6a209/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "rasika-shahani-37ab4048",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Remsudeen Assanisa",
   "current_company": "OSM Thome",
   "current_title": "Senior Vessel Manager",
@@ -14690,24 +16556,31 @@
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": "Snippet dates the role from May 2017; total experience not stated.",
-  "sea_rank": null,
+  "experience_note": "Ashore since at least 2011 per snippet (superintendent roles 'going back to 2011'); no totals stated, so none entered.",
+  "sea_rank": "Chief Engineer",
   "career_history": [
    {
     "company": "OSM Thome",
     "title": "Senior Vessel Manager",
     "start_year": 2017,
     "end_year": null,
-    "note": "From May 2017 per snippet."
+    "note": "Singapore; from May 2017."
+   },
+   {
+    "company": "V.Group (V.Ships)",
+    "title": "Senior Fleet Superintendent",
+    "start_year": 2016,
+    "end_year": 2017,
+    "note": "Singapore; product tankers and bulk carriers."
    }
   ],
   "education": [],
   "certifications": [],
   "india_connection": {
    "status": "unverified",
-   "evidence": null
+   "evidence": "Snippet shows only Singapore roles; no nationality or Indian qualification stated."
   },
-  "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Senior Vessel Manager - OSM Thome Singapore'; snippet dates the role from May 2017 and describes technical management of VLCCs and product carriers.",
+  "profile_summary": "Senior Vessel Manager at OSM Thome Singapore since May 2017, covering technical management of VLCCs and product carriers; in 2016-2017 Senior Fleet Superintendent at V.Ships Asia Group, Singapore (product tankers, bulk carriers), with technical superintendent roles at other Singapore managers back to 2011 and an earlier chief engineer stint. Undated. Search-result snippet of a public LinkedIn profile; the page itself was not opened.",
   "linkedin_url": "https://www.linkedin.com/in/remsudeen-assanisa-2706b489/",
   "sources": [
    {
@@ -14723,7 +16596,9 @@
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
-  "previous_companies": [],
+  "previous_companies": [
+   "V.Group (V.Ships)"
+  ],
   "companies_in_bio": []
  },
  {
@@ -14734,29 +16609,45 @@
   "seniority": "Manager",
   "office_city": "Gurugram",
   "office_country": "India",
-  "vessel_types": [],
-  "responsibility": null,
+  "vessel_types": [
+   "Chemical Tanker"
+  ],
+  "responsibility": "Daily ship management of 4 chemical tankers.",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": "Snippet dates the role from July 2024; total experience not stated. Location/date attributed by exact match of title/employer string in the search summary - verify.",
-  "sea_rank": null,
+  "experience_note": "No experience figures stated.",
+  "sea_rank": "Chief Engineer",
   "career_history": [
    {
     "company": "OSM Thome",
     "title": "Senior Vessel Manager",
     "start_year": 2024,
     "end_year": null,
-    "note": "From July 2024 per snippet; Gurugram, Haryana, India."
+    "note": "Gurugram; from July 2024."
+   },
+   {
+    "company": "OSM Thome",
+    "title": null,
+    "start_year": null,
+    "end_year": null,
+    "note": "Earlier shore role in Singapore; title and years not shown."
+   },
+   {
+    "company": "OSM Thome",
+    "title": "Chief Engineer; Second Engineer",
+    "start_year": null,
+    "end_year": null,
+    "note": "Sea service; years not shown."
    }
   ],
   "education": [],
   "certifications": [],
   "india_connection": {
-   "status": "likely",
-   "evidence": "Search summary: 'Senior Vessel Manager at OSM Thome role based in Gurugram, Haryana, India, starting in July 2024' - matched to this profile by headline, not explicitly named."
+   "status": "confirmed",
+   "evidence": "Snippet gives his current role location as 'Gurugram, Haryana, India'."
   },
-  "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Senior Vessel Manager - OSM Thome'. Search summary reports a 'Senior Vessel Manager at OSM Thome' role based in Gurugram, Haryana, India, starting July 2024.",
+  "profile_summary": "Senior Vessel Manager at OSM Thome in Gurugram, Haryana, since July 2024 (snippet dated about October 2024), handling daily ship management of 4 chemical tankers; a former chief engineer whose earlier Thome Group roles included chief engineer and second engineer, plus a Thome Group role in Singapore. Search-result snippet of a public LinkedIn profile; the page itself was not opened.",
   "linkedin_url": "https://www.linkedin.com/in/rohit-kumar-oli-64056939/",
   "sources": [
    {
@@ -14859,6 +16750,47 @@
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Uday Weling",
+  "current_company": "OSM Thome",
+  "current_title": "Training Manager",
+  "department": "HR/Training",
+  "seniority": "Manager",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Seafarer training for OSM Thome in Mumbai; scope not stated.",
+  "total_experience_years": 35,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Snippet: 'joined sea in 1982, completed 35 over years in the profession' (undated; the figure is the stated minimum, not recomputed). Sea rank and sea/shore split not stated.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Search result describes him as Training Manager based in Mumbai."
+  },
+  "profile_summary": "Listed under OSM Thome and described as Training Manager, Mumbai, in a company post; the snippet says he joined sea in 1982 and has completed over 35 years in the profession. Undated. Search-result snippet of a public LinkedIn profile; the page itself was not opened.",
+  "linkedin_url": "https://www.linkedin.com/in/uday-weling-a0083522/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/uday-weling-a0083522/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "uday-weling-32e55e41",
+  "role_family": "Training",
+  "experience_band": "30+",
+  "target_company": true,
+  "based_in_india": true,
   "previous_companies": [],
   "companies_in_bio": []
  },
@@ -15360,11 +17292,11 @@
   "office_city": "Chennai",
   "office_country": "India",
   "vessel_types": [],
-  "responsibility": null,
+  "responsibility": "Administers a fleet of 25 ships (downtime and regulatory compliance).",
   "total_experience_years": null,
   "sea_experience_years": null,
-  "shore_experience_years": null,
-  "experience_note": null,
+  "shore_experience_years": 14,
+  "experience_note": "Bio: began at Synergy as Technical Superintendent in 2012, so shore = 2026 − 2012 = 14; sea service before that is not quantified, so no total. Figures follow from the bio on the company's team page (read in the repository's snapshot of 14 Dec 2026).",
   "sea_rank": null,
   "career_history": [
    {
@@ -15373,6 +17305,13 @@
     "start_year": 2012,
     "end_year": null,
     "note": "Joining year stated in company bio"
+   },
+   {
+    "company": "Synergy Marine Group",
+    "title": "Technical Superintendent",
+    "start_year": 2012,
+    "end_year": null,
+    "note": "Joined as Technical Superintendent in 2012; now Fleet Manager."
    }
   ],
   "education": [],
@@ -15397,6 +17336,47 @@
   "experience_band": null,
   "target_company": true,
   "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Adithya Dinachandran",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Procurement Executive",
+  "department": "Purchasing/Procurement",
+  "seniority": "Executive/Officer",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures visible in the snippet.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Profile sits on LinkedIn's India (in.) subdomain, which is not a stated office location; nothing else seen."
+  },
+  "profile_summary": "Lead only: a search-result snippet of a public LinkedIn profile/post announces a new position as Procurement Executive at Synergy Marine Group. Search snippet only; the LinkedIn page was not opened, and office and dates are unknown.",
+  "linkedin_url": "https://in.linkedin.com/in/7aditya",
+  "sources": [
+   {
+    "url": "https://in.linkedin.com/in/7aditya",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "adithya-dinachandran-148b630a",
+  "role_family": "Purchasing / Procurement",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
   "previous_companies": [],
   "companies_in_bio": []
  },
@@ -15564,6 +17544,80 @@
   "target_company": true,
   "based_in_india": true,
   "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Amit Dalal",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Head – Global Logistics",
+  "department": "Operations",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Shapes and executes Synergy's global logistics strategy.",
+  "total_experience_years": 25,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Article says 'over 25 years' of experience as of the (undated) appointment report; no sea service indicated.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": "Head – Global Logistics",
+    "start_year": null,
+    "end_year": null,
+    "note": "Appointment reported by Logistics Insider; year not visible."
+   },
+   {
+    "company": "Rhenus Logistics",
+    "title": "Regional Director, West and South India",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   },
+   {
+    "company": "DB Schenker",
+    "title": "Senior role (not specified in excerpt)",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   },
+   {
+    "company": "Interchange Systems",
+    "title": "Senior role (not specified in excerpt)",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "Logistics Insider (Indian trade outlet) says his previous post was regional director for West and South India at Rhenus Logistics; current office city and nationality are not stated."
+  },
+  "profile_summary": "Logistics Insider reports that Amit Dalal has joined Synergy Marine Group as Head – Global Logistics, to shape and execute its global logistics strategy, with over 25 years in logistics, freight forwarding, transportation and supply chain. Article date not visible in the excerpt. Taken from a search-result excerpt on 14 Dec 2026; the page itself could not be opened from the research environment, so details need checking against the live page.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.logisticsinsider.in/amit-dalal-joins-synergy-marine-group-as-head-global-logistics/",
+    "type": "press",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "amit-dalal-05b5b070",
+  "role_family": "Operations",
+  "experience_band": "20-30",
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [
+   "DB Schenker",
+   "Interchange Systems",
+   "Rhenus Logistics"
+  ],
   "companies_in_bio": []
  },
  {
@@ -16210,6 +18264,55 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Atul Kapoor",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Port Captain and Auditor",
+  "department": "Marine/HSEQ",
+  "seniority": "Superintendent",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Only the Synergy start date (July 2021) is stated.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": "Port Captain and Auditor",
+    "start_year": 2021,
+    "end_year": null,
+    "note": "Since July 2021 per TheOrg."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "TheOrg excerpt gives title and start date only; no office location, nationality or education seen."
+  },
+  "profile_summary": "Listed on TheOrg as Port Captain and Auditor at Synergy Marine Group since July 2021; office not shown in the excerpt. TheOrg is a third-party, user-maintained org-chart site; the entry may be out of date. Taken from a search-result excerpt on 14 Dec 2026; the page itself could not be opened from the research environment, so details need checking against the live page.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://theorg.com/org/synergy-marine-group/org-chart/atul-kapoor",
+    "type": "other",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "atul-kapoor-07ef28b0",
+  "role_family": "HSEQ / DPA",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Capt. Austin Kirkconnell",
   "current_company": "Synergy Marine Group",
   "current_title": "QSHE Manager, Synergy Ship Arabia",
@@ -16571,6 +18674,96 @@
   ]
  },
  {
+  "full_name": "Capt. Dominic Jerry",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Marine Superintendent – Ops/QHSE – CSO/ADPA",
+  "department": "Marine/HSEQ",
+  "seniority": "Superintendent",
+  "office_city": "Kochi",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Marine operations and QHSE superintendency; Company Security Officer and alternate Designated Person Ashore, per the title.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Only the start date with Synergy Oceanic (July 2011) is stated; role at joining not shown, so shore years are not entered.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": "Marine Superintendent – Ops/QHSE – CSO/ADPA (current title)",
+    "start_year": 2011,
+    "end_year": null,
+    "note": "With the Kochi entity since July 2011 per TheOrg."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "TheOrg profile excerpt lists him as based in Kochi with Synergy Oceanic Services India Pvt Ltd."
+  },
+  "profile_summary": "Listed on TheOrg as Marine Superintendent (Operations/QHSE) and Company Security Officer / alternate DPA, based in Kochi, with Synergy Oceanic Services India Pvt Ltd since July 2011. TheOrg is a third-party, user-maintained org-chart site; the entry may be out of date. Taken from a search-result excerpt on 14 Dec 2026; the page itself could not be opened from the research environment, so details need checking against the live page.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://theorg.com/org/synergy-marine-group/org-chart/capt-dominic-jerry",
+    "type": "other",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "dominic-jerry-64bc682a",
+  "role_family": "HSEQ / DPA",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Edison Gurupatham",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Vessel IT Manager",
+  "department": "IT/Digital",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Shipboard IT: application deployment and file transfer to the managed fleet (about 600 vessels per the case study).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Supplier case study gives only name, title and company."
+  },
+  "profile_summary": "Quoted as Vessel IT Manager, Synergy Marine Group, in a Resilio customer case study (page roughly mid-2025) about deploying applications and transferring files to about 600 managed vessels. IT role. Taken from a search-result excerpt on 14 Dec 2026; the page itself could not be opened from the research environment, so details need checking against the live page.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.resilio.com/resources/case-studies/synergy/",
+    "type": "other",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "edison-gurupatham-a0a11c11",
+  "role_family": "IT / Digital",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Edwin Socrates Edep",
   "current_company": "Synergy Marine Group",
   "current_title": "Technical Manager",
@@ -16903,6 +19096,64 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Hitesh Verma",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Assistant Technical Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": "Chennai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Only the Synergy start date (April 2018) is stated; no total, sea or shore figures.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": "Assistant Technical Manager",
+    "start_year": 2018,
+    "end_year": null,
+    "note": "TheOrg: at Synergy since April 2018; title at joining not shown."
+   },
+   {
+    "company": "Executive Ship Management",
+    "title": "Senior Technical Superintendent",
+    "start_year": null,
+    "end_year": null,
+    "note": "Earlier role per TheOrg; years not shown in excerpt."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "TheOrg profile excerpt lists him as based in Chennai, India."
+  },
+  "profile_summary": "Listed on TheOrg as Assistant Technical Manager at Synergy Marine Group, based in Chennai, with Synergy since April 2018; an earlier Senior Technical Superintendent role at Executive Ship Management is shown. TheOrg is a third-party, user-maintained org-chart site; the entry may be out of date. Taken from a search-result excerpt on 14 Dec 2026; the page itself could not be opened from the research environment, so details need checking against the live page.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://theorg.com/org/synergy-marine-group/org-chart/hitesh-verma",
+    "type": "other",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "hitesh-verma-bb56944a",
+  "role_family": "Technical Superintendent / Vessel Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [
+   "Executive Ship Management"
+  ],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Jeevan Gadre",
   "current_company": "Synergy Marine Group",
   "current_title": "Director (Technical), Synergy Navis Marine (P) Ltd",
@@ -16958,12 +19209,19 @@
   "office_country": "Singapore",
   "vessel_types": [],
   "responsibility": "Leads the group's global growth and operational transformation.",
-  "total_experience_years": null,
+  "total_experience_years": 35,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": null,
+  "experience_note": "Bio: 34 years at Unifeeder, then Synergy from March 2025 (about 1.7 years to Dec 2026) – entered as 35 (lower bound; any earlier employment is not mentioned). Figures follow from the bio on the company's team page (read in the repository's snapshot of 14 Dec 2026).",
   "sea_rank": null,
   "career_history": [
+   {
+    "company": "Unifeeder",
+    "title": "Group CEO (17 of 34 years with the company)",
+    "start_year": null,
+    "end_year": null,
+    "note": "34 years at Unifeeder per Synergy bio, before joining Synergy; start and end years not stated."
+   },
    {
     "company": "Synergy Marine Group",
     "title": "Group CEO",
@@ -17006,10 +19264,12 @@
   "as_of": "2026-12-14",
   "id": "jesper-kristensen-c22e8c20",
   "role_family": "Leadership",
-  "experience_band": null,
+  "experience_band": "30+",
   "target_company": true,
   "based_in_india": false,
-  "previous_companies": [],
+  "previous_companies": [
+   "Unifeeder"
+  ],
   "companies_in_bio": []
  },
  {
@@ -17788,6 +20048,60 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Natarajan Duraisamy",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Head of Procurement (Head of Purchase)",
+  "department": "Purchasing/Procurement",
+  "seniority": "Head/GM",
+  "office_city": "Chennai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Group purchasing/procurement; ensures consistency of purchasing procedures and cost reduction across the group. The interview says the Chennai office handles about half of almost 600 vessels under Synergy management.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated. 'Head of Purchase since 2021' comes from the Chennai team-page bio, which gives only the first name; surname from the interview article.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": "Head of Purchase",
+    "start_year": 2021,
+    "end_year": null,
+    "note": "Start year as stated in Chennai team-page bio (first name only)."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Company article excerpt: 'Synergy Marine Group's Head of Procurement, Natarajan Duraisamy' and 'Natarajan is based in Chennai, which is Synergy Maritime's biggest technical and operational office'."
+  },
+  "profile_summary": "Head of Procurement at Synergy Marine Group, based in Chennai, per an undated IMPA-magazine interview republished on the company website; the company's Chennai team page (cms subdomain) describes 'Natarajan' as Head of Purchase since 2021 who ensures consistency across the group's purchasing procedures. Taken from a search-result excerpt on 14 Dec 2026; the page itself could not be opened from the research environment, so details need checking against the live page.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.synergymarinegroup.com/we-need-to-understand-each-others-needs/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://cms.synergymarinegroup.com/about/meet-the-team/chennai/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "natarajan-duraisamy-22423cb9",
+  "role_family": "Purchasing / Procurement",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Natarajan R",
   "current_company": "Synergy Marine Group",
   "current_title": "General Manager, Vessel Accounts",
@@ -18053,6 +20367,47 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Pradeep Christy Antony Yi",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Technical Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": "Chennai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures or dates stated in the excerpt.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "TheOrg profile excerpt lists him as a Technical Manager based in Chennai."
+  },
+  "profile_summary": "Listed on TheOrg as a Technical Manager at Synergy Marine Group, based in Chennai. Name is as printed on the TheOrg page (the trailing 'Yi' may be an artefact of that site). TheOrg is a third-party, user-maintained org-chart site; the entry may be out of date. Taken from a search-result excerpt on 14 Dec 2026; the page itself could not be opened from the research environment, so details need checking against the live page.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://theorg.com/org/synergy-marine-group/org-chart/pradeep-christy-antony-yi",
+    "type": "other",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "pradeep-christy-antony-yi-0a6ad28b",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Pramod Sharma",
   "current_company": "Synergy Marine Group",
   "current_title": "General Manager – Marine and Deputy Designated Person Ashore",
@@ -18133,6 +20488,62 @@
   "id": "prasad-janardhanan-24c74429",
   "role_family": "Fleet / Technical Manager",
   "experience_band": "20-30",
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Priya Jaishankar",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Senior Manager — Purchase",
+  "department": "Purchasing/Procurement",
+  "seniority": "Manager",
+  "office_city": "Chennai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Oversees a team of 50+ staff involved in purchase functions for Synergy-managed vessels.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio says she joined Synergy in 2007 (about 19 years with the company as of 2026); earlier procurement years in Singapore are not quantified, so no totals entered.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": "Senior Manager — Purchase (current title)",
+    "start_year": 2007,
+    "end_year": null,
+    "note": "Joined 2007 per bio; title at joining not stated."
+   },
+   {
+    "company": null,
+    "title": "Procurement specialist, networking industry (Singapore)",
+    "start_year": null,
+    "end_year": 2007,
+    "note": "Employer not named in the bio."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Bio appears on the company's Chennai (India) office team page; no nationality or education stated."
+  },
+  "profile_summary": "Senior Manager — Purchase on Synergy's Chennai team page (cms subdomain): oversees a team of 50+ people handling purchase functions for Synergy's vessels; joined Synergy in 2007 after working as a procurement specialist in Singapore's networking industry. The bio gives only 'Priya'; the surname comes from the name label on the same page, whose alignment with the bio was unclear in the excerpt. Taken from a search-result excerpt on 14 Dec 2026; the page itself could not be opened from the research environment, so details need checking against the live page.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://cms.synergymarinegroup.com/about/meet-the-team/chennai/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "priya-jaishankar-f7110fd4",
+  "role_family": "Purchasing / Procurement",
+  "experience_band": null,
   "target_company": true,
   "based_in_india": true,
   "previous_companies": [],
@@ -18412,10 +20823,10 @@
   "office_country": "Singapore",
   "vessel_types": [],
   "responsibility": "Group founder; Executive Chairman after handing the Group CEO role to Jesper Kristensen (March 2025).",
-  "total_experience_years": null,
+  "total_experience_years": 30,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": null,
+  "experience_note": "Bio: 'maritime career spans more than 30 years' (lower bound). Figures follow from the bio on the company's team page (read in the repository's snapshot of 14 Dec 2026).",
   "sea_rank": "Master",
   "career_history": [],
   "education": [],
@@ -18447,7 +20858,7 @@
   "as_of": "2026-12-14",
   "id": "rajesh-unni-fa2f4a53",
   "role_family": "Leadership",
-  "experience_band": null,
+  "experience_band": "30+",
   "target_company": true,
   "based_in_india": false,
   "previous_companies": [],
@@ -18506,6 +20917,55 @@
   "experience_band": "30+",
   "target_company": true,
   "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Rajnish Choubey",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Environment Compliance Officer and Technical Superintendent",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": "Chennai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Environmental/emissions compliance alongside technical superintendency, per the profile wording.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Only the Synergy start date (December 2017) is stated.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": "Environment Compliance Officer and Technical Superintendent",
+    "start_year": 2017,
+    "end_year": null,
+    "note": "Since December 2017 per TheOrg; headline shows 'Technical Manager (emissions)'."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "TheOrg profile excerpt lists him as based in Chennai, India."
+  },
+  "profile_summary": "Listed on TheOrg as Environment Compliance Officer and Technical Superintendent at Synergy Marine Group since December 2017, based in Chennai; the same profile's headline reads 'Technical Manager (emissions)', so the current title is uncertain. TheOrg is a third-party, user-maintained org-chart site; the entry may be out of date. Taken from a search-result excerpt on 14 Dec 2026; the page itself could not be opened from the research environment, so details need checking against the live page.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://theorg.com/org/synergy-marine-group/org-chart/rajnish-choubey",
+    "type": "other",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "rajnish-choubey-f5bac719",
+  "role_family": "HSEQ / DPA",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
   "previous_companies": [],
   "companies_in_bio": []
  },
@@ -18602,17 +21062,17 @@
  {
   "full_name": "Capt. Ravinder Singh Kohli",
   "current_company": "Synergy Marine Group",
-  "current_title": "Head of Copenhagen office; European strategy (as described)",
+  "current_title": "Head of Copenhagen and Hamburg offices; European strategy (as described)",
   "department": "Management/Leadership",
   "seniority": "Head/GM",
   "office_city": "Copenhagen",
   "office_country": "Denmark",
   "vessel_types": [],
   "responsibility": null,
-  "total_experience_years": null,
+  "total_experience_years": 34,
   "sea_experience_years": 16,
-  "shore_experience_years": null,
-  "experience_note": "Bio states: “16 years at sea, he has contributed significantly to Synergy’s global”",
+  "shore_experience_years": 18,
+  "experience_note": "Company bio: joined in 2008 “after 16 years at sea” (2026-2008 = 18 years ashore). The Denmark page says he runs the Copenhagen office, the Germany page the Hamburg office.",
   "sea_rank": "Master",
   "career_history": [
    {
@@ -18642,7 +21102,7 @@
   "as_of": "2026-12-14",
   "id": "ravinder-singh-kohli-b829108e",
   "role_family": "Leadership",
-  "experience_band": null,
+  "experience_band": "30+",
   "target_company": true,
   "based_in_india": false,
   "previous_companies": [],
@@ -18853,10 +21313,10 @@
    "Chemical Tanker",
    "Oil Tanker"
   ],
-  "responsibility": null,
-  "total_experience_years": null,
+  "responsibility": "Leads the tanker marine operations team; Designated Person Ashore for tankers.",
+  "total_experience_years": 28,
   "sea_experience_years": 17,
-  "shore_experience_years": null,
+  "shore_experience_years": 11,
   "experience_note": "Bio states: “17 years on oil and chemical tankers before joining Synergy as a Mari”",
   "sea_rank": "Master",
   "career_history": [
@@ -18866,6 +21326,13 @@
     "start_year": 2015,
     "end_year": null,
     "note": "Joining year stated in company bio"
+   },
+   {
+    "company": "Synergy Marine Group",
+    "title": "Marine Superintendent",
+    "start_year": 2015,
+    "end_year": null,
+    "note": "Joined as Marine Superintendent in 2015; later Marine Manager and DPA (Tankers)."
    }
   ],
   "education": [],
@@ -18887,7 +21354,7 @@
   "as_of": "2026-12-14",
   "id": "sachin-bagga-0a35ef86",
   "role_family": "HSEQ / DPA",
-  "experience_band": null,
+  "experience_band": "20-30",
   "target_company": true,
   "based_in_india": true,
   "previous_companies": [],
@@ -19409,6 +21876,47 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Shashank Bani",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Technical Superintendent",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures visible in the snippet.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Search-result title of a public LinkedIn profile shows only name, title and company."
+  },
+  "profile_summary": "Lead only: a search result for a public LinkedIn profile is titled 'Shashank Bani - Technical Superintendent - Synergy Marine Group'. Search snippet only; the LinkedIn page was not opened, and office, vessel types and dates are unknown.",
+  "linkedin_url": "https://www.linkedin.com/in/shashankbani/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/shashankbani/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "shashank-bani-7ad95d2f",
+  "role_family": "Technical Superintendent / Vessel Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Shashank Shivkar",
   "current_company": "Synergy Marine Group",
   "current_title": "Crew Operations (as described)",
@@ -19703,6 +22211,55 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Sivakumar Natarajan",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Technical Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Only the start date in the Technical Manager role (December 2014) is stated.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Synergy Marine Group",
+    "title": "Technical Manager",
+    "start_year": 2014,
+    "end_year": null,
+    "note": "Since December 2014 per TheOrg."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "TheOrg excerpt gives title and start date only; no office location, nationality or education seen."
+  },
+  "profile_summary": "Listed on TheOrg as Technical Manager at Synergy Marine Group since December 2014; office not shown in the excerpt. Not to be confused with Sivakumar D R (Fleet Manager, Chennai) already held – whether they are the same person is not established. TheOrg is a third-party, user-maintained org-chart site; the entry may be out of date. Taken from a search-result excerpt on 14 Dec 2026; the page itself could not be opened from the research environment, so details need checking against the live page.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://theorg.com/org/synergy-marine-group/org-chart/sivakumar-natarajan",
+    "type": "other",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "sivakumar-natarajan-1259e509",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Sivaselvam Subramani",
   "current_company": "Synergy Marine Group",
   "current_title": "Trainer, Marine Advanced Simulation and Training (as described)",
@@ -19829,6 +22386,47 @@
   "as_of": "2026-12-14",
   "id": "sony-george-joseph-a2b70d73",
   "role_family": "Insurance / Claims / Legal",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Sreenivas Sureshkumar",
+  "current_company": "Synergy Marine Group",
+  "current_title": "Junior Technical Superintendent",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": "Chennai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures or dates stated in the excerpt.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "TheOrg profile excerpt lists him as Chennai-based."
+  },
+  "profile_summary": "Listed on a TheOrg mirror page as Junior Technical Superintendent at Synergy Marine Group, Chennai; the same page's description calls him a Vessel Surveyor, so the title is unreliable. TheOrg is a third-party, user-maintained org-chart site; the entry may be out of date. Taken from a search-result excerpt on 14 Dec 2026; the page itself could not be opened from the research environment, so details need checking against the live page.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://theorg.com/org/synergy-marine-group/org-chart/sreenivas-sureshkumar",
+    "type": "other",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "sreenivas-sureshkumar-8d4317fc",
+  "role_family": "Technical Superintendent / Vessel Manager",
   "experience_band": null,
   "target_company": true,
   "based_in_india": true,
@@ -20756,14 +23354,31 @@
   "seniority": "Head/GM",
   "office_city": null,
   "office_country": null,
-  "vessel_types": [],
-  "responsibility": "Heads Marine HR (seafarer HR/crewing) for India per a people-directory listing; earlier technical roles at TORM. Scope/headcount not stated.",
+  "vessel_types": [
+   "Product Tanker",
+   "Chemical Tanker"
+  ],
+  "responsibility": "Heads Marine HR (seafarer HR/crewing) for India. Vessel types are from his earlier Vessel Group Manager role (about 40 product/chemical tankers).",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": "No experience figures stated in the sources seen. Directory lists earlier TORM roles (Vessel Group Manager, Technical Superintendent) without dates.",
+  "experience_note": "No total figure stated. Shore roles at TORM shown from 2015 (Vessel Group Manager) and December 2019 (Head of Marine HR, India). The VP promotion text appeared as an activity item on another TORM employee's profile result (Gireek Chatrath) and was attributed to him by a second result.",
   "sea_rank": null,
   "career_history": [
+   {
+    "company": "TORM",
+    "title": "Head of Marine HR, India (later Vice President)",
+    "start_year": 2019,
+    "end_year": null,
+    "note": "From December 2019."
+   },
+   {
+    "company": "TORM",
+    "title": "Vessel Group Manager",
+    "start_year": 2015,
+    "end_year": 2019,
+    "note": "Mumbai; team of Vessel Managers; about 40 product/chemical tankers."
+   },
    {
     "company": "TORM",
     "title": "Vice President, Head of Marine HR India",
@@ -20789,12 +23404,17 @@
   "education": [],
   "certifications": [],
   "india_connection": {
-   "status": "likely",
-   "evidence": "Third-party directory lists him as 'Vice President, Head of Marine HR India at TORM'; India-focused title, but office location not explicitly shown."
+   "status": "confirmed",
+   "evidence": "Snippet says he headed a team of Vessel Managers in Mumbai (2015-2019) and now holds the role 'Head of Marine HR, India'. Current office city is not stated."
   },
-  "profile_summary": "Listed by a third-party people directory as Vice President, Head of Marine HR India at TORM, having earlier been Vessel Group Manager and Technical Superintendent at TORM.",
-  "linkedin_url": null,
+  "profile_summary": "Head of Marine HR, India at TORM since December 2019 and since promoted to Vice President; from 2015 to 2019 he was Vessel Group Manager heading a team of Vessel Managers in Mumbai for about 40 product/chemical tankers. Undated. Search-result snippet of a public LinkedIn profile; the page itself was not opened.",
+  "linkedin_url": "https://www.linkedin.com/in/abhiram-nagarkar-4422898/",
   "sources": [
+   {
+    "url": "https://www.linkedin.com/in/abhiram-nagarkar-4422898/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   },
    {
     "url": "https://rocketreach.co/abhiram-nagarkar-email_7889907",
     "type": "other",
@@ -20910,6 +23530,47 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Dean Menezes",
+  "current_company": "TORM",
+  "current_title": "SQE Superintendent",
+  "department": "Marine/HSEQ",
+  "seniority": "Superintendent",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Search result lists him as SQE Superintendent at TORM A/S, Mumbai."
+  },
+  "profile_summary": "SQE (safety, quality, environment) Superintendent at TORM A/S, listed in Mumbai. Title and location only; undated. Search-result snippet of a public LinkedIn profile; the page itself was not opened.",
+  "linkedin_url": "https://www.linkedin.com/in/dean-menezes-98419991/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/dean-menezes-98419991/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "dean-menezes-3eddd046",
+  "role_family": "HSEQ / DPA",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Deepesh Merchant",
   "current_company": "TORM",
   "current_title": "Vessel Manager",
@@ -20917,14 +23578,32 @@
   "seniority": "Superintendent",
   "office_city": "Mumbai",
   "office_country": "India",
-  "vessel_types": [],
-  "responsibility": "Vessel Manager at TORM; profile headline also describes him as Marine Technical Superintendent / Vessel Performance Manager. Fleet size not stated.",
-  "total_experience_years": null,
+  "vessel_types": [
+   "Oil Tanker",
+   "Bulk Carrier",
+   "Offshore"
+  ],
+  "responsibility": "Responsible for the safe and efficient operation of assigned vessels; coordinates class surveys, PSC inspections and dry-dockings. Fleet size not stated. Vessel types listed are those he says he sailed on (oil tankers, a gas carrier, bulk carriers, an offshore vessel), not his shore fleet.",
+  "total_experience_years": 17,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": "No experience figures stated in the sources seen.",
+  "experience_note": "Snippet says '17+ years of experience in marine industry' (undated, so the figure may be higher now). Sea/shore split not stated. Gas-carrier type (LPG or LNG) not specified, so not coded.",
   "sea_rank": null,
   "career_history": [
+   {
+    "company": "TORM",
+    "title": "Vessel Manager",
+    "start_year": 2019,
+    "end_year": null,
+    "note": "Mumbai; from September 2019. Snippet also uses the title Technical Superintendent."
+   },
+   {
+    "company": "Transworld Group",
+    "title": null,
+    "start_year": 2017,
+    "end_year": 2019,
+    "note": "Title not shown in snippet."
+   },
    {
     "company": "TORM",
     "title": "Vessel Manager",
@@ -20937,9 +23616,9 @@
   "certifications": [],
   "india_connection": {
    "status": "confirmed",
-   "evidence": "Public LinkedIn search result: 'Deepesh Merchant - Vessel Manager - TORM', shown as based in Mumbai."
+   "evidence": "Snippet gives his location as Mumbai and his employer as TORM."
   },
-  "profile_summary": "Vessel Manager at TORM based in Mumbai per public LinkedIn search result; headline mentions Marine Technical Superintendent / Vessel Performance Manager.",
+  "profile_summary": "Vessel Manager at TORM in Mumbai since September 2019 per snippet; his headline reads 'Marine Technical Superintendent / Vessel Performance Manager' and the summary says he is 'presently working as Technical Superintendent' with 17+ years in the marine industry. Snippet is undated. Search-result snippet of a public LinkedIn profile; the page itself was not opened.",
   "linkedin_url": "https://www.linkedin.com/in/deepeshmerchant-99421b30/",
   "sources": [
    {
@@ -20951,6 +23630,57 @@
   "confidence": "low",
   "as_of": "2026-12-14",
   "id": "deepesh-merchant-5a6c857c",
+  "role_family": "Technical Superintendent / Vessel Manager",
+  "experience_band": "15-20",
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [
+   "Transworld Group"
+  ],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Gagandeep Singh",
+  "current_company": "TORM",
+  "current_title": "Vessel Manager",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Vessel Manager in TORM's Mumbai technical organisation; fleet and vessel types not stated.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "TORM",
+    "title": "Vessel Manager",
+    "start_year": 2019,
+    "end_year": null,
+    "note": "From December 2019."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Snippet shows employer 'TORM SHIPPING INDIA PRIVATE LIMITED' and location Mumbai."
+  },
+  "profile_summary": "Vessel Manager at TORM Shipping India Private Limited, Mumbai, since December 2019 per snippet (undated). Search-result snippet of a public LinkedIn profile; the page itself was not opened.",
+  "linkedin_url": "https://www.linkedin.com/in/gagandeep-singh-2062b7120/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/gagandeep-singh-2062b7120/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "gagandeep-singh-caef86e6",
   "role_family": "Technical Superintendent / Vessel Manager",
   "experience_band": null,
   "target_company": true,
@@ -21393,6 +24123,104 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Nikhil Vaze",
+  "current_company": "TORM",
+  "current_title": "Senior Crew Manager",
+  "department": "Crewing/Manning",
+  "seniority": "Manager",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Seafarer crewing for TORM from the Mumbai office; fleet size and ranks handled not stated.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "TORM",
+    "title": "Crew Manager / Senior Crew Manager",
+    "start_year": 2021,
+    "end_year": null,
+    "note": "From May 2021."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "A search result names him as Crewing Manager for TORM Mumbai."
+  },
+  "profile_summary": "Crew Manager at TORM since May 2021 per snippet; headline and a TORM video post call him Senior Crew Manager, and another result names him as Crewing Manager for TORM Mumbai. Undated. Search-result snippet of a public LinkedIn profile; the page itself was not opened.",
+  "linkedin_url": "https://www.linkedin.com/in/nikhil-vaze-901389b/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/nikhil-vaze-901389b/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "nikhil-vaze-ea5c2311",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Saurabh Verma",
+  "current_company": "TORM",
+  "current_title": "Marine Superintendent",
+  "department": "Marine/HSEQ",
+  "seniority": "Superintendent",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": 4,
+  "experience_note": "Snippet: 'around 4 years experience working ashore' as marine superintendent (undated). Sea service not stated.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "TORM",
+    "title": "Marine Superintendent",
+    "start_year": null,
+    "end_year": null,
+    "note": "Start year not shown."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Snippet gives location Mumbai and employer TORM."
+  },
+  "profile_summary": "Listed under TORM, Mumbai; the snippet says he has 'around 4 years experience working ashore in the role of marine Superintendent'. Undated. Search-result snippet of a public LinkedIn profile; the page itself was not opened.",
+  "linkedin_url": "https://www.linkedin.com/in/saurabh-verma-942831a7/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/saurabh-verma-942831a7/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "saurabh-verma-fdf55e28",
+  "role_family": "Marine Superintendent / Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Spyros Goumalatsos",
   "current_company": "TORM",
   "current_title": "Head of Vessel Management, Vice President",
@@ -21496,6 +24324,274 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Vinatha Shetty",
+  "current_company": "TORM",
+  "current_title": "Manager - Crew Travel",
+  "department": "Crewing/Manning",
+  "seniority": "Manager",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Crew travel for TORM seafarers; scope not stated.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "TORM",
+    "title": "Manager - Crew Travel",
+    "start_year": null,
+    "end_year": null,
+    "note": "Start of current title not shown."
+   },
+   {
+    "company": "TORM",
+    "title": "Assistant Crew Travel Manager",
+    "start_year": 2020,
+    "end_year": null,
+    "note": "From December 2020; end year not shown."
+   },
+   {
+    "company": "Maersk Tankers",
+    "title": null,
+    "start_year": null,
+    "end_year": null,
+    "note": "Marine payroll work; title and years not shown."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Snippet gives her as based in Mumbai at TORM."
+  },
+  "profile_summary": "Manager - Crew Travel at TORM, Mumbai; at TORM since December 2020 (first as Assistant Crew Travel Manager), earlier in marine payroll at Maersk Tankers. Undated. Search-result snippet of a public LinkedIn profile; the page itself was not opened.",
+  "linkedin_url": "https://www.linkedin.com/in/vinatha-shetty-02a95253/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/vinatha-shetty-02a95253/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "vinatha-shetty-ca400833",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [
+   "Maersk Tankers"
+  ],
+  "companies_in_bio": [
+   "Maersk"
+  ]
+ },
+ {
+  "full_name": "Yagnav Desai",
+  "current_company": "TORM",
+  "current_title": "Vessel Manager",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated. Headline says Master Mariner; rank served at sea not stated.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "TORM",
+    "title": "Vessel Manager",
+    "start_year": 2022,
+    "end_year": null,
+    "note": "Profile shows the TORM entry from October 2022."
+   },
+   {
+    "company": "Dampskibsselskabet NORDEN A/S",
+    "title": null,
+    "start_year": null,
+    "end_year": null,
+    "note": "Title and years not shown."
+   },
+   {
+    "company": "Anglo-Eastern",
+    "title": null,
+    "start_year": null,
+    "end_year": null,
+    "note": "Title and years not shown."
+   }
+  ],
+  "education": [],
+  "certifications": [
+   "Master Mariner (per profile headline)"
+  ],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Snippet states no office location, nationality or Indian qualification."
+  },
+  "profile_summary": "Headline 'Master Mariner - TORM'; a post in the snippet says he 'will be starting at TORM A/S as Vessel Manager' and the profile shows a TORM role from October 2022, after roles at Dampskibsselskabet NORDEN A/S and Anglo-Eastern. Office not stated; it is not clear from the snippet whether the role sits in technical or operations. Search-result snippet of a public LinkedIn profile; the page itself was not opened.",
+  "linkedin_url": "https://www.linkedin.com/in/yagnav-desai-3057ba39/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/yagnav-desai-3057ba39/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "yagnav-desai-3782bb98",
+  "role_family": "Technical Superintendent / Vessel Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [
+   "Anglo-Eastern",
+   "Dampskibsselskabet NORDEN A/S"
+  ],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Anand Satish",
+  "current_company": "V.Group (V.Ships)",
+  "current_title": "Fleet Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": "Chennai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Manages vessel operations for a V.Group fleet from Chennai; fleet size and vessel types not stated.",
+  "total_experience_years": 20,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Profile text says 'over 20 years' experience in vessel and project management (undated). Sea rank not stated.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "V.Group (V.Ships)",
+    "title": "Fleet Manager",
+    "start_year": 2023,
+    "end_year": null,
+    "note": "Chennai; from December 2023."
+   },
+   {
+    "company": "OSM Thome",
+    "title": "Senior Vessel Manager",
+    "start_year": 2016,
+    "end_year": 2023,
+    "note": "Singapore."
+   },
+   {
+    "company": "Hyundai Heavy Industries",
+    "title": null,
+    "start_year": null,
+    "end_year": null,
+    "note": "Title and years not shown."
+   },
+   {
+    "company": "Shell Shipping / Mitsui OSK Lines",
+    "title": "Marine Engineer",
+    "start_year": null,
+    "end_year": null,
+    "note": "Sea service; years not shown."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Snippet gives his V.Group Fleet Manager role as based in Chennai."
+  },
+  "profile_summary": "Fleet Manager at V.Group in Chennai since December 2023; previously Senior Vessel Manager at OSM Maritime Group, Singapore (2016-2023), earlier at Hyundai Heavy Industries and a marine engineer with Shell Shipping and Mitsui OSK Lines. Says he has over 20 years in vessel and project management. Undated. Search-result snippet of a public LinkedIn profile; the page itself was not opened.",
+  "linkedin_url": "https://www.linkedin.com/in/anand-satish-21492825/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/anand-satish-21492825/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "anand-satish-07e802a7",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": "20-30",
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [
+   "Hyundai Heavy Industries",
+   "OSM Thome",
+   "Shell Shipping / Mitsui OSK Lines"
+  ],
+  "companies_in_bio": [
+   "Mitsui O.S.K. Lines",
+   "Shell"
+  ]
+ },
+ {
+  "full_name": "Dimple Kambli",
+  "current_company": "V.Group (V.Ships)",
+  "current_title": "Crew Coordinator",
+  "department": "Crewing/Manning",
+  "seniority": "Executive/Officer",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Coordinates crew sign-ons and sign-offs, visas/passports and flag-state documentation.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "At V.Ships India since October 2023; earlier experience not shown.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "V.Group (V.Ships)",
+    "title": "Crew Coordinator",
+    "start_year": 2025,
+    "end_year": null,
+    "note": "Mumbai; from March 2025."
+   },
+   {
+    "company": "V.Group (V.Ships)",
+    "title": "Recruitment Assistant",
+    "start_year": 2023,
+    "end_year": 2025,
+    "note": "From October 2023."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Snippet gives location 'Mumbai, Maharashtra, India' for the V.Ships India role."
+  },
+  "profile_summary": "Crew Coordinator at V.Ships India, Mumbai, since March 2025 (snippet dated about mid-2025); joined in October 2023 as Recruitment Assistant. Handles crew sign-ons/sign-offs, travel documents and flag-state paperwork. Search-result snippet of a public LinkedIn profile; the page itself was not opened.",
+  "linkedin_url": "https://www.linkedin.com/in/dimple-kambli-397043238/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/dimple-kambli-397043238/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14",
+  "id": "dimple-kambli-2158cc15",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Elangovan Rousseau",
   "current_company": "V.Group (V.Ships)",
   "current_title": "Fleet Superintendent",
@@ -21508,9 +24604,16 @@
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": "No experience figures shown in snippet. Detail attributed by exact match of title/employer string in the search summary.",
-  "sea_rank": null,
+  "experience_note": "At V.Ships Ship Management India since April 2012 per snippet; total years not stated.",
+  "sea_rank": "Chief Engineer",
   "career_history": [
+   {
+    "company": "V.Group (V.Ships)",
+    "title": "Fleet Superintendent / Fleet Performance Manager",
+    "start_year": 2012,
+    "end_year": null,
+    "note": "From April 2012."
+   },
    {
     "company": "V.Group (V.Ships)",
     "title": "Fleet Performance Manager",
@@ -21523,9 +24626,9 @@
   "certifications": [],
   "india_connection": {
    "status": "confirmed",
-   "evidence": "Snippet shows employer 'V.Ships Ship Management India Pvt Ltd.' and a profile location in India."
+   "evidence": "Result title gives employer V.Ships Ship Management India Pvt Ltd; summary says the role is based in India."
   },
-  "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Fleet Superintendent at V.Ships Ship Management India Pvt Ltd.'; profile location India; the same profile also lists a Fleet Performance Manager role at the company.",
+  "profile_summary": "Fleet Superintendent at V.Ships Ship Management India Pvt Ltd; the search summary describes the profile as a Fleet Superintendent / Fleet Performance Manager role based in India, held since April 2012, by a former chief engineer. The summary did not repeat his name; it is matched to him by the unique job title in the result. Undated. Search-result snippet of a public LinkedIn profile; the page itself was not opened.",
   "linkedin_url": "https://www.linkedin.com/in/elangovan-rousseau-710a169/",
   "sources": [
    {
@@ -21639,21 +24742,38 @@
   "seniority": "Superintendent",
   "office_city": null,
   "office_country": "Cyprus",
-  "vessel_types": [],
-  "responsibility": "Technical superintendent on V.Ships' gas fleet (LNG/LPG split not stated).",
+  "vessel_types": [
+   "LNG Carrier"
+  ],
+  "responsibility": "Technical superintendent in V.Ships' gas fleet. LNG coded from his stated Q-Max LNG service with Shell; the gas types in his current fleet are not specified.",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": "No experience figures shown in snippet.",
-  "sea_rank": null,
-  "career_history": [],
+  "experience_note": "No experience figures stated.",
+  "sea_rank": "Chief Engineer",
+  "career_history": [
+   {
+    "company": "V.Group (V.Ships)",
+    "title": "Technical Superintendent, Gas Fleet",
+    "start_year": null,
+    "end_year": null,
+    "note": "Cyprus."
+   },
+   {
+    "company": "Shell",
+    "title": "Chief Engineer",
+    "start_year": null,
+    "end_year": null,
+    "note": "Qatargas project, delivery of Q-Max LNG carriers; years not shown."
+   }
+  ],
   "education": [],
   "certifications": [],
   "india_connection": {
    "status": "unverified",
-   "evidence": null
+   "evidence": "Snippet states no nationality, India office or Indian qualification."
   },
-  "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Technical Superintendent, Gas Fleet at V.Ships'; snippet text says 'Now as Tech Superintendent, V.ships, Cyprus'.",
+  "profile_summary": "Technical Superintendent, Gas Fleet at V.Ships, working from Cyprus; earlier sailed as Chief Engineer with Shell on the Qatargas Q-Max LNG carrier delivery project. Undated. Search-result snippet of a public LinkedIn profile; the page itself was not opened.",
   "linkedin_url": "https://www.linkedin.com/in/nitinrastogi/",
   "sources": [
    {
@@ -21669,7 +24789,9 @@
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
-  "previous_companies": [],
+  "previous_companies": [
+   "Shell"
+  ],
   "companies_in_bio": []
  },
  {
@@ -21722,11 +24844,11 @@
   "office_city": "Mumbai",
   "office_country": "India",
   "vessel_types": [],
-  "responsibility": null,
+  "responsibility": "Crew management for V.Ships India; listed skills point to cruise-line crewing.",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": "Snippet dates the Assistant Crew Manager role from 2007 to present; total experience not stated, so year fields left null.",
+  "experience_note": "Snippet shows V.Ships India tenure from around 2007 to present; no total figure stated, so none entered.",
   "sea_rank": null,
   "career_history": [
    {
@@ -21734,16 +24856,16 @@
     "title": "Assistant Crew Manager",
     "start_year": 2007,
     "end_year": null,
-    "note": "Dates as shown in search snippet."
+    "note": "Start 'around 2007' per snippet."
    }
   ],
   "education": [],
   "certifications": [],
   "india_connection": {
    "status": "confirmed",
-   "evidence": "Snippet: Assistant Crew Manager at V.Ships India Pvt. Ltd. in Mumbai."
+   "evidence": "Employer shown as V.Ships India Pvt. Ltd; the search summary lists her among Mumbai-based V.Ships India crewing staff."
   },
-  "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Assistant Crew Manager - V.Ships India PVT. Ltd'; snippet places the role in Mumbai, dated 2007 to present.",
+  "profile_summary": "Assistant Crew Manager at V.Ships India, with the company from around 2007; skills listed include managing and hiring crews, crew scheduling, MIS and cruise lines. Undated. Search-result snippet of a public LinkedIn profile; the page itself was not opened.",
   "linkedin_url": "https://in.linkedin.com/in/priya-fernandes-712347166",
   "sources": [
    {
@@ -21916,16 +25038,38 @@
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": "No experience figures shown. Employment vs. consultancy relationship with V.Ships not clear from snippet.",
+  "experience_note": "No experience figures stated.",
   "sea_rank": null,
-  "career_history": [],
+  "career_history": [
+   {
+    "company": "V.Group (V.Ships)",
+    "title": "Marine Consultant",
+    "start_year": null,
+    "end_year": null,
+    "note": "Start year not shown."
+   },
+   {
+    "company": "V.Group (V.Ships)",
+    "title": "HSEQ Superintendent, Alternate DPA/CSO",
+    "start_year": 2020,
+    "end_year": 2022,
+    "note": "Singapore; August 2020 - April 2022."
+   },
+   {
+    "company": "Lita Ocean",
+    "title": "Marine QHSE Superintendent",
+    "start_year": null,
+    "end_year": null,
+    "note": "Years not shown."
+   }
+  ],
   "education": [],
   "certifications": [],
   "india_connection": {
    "status": "unverified",
-   "evidence": null
+   "evidence": "Snippet states no nationality or Indian qualification; the only location shown is Singapore, for the earlier V.Group role."
   },
-  "profile_summary": "Seen only as a public search-result snippet (page not opened; no login used). Headline reads 'Marine Consultant @V.ships'; no location or further detail shown.",
+  "profile_summary": "Marine Consultant at V.Ships / V.Group; earlier HSEQ Superintendent and alternate DPA/CSO at V.Group in Singapore (August 2020 - April 2022), and before that Marine QHSE Superintendent at Lita Ocean. Current office not stated. Undated. Search-result snippet of a public LinkedIn profile; the page itself was not opened.",
   "linkedin_url": "https://www.linkedin.com/in/suresh-ram-ramakrishnan-609b3b7b/",
   "sources": [
    {
@@ -21941,7 +25085,9 @@
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
-  "previous_companies": [],
+  "previous_companies": [
+   "Lita Ocean"
+  ],
   "companies_in_bio": []
  },
  {

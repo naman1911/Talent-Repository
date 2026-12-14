@@ -236,6 +236,45 @@ def bsm_management(html: str, url: str) -> list[Card]:
     return cards
 
 
+def bsm_contacts(html: str, url: str) -> list[Card]:
+    """BSM "Contact us": the named head of each India office and crew service centre.
+
+    Offices elsewhere are left out (their managing directors are on the management
+    page). The training foundation's faculty page lists no location.
+    """
+    from bs4 import BeautifulSoup
+
+    soup = BeautifulSoup(html, "html.parser")
+    cards = []
+    for wrapper in soup.select(".contact-person-wrapper"):
+        name, title = wrapper.select_one(".contact-name"), wrapper.select_one(".member-position")
+        office = wrapper.find_parent(class_="contact-details-wrapper")
+        if not name or not title or not office:
+            continue
+        office_text = office.get_text("\n", strip=True)
+        if not re.search(r"\bIndia\b", office_text):
+            continue
+        name_text = name.get_text(" ", strip=True).split(",")[0].strip()
+        title_text = re.sub(r"\s+", " ", title.get_text(" ", strip=True))
+        heading = re.match(r"[^\n]*\(([^)]+)\)", office_text)
+        in_title = re.search(r"\(India-([^)]+)\)", title_text)
+        city = (in_title.group(1) if in_title else heading.group(1) if heading else None)
+        if city in (None, "India"):
+            city = "Mumbai" if "Mumbai" in office_text else None
+        if not in_title and heading and "(" not in title_text:
+            title_text = f"{title_text}, {office_text.splitlines()[0].replace('BSM ', '')}"
+        cards.append(Card(name=name_text, title=title_text, bio="", office_city=city, office_country="India",
+                          url=url, section="contacts"))
+    if "training-foundation" in url:
+        for wrapper in soup.select(".team-member-wrapper"):
+            name, title = wrapper.select_one(".team-member-name"), wrapper.select_one(".team-member-position")
+            if name and title and "visiting" not in title.get_text().lower():
+                cards.append(Card(name=re.sub(r"^Captain\b", "Capt.", name.get_text(" ", strip=True)),
+                                  title=f"{title.get_text(' ', strip=True)}, BSM Training Foundation", bio="",
+                                  office_city=None, office_country=None, url=url, section="training"))
+    return cards
+
+
 def esm_about(html: str, url: str) -> list[Card]:
     """ESM "About us" department pages: a card per person with name, bold title and bio."""
     from bs4 import BeautifulSoup
@@ -626,6 +665,12 @@ SITES = {
         "company": "Bernhard Schulte Shipmanagement",
         "extract": bsm_management,
         "urls": ["https://www.bs-shipmanagement.com/about-us/management/"],
+    },
+    "bsm_contacts": {
+        "company": "Bernhard Schulte Shipmanagement",
+        "extract": bsm_contacts,
+        "urls": ["https://www.bs-shipmanagement.com/contact-us/",
+                 "https://www.bs-shipmanagement.com/training-foundation/our-faculty/"],
     },
     "anglo_eastern": {
         "company": "Anglo-Eastern",

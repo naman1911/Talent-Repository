@@ -1,0 +1,682 @@
+[
+ {
+  "full_name": "Abin Joseph",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Manager, Technical Team",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Manager in the Technical Team with responsibility for several vessels (as described in the company article).",
+  "total_experience_years": null,
+  "sea_experience_years": 13,
+  "shore_experience_years": null,
+  "experience_note": "Company article (23 Oct 2025) says he spent thirteen years at sea before moving ashore; year of coming ashore not stated, so shore/total years left blank.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Fleet Management Limited",
+    "title": "Manager, Technical Team",
+    "start_year": null,
+    "end_year": null,
+    "note": "Moved ashore after 13 years at sea (company article, October 2025)"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "The company article does not state office city, nationality, institute or CoC."
+  },
+  "profile_summary": "Profiled in Fleet Management's own article on moving from ship to shore (23 October 2025) as “now a Manager in the Technical Team”, who spent thirteen years at sea before choosing a shore-based career and now has responsibility for several vessels. Office not stated.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/insights/ship-to-shore-navigating-new-horizons",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Jasvinder Keer",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Vessel Manager, Technical Team",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Vessel Manager in the Technical Team, managing multiple vessels (as described in the company article).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Company article: “over a decade at sea as a Chief Engineer”; no exact figures.",
+  "sea_rank": "Chief Engineer",
+  "career_history": [
+   {
+    "company": "Fleet Management Limited",
+    "title": "Vessel Manager, Technical Team",
+    "start_year": null,
+    "end_year": null,
+    "note": "Joined the Technical Team ashore after sailing as Chief Engineer (company article, October 2025)"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "The company article does not state office city, nationality, institute or CoC; he is quoted on adapting to international cultures and ways of working."
+  },
+  "profile_summary": "Profiled in Fleet Management's own article on moving from ship to shore (23 October 2025): “With over a decade at sea as a Chief Engineer, Mr. Jasvinder Keer joined Fleet’s Technical Team as a Vessel Manager”, managing multiple vessels. Office not stated.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/insights/ship-to-shore-navigating-new-horizons",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Divya Nair",
+  "current_company": "Fleet Management Limited",
+  "current_title": "In-house Clinical Psychologist",
+  "department": "Other",
+  "seniority": "Unknown",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Runs seafarer wellbeing, stress and burnout sessions at Fleet's crew seminars, working with the Fleet Care team.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Fleet news items place her sessions at the ratings seminar in Valsad (May 2026) and the officers' seminar in Chandigarh, both in India; her base office is not stated."
+  },
+  "profile_summary": "Named by Fleet Management as its in-house clinical psychologist: led a wellbeing session with the Head of Fleet Care at the Valsad ratings seminar (company news, 20 May 2026) and a session on stress and burnout at the North India seminars (company article, 30 September 2026). Office not stated.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/news/ratings-seminar-in-valsad-practical-learning-to-support-safe-operations",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/insights/world-maritime-day-policy-to-practice-in-action-across-north-india",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Vijay Sharma",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Senior Technical Superintendent",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": "Hong Kong",
+  "office_country": "Hong Kong",
+  "vessel_types": [],
+  "responsibility": "Senior Technical Superintendent (vessel types and fleet not shown in the snippet).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures shown.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Fleet Management Limited",
+    "title": "Senior Technical Superintendent",
+    "start_year": 2022,
+    "end_year": null,
+    "note": "Snippet: Jun 2022 - Present, Hong Kong SAR"
+   },
+   {
+    "company": "Fleet Management Limited",
+    "title": "Technical Superintendent",
+    "start_year": null,
+    "end_year": 2022,
+    "note": "Earlier title shown in the snippet; dates not shown"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Snippet shows Hong Kong SAR as the role location; no nationality, institute or CoC shown."
+  },
+  "profile_summary": "Snippet shows Senior Technical Superintendent at Fleet Management Limited since June 2022 in Hong Kong SAR, earlier Technical Superintendent at the same company (snippet appears to date from about August 2025). From a public LinkedIn search-result snippet only; the profile page was not opened.",
+  "linkedin_url": "https://www.linkedin.com/in/vijay-sharma-6790682b/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/vijay-sharma-6790682b/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Suvro Saha",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Technical Superintendent",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": "Hong Kong",
+  "office_country": "Hong Kong",
+  "vessel_types": [],
+  "responsibility": "Technical Superintendent (vessel types and fleet not shown in the snippet).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures shown.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Fleet Management Limited",
+    "title": "Technical Superintendent",
+    "start_year": null,
+    "end_year": null,
+    "note": "Location shown as Hong Kong SAR"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Snippet shows a Hong Kong SAR location; no nationality, institute or CoC shown."
+  },
+  "profile_summary": "Search-result title reads 'Technical Superintendent - Fleet Management Limited', with a Hong Kong SAR location. Undated. From a public LinkedIn search-result snippet only; the profile page was not opened.",
+  "linkedin_url": "https://www.linkedin.com/in/suvro-saha-1a941454/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/suvro-saha-1a941454/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Viresh Kumar",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Technical Superintendent",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": "Hong Kong",
+  "office_country": "Hong Kong",
+  "vessel_types": [],
+  "responsibility": "Technical Superintendent (vessel types and fleet not shown in the snippet).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures shown.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Fleet Management Limited",
+    "title": "Technical Superintendent",
+    "start_year": null,
+    "end_year": null,
+    "note": "Location shown as Hong Kong SAR"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Snippet shows a Hong Kong SAR location; no nationality, institute or CoC shown."
+  },
+  "profile_summary": "Search-result title reads 'Technical Superintendent - Fleet Management Limited', with a Hong Kong SAR location. Undated. From a public LinkedIn search-result snippet only; the profile page was not opened.",
+  "linkedin_url": "https://www.linkedin.com/in/viresh-kumar-96658032/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/viresh-kumar-96658032/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Vichitra Kumar",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Senior Manager (Marine Operations - LNGC)",
+  "department": "Marine/HSEQ",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [
+   "LNG Carrier",
+   "Chemical Tanker",
+   "Oil Tanker"
+  ],
+  "responsibility": "Marine operations for LNG carriers, earlier chemical and oil tankers, including SIRE and PSC preparation and audits.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Snippet shows Marine Superintendent at Fleet from 2014, i.e. about 12 shore years to 2026 if continuous; not entered as a figure because later dates were not shown.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Fleet Management Limited",
+    "title": "Senior Manager (Marine Operations - LNGC)",
+    "start_year": null,
+    "end_year": null,
+    "note": "Current title in search-result headline"
+   },
+   {
+    "company": "Fleet Management Limited",
+    "title": "Marine Manager",
+    "start_year": 2016,
+    "end_year": null,
+    "note": "After the Marine Superintendent role; end date not shown"
+   },
+   {
+    "company": "Fleet Management Limited",
+    "title": "Marine Superintendent",
+    "start_year": 2014,
+    "end_year": 2016,
+    "note": null
+   }
+  ],
+  "education": [
+   "Delhi University (course not shown in the snippet)"
+  ],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "Search extract of the profile lists a Delhi University education; office location not shown."
+  },
+  "profile_summary": "Search-result headline reads 'Senior Manager (Marine Operations - LNGC) - Fleet Management Limited'; the extract shows a progression at Fleet from Marine Superintendent (2014-2016) to Marine Manager and Senior Manager, earlier seagoing service with other operators, and a Delhi University education. The career details were matched to this profile by its position in the result list. An older FMTI page names a Capt. Vichitra Kumar as Principal; not confirmed to be the same person. From a public LinkedIn search-result snippet only; the profile page was not opened.",
+  "linkedin_url": "https://www.linkedin.com/in/vichitra-kumar-87397950/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/vichitra-kumar-87397950/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Sanjay Kumar",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Senior Manager (QMS), DPA/CSO",
+  "department": "Marine/HSEQ",
+  "seniority": "Manager",
+  "office_city": "Navi Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Senior manager in the quality and safety (QMS) function, acting as Designated Person Ashore and Company Security Officer.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures shown.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "Search extract of the profile places the DPA/CSO role in Navi Mumbai; shown only in a LinkedIn snippet."
+  },
+  "profile_summary": "Search-result headline reads 'Senior Manager (QMS) DPA/CSO - Fleet Management Limited'; the extract places the role in Navi Mumbai. Undated. A common name, so check against the profile URL before merging with anyone else. From a public LinkedIn search-result snippet only; the profile page was not opened.",
+  "linkedin_url": "https://www.linkedin.com/in/sanjay-kumar-8065ab74/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/sanjay-kumar-8065ab74/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Jagjit Kaur Mann",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Personnel Executive",
+  "department": "Crewing/Manning",
+  "seniority": "Executive/Officer",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Personnel executive in fleet personnel (crewing); scope not shown.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures shown.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "Search extract describes a Personnel Executive at Fleet Management Limited based in Mumbai; shown only in a LinkedIn snippet."
+  },
+  "profile_summary": "Search-result headline reads 'Personel Executive - Fleet Management Limited' (spelling as shown), with a Mumbai base. Undated. From a public LinkedIn search-result snippet only; the profile page was not opened.",
+  "linkedin_url": "https://www.linkedin.com/in/jagjit-kaur-mann-93407070/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/jagjit-kaur-mann-93407070/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Shivram Shetty",
+  "current_company": "Elegant Marine Services",
+  "current_title": "FPD (Fleet Personnel Department)",
+  "department": "Crewing/Manning",
+  "seniority": "Unknown",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Works in the Fleet Personnel Department of Elegant Marine Services, the India crewing agent of Fleet Management Limited; grade not shown.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures shown.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "Search-result headline reads 'FPD - ELEGANT MARINE SERVICES PVT LTD, MUMBAI, INDIA'; shown only in a LinkedIn snippet."
+  },
+  "profile_summary": "Search-result headline reads 'FPD - ELEGANT MARINE SERVICES PVT LTD, MUMBAI, INDIA'. Exact job title and dates not shown. From a public LinkedIn search-result snippet only; the profile page was not opened.",
+  "linkedin_url": "https://www.linkedin.com/in/shivram-shetty-3609b434/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/shivram-shetty-3609b434/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Adarsh Deshmukh",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Deputy General Manager",
+  "department": "Other",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Deputy General Manager at Fleet Management Limited; department not shown (the profile surfaced in searches for fleet personnel and vessel management roles in India).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures shown.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Profile surfaced on LinkedIn's India subdomain in searches for Mumbai roles; no office, nationality, institute or CoC shown."
+  },
+  "profile_summary": "Search-result headline reads 'DGM FML' and the extract describes a Deputy General Manager at Fleet Management Limited. Department, office and dates not shown. From a public LinkedIn search-result snippet only; the profile page was not opened.",
+  "linkedin_url": "https://in.linkedin.com/in/adarsh-deshmukh-48b35948",
+  "sources": [
+   {
+    "url": "https://in.linkedin.com/in/adarsh-deshmukh-48b35948",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Utpal Kant",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Environment & Energy Superintendent",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Environment and energy superintendent role; scope not shown.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures shown.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Fleet Management Limited",
+    "title": "Environment & Energy Superintendent",
+    "start_year": null,
+    "end_year": null,
+    "note": "Extract describes a move from ship to shore roles"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No office, nationality, institute or CoC shown in the snippet."
+  },
+  "profile_summary": "Search extract describes an Environment & Energy Superintendent at Fleet Management Limited who moved from ship to shore roles; the title was matched to this profile by its position in the result list and should be confirmed. Undated. From a public LinkedIn search-result snippet only; the profile page was not opened.",
+  "linkedin_url": "https://www.linkedin.com/in/utpal-kant-3b906129/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/utpal-kant-3b906129/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Mahipal Singh Chauhan",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Marine Superintendent",
+  "department": "Marine/HSEQ",
+  "seniority": "Superintendent",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Marine Superintendent; scope not shown.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures shown.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No office, nationality, institute or CoC shown in the snippet."
+  },
+  "profile_summary": "Search-result headline shows Fleet Management Limited as employer and the extract lists a Marine Superintendent role there with no further detail; the title was matched to this profile by its position in the result list and should be confirmed. Undated. From a public LinkedIn search-result snippet only; the profile page was not opened.",
+  "linkedin_url": "https://www.linkedin.com/in/mahipal-singh-chauhan-049803160/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/mahipal-singh-chauhan-049803160/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Aga Nagarajan",
+  "current_company": "Nura Shipco Management",
+  "current_title": "Head of Nura Shipco Management (exact title not given in the extract)",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": "Leads Nura Shipco Management, a Singapore ship manager set up in January 2026 with Nura International Shipping as partner; it holds its own Document of Compliance and reportedly manages four owned ships with five or six more planned.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Press says he spent nearly three decades at Fleet Management; no start year given, so no figure entered.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Nura Shipco Management",
+    "title": "Head (exact title not given)",
+    "start_year": 2026,
+    "end_year": null,
+    "note": "Company set up January 2026"
+   },
+   {
+    "company": "Fleet Management Limited",
+    "title": "Executive Director (among other roles)",
+    "start_year": null,
+    "end_year": null,
+    "note": "Nearly three decades at Fleet Management per Splash247; dates not stated"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Press extracts state a Singapore operation and a long Fleet Management career; no nationality, institute or CoC stated."
+  },
+  "profile_summary": "As of about May 2026, Splash247 reports that former Fleet Management executive director Aga Nagarajan launched Nura Shipco Management in Singapore after nearly three decades at Fleet. Read via search-engine extracts of the articles; the pages were not opened.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://splash247.com/fleet-management-stalwart-unveils-new-singapore-operation/",
+    "type": "press",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://splash247.com/nura-shipco-not-the-retiring-type-of-manager",
+    "type": "press",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Kannan Soundarajan",
+  "current_company": "Nura Shipco Management",
+  "current_title": "Chief Operating Officer",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Chief Operating Officer of Nura Shipco Management, a Singapore-based ship manager launched in 2026; his own base is not stated.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "No experience figures stated.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Nura Shipco Management",
+    "title": "Chief Operating Officer",
+    "start_year": 2026,
+    "end_year": null,
+    "note": "Joined after leaving Fleet Management"
+   },
+   {
+    "company": "Fleet Management Limited",
+    "title": "Executive Director",
+    "start_year": null,
+    "end_year": 2026,
+    "note": "Splash247: recently stepped down as executive director at Fleet Management"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Press extracts do not state nationality, institute, CoC or his office location."
+  },
+  "profile_summary": "As of about May 2026, Splash247 reports that Kannan Soundararajan (spelling in the press) recently stepped down as an executive director at Fleet Management and joined Nura Shipco Management as chief operating officer. This is the person held as Executive Director, Technical at Fleet Management Limited. Read via a search-engine extract; the page was not opened.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://splash247.com/fleet-management-stalwart-unveils-new-singapore-operation/",
+    "type": "press",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Capt. Viraf Chichgar",
+  "current_company": "Fleet Management Limited",
+  "current_title": "General Manager, Fleet Management Training Institute",
+  "department": "HR/Training",
+  "seniority": "Head/GM",
+  "office_city": "Navi Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "General Manager and Dean (head of institute) of Fleet Management Training Institute; also listed as head of the nautical department.",
+  "total_experience_years": null,
+  "sea_experience_years": 26,
+  "shore_experience_years": 14,
+  "experience_note": "FMTI profile: 26-year seafaring career; joined FMTI in 2012 (2026-2012 = 14 shore years, derived). Total not entered because any gap between the two is not stated.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Fleet Management Training Institute",
+    "title": "General Manager and Dean",
+    "start_year": 2012,
+    "end_year": null,
+    "note": "Joined FMTI in 2012 and rose to Dean / Head of Institute"
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "FMTI team page lists him as General Manager and Dean; FMTI's campus is in Nerul, Navi Mumbai, India."
+  },
+  "profile_summary": "General Manager and Dean of Fleet Management Training Institute, Navi Mumbai. His institute profile says he joined FMTI in 2012 after a 26-year seafaring career. Taken from a search-engine extract of an institute staff page that is no longer on the site, so it may be out of date.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://training.fleetship.com/about/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://training.fleetship.com/about/capt-viraf-chichgar/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-14"
+ }
+]
