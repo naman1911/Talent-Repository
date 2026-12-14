@@ -4799,7 +4799,7 @@
   "previous_companies": []
  },
  {
-  "full_name": "Abhishek Singh",
+  "full_name": "Capt. Abhishek Singh",
   "current_company": "Executive Ship Management",
   "current_title": "HSEQA Superintendent",
   "department": "Marine/HSEQ",
@@ -4812,7 +4812,7 @@
   "sea_experience_years": null,
   "shore_experience_years": null,
   "experience_note": "Title as of April 2024.",
-  "sea_rank": null,
+  "sea_rank": "Master",
   "career_history": [],
   "education": [],
   "certifications": [],
@@ -4820,7 +4820,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Listed as HSEQA Superintendent in the April 2024 ESM newsletter. Not re-confirmed for 2026. Record built from search-result extracts of the source (the page itself could not be opened directly).",
+  "profile_summary": "Named with the title “HSEQA Superintendent” in the company’s own publication of Apr 2024. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -4900,7 +4900,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Technical Support Manager” in the company newsletter of Jun 2026. The title is as printed in that issue and may have changed since.",
+  "profile_summary": "Named with the title “Technical Support Manager” in the company’s own publication of Jun 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -4980,7 +4980,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Technical Manager” in the company newsletter of Jun 2025. The title is as printed in that issue and may have changed since.",
+  "profile_summary": "Named with the title “Technical Manager” in the company’s own publication of Jun 2025. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -5101,7 +5101,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Senior Manager” in the company newsletter of Jun 2026. The title is as printed in that issue and may have changed since.",
+  "profile_summary": "Named with the title “Senior Manager” in the company’s own publication of Jun 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -5283,6 +5283,11 @@
     "url": "https://www.executiveship.com/aboutus_HSEQA.html",
     "type": "company_website",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/jul24.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
    }
   ],
   "confidence": "high",
@@ -5366,7 +5371,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Associate Manager, Crewing” in the company newsletter of Apr 2026. The title is as printed in that issue and may have changed since.",
+  "profile_summary": "Named with the title “Associate Manager, Crewing” in the company’s own publication of Apr 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -5406,7 +5411,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Vice-Principal, SIMS Mumbai” in the company newsletter of Mar 2025. The title is as printed in that issue and may have changed since.",
+  "profile_summary": "Named with the title “Vice-Principal, SIMS Mumbai” in the company’s own publication of Mar 2025. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -5521,7 +5526,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “HSEQA Superintendent” in the company newsletter of Jun 2026. The title is as printed in that issue and may have changed since.",
+  "profile_summary": "Named with the title “HSEQA Superintendent” in the company’s own publication of Jun 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -5598,6 +5603,46 @@
   "previous_companies": []
  },
  {
+  "full_name": "Eileen Ng Siew Ling",
+  "current_company": "Executive Ship Management",
+  "current_title": "Manager, Accounts",
+  "department": "Finance/Accounts",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Manager, Accounts” in the company’s own publication of Sep 2024. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/sep24.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "eileen-ng-siew-ling-0450b2a5",
+  "role_family": "Finance / Accounts",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
   "full_name": "Capt. Ganesh Poojari",
   "current_company": "Executive Ship Management",
   "current_title": "Assistant Dean, SIMS",
@@ -5619,7 +5664,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Assistant Dean, SIMS” in the company newsletter of Nov 2025. The title is as printed in that issue and may have changed since.",
+  "profile_summary": "Named with the title “Assistant Dean, SIMS” in the company’s own publication of Nov 2025. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -5710,7 +5755,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Fleet Manager” in the company newsletter of Mar 2025. The title is as printed in that issue and may have changed since.",
+  "profile_summary": "Named with the title “Fleet Manager” in the company’s own publication of Mar 2025. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -5750,7 +5795,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Assistant Fleet Manager” in the company newsletter of Jul 2025. The title is as printed in that issue and may have changed since.",
+  "profile_summary": "Named with the title “Assistant Fleet Manager” in the company’s own publication of Jul 2025. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -5790,7 +5835,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Wellness Officer” in the company newsletter of Jun 2026. The title is as printed in that issue and may have changed since.",
+  "profile_summary": "Named with the title “Wellness Officer” in the company’s own publication of Jun 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -5870,7 +5915,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Deputy Technical Superintendent” in the company newsletter of Jun 2025. The title is as printed in that issue and may have changed since.",
+  "profile_summary": "Named with the title “Deputy Technical Superintendent” in the company’s own publication of Jun 2025. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -5883,6 +5928,46 @@
   "as_of": "2026-12-14",
   "id": "harpal-singh-9f6d711d",
   "role_family": "Technical Superintendent / Vessel Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "James Tan",
+  "current_company": "Executive Ship Management",
+  "current_title": "Manager, E-Learning",
+  "department": "HR/Training",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Manager, E-Learning” in the company’s own publication of Feb 2024. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/feb24.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "james-tan-935bccdc",
+  "role_family": "Training",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -6010,7 +6095,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Finance Head” in the company newsletter of Mar 2025. The title is as printed in that issue and may have changed since.",
+  "profile_summary": "Named with the title “Finance Head” in the company’s own publication of Mar 2025. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -6050,7 +6135,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Senior Technical Superintendent” in the company newsletter of Dec 2025. The title is as printed in that issue and may have changed since.",
+  "profile_summary": "Named with the title “Senior Technical Superintendent” in the company’s own publication of Dec 2025. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -6155,7 +6240,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Assistant Manager, HSEQA” in the company newsletter of Jun 2025. The title is as printed in that issue and may have changed since.",
+  "profile_summary": "Named with the title “Assistant Manager, HSEQA” in the company’s own publication of Jun 2025. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -6195,7 +6280,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Principal, SIMS Mumbai” in the company newsletter of Dec 2026. The title is as printed in that issue and may have changed since.",
+  "profile_summary": "Named with the title “Principal, SIMS Mumbai” in the company’s own publication of Dec 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -6235,7 +6320,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Assistant General Manager, Nautical” in the company newsletter of Dec 2026. The title is as printed in that issue and may have changed since.",
+  "profile_summary": "Named with the title “Assistant General Manager, Nautical” in the company’s own publication of Dec 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -6248,6 +6333,86 @@
   "as_of": "2026-12-14",
   "id": "manish-jain-ecf692e2",
   "role_family": "Marine Superintendent / Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Capt. Manish Nayyar",
+  "current_company": "Executive Ship Management",
+  "current_title": "Senior HSEQA Superintendent",
+  "department": "Marine/HSEQ",
+  "seniority": "Superintendent",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Senior HSEQA Superintendent” in the company’s own publication of Nov 2024. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/nov24.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "manish-nayyar-c7a9632c",
+  "role_family": "HSEQ / DPA",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Capt. Mayank Tyagi",
+  "current_company": "Executive Ship Management",
+  "current_title": "Deputy Superintendent, Fleet Personnel",
+  "department": "Crewing/Manning",
+  "seniority": "Superintendent",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Deputy Superintendent, Fleet Personnel” in the company’s own publication of Feb 2024. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/feb24.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "mayank-tyagi-211ccbb2",
+  "role_family": "Crewing / Marine HR",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -6275,7 +6440,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Nautical Faculty” in the company newsletter of Jul 2026. The title is as printed in that issue and may have changed since.",
+  "profile_summary": "Named with the title “Nautical Faculty” in the company’s own publication of Jul 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -6315,7 +6480,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Senior Marine Superintendent” in the company newsletter of Apr 2026. The title is as printed in that issue and may have changed since.",
+  "profile_summary": "Named with the title “Senior Marine Superintendent” in the company’s own publication of Apr 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -6336,9 +6501,9 @@
  {
   "full_name": "Naga Vishwanath Mudigonda",
   "current_company": "Executive Ship Management",
-  "current_title": "Senior Technical Superintendent",
+  "current_title": "Assistant Fleet Manager",
   "department": "Technical",
-  "seniority": "Superintendent",
+  "seniority": "Manager",
   "office_city": null,
   "office_country": null,
   "vessel_types": [],
@@ -6355,9 +6520,14 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Bylined as Senior Technical Superintendent on an article in the September 2023 ESM newsletter. Not re-confirmed for 2026. Record built from search-result extracts of the source (the page itself could not be opened directly).",
+  "profile_summary": "Named with the title “Assistant Fleet Manager” in the company’s own publication of May 2024. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/may24.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
    {
     "url": "https://www.executiveship.com/newsletter_pdf/sep23.pdf",
     "type": "company_website",
@@ -6367,7 +6537,7 @@
   "confidence": "medium",
   "as_of": "2026-12-14",
   "id": "naga-vishwanath-mudigonda-2df7eac9",
-  "role_family": "Technical Superintendent / Vessel Manager",
+  "role_family": "Fleet / Technical Manager",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -6395,7 +6565,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Manning Superintendent” in the company newsletter of Apr 2026. The title is as printed in that issue and may have changed since.",
+  "profile_summary": "Named with the title “Manning Superintendent” in the company’s own publication of Apr 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -6435,7 +6605,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “HSEQA Superintendent” in the company newsletter of Apr 2025. The title is as printed in that issue and may have changed since.",
+  "profile_summary": "Named with the title “HSEQA Superintendent” in the company’s own publication of Apr 2025. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -6453,6 +6623,46 @@
   "as_of": "2026-12-14",
   "id": "niladri-shekhar-pal-bfd366c0",
   "role_family": "HSEQ / DPA",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Capt. Nishant Mehta",
+  "current_company": "Executive Ship Management",
+  "current_title": "Nautical Faculty, SIMS",
+  "department": "Marine/HSEQ",
+  "seniority": "Executive/Officer",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Nautical Faculty, SIMS” in the company’s own publication of Dec 2024. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/dec24.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "nishant-mehta-b7aa5932",
+  "role_family": "Marine Superintendent / Manager",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -6480,7 +6690,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Senior Communications and Design Executive” in the company newsletter of Jun 2026. The title is as printed in that issue and may have changed since.",
+  "profile_summary": "Named with the title “Senior Communications and Design Executive” in the company’s own publication of Jun 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -6520,7 +6730,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Asst. Manager, Graphic Design” in the company newsletter of Nov 2025. The title is as printed in that issue and may have changed since.",
+  "profile_summary": "Named with the title “Asst. Manager, Graphic Design” in the company’s own publication of Nov 2025. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -6579,6 +6789,46 @@
   "previous_companies": []
  },
  {
+  "full_name": "Peter Chan",
+  "current_company": "Executive Ship Management",
+  "current_title": "Manager, IT Projects & UI/UX",
+  "department": "Newbuilding/Projects",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Manager, IT Projects & UI/UX” in the company’s own publication of Jul 2024. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/jul24.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "peter-chan-25774766",
+  "role_family": "Newbuilding / Projects / Dry-dock",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
   "full_name": "Pradeep Bhadauria",
   "current_company": "Executive Ship Management",
   "current_title": "Senior HSEQA Superintendent",
@@ -6619,6 +6869,46 @@
   "previous_companies": []
  },
  {
+  "full_name": "Prasad Barve",
+  "current_company": "Executive Ship Management",
+  "current_title": "Engineering Faculty, SIMS",
+  "department": "HR/Training",
+  "seniority": "Executive/Officer",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Engineering Faculty, SIMS” in the company’s own publication of Dec 2024. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/dec24.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "prasad-barve-ea7d3fc6",
+  "role_family": "Training",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
   "full_name": "Prax Pereira",
   "current_company": "Executive Ship Management",
   "current_title": "Senior Fleet Manager",
@@ -6640,7 +6930,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Senior Fleet Manager” in the company newsletter of Feb 2026. The title is as printed in that issue and may have changed since.",
+  "profile_summary": "Named with the title “Senior Fleet Manager” in the company’s own publication of Feb 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -6680,7 +6970,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Senior Technical Superintendent” in the company newsletter of Feb 2025. The title is as printed in that issue and may have changed since.",
+  "profile_summary": "Named with the title “Senior Technical Superintendent” in the company’s own publication of Feb 2025. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -6725,7 +7015,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “IT General Manager” in the company newsletter of Jun 2025. The title is as printed in that issue and may have changed since.",
+  "profile_summary": "Named with the title “IT General Manager” in the company’s own publication of Jun 2025. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -6765,7 +7055,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Superintendent - Fleet Personnel” in the company newsletter of Mar 2025. The title is as printed in that issue and may have changed since.",
+  "profile_summary": "Named with the title “Superintendent - Fleet Personnel” in the company’s own publication of Mar 2025. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -6805,7 +7095,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Senior Marine Superintendent” in the company newsletter of Aug 2025. The title is as printed in that issue and may have changed since.",
+  "profile_summary": "Named with the title “Senior Marine Superintendent” in the company’s own publication of Aug 2025. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -6864,6 +7154,46 @@
   "previous_companies": []
  },
  {
+  "full_name": "Rishi Jaya Sankar Srinivas Vasipalli",
+  "current_company": "Executive Ship Management",
+  "current_title": "Assistant Fleet Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Assistant Fleet Manager” in the company’s own publication of Aug 2024. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/aug24.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "rishi-jaya-sankar-srinivas-vasipalli-1abfade5",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
   "full_name": "Rohit Mazumdar",
   "current_company": "Executive Ship Management",
   "current_title": "Technical Superintendent",
@@ -6885,7 +7215,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Co-author of a technical article in the March 2024 ESM newsletter, bylined as Technical Superintendent. Not re-confirmed for 2026. Record built from search-result extracts of the source (the page itself could not be opened directly).",
+  "profile_summary": "Named with the title “Technical Superintendent” in the company’s own publication of Mar 2024. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -7073,7 +7403,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Senior Technical Superintendent” in the company newsletter of Nov 2026. The title is as printed in that issue and may have changed since.",
+  "profile_summary": "Named with the title “Senior Technical Superintendent” in the company’s own publication of Nov 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -7092,7 +7422,7 @@
   "previous_companies": []
  },
  {
-  "full_name": "Sanjay Jakhmola",
+  "full_name": "Capt. Sanjay Jakhmola",
   "current_company": "Executive Ship Management",
   "current_title": "Senior Marine Superintendent",
   "department": "Marine/HSEQ",
@@ -7105,7 +7435,7 @@
   "sea_experience_years": null,
   "shore_experience_years": null,
   "experience_note": "Title as of April 2024.",
-  "sea_rank": null,
+  "sea_rank": "Master",
   "career_history": [],
   "education": [],
   "certifications": [],
@@ -7113,7 +7443,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Listed as Senior Marine Superintendent in the April 2024 ESM newsletter. Not re-confirmed for 2026. Record built from search-result extracts of the source (the page itself could not be opened directly).",
+  "profile_summary": "Named with the title “Senior Marine Superintendent” in the company’s own publication of Apr 2024. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -7153,7 +7483,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Fleet Manager” in the company newsletter of Nov 2025. The title is as printed in that issue and may have changed since.",
+  "profile_summary": "Named with the title “Fleet Manager” in the company’s own publication of Nov 2025. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -7193,7 +7523,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Fleet Manager” in the company newsletter of Sep 2025. The title is as printed in that issue and may have changed since.",
+  "profile_summary": "Named with the title “Fleet Manager” in the company’s own publication of Sep 2025. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -7238,7 +7568,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Asst. Manager, Vetting & Operations” in the company newsletter of Jan 2026. The title is as printed in that issue and may have changed since.",
+  "profile_summary": "Named with the title “Asst. Manager, Vetting & Operations” in the company’s own publication of Jan 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -7377,6 +7707,46 @@
   "previous_companies": []
  },
  {
+  "full_name": "Capt. Simon Gravenall",
+  "current_company": "Executive Ship Management",
+  "current_title": "Director, Marine Safety & Ports (Australia)",
+  "department": "Marine/HSEQ",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": "Australia",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Director, Marine Safety & Ports (Australia)” in the company’s own publication of Dec 2024. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/dec24.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "simon-gravenall-1dce7207",
+  "role_family": "HSEQ / DPA",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
   "full_name": "Capt. Somayajula Venkata Ramanayya",
   "current_company": "Executive Ship Management",
   "current_title": "Assistant Manager, Vetting & Operations",
@@ -7398,7 +7768,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Assistant Manager, Vetting & Operations” in the company newsletter of Jul 2026. The title is as printed in that issue and may have changed since.",
+  "profile_summary": "Named with the title “Assistant Manager, Vetting & Operations” in the company’s own publication of Jul 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -7411,6 +7781,86 @@
   "as_of": "2026-12-14",
   "id": "somayajula-venkata-ramanayya-6715652a",
   "role_family": "Vetting",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Capt. Sooraj Pillai",
+  "current_company": "Executive Ship Management",
+  "current_title": "HSEQA Superintendent",
+  "department": "Marine/HSEQ",
+  "seniority": "Superintendent",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “HSEQA Superintendent” in the company’s own publication of Oct 2024. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/oct24.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "sooraj-pillai-e864f567",
+  "role_family": "HSEQ / DPA",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Sophia Seoh",
+  "current_company": "Executive Ship Management",
+  "current_title": "Assistant Manager, Business Development",
+  "department": "Commercial/Chartering",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Assistant Manager, Business Development” in the company’s own publication of Feb 2024. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/feb24.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "sophia-seoh-798decfe",
+  "role_family": "Commercial / Chartering",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -7505,7 +7955,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Principal, SIMS” in the company newsletter of Dec 2026. The title is as printed in that issue and may have changed since.",
+  "profile_summary": "Named with the title “Principal, SIMS” in the company’s own publication of Dec 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -7518,6 +7968,46 @@
   "as_of": "2026-12-14",
   "id": "subhendu-hati-424d24e6",
   "role_family": "Training",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Sudeep Ghosh",
+  "current_company": "Executive Ship Management",
+  "current_title": "Fleet Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Fleet Manager” in the company’s own publication of Feb 2024. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/feb24.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "sudeep-ghosh-8ed1b6d3",
+  "role_family": "Fleet / Technical Manager",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -7545,7 +8035,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Fleet Manager” in the company newsletter of Dec 2025. The title is as printed in that issue and may have changed since.",
+  "profile_summary": "Named with the title “Fleet Manager” in the company’s own publication of Dec 2025. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -7585,7 +8075,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Assistant General Manager; DPA” in the company newsletter of Dec 2025. The title is as printed in that issue and may have changed since.",
+  "profile_summary": "Named with the title “Assistant General Manager; DPA” in the company’s own publication of Dec 2025. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -7676,6 +8166,46 @@
   "previous_companies": []
  },
  {
+  "full_name": "Capt. Sunil Bhadsavle",
+  "current_company": "Executive Ship Management",
+  "current_title": "Nautical Faculty, SIMS",
+  "department": "Marine/HSEQ",
+  "seniority": "Executive/Officer",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Nautical Faculty, SIMS” in the company’s own publication of Aug 2024. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/aug24.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "sunil-bhadsavle-a3356232",
+  "role_family": "Marine Superintendent / Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
   "full_name": "Tarkeshwar Prasad",
   "current_company": "Executive Ship Management",
   "current_title": "Assistant Fleet Manager",
@@ -7697,7 +8227,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Assistant Fleet Manager” in the company newsletter of Mar 2026. The title is as printed in that issue and may have changed since.",
+  "profile_summary": "Named with the title “Assistant Fleet Manager” in the company’s own publication of Mar 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -7804,7 +8334,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “HR Manager” in the company newsletter of Mar 2026. The title is as printed in that issue and may have changed since.",
+  "profile_summary": "Named with the title “HR Manager” in the company’s own publication of Mar 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -7844,7 +8374,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Asst. General Manager, Vetting and Operations” in the company newsletter of Dec 2026. The title is as printed in that issue and may have changed since.",
+  "profile_summary": "Named with the title “Asst. General Manager, Vetting and Operations” in the company’s own publication of Dec 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -7933,6 +8463,46 @@
   "previous_companies": []
  },
  {
+  "full_name": "Vikalp Silakari",
+  "current_company": "Executive Ship Management",
+  "current_title": "Fleet Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Fleet Manager” in the company’s own publication of Oct 2024. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/oct24.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "vikalp-silakari-27c5a5db",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
   "full_name": "Capt. Vikram Kakar",
   "current_company": "Executive Ship Management",
   "current_title": "Dean, Nautical, SIMS",
@@ -7954,7 +8524,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Dean, Nautical, SIMS” in the company newsletter of Dec 2026. The title is as printed in that issue and may have changed since.",
+  "profile_summary": "Named with the title “Dean, Nautical, SIMS” in the company’s own publication of Dec 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -8009,7 +8579,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Manager, Adhart” in the company newsletter of Dec 2026. The title is as printed in that issue and may have changed since.",
+  "profile_summary": "Named with the title “Manager, Adhart” in the company’s own publication of Dec 2026. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -8059,7 +8629,7 @@
    "status": "unverified",
    "evidence": null
   },
-  "profile_summary": "Named with the title “Marine Superintendent” in the company newsletter of Oct 2025. The title is as printed in that issue and may have changed since.",
+  "profile_summary": "Named with the title “Marine Superintendent” in the company’s own publication of Oct 2025. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
    {
@@ -8118,6 +8688,86 @@
   "previous_companies": []
  },
  {
+  "full_name": "Capt. Abhijeet Tedalkar",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Director, Fleet Personnel Department",
+  "department": "Crewing/Manning",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Director, Fleet Personnel Department” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/insights/fleet-leaders-expand-industry-roles-across-intercargo-ocimf-and-intertanko",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "abhijeet-tedalkar-6fa58242",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Capt. Abhishek Sinha",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Country Head, Fleet Management Philippines",
+  "department": "Technical",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": "Philippines",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Country Head, Fleet Management Philippines” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/insights/seatrade-crew-connect-the-challenge-is-no-longer-attracting-seafarers-it-is-keeping-them-ready",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "abhishek-sinha-52c7c7fe",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
   "full_name": "Aditi Garg",
   "current_company": "Fleet Management Limited",
   "current_title": "Group Legal Director",
@@ -8152,6 +8802,11 @@
   "sources": [
    {
     "url": "https://www.fleetship.com/leaderships/aditi-garg",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/news/fleet-management-wins-best-practices-in-diversity-award-at-maritime-sheeo-2026",
     "type": "company_website",
     "accessed": "2026-12-14"
    },
@@ -8284,6 +8939,11 @@
     "accessed": "2026-12-14"
    },
    {
+    "url": "https://www.fleetship.com/news/fleet-management-fleet-signs-the-impa-save-pledge-to-reduce-environmental-footprint-of-plastic-bottles",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
     "url": "https://www.fleetship.com/leadership-our-people/executive-committee",
     "type": "company_website",
     "accessed": "2026-12-14"
@@ -8299,7 +8959,47 @@
   "previous_companies": []
  },
  {
-  "full_name": "Angad Banga, JP",
+  "full_name": "Amrita Nandini Biswas",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Senior Manager, Corporate Communications",
+  "department": "Other",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Senior Manager, Corporate Communications” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/insights/maritime-industry-leaders-to-explore-ammonia-as-marine-fuel-in-the-us-east-coast",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "amrita-nandini-biswas-9604bdf8",
+  "role_family": "Other",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Angad Banga",
   "current_company": "Fleet Management Limited",
   "current_title": "Group Chief Executive Officer, The Caravel Group",
   "department": "Management/Leadership",
@@ -8333,7 +9033,7 @@
   ],
   "confidence": "high",
   "as_of": "2026-12-14",
-  "id": "angad-banga-jp-f07f6d86",
+  "id": "angad-banga-fa1ee9fc",
   "role_family": "Leadership",
   "experience_band": null,
   "target_company": true,
@@ -8450,6 +9150,86 @@
   "previous_companies": []
  },
  {
+  "full_name": "Burak Al",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Manager, Tanker Operations",
+  "department": "Operations",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Manager, Tanker Operations” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/news/fleet-out-and-about-august---september",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "burak-al-bdd16f14",
+  "role_family": "Operations",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Cassandra Simpson",
+  "current_company": "Fleet Management Limited",
+  "current_title": "General Manager, Corporate Communications, The Caravel Group",
+  "department": "Management/Leadership",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “General Manager, Corporate Communications, The Caravel Group” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/news/fleet-management-supports-wista-global-conference-as-gold-sponsor",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "cassandra-simpson-4253d030",
+  "role_family": "Leadership",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
   "full_name": "Deep Sharma",
   "current_company": "Fleet Management Limited",
   "current_title": "Group Financial Controller",
@@ -8511,6 +9291,166 @@
   "as_of": "2026-12-14",
   "id": "deep-sharma-8577c2d9",
   "role_family": "Finance / Accounts",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Capt. Deepak Correa",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Chief Operating Officer, Fleet Management India",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Placed at the company's India office by a news article on the company’s website"
+  },
+  "profile_summary": "Named with the title “Chief Operating Officer, Fleet Management India” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/insights/fleet-joins-national-dialogue-on-maritime-anti-corruption",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "deepak-correa-e65e67d7",
+  "role_family": "Leadership",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Capt. Ding Yonggang",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Administrative Head, Fleet Ship Management (Shanghai) Dalian Branch",
+  "department": "Technical",
+  "seniority": "Head/GM",
+  "office_city": "Dalian",
+  "office_country": "China",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Administrative Head, Fleet Ship Management (Shanghai) Dalian Branch” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/news/fleet-management-partners-with-dalian-maritime-university-to-strengthen-seafarer-training",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "ding-yonggang-0036fd46",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Eleanor Cunningham",
+  "current_company": "Fleet Management Limited",
+  "current_title": "General Manager, Sustainability, The Caravel Group",
+  "department": "IT/Digital",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “General Manager, Sustainability, The Caravel Group” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/news/fleet-out-and-about-august---september",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "eleanor-cunningham-9c1a1ba0",
+  "role_family": "IT / Digital",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Emily Dunn",
+  "current_company": "Fleet Management Limited",
+  "current_title": "General Manager, Corporate Communications",
+  "department": "Management/Leadership",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “General Manager, Corporate Communications” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/news/transworld-group-and-fleet-management-announce-new-ship-management-joint-venture",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "emily-dunn-6f6dd830",
+  "role_family": "Leadership",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -8666,6 +9606,11 @@
     "url": "https://www.fleetship.com/leaderships/harry-s-banga",
     "type": "company_website",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/news/fleet-management-expands-its-growth-training-and-innovation-hub-in-the-philippines",
+    "type": "company_website",
+    "accessed": "2026-12-14"
    }
   ],
   "confidence": "high",
@@ -8798,6 +9743,46 @@
   "previous_companies": []
  },
  {
+  "full_name": "Kannan Soundarajan",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Executive Director, Technical",
+  "department": "Technical",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Executive Director, Technical” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/news/international-maritime-institute-celebrates-the-graduation-class-of-june-2025",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "kannan-soundarajan-eba59616",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
   "full_name": "Kapil Mathur",
   "current_company": "Fleet Management Limited",
   "current_title": "Director of Fleet Management (Tankers)",
@@ -8837,6 +9822,46 @@
   "as_of": "2026-12-14",
   "id": "kapil-mathur-d405dc45",
   "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Kazutomi Uchida",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Director and Head of Business Development, Japan",
+  "department": "Commercial/Chartering",
+  "seniority": "C-suite/Director",
+  "office_city": "Tokyo",
+  "office_country": "Japan",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Director and Head of Business Development, Japan” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/news/fleet-management-expands-relationships-with-japanese-shipowners-reports-kaiji-press-and-japan-maritime-daily",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "kazutomi-uchida-6ccac6d0",
+  "role_family": "Commercial / Chartering",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -8884,6 +9909,11 @@
   "sources": [
    {
     "url": "https://www.fleetship.com/leaderships/kelly-huang",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/news/fleet-awarded-highest-engineering-supervision-certification",
     "type": "company_website",
     "accessed": "2026-12-14"
    },
@@ -8977,6 +10007,11 @@
     "accessed": "2026-12-14"
    },
    {
+    "url": "https://www.fleetship.com/insights/fleet-explores-ammonia-as-a-marine-fuel-in-singapore",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
     "url": "https://www.fleetship.com/leadership-our-people/board-of-directors",
     "type": "company_website",
     "accessed": "2026-12-14"
@@ -8997,6 +10032,86 @@
   "previous_companies": [
    "Univan Ship Management"
   ]
+ },
+ {
+  "full_name": "Capt. Krishna Bharathan",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Assistant General Manager, HSSEQ",
+  "department": "Marine/HSEQ",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Assistant General Manager, HSSEQ” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/news/officer-seminar-in-kochi-and-chennai",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "krishna-bharathan-5bc02337",
+  "role_family": "HSEQ / DPA",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Capt. Kuldeepak Sethi",
+  "current_company": "Fleet Management Limited",
+  "current_title": "General Manager, QHSE; Global Head of Security and Company Security Officer",
+  "department": "Marine/HSEQ",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “General Manager, QHSE; Global Head of Security and Company Security Officer” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/insights/navigating-safely-in-high-risk-areas",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "kuldeepak-sethi-4f2ed9a3",
+  "role_family": "HSEQ / DPA",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
  },
  {
   "full_name": "Capt. M.S. Baveja",
@@ -9081,6 +10196,11 @@
   "sources": [
    {
     "url": "https://www.fleetship.com/leaderships/mike-bradshaw",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/insights/posidonia-2026-why-performance-trust-and-people-matter-more-than-ever",
     "type": "company_website",
     "accessed": "2026-12-14"
    },
@@ -9187,6 +10307,86 @@
   "as_of": "2026-12-14",
   "id": "pankaj-singhal-dc3e89b4",
   "role_family": "Leadership",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Prakash Chandra",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Director, Gas",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Director, Gas” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/news/fleet-management-supports-japans-first-ship-to-ship-methanol-bunkering",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "prakash-chandra-b9d74b49",
+  "role_family": "Leadership",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Qi Kai",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Senior Vice President, Business Development",
+  "department": "Commercial/Chartering",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Senior Vice President, Business Development” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/news/fleet-out-and-about-making-waves-across-maritime-hubs",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "qi-kai-a886484c",
+  "role_family": "Commercial / Chartering",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -9331,6 +10531,46 @@
   ]
  },
  {
+  "full_name": "Rajeev Sarang",
+  "current_company": "Fleet Management Limited",
+  "current_title": "General Manager, New Sourcing",
+  "department": "Management/Leadership",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “General Manager, New Sourcing” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/insights/fleet-leaders-expand-industry-roles-across-intercargo-ocimf-and-intertanko",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "rajeev-sarang-cd4520a7",
+  "role_family": "Leadership",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
   "full_name": "Rajesh Kumar",
   "current_company": "Fleet Management Limited",
   "current_title": "Executive Director, Dry Bulk",
@@ -9398,10 +10638,50 @@
   "previous_companies": []
  },
  {
-  "full_name": "Randhir Mahadik",
+  "full_name": "Rajul Sharma",
   "current_company": "Fleet Management Limited",
-  "current_title": "General Manager, Fleet Care",
-  "department": "Other",
+  "current_title": "General Manager, Technical",
+  "department": "Technical",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “General Manager, Technical” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/news/fleet-out-and-about-advancing-leadership-collaboration-and-progress-in-the-maritime-industry",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "rajul-sharma-3cd12821",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Capt. Randhir Mahadik",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Head of Fleet Care",
+  "department": "Technical",
   "seniority": "Head/GM",
   "office_city": null,
   "office_country": null,
@@ -9411,17 +10691,22 @@
   "sea_experience_years": null,
   "shore_experience_years": null,
   "experience_note": "No experience details retrieved. 'Fleet Care' function not explained in the text seen.",
-  "sea_rank": null,
+  "sea_rank": "Master",
   "career_history": [],
   "education": [],
   "certifications": [],
   "india_connection": {
    "status": "unverified",
-   "evidence": "No nationality, Indian institute, Indian CoC or India office stated in the sources seen."
+   "evidence": null
   },
-  "profile_summary": "Named in Fleet Management company material as General Manager, Fleet Care. Name and title surfaced in a search summary over fleetship.com news pages; the exact page among the cited URLs was not pinpointed and no further details were retrieved.",
+  "profile_summary": "Named with the title “Head of Fleet Care” in a news article on the company’s website. The title is as printed there and may have changed since.",
   "linkedin_url": null,
   "sources": [
+   {
+    "url": "https://www.fleetship.com/insights/fleet-leaders-expand-industry-roles-across-intercargo-ocimf-and-intertanko",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
    {
     "url": "https://www.fleetship.com/news/fleet-out-and-about-advancing-leadership-collaboration-and-progress-in-the-maritime-industry",
     "type": "company_website",
@@ -9433,10 +10718,10 @@
     "accessed": "2026-12-14"
    }
   ],
-  "confidence": "low",
+  "confidence": "medium",
   "as_of": "2026-12-14",
   "id": "randhir-mahadik-faccdae4",
-  "role_family": "Leadership",
+  "role_family": "Fleet / Technical Manager",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -9593,6 +10878,46 @@
   "previous_companies": []
  },
  {
+  "full_name": "Capt. Renjith Dhas",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Manager, Tanker Operations",
+  "department": "Operations",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Manager, Tanker Operations” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/news/fleet-management-supports-japans-first-ship-to-ship-methanol-bunkering",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "renjith-dhas-dd07f246",
+  "role_family": "Operations",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
   "full_name": "Capt. Rohit Gupta",
   "current_company": "Fleet Management Limited",
   "current_title": "Senior Manager (Marine Superintendent)",
@@ -9630,6 +10955,86 @@
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Rohit Tandon",
+  "current_company": "Fleet Management Limited",
+  "current_title": "General Manager, QHSE",
+  "department": "Marine/HSEQ",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": "Cyprus",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “General Manager, QHSE” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/insights/fleet-cyprus-welcomes-indian-maritime-delegation-to-discuss-the-future-of-seafarer-development-",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "rohit-tandon-2cef631a",
+  "role_family": "HSEQ / DPA",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Sajan Thommachi",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Deputy General Manager, Fleet Personnel Department (leads the Kochi office)",
+  "department": "Crewing/Manning",
+  "seniority": "Head/GM",
+  "office_city": "Kochi",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Placed at the company's India office by a news article on the company’s website"
+  },
+  "profile_summary": "Named with the title “Deputy General Manager, Fleet Personnel Department (leads the Kochi office)” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/news/fleet-management-strengthens-seafarer-support-with-new-kochi-office",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "sajan-thommachi-6926ac9e",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
   "previous_companies": []
  },
  {
@@ -9804,6 +11209,126 @@
   "previous_companies": []
  },
  {
+  "full_name": "Shilpa Bali",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Manager, Training (Fleet Personnel Department)",
+  "department": "Crewing/Manning",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Manager, Training (Fleet Personnel Department)” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/news/fleet-out-and-about",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "shilpa-bali-ca9344bf",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Capt. Siddhartha Gopalkrishna",
+  "current_company": "Fleet Management Limited",
+  "current_title": "General Manager, Manning",
+  "department": "Crewing/Manning",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “General Manager, Manning” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/news/fleet-management-limited-chosen-by-seafarers-as-best-ship-manager",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "siddhartha-gopalkrishna-1e660eb5",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Capt. Soma",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Executive Director",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Executive Director” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/news/fleet-management-promotes-captain-neelam-pandey",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "soma-e230ff8c",
+  "role_family": "Leadership",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
   "full_name": "Somasundar Nair",
   "current_company": "Fleet Management Limited",
   "current_title": "Executive Director, Fleet Personnel Department",
@@ -9864,6 +11389,11 @@
   "sources": [
    {
     "url": "https://www.fleetship.com/leaderships/somasundar-nair",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.fleetship.com/news/fleet-management-highlights-need-for-future-ready-maritime-skills-at-crew-connect-global-2026",
     "type": "company_website",
     "accessed": "2026-12-14"
    },
@@ -9929,6 +11459,86 @@
   "as_of": "2026-12-14",
   "id": "sunil-kapoor-4bbb392f",
   "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Capt. Sushant Bhatia",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Assistant General Manager, Fleet Personnel Department",
+  "department": "Crewing/Manning",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Assistant General Manager, Fleet Personnel Department” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/news/fleet-out-and-about-meeting-sharing-and-learning-together",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "sushant-bhatia-a0f4beb2",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Tejashri Kishore",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Deputy Manager, Fleet Care",
+  "department": "Other",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Deputy Manager, Fleet Care” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/news/sailing-together-a-handbook-for-seafarers-families",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "tejashri-kishore-0c4ae7fb",
+  "role_family": "Other",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -10041,6 +11651,126 @@
   "confidence": "high",
   "as_of": "2026-12-14",
   "id": "vikas-grewal-2b50b7fd",
+  "role_family": "Commercial / Chartering",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Capt. Vinod Laxman Suryavanshi",
+  "current_company": "Fleet Management Limited",
+  "current_title": "Senior Manager, Training, Fleet Management Training Institute",
+  "department": "HR/Training",
+  "seniority": "Manager",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Placed at the company's India office by a news article on the company’s website"
+  },
+  "profile_summary": "Named with the title “Senior Manager, Training, Fleet Management Training Institute” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/news/fleet-out-and-about-august---september",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "vinod-laxman-suryavanshi-026b5662",
+  "role_family": "Training",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Capt. Viraf Chichgar",
+  "current_company": "Fleet Management Limited",
+  "current_title": "General Manager, Fleet Management Training Institute",
+  "department": "Technical",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “General Manager, Fleet Management Training Institute” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/insights/preparing-seafarers-for-modern-shipping",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "viraf-chichgar-9d47f4a3",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Yiannis Maroulis",
+  "current_company": "Fleet Management Limited",
+  "current_title": "General Manager, Business Development (Cyprus)",
+  "department": "Commercial/Chartering",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": "Cyprus",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “General Manager, Business Development (Cyprus)” in a news article on the company’s website. The title is as printed there and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.fleetship.com/news/fleet-management-limited-expands-its-footprint-in-japan-and-europe",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "yiannis-maroulis-c22ca1d9",
   "role_family": "Commercial / Chartering",
   "experience_band": null,
   "target_company": true,

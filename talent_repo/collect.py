@@ -368,15 +368,23 @@ def mine_bylines(text: str) -> list[tuple[str, str]]:
             name = re.sub(rf"^({_HON[3:-4]})\.?\s*(?=[A-Z])", r"\1. ", name)  # "Mr.S.P. Singh" -> "Mr. S.P. Singh"
             title = re.sub(r"\s+", " ", match.group(2))
             title = _HONORIFIC_INSIDE.sub("", title).strip(" ,.–-&")  # the next person's name ran on
+            title = re.sub(r"(?:[,\s]+(?:The|and|Mr|Ms|Mrs|Capt|Dr))+$", "", title)  # "…, and Mr" / "…, The"
             if not re.search(rf"\b{_SHORE_ROLE}\b", title) or _SEA_RANK.search(title) or len(name.split()) < 2:
                 continue
             found.setdefault(name, title)
     return list(found.items())
 
 
-_FREE_NAME = (r"(?:(?:Capt|Mr|Ms|Mrs|Dr)\.?\s+)?[A-Z][a-z’'-]+(?:\s+[A-Z]\.?)?(?:\s+[A-Z][a-z’'-]+){1,2}")
-_FREE_TITLE = (rf"(?:[A-Z][A-Za-z&/\- ]{{0,40}}?)??\b{_SHORE_ROLE}\b"
+# A department after a comma belongs to the title: "General Manager, QHSE".
+_FUNCTION = (r"(?:QHSE|HSEQA?|HSSEQ|Technical|Marine(?: HR| Safety| Operations| Assurance)?|Crewing|"
+             r"Crew(?: Management| Operations)?|Operations|Commercial|Tankers?|Dry(?: Bulk| Cargo)?(?: Operations)?|"
+             r"Containers?|Fleet Personnel(?: Department)?|FPD|Procurement|Insurance|Finance|Accounts|IT|Newbuilding|"
+             r"New Building|Training|Sustainability|Business Development|Manning|Safety|Quality|HR|Human Resources|"
+             r"Legal|Compliance|Vetting|LNG|Gas|Projects|Fleet Care|Wellbeing|ESG)")
+_FREE_NAME = (r"(?:(?:Captain|Capt|Mr|Ms|Mrs|Dr)\.?\s+)?[A-Z][a-z’'-]+(?:\s+[A-Z]\.?)?(?:\s+[A-Z][a-z’'-]+){1,2}")
+_FREE_TITLE = (rf"(?:[A-Z][A-Za-z&/\- ]{{0,40}}?)??\b{_SHORE_ROLE}\b(?:\s+{_SHORE_ROLE}\b)*"
                r"(?:\s+(?:of|for|–|-)\s+[A-Z][A-Za-z&]+(?:\s+(?:[A-Z&][A-Za-z&]*|and|of)){0,4})?"
+               rf"(?:,\s+{_FUNCTION}(?:\s+(?:&|and)\s+{_FUNCTION})?(?![A-Za-z]))?"
                r"(?:\s*\((?:[A-Z][A-Za-z ]+)\))?")
 _AE = r"Anglo-?\s?Eastern|AE[A-Z]{0,3}\b"
 
@@ -387,8 +395,8 @@ def _mention_patterns(publisher: str):
     return (
         [re.compile(rf"\b({_FREE_NAME}),\s+({own_before})?({_FREE_TITLE})"),
          re.compile(rf"\b({_FREE_NAME})\s+\(()({_FREE_TITLE})(?=[,)])")],
-        re.compile(rf"^[,)]?\s*(?:at|of|with|for)?\s*(?:{publisher}|our\b)"),
-        re.compile(rf"\s+(?:of|at|for)\s+(?:{publisher}).*$"),
+        re.compile(rf"^[,)]?\s*(?:at|of|with|for)?\s*(?:[Tt]he\s+)?(?:{publisher}|our\b)"),
+        re.compile(rf"\s+(?:of|at|for)\s+(?:[Tt]he\s+)?(?:{publisher}).*$"),
     )
 
 
@@ -407,7 +415,7 @@ def mine_mentions(text: str, publisher: str = _AE) -> list[tuple[str, str, bool]
     for pattern in patterns:
         for match in pattern.finditer(flat):
             name, own, title = match.group(1), match.group(2), match.group(3).strip(" ,–-")
-            name = re.sub(r"^(Capt|Mr|Ms|Mrs|Dr)\.?\s+", r"\1. ", name)
+            name = re.sub(r"^(Capt|Mr|Ms|Mrs|Dr)\.?\s+", r"\1. ", re.sub(r"^Captain\s+", "Capt. ", name))
             if _SEA_RANK.search(re.sub(r"Cadet (?=Recruitment|Training|Programme)", "", title)) or _SEA_RANK.search(name):
                 continue
             # The title pattern stops at a hyphen, so "… of Anglo-Eastern" is cut to "… of Anglo".
@@ -428,7 +436,13 @@ def html_to_text(html: str) -> str:
     soup = BeautifulSoup(html, "html.parser")
     for tag in soup(["script", "style", "noscript", "svg", "nav", "footer", "header", "form"]):
         tag.decompose()
-    return (soup.find("main") or soup.find("article") or soup).get_text("\n", strip=True)
+    whole = soup.get_text("\n", strip=True)
+    for tag in ("main", "article"):
+        part = soup.find(tag)
+        text = part.get_text("\n", strip=True) if part else ""
+        if len(text) > 0.4 * len(whole):  # some sites wrap only a teaser in <article>
+            return text
+    return whole
 
 
 def pdf_to_text(data: bytes, layout: bool = True) -> str:
@@ -468,9 +482,24 @@ def monthly_issues(url_template: str, months: int) -> list[tuple[str, list[str]]
     return issues
 
 
+def _known_names(company: str, raw_dir: Path, skip: Path) -> set[str]:
+    """Name keys already on file for a company from other batches."""
+    from .normalize import name_key
+
+    known = set()
+    for path in raw_dir.glob("*.json"):
+        if path == skip:
+            continue
+        for record in json.loads(path.read_text(encoding="utf-8")):
+            if record.get("current_company") == company:
+                known.add(name_key(record.get("full_name", "")))
+    return known
+
+
 def collect_newsletters(company: str, issues: list[tuple[str, list[str]]], fetcher: Fetcher, out_path: Path,
                         log=print, prose: bool = False, publisher: str = _AE,
-                        where: str = "the company’s own publication of {label}") -> Path | None:
+                        where: str = "the company’s own publication of {label}",
+                        known: set[str] = frozenset()) -> Path | None:
     """Mine newsletter PDFs (newest first); keep each person's most recent mention.
 
     prose=False reads bylines and captions (mine_bylines). prose=True reads
@@ -508,7 +537,8 @@ def collect_newsletters(company: str, issues: list[tuple[str, list[str]]], fetch
             pairs = [(name, title) for name, title, own_staff in mentions
                      if own_staff or _override(overrides, company, name).get("keep")]
             for name, title, own_staff in mentions:
-                if not own_staff and not _override(overrides, company, name):
+                from .normalize import name_key
+                if not own_staff and not _override(overrides, company, name) and name_key(name) not in known:
                     log(f"         review  {name} | {title}")
         else:
             pairs = mine_bylines(text)
@@ -608,7 +638,7 @@ SITES = {
     "esm_newsletters": {
         "company": "Executive Ship Management",
         "newsletter": "https://www.executiveship.com/newsletter_pdf/{issue}.pdf",
-        "months": 24,
+        "months": 36,
     },
 }
 
@@ -690,8 +720,10 @@ def collect(site: str, fetcher: Fetcher | None = None, out_dir: Path = RAW_DIR, 
         except Blocked as blocked:
             log(f"  blocked  {blocked}")
             return None
-        return collect_newsletters(config["company"], issues, fetcher, out_dir / f"site_{site}.json", log, prose=True,
-                                   publisher=config["publisher"], where="a news article on the company’s website")
+        out_path = out_dir / f"site_{site}.json"
+        return collect_newsletters(config["company"], issues, fetcher, out_path, log, prose=True,
+                                   publisher=config["publisher"], where="a news article on the company’s website",
+                                   known=_known_names(config["company"], out_dir, out_path))
     if "newsletter" in config or "issues" in config:
         issues = config.get("issues") or monthly_issues(config["newsletter"], config.get("months", 12))
         return collect_newsletters(config["company"], issues, fetcher, out_dir / f"site_{site}.json", log,

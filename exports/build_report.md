@@ -1,6 +1,6 @@
 # Build report
 
-Built on 2026-12-14. **385 people** from 480 input records (80 merged as duplicates, 15 rejected, 0 suppressed).
+Built on 2026-12-14. **427 people** from 536 input records (94 merged as duplicates, 15 rejected, 0 suppressed).
 
 ## Coverage
 
@@ -13,10 +13,10 @@ Built on 2026-12-14. **385 people** from 480 input records (80 merged as duplica
 | Company | People |
 |---|---:|
 | Synergy Marine Group | 107 |
-| Executive Ship Management | 73 |
+| Executive Ship Management | 87 |
 | Anglo-Eastern | 65 |
+| Fleet Management Limited | 60 |
 | Bernhard Schulte Shipmanagement | 38 |
-| Fleet Management Limited | 32 |
 | TORM | 14 |
 | OSM Thome | 12 |
 | Wallem Group | 12 |
@@ -33,22 +33,22 @@ Built on 2026-12-14. **385 people** from 480 input records (80 merged as duplica
 
 | Role family | People |
 |---|---:|
-| Leadership | 76 |
-| Fleet / Technical Manager | 72 |
-| Crewing / Marine HR | 58 |
-| HSEQ / DPA | 36 |
-| Marine Superintendent / Manager | 28 |
-| Technical Superintendent / Vessel Manager | 24 |
-| Training | 19 |
-| Other | 12 |
-| Operations | 12 |
-| Finance / Accounts | 9 |
-| Commercial / Chartering | 8 |
+| Fleet / Technical Manager | 82 |
+| Leadership | 81 |
+| Crewing / Marine HR | 64 |
+| HSEQ / DPA | 42 |
+| Marine Superintendent / Manager | 30 |
+| Technical Superintendent / Vessel Manager | 23 |
+| Training | 22 |
+| Other | 14 |
+| Operations | 14 |
+| Commercial / Chartering | 12 |
+| Finance / Accounts | 10 |
+| Newbuilding / Projects / Dry-dock | 7 |
 | HR / Admin | 7 |
-| Newbuilding / Projects / Dry-dock | 6 |
 | Vetting | 5 |
 | Insurance / Claims / Legal | 5 |
-| IT / Digital | 4 |
+| IT / Digital | 5 |
 | Purchasing / Procurement | 3 |
 | Electrical / Automation Superintendent | 1 |
 
@@ -56,22 +56,24 @@ Built on 2026-12-14. **385 people** from 480 input records (80 merged as duplica
 
 | Country | People |
 |---|---:|
-| Unknown | 190 |
-| India | 105 |
+| Unknown | 223 |
+| India | 108 |
 | Singapore | 37 |
 | Hong Kong | 10 |
-| Philippines | 8 |
+| Philippines | 9 |
+| Cyprus | 8 |
 | Indonesia | 8 |
-| Cyprus | 6 |
 | United Arab Emirates | 4 |
 | Greece | 3 |
 | Saudi Arabia | 3 |
 | Denmark | 3 |
 | Germany | 2 |
+| Australia | 2 |
 | Mexico | 1 |
+| China | 1 |
 | Turkey | 1 |
+| Japan | 1 |
 | Croatia | 1 |
-| Australia | 1 |
 | United States | 1 |
 | United Kingdom | 1 |
 
@@ -79,12 +81,12 @@ Built on 2026-12-14. **385 people** from 480 input records (80 merged as duplica
 
 | City | People |
 |---|---:|
-| Unknown | 237 |
-| Mumbai | 44 |
+| Unknown | 275 |
+| Mumbai | 45 |
 | Singapore | 37 |
 | Chennai | 21 |
 | Hong Kong | 10 |
-| Kochi | 9 |
+| Kochi | 10 |
 | Pune | 6 |
 | Karjat | 4 |
 | Limassol | 3 |
@@ -93,6 +95,8 @@ Built on 2026-12-14. **385 people** from 480 input records (80 merged as duplica
 | Athens | 2 |
 | Manila | 1 |
 | Hamburg | 1 |
+| Dalian | 1 |
+| Tokyo | 1 |
 | Navi Mumbai | 1 |
 | Gurugram | 1 |
 | Makati City | 1 |
@@ -116,8 +120,8 @@ Built on 2026-12-14. **385 people** from 480 input records (80 merged as duplica
 
 | India connection | People |
 |---|---:|
-| unverified | 252 |
-| confirmed | 110 |
+| unverified | 291 |
+| confirmed | 113 |
 | likely | 23 |
 
 ## By confidence
@@ -125,8 +129,8 @@ Built on 2026-12-14. **385 people** from 480 input records (80 merged as duplica
 | Confidence | People |
 |---|---:|
 | high | 182 |
-| medium | 126 |
-| low | 77 |
+| medium | 169 |
+| low | 76 |
 
 ## Input files
 
@@ -141,8 +145,9 @@ Built on 2026-12-14. **385 people** from 480 input records (80 merged as duplica
 | raw/site_anglo_eastern_magazine.json | 48 |
 | raw/site_bsm.json | 22 |
 | raw/site_esm.json | 12 |
-| raw/site_esm_newsletters.json | 51 |
+| raw/site_esm_newsletters.json | 71 |
 | raw/site_fleet.json | 23 |
+| raw/site_fleet_news.json | 36 |
 | raw/site_synergy.json | 102 |
 | raw/synergy_india.json | 6 |
 | raw/synergy_overseas.json | 10 |

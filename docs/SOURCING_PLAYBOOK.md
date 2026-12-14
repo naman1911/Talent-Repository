@@ -22,7 +22,7 @@ python -m talent_repo build
 | `anglo_eastern` | "Leadership" page | Executive committee: name and position only |
 | `anglo_eastern_magazine` | LeaderShip magazine PDFs (issue links listed in `collect.py`) | Fleet directors and managers, vessel managers, Marine HR, QHSE and training staff named in articles |
 | `esm` | "About us" department pages | Directors of technical, marine assurance, vetting, HR and crew |
-| `esm_newsletters` | Monthly newsletter PDFs, last 24 months | Office staff named in bylines and captions with a shore title |
+| `esm_newsletters` | Monthly newsletter PDFs, last 36 months | Office staff named in bylines and captions with a shore title |
 
 How it behaves (`talent_repo/collect.py`):
 
