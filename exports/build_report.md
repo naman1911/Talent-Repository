@@ -1,10 +1,10 @@
 # Build report
 
-Built on 2026-12-14. **342 people** from 407 input records (50 merged as duplicates, 15 rejected, 0 suppressed).
+Built on 2026-12-14. **382 people** from 457 input records (60 merged as duplicates, 15 rejected, 0 suppressed).
 
 ## Coverage
 
-- With total experience in years: 61
+- With total experience in years: 62
 - With career history: 139
 - With a public LinkedIn URL: 43
 
@@ -14,9 +14,9 @@ Built on 2026-12-14. **342 people** from 407 input records (50 merged as duplica
 |---|---:|
 | Synergy Marine Group | 107 |
 | Executive Ship Management | 73 |
+| Anglo-Eastern | 65 |
 | Bernhard Schulte Shipmanagement | 38 |
 | Fleet Management Limited | 29 |
-| Anglo-Eastern | 25 |
 | TORM | 14 |
 | OSM Thome | 12 |
 | Wallem Group | 12 |
@@ -33,22 +33,22 @@ Built on 2026-12-14. **342 people** from 407 input records (50 merged as duplica
 
 | Role family | People |
 |---|---:|
-| Fleet / Technical Manager | 68 |
-| Leadership | 62 |
-| Crewing / Marine HR | 49 |
-| HSEQ / DPA | 33 |
+| Fleet / Technical Manager | 74 |
+| Leadership | 71 |
+| Crewing / Marine HR | 59 |
+| HSEQ / DPA | 36 |
 | Marine Superintendent / Manager | 28 |
-| Technical Superintendent / Vessel Manager | 22 |
-| Training | 15 |
-| Operations | 10 |
-| Other | 10 |
+| Technical Superintendent / Vessel Manager | 24 |
+| Training | 18 |
+| Other | 12 |
+| Operations | 12 |
 | Finance / Accounts | 9 |
+| Commercial / Chartering | 8 |
 | HR / Admin | 7 |
-| Commercial / Chartering | 7 |
+| Newbuilding / Projects / Dry-dock | 6 |
+| Vetting | 5 |
 | Insurance / Claims / Legal | 5 |
-| Newbuilding / Projects / Dry-dock | 5 |
 | IT / Digital | 4 |
-| Vetting | 4 |
 | Purchasing / Procurement | 3 |
 | Electrical / Automation Superintendent | 1 |
 
@@ -56,13 +56,13 @@ Built on 2026-12-14. **342 people** from 407 input records (50 merged as duplica
 
 | Country | People |
 |---|---:|
-| Unknown | 155 |
-| India | 103 |
-| Singapore | 35 |
-| Hong Kong | 8 |
+| Unknown | 188 |
+| India | 105 |
+| Singapore | 37 |
+| Hong Kong | 9 |
+| Philippines | 8 |
 | Indonesia | 8 |
 | Cyprus | 6 |
-| Philippines | 6 |
 | United Arab Emirates | 4 |
 | Greece | 3 |
 | Saudi Arabia | 3 |
@@ -79,19 +79,20 @@ Built on 2026-12-14. **342 people** from 407 input records (50 merged as duplica
 
 | City | People |
 |---|---:|
-| Unknown | 202 |
-| Mumbai | 42 |
-| Singapore | 35 |
+| Unknown | 235 |
+| Mumbai | 44 |
+| Singapore | 37 |
 | Chennai | 21 |
+| Hong Kong | 9 |
 | Kochi | 9 |
-| Hong Kong | 8 |
 | Pune | 6 |
 | Karjat | 4 |
 | Limassol | 3 |
 | Dubai | 3 |
 | Copenhagen | 3 |
+| Athens | 2 |
+| Manila | 1 |
 | Hamburg | 1 |
-| Athens | 1 |
 | Navi Mumbai | 1 |
 | Gurugram | 1 |
 | Makati City | 1 |
@@ -115,28 +116,29 @@ Built on 2026-12-14. **342 people** from 407 input records (50 merged as duplica
 
 | India connection | People |
 |---|---:|
-| unverified | 219 |
-| confirmed | 105 |
-| likely | 18 |
+| unverified | 257 |
+| confirmed | 108 |
+| likely | 17 |
 
 ## By confidence
 
 | Confidence | People |
 |---|---:|
 | high | 179 |
-| medium | 86 |
+| medium | 126 |
 | low | 77 |
 
 ## Input files
 
 | File | Records |
 |---|---:|
-| raw/anglo_eastern.json | 19 |
+| raw/anglo_eastern.json | 21 |
 | raw/bsm.json | 37 |
 | raw/esm.json | 36 |
 | raw/fleet_management.json | 29 |
 | raw/other_managers.json | 21 |
 | raw/site_anglo_eastern.json | 10 |
+| raw/site_anglo_eastern_magazine.json | 48 |
 | raw/site_bsm.json | 22 |
 | raw/site_esm.json | 12 |
 | raw/site_esm_newsletters.json | 51 |

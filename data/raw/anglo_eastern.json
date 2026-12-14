@@ -838,5 +838,73 @@
   ],
   "confidence": "low",
   "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Sudipto Dasgupta",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Director of Marine HR, India office",
+  "department": "Crewing",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Named with the Anglo-Eastern India office team in the company magazine (Mar 2025)"
+  },
+  "profile_summary": "Named as Director of Marine HR alongside the Managing Director of the India office in the company magazine of March 2025, leading the India office's participation in a charity run. Title as printed in that issue.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2025/03/ae-leadership-mar-2025.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14"
+ },
+ {
+  "full_name": "Parnita Rasal",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Senior Psychologist, Anglo-Eastern Maritime Training Centre",
+  "department": "Training",
+  "seniority": "Executive/Officer",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": 14,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Company magazine, June 2026: over 14 years of professional experience, nine in the maritime industry.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Senior Psychologist at the Anglo-Eastern Maritime Training Centre; writes on seafarer wellbeing and behavioural safety in the company magazine. The June 2026 issue describes her as a psychologist with over 14 years of professional experience, nine of them in the maritime industry.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2026/05/AEUG26107-leadership-42-260514-double.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14"
  }
 ]

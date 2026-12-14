@@ -28,12 +28,257 @@
     "url": "https://www.angloeastern.com/?p=30888",
     "type": "company_website",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://assets.angloeastern.com/assets/2026/05/AEUG26107-leadership-42-260514-double.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
    }
   ],
   "confidence": "medium",
   "as_of": "2026-12-14",
   "id": "aalok-sharma-c6f8f19b",
   "role_family": "Training",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Abner Carvalho",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Marine Director, Operations and Vetting",
+  "department": "Marine/HSEQ",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Marine Director, Operations and Vetting” in the company’s own publication of Mar 2025. The title is as printed in that issue and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2025/03/ae-leadership-mar-2025.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "abner-carvalho-785fb255",
+  "role_family": "Vetting",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Amit Nauhwar",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Group Head of Health & Safety",
+  "department": "Marine/HSEQ",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Group Head of Health & Safety” in the company’s own publication of Mar 2026. The title is as printed in that issue and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2026/02/AE-LeaderShip-March-2026_Issue-41.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "amit-nauhwar-52c5fbf1",
+  "role_family": "HSEQ / DPA",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Angshujit Sinha",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Deputy Fleet Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Deputy Fleet Manager” in the company’s own publication of Jun 2026. The title is as printed in that issue and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2026/05/AEUG26107-leadership-42-260514-double.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "angshujit-sinha-ef444021",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Anindya Chakraborty",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Assistant General Manager, Marine HR",
+  "department": "Crewing/Manning",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Assistant General Manager, Marine HR” in the company’s own publication of Jun 2026. The title is as printed in that issue and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2026/05/AEUG26107-leadership-42-260514-double.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "anindya-chakraborty-2162fddd",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Arshdeep Singh",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Senior Vessel Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Senior Vessel Manager” in the company’s own publication of Mar 2026. The title is as printed in that issue and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2026/02/AE-LeaderShip-March-2026_Issue-41.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "arshdeep-singh-2772178c",
+  "role_family": "Technical Superintendent / Vessel Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Ashish Malik",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Managing Director, Singapore office",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Managing Director, Singapore office” in the company’s own publication of Mar 2026. The title is as printed in that issue and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2026/02/AE-LeaderShip-March-2026_Issue-41.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "ashish-malik-0d2122fa",
+  "role_family": "Leadership",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -258,6 +503,86 @@
   "previous_companies": []
  },
  {
+  "full_name": "Dia Michaela Y. Cernol",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Assistant Manager, Wellbeing",
+  "department": "Other",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Assistant Manager, Wellbeing” in the company’s own publication of Jun 2026. The title is as printed in that issue and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2026/05/AEUG26107-leadership-42-260514-double.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "dia-michaela-y-cernol-3e2e5869",
+  "role_family": "Other",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Dietmar Wertanzl",
+  "current_company": "Anglo-Eastern",
+  "current_title": "President & CEO, Anglo-Eastern Leisure Management",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “President & CEO, Anglo-Eastern Leisure Management” in the company’s own publication of Jun 2025. The title is as printed in that issue and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2025/05/ae-leadership-june-2025.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "dietmar-wertanzl-7c6ccdcf",
+  "role_family": "Leadership",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
   "full_name": "Dilip Swarup",
   "current_company": "Anglo-Eastern",
   "current_title": "Group Director - Risk",
@@ -298,12 +623,52 @@
   "previous_companies": []
  },
  {
+  "full_name": "Capt. Edward Dsouza",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Assistant General Manager, Marine HR",
+  "department": "Crewing/Manning",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Assistant General Manager, Marine HR” in the company’s own publication of Mar 2026. The title is as printed in that issue and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2026/02/AE-LeaderShip-March-2026_Issue-41.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "edward-dsouza-d7175849",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
   "full_name": "Evangelos Kartimpelis",
   "current_company": "Anglo-Eastern",
   "current_title": "Managing Director, Anglo-Eastern Hellas Office",
   "department": "Management/Leadership",
   "seniority": "C-suite/Director",
-  "office_city": null,
+  "office_city": "Athens",
   "office_country": "Greece",
   "vessel_types": [],
   "responsibility": null,
@@ -326,6 +691,11 @@
     "url": "https://www.marinelink.com/news/angloeastern-furthers-greek-presence-539362",
     "type": "press",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://assets.angloeastern.com/assets/2026/05/AEUG26107-leadership-42-260514-double.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
    }
   ],
   "confidence": "medium",
@@ -343,7 +713,7 @@
   "current_title": "Director, Anglo Eastern Institutes Pvt Ltd",
   "department": "Management/Leadership",
   "seniority": "C-suite/Director",
-  "office_city": null,
+  "office_city": "Mumbai",
   "office_country": "India",
   "vessel_types": [],
   "responsibility": null,
@@ -356,8 +726,8 @@
   "education": [],
   "certifications": [],
   "india_connection": {
-   "status": "likely",
-   "evidence": "Registry aggregator lists him as director of the Mumbai-registered Anglo Eastern Institutes Pvt Ltd; place of work not stated."
+   "status": "confirmed",
+   "evidence": "Placed at the company's India office by its Jun 2026 issue"
   },
   "profile_summary": "Listed by a company-registry aggregator as one of three directors of Anglo Eastern Institutes Private Limited (incorporated November 2007). Functional job title not shown.",
   "linkedin_url": null,
@@ -365,6 +735,11 @@
    {
     "url": "https://www.tofler.in/anglo-eastern-institutes-private-limited/company/U17121MH2007PTC176049/addinformation",
     "type": "registry",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://assets.angloeastern.com/assets/2026/05/AEUG26107-leadership-42-260514-double.pdf",
+    "type": "company_website",
     "accessed": "2026-12-14"
    }
   ],
@@ -375,6 +750,326 @@
   "experience_band": null,
   "target_company": true,
   "based_in_india": true,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Capt. Gilbert Garcia",
+  "current_company": "Anglo-Eastern",
+  "current_title": "President, Anglo-Eastern Crew Management Philippines",
+  "department": "Crewing/Manning",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": "Philippines",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “President, Anglo-Eastern Crew Management Philippines” in the company’s own publication of Jun 2026. The title is as printed in that issue and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2026/05/AEUG26107-leadership-42-260514-double.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "gilbert-garcia-8ea529fa",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Capt. Himanshu Chopra",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Managing Director",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Managing Director” in the company’s own publication of Jun 2026. The title is as printed in that issue and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2026/05/AEUG26107-leadership-42-260514-double.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "himanshu-chopra-96dc1c7c",
+  "role_family": "Leadership",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Imran Vora",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Vessel Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Vessel Manager” in the company’s own publication of Jun 2026. The title is as printed in that issue and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2026/05/AEUG26107-leadership-42-260514-double.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "imran-vora-6cc531b2",
+  "role_family": "Technical Superintendent / Vessel Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Jessie Rex Martin",
+  "current_company": "Anglo-Eastern",
+  "current_title": "President, Marine HR",
+  "department": "Crewing/Manning",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “President, Marine HR” in the company’s own publication of Mar 2025. The title is as printed in that issue and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2025/03/ae-leadership-mar-2025.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "jessie-rex-martin-9b579c79",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "John Bosco Moniz",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Head of Global Security Desk and Risk Assurance Services",
+  "department": "Management/Leadership",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Head of Global Security Desk and Risk Assurance Services” in the company’s own publication of Jun 2026. The title is as printed in that issue and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2026/05/AEUG26107-leadership-42-260514-double.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "john-bosco-moniz-a94a8b0a",
+  "role_family": "Leadership",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Kapil Kharkwal",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Fleet Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Fleet Manager” in the company’s own publication of Mar 2026. The title is as printed in that issue and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2026/02/AE-LeaderShip-March-2026_Issue-41.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "kapil-kharkwal-abd39aa4",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Capt. Lekshmi Salvady",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Managing Director",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Managing Director” in the company’s own publication of Mar 2025. The title is as printed in that issue and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2025/03/ae-leadership-mar-2025.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "lekshmi-salvady-405c5a21",
+  "role_family": "Leadership",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Mahesh Subramanian",
+  "current_company": "Anglo-Eastern",
+  "current_title": "General Manager of ESG & Projects",
+  "department": "Newbuilding/Projects",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “General Manager of ESG & Projects” in the company’s own publication of Jun 2026. The title is as printed in that issue and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2026/05/AEUG26107-leadership-42-260514-double.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "mahesh-subramanian-5fd93b88",
+  "role_family": "Newbuilding / Projects / Dry-dock",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
   "previous_companies": []
  },
  {
@@ -511,6 +1206,46 @@
   "previous_companies": []
  },
  {
+  "full_name": "Martin Rowe",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Vice President of Business Development",
+  "department": "Commercial/Chartering",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Vice President of Business Development” in the company’s own publication of Jun 2026. The title is as printed in that issue and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2026/05/AEUG26107-leadership-42-260514-double.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "martin-rowe-9eae9ba1",
+  "role_family": "Commercial / Chartering",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
   "full_name": "Michael Sandaluk",
   "current_company": "Anglo-Eastern",
   "current_title": "Chief Human Resources Officer",
@@ -608,6 +1343,46 @@
   ]
  },
  {
+  "full_name": "Milea Kim Karla Cabuhat",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Manager, Legal and Seafarer Welfare",
+  "department": "Crewing/Manning",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Manager, Legal and Seafarer Welfare” in the company’s own publication of Jun 2025. The title is as printed in that issue and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2025/05/ae-leadership-june-2025.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "milea-kim-karla-cabuhat-f64b9085",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
   "full_name": "Mushtaq Ahmed Chougule",
   "current_company": "Anglo-Eastern",
   "current_title": "Technical Superintendent",
@@ -642,6 +1417,126 @@
   "as_of": "2026-12-14",
   "id": "mushtaq-ahmed-chougule-dc9d624d",
   "role_family": "Technical Superintendent / Vessel Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Capt. Naresh Kumar",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Operations Director",
+  "department": "Operations",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Operations Director” in the company’s own publication of Mar 2026. The title is as printed in that issue and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2026/02/AE-LeaderShip-March-2026_Issue-41.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "naresh-kumar-d716e42a",
+  "role_family": "Operations",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Capt. Neeraj Dhingra",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Branch Manager, Manila",
+  "department": "Other",
+  "seniority": "Manager",
+  "office_city": "Manila",
+  "office_country": "Philippines",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Branch Manager, Manila” in the company’s own publication of Jun 2025. The title is as printed in that issue and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2025/05/ae-leadership-june-2025.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "neeraj-dhingra-9e93f495",
+  "role_family": "Other",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Nicky Lam",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Senior Manager, Organisational Development & Learning",
+  "department": "HR/Training",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Senior Manager, Organisational Development & Learning” in the company’s own publication of Jun 2026. The title is as printed in that issue and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2026/05/AEUG26107-leadership-42-260514-double.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "nicky-lam-8cdbf3f8",
+  "role_family": "Training",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -723,6 +1618,11 @@
     "url": "https://hk.linkedin.com/in/niraj-nanda-86293272",
     "type": "linkedin_public",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://assets.angloeastern.com/assets/2026/05/AEUG26107-leadership-42-260514-double.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
    }
   ],
   "confidence": "high",
@@ -730,6 +1630,46 @@
   "id": "niraj-nanda-912f89f1",
   "role_family": "Commercial / Chartering",
   "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Parnita Rasal",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Senior Psychologist, Anglo-Eastern Maritime Training Centre",
+  "department": "HR/Training",
+  "seniority": "Executive/Officer",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": 14,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Company magazine, June 2026: over 14 years of professional experience, nine in the maritime industry.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Senior Psychologist at the Anglo-Eastern Maritime Training Centre; writes on seafarer wellbeing and behavioural safety in the company magazine. The June 2026 issue describes her as a psychologist with over 14 years of professional experience, nine of them in the maritime industry.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2026/05/AEUG26107-leadership-42-260514-double.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "parnita-rasal-516c9c0b",
+  "role_family": "Training",
+  "experience_band": "10-15",
   "target_company": true,
   "based_in_india": false,
   "previous_companies": []
@@ -785,6 +1725,166 @@
   "previous_companies": []
  },
  {
+  "full_name": "Prasad Nayak",
+  "current_company": "Anglo-Eastern",
+  "current_title": "General Manager, Training",
+  "department": "HR/Training",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “General Manager, Training” in the company’s own publication of Mar 2026. The title is as printed in that issue and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2026/02/AE-LeaderShip-March-2026_Issue-41.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "prasad-nayak-b530dd5f",
+  "role_family": "Training",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Priyanka Gupta",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Director, Marine HR – Marine Talent Strategy & Wellbeing",
+  "department": "Crewing/Manning",
+  "seniority": "C-suite/Director",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Placed at the company's India office by its Jun 2026 issue"
+  },
+  "profile_summary": "Named with the title “Director, Marine HR – Marine Talent Strategy & Wellbeing” in the company’s own publication of Jun 2026. The title is as printed in that issue and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2026/05/AEUG26107-leadership-42-260514-double.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "priyanka-gupta-1a96ea4b",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Puneet Malhotra",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Group Head of Quality Assurance & Compliance",
+  "department": "Marine/HSEQ",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Group Head of Quality Assurance & Compliance” in the company’s own publication of Mar 2026. The title is as printed in that issue and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2026/02/AE-LeaderShip-March-2026_Issue-41.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "puneet-malhotra-3afe2ce8",
+  "role_family": "HSEQ / DPA",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Rohit Mehrotra",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Group Director of Marine HR",
+  "department": "Crewing/Manning",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Group Director of Marine HR” in the company’s own publication of Mar 2026. The title is as printed in that issue and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2026/02/AE-LeaderShip-March-2026_Issue-41.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "rohit-mehrotra-d03f83c8",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
   "full_name": "Sanjay Chandra",
   "current_company": "Anglo-Eastern",
   "current_title": "Managing Director, Crew Management",
@@ -825,6 +1925,126 @@
   "previous_companies": []
  },
  {
+  "full_name": "Capt. Shrinath Hegde",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Managing Director, Anglo-Eastern Tanker Management",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Managing Director, Anglo-Eastern Tanker Management” in the company’s own publication of Mar 2025. The title is as printed in that issue and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2025/03/ae-leadership-mar-2025.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "shrinath-hegde-932405db",
+  "role_family": "Leadership",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Srikanth Tirukkovalluri",
+  "current_company": "Anglo-Eastern",
+  "current_title": "General Manager, Marine HR",
+  "department": "Crewing/Manning",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “General Manager, Marine HR” in the company’s own publication of Jun 2026. The title is as printed in that issue and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2026/05/AEUG26107-leadership-42-260514-double.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "srikanth-tirukkovalluri-f672fc3f",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Subrata Sarkar",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Technical Director",
+  "department": "Technical",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Technical Director” in the company’s own publication of Mar 2026. The title is as printed in that issue and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2026/02/AE-LeaderShip-March-2026_Issue-41.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "subrata-sarkar-4b84577e",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
   "full_name": "Sudhir Chand Rai",
   "current_company": "Anglo-Eastern",
   "current_title": "Vice Principal & Dean of Academics, Anglo-Eastern Maritime Academy",
@@ -859,6 +2079,86 @@
   "as_of": "2026-12-14",
   "id": "sudhir-chand-rai-352be241",
   "role_family": "Training",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Sudhir Kumar Maheshwari",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Fleet Director",
+  "department": "Technical",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Fleet Director” in the company’s own publication of Jun 2026. The title is as printed in that issue and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2026/05/AEUG26107-leadership-42-260514-double.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "sudhir-kumar-maheshwari-9353280c",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Sudipto Dasgupta",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Director of Marine HR, India office",
+  "department": "Crewing/Manning",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Named with the Anglo-Eastern India office team in the company magazine (Mar 2025)"
+  },
+  "profile_summary": "Named as Director of Marine HR alongside the Managing Director of the India office in the company magazine of March 2025, leading the India office's participation in a charity run. Title as printed in that issue.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2025/03/ae-leadership-mar-2025.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "sudipto-dasgupta-8cfd2108",
+  "role_family": "Crewing / Marine HR",
   "experience_band": null,
   "target_company": true,
   "based_in_india": true,
@@ -910,6 +2210,46 @@
   "previous_companies": []
  },
  {
+  "full_name": "Sunil Unni",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Fleet Director",
+  "department": "Technical",
+  "seniority": "C-suite/Director",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Fleet Director” in the company’s own publication of Mar 2025. The title is as printed in that issue and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2025/03/ae-leadership-mar-2025.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "sunil-unni-fe0a77cc",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
   "full_name": "Swapnodeep Mondal",
   "current_company": "Anglo-Eastern",
   "current_title": "Group Managing Director - Operations & Shared Services",
@@ -947,6 +2287,11 @@
    {
     "url": "https://hk.linkedin.com/in/swapnodeep-mondal-a886665b",
     "type": "linkedin_public",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://assets.angloeastern.com/assets/2026/05/AEUG26107-leadership-42-260514-double.pdf",
+    "type": "company_website",
     "accessed": "2026-12-14"
    }
   ],
@@ -998,6 +2343,11 @@
     "url": "https://www.aema.edu.in/?p=2605",
     "type": "company_website",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://assets.angloeastern.com/assets/2025/03/ae-leadership-mar-2025.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
    }
   ],
   "confidence": "medium",
@@ -1038,6 +2388,11 @@
     "url": "https://www.angloeastern.com/about-us/leadership/",
     "type": "company_website",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://assets.angloeastern.com/assets/2026/02/AE-LeaderShip-March-2026_Issue-41.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
    }
   ],
   "confidence": "high",
@@ -1050,13 +2405,93 @@
   "previous_companies": []
  },
  {
+  "full_name": "Tushar Gawande",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Director of India Shared Services Centre",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Director of India Shared Services Centre” in the company’s own publication of Mar 2026. The title is as printed in that issue and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2026/02/AE-LeaderShip-March-2026_Issue-41.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "tushar-gawande-eeeba9cb",
+  "role_family": "Leadership",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Uma Dutt",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Vice President of LNG Support",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Vice President of LNG Support” in the company’s own publication of Jun 2026. The title is as printed in that issue and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2026/05/AEUG26107-leadership-42-260514-double.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "uma-dutt-e250937a",
+  "role_family": "Leadership",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
   "full_name": "Vikrant Malhotra",
   "current_company": "Anglo-Eastern",
   "current_title": "Group Managing Director - QHSE",
   "department": "Marine/HSEQ",
   "seniority": "C-suite/Director",
-  "office_city": null,
-  "office_country": null,
+  "office_city": "Hong Kong",
+  "office_country": "Hong Kong",
   "vessel_types": [],
   "responsibility": null,
   "total_experience_years": null,
@@ -1076,6 +2511,11 @@
   "sources": [
    {
     "url": "https://www.angloeastern.com/about-us/leadership/",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://assets.angloeastern.com/assets/2026/02/AE-LeaderShip-March-2026_Issue-41.pdf",
     "type": "company_website",
     "accessed": "2026-12-14"
    }
@@ -1138,6 +2578,11 @@
     "url": "https://informaconnect.com/crew-connect-global/speakers/vinay-singh/",
     "type": "conference",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://assets.angloeastern.com/assets/2025/05/ae-leadership-june-2025.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
    }
   ],
   "confidence": "high",
@@ -1145,6 +2590,86 @@
   "id": "vinay-singh-0449a8c6",
   "role_family": "Crewing / Marine HR",
   "experience_band": "30+",
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Capt. Vinay Surendran",
+  "current_company": "Anglo-Eastern",
+  "current_title": "QHSE Manager",
+  "department": "Marine/HSEQ",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “QHSE Manager” in the company’s own publication of Mar 2026. The title is as printed in that issue and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2026/02/AE-LeaderShip-March-2026_Issue-41.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "vinay-surendran-bc40a4fc",
+  "role_family": "HSEQ / DPA",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Vinayak Mohla",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Head of Cadet Recruitment and Competency Management",
+  "department": "Crewing/Manning",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Head of Cadet Recruitment and Competency Management” in the company’s own publication of Jun 2026. The title is as printed in that issue and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2026/05/AEUG26107-leadership-42-260514-double.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "vinayak-mohla-b15108ef",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
   "target_company": true,
   "based_in_india": false,
   "previous_companies": []
@@ -1208,6 +2733,11 @@
     "url": "https://angloeastern.com/?p=30689",
     "type": "company_website",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://assets.angloeastern.com/assets/2026/05/AEUG26107-leadership-42-260514-double.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
    }
   ],
   "confidence": "medium",
@@ -1217,6 +2747,126 @@
   "experience_band": null,
   "target_company": true,
   "based_in_india": true,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Vipin Achan",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Head of Sustainability & Performance Services",
+  "department": "Operations",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Head of Sustainability & Performance Services” in the company’s own publication of Mar 2026. The title is as printed in that issue and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2026/02/AE-LeaderShip-March-2026_Issue-41.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "vipin-achan-49cd43df",
+  "role_family": "Operations",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Vivek Ratan",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Deputy Fleet Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Deputy Fleet Manager” in the company’s own publication of Jun 2026. The title is as printed in that issue and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2026/05/AEUG26107-leadership-42-260514-double.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "vivek-ratan-b22dd5ee",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": []
+ },
+ {
+  "full_name": "Xerxes Kiok Kan",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Head of Information Security",
+  "department": "Management/Leadership",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": null
+  },
+  "profile_summary": "Named with the title “Head of Information Security” in the company’s own publication of Mar 2026. The title is as printed in that issue and may have changed since.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://assets.angloeastern.com/assets/2026/02/AE-LeaderShip-March-2026_Issue-41.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "confidence": "medium",
+  "as_of": "2026-12-14",
+  "id": "xerxes-kiok-kan-5b8a932b",
+  "role_family": "Leadership",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
   "previous_companies": []
  },
  {

@@ -146,3 +146,15 @@ def test_mine_bylines_splits_joint_bylines_and_spaces_honorifics():
         "Mr. Kamlesh Jha": "Senior Technical Superintendent",
         "Mr. S.P. Singh": "Managing Director, ESM",
     }
+
+
+def test_mine_mentions_marks_own_staff_and_leaves_guests_for_review():
+    text = ("Opening the day, Asha Rao, our Fleet Manager, spoke first. Capt Ravi Menon, Head of Fleet Management at "
+            "Fednav, followed. Kiran Shah, Senior Vessel Manager of Anglo-Eastern, closed. Sakshi Sahu, Third Officer, "
+            "thanked Capt Vinayak Mohla, our Head of Cadet Recruitment and Competency Management.")
+    found = {name: (title, own) for name, title, own in collect.mine_mentions(text)}
+    assert found["Asha Rao"] == ("Fleet Manager", True)
+    assert found["Capt. Ravi Menon"][1] is False
+    assert found["Kiran Shah"] == ("Senior Vessel Manager", True)
+    assert "Sakshi Sahu" not in found
+    assert found["Capt. Vinayak Mohla"][1] is True

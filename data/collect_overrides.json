@@ -600,5 +600,261 @@
  },
  "Executive Ship Management|Capt. Sumit Bhagat": {
   "current_title": "Assistant General Manager; DPA"
+ },
+ "Anglo-Eastern|Evangelos Kartimpelis": {
+  "keep": true,
+  "current_title": "Managing Director, Hellas Office",
+  "office_city": "Athens",
+  "office_country": "Greece"
+ },
+ "Anglo-Eastern|Evangelos Kertimpelis": {
+  "skip": true
+ },
+ "Anglo-Eastern|Angshujit Sinha": {
+  "keep": true
+ },
+ "Anglo-Eastern|Sudhir Kumar Maheshwari": {
+  "keep": true
+ },
+ "Anglo-Eastern|Vivek Ratan": {
+  "keep": true
+ },
+ "Anglo-Eastern|Anindya Chakraborty": {
+  "keep": true,
+  "current_title": "Assistant General Manager, Marine HR"
+ },
+ "Anglo-Eastern|Srikanth Tirukkovalluri": {
+  "keep": true,
+  "current_title": "General Manager, Marine HR"
+ },
+ "Anglo-Eastern|Francis Akkara": {
+  "keep": true,
+  "current_title": "Principal and Director, AEMTC Mumbai",
+  "office_city": "Mumbai",
+  "office_country": "India"
+ },
+ "Anglo-Eastern|Vineet Gupta": {
+  "keep": true,
+  "current_title": "Managing Director, Marine HR India",
+  "office_country": "India"
+ },
+ "Anglo-Eastern|Aalok Sharma": {
+  "keep": true,
+  "current_title": "Group Director of Training"
+ },
+ "Anglo-Eastern|Himanshu Chopra": {
+  "keep": true,
+  "current_title": "Managing Director"
+ },
+ "Anglo-Eastern|Nicky Lam": {
+  "keep": true,
+  "current_title": "Senior Manager, Organisational Development & Learning"
+ },
+ "Anglo-Eastern|Imran Vora": {
+  "keep": true,
+  "current_title": "Vessel Manager"
+ },
+ "Anglo-Eastern|Gilbert Garcia": {
+  "keep": true,
+  "current_title": "President, Anglo-Eastern Crew Management Philippines",
+  "office_country": "Philippines"
+ },
+ "Anglo-Eastern|Priyanka Gupta": {
+  "keep": true,
+  "current_title": "Director, Marine HR – Marine Talent Strategy & Wellbeing",
+  "office_city": "Mumbai",
+  "office_country": "India"
+ },
+ "Anglo-Eastern|Michaela Y. Cernol": {
+  "keep": true,
+  "full_name": "Dia Michaela Y. Cernol",
+  "current_title": "Assistant Manager, Wellbeing"
+ },
+ "Anglo-Eastern|Swapnodeep Mondal": {
+  "keep": true,
+  "current_title": "Group Managing Director, Operations and Shared Services"
+ },
+ "Anglo-Eastern|John Bosco Moniz": {
+  "keep": true,
+  "current_title": "Head of Global Security Desk and Risk Assurance Services"
+ },
+ "Anglo-Eastern|Edward Dsouza": {
+  "keep": true,
+  "current_title": "Assistant General Manager, Marine HR"
+ },
+ "Anglo-Eastern|Puneet Malhotra": {
+  "keep": true
+ },
+ "Anglo-Eastern|Amit Nauhwar": {
+  "keep": true
+ },
+ "Anglo-Eastern|Ashish Malik": {
+  "keep": true,
+  "current_title": "Managing Director, Singapore office",
+  "office_city": "Singapore",
+  "office_country": "Singapore"
+ },
+ "Anglo-Eastern|Vikrant Malhotra": {
+  "keep": true,
+  "current_title": "Group Managing Director, QHSE",
+  "office_city": "Hong Kong",
+  "office_country": "Hong Kong"
+ },
+ "Anglo-Eastern|Kapil Kharkwal": {
+  "keep": true
+ },
+ "Anglo-Eastern|Vinay Surendran": {
+  "keep": true
+ },
+ "Anglo-Eastern|Naresh Kumar": {
+  "keep": true
+ },
+ "Anglo-Eastern|Vipin Achan": {
+  "keep": true
+ },
+ "Anglo-Eastern|Arshdeep Singh": {
+  "keep": true
+ },
+ "Anglo-Eastern|Subrata Sarkar": {
+  "keep": true
+ },
+ "Anglo-Eastern|Prasad Nayak": {
+  "keep": true,
+  "current_title": "General Manager, Training"
+ },
+ "Anglo-Eastern|Dietmar Wertanzl": {
+  "keep": true,
+  "current_title": "President & CEO, Anglo-Eastern Leisure Management"
+ },
+ "Anglo-Eastern|Vinay Singh": {
+  "keep": true,
+  "current_title": "Group Managing Director, Marine HR"
+ },
+ "Anglo-Eastern|Sunil Unni": {
+  "keep": true,
+  "current_title": "Fleet Director",
+  "office_city": "Singapore",
+  "office_country": "Singapore"
+ },
+ "Anglo-Eastern|Jessie Rex Martin": {
+  "keep": true,
+  "current_title": "President, Marine HR"
+ },
+ "Anglo-Eastern|Lekshmi Salvady": {
+  "keep": true,
+  "current_title": "Managing Director"
+ },
+ "Anglo-Eastern|Tejinder Bhamra": {
+  "keep": true,
+  "current_title": "Principal, Anglo-Eastern Maritime Academy",
+  "office_city": "Karjat",
+  "office_country": "India"
+ },
+ "Anglo-Eastern|Hiroaki Nishiyama": {
+  "skip": true
+ },
+ "Anglo-Eastern|Izuru Ehara": {
+  "skip": true
+ },
+ "Anglo-Eastern|Richard Kendall": {
+  "skip": true
+ },
+ "Anglo-Eastern|Mandeep Makkar": {
+  "skip": true
+ },
+ "Anglo-Eastern|Dana Wandscheider": {
+  "skip": true
+ },
+ "Anglo-Eastern|With Aalok Sharma": {
+  "skip": true
+ },
+ "Anglo-Eastern|For Swapnodeep Mondal": {
+  "skip": true
+ },
+ "Anglo-Eastern|Chairman Sanjeev Verma": {
+  "skip": true
+ },
+ "Anglo-Eastern|Chairman Marc Buchholz": {
+  "skip": true
+ },
+ "Anglo-Eastern|Forum Martin Rowe": {
+  "skip": true
+ },
+ "Anglo-Eastern|Sushil Mansing Khopde": {
+  "skip": true
+ },
+ "Anglo-Eastern|Jasneet Manaise": {
+  "skip": true
+ },
+ "Anglo-Eastern|William Nugent": {
+  "skip": true
+ },
+ "Anglo-Eastern|Lois Zabrocky": {
+  "skip": true
+ },
+ "Anglo-Eastern|Michael Petersen": {
+  "skip": true
+ },
+ "Anglo-Eastern|Jens J. Andersen": {
+  "skip": true
+ },
+ "Anglo-Eastern|Yuen Shan Wong": {
+  "skip": true
+ },
+ "Anglo-Eastern|Philip Elberling": {
+  "skip": true
+ },
+ "Anglo-Eastern|Raghav Gulati": {
+  "skip": true
+ },
+ "Anglo-Eastern|Neil Copland": {
+  "skip": true
+ },
+ "Anglo-Eastern|Phil Belcher": {
+  "skip": true
+ },
+ "Anglo-Eastern|Aaron Cooper": {
+  "skip": true
+ },
+ "Anglo-Eastern|Frans Ubaghs": {
+  "skip": true
+ },
+ "Anglo-Eastern|Sokratis Tzanetos": {
+  "skip": true
+ },
+ "Anglo-Eastern|Rajeev Nayyer": {
+  "skip": true
+ },
+ "Anglo-Eastern|Carsten Ostenfeldt": {
+  "skip": true
+ },
+ "Anglo-Eastern|Conference Himanshu Chopra": {
+  "skip": true
+ },
+ "Anglo-Eastern|Seminar Abner Carvalho": {
+  "skip": true
+ },
+ "Anglo-Eastern|Abner Carvalho": {
+  "keep": true,
+  "current_title": "Marine Director, Operations and Vetting"
+ },
+ "Anglo-Eastern|Shrinath Hegde": {
+  "keep": true,
+  "current_title": "Managing Director, Anglo-Eastern Tanker Management"
+ },
+ "Anglo-Eastern|Vinayak Mohla": {
+  "keep": true,
+  "current_title": "Head of Cadet Recruitment and Competency Management"
+ },
+ "Anglo-Eastern|Neeraj Dhingra": {
+  "keep": true,
+  "current_title": "Branch Manager, Manila",
+  "office_city": "Manila",
+  "office_country": "Philippines"
+ },
+ "Anglo-Eastern|Kim Karla Cabuhat": {
+  "keep": true,
+  "full_name": "Milea Kim Karla Cabuhat",
+  "current_title": "Manager, Legal and Seafarer Welfare"
  }
 }

@@ -20,6 +20,7 @@ python -m talent_repo build
 | `synergy` | "Meet the team" pages for 11 countries | ~100 people with bios: fleet, technical and marine managers, DPAs, crewing, training |
 | `bsm` | "Our management" page | Board, group directors, managing directors of each ship management centre |
 | `anglo_eastern` | "Leadership" page | Executive committee: name and position only |
+| `anglo_eastern_magazine` | LeaderShip magazine PDFs (issue links listed in `collect.py`) | Fleet directors and managers, vessel managers, Marine HR, QHSE and training staff named in articles |
 | `esm` | "About us" department pages | Directors of technical, marine assurance, vetting, HR and crew |
 | `esm_newsletters` | Monthly newsletter PDFs, last 24 months | Office staff named in bylines and captions with a shore title |
 
@@ -40,6 +41,11 @@ How it behaves (`talent_repo/collect.py`):
   descriptions taken from the bio where the page prints no title.
   Add `@<country>` to the key to target one listing of a person who appears
   on two pages.
+- Magazine articles also name clients and guests, so the magazine reader
+  records a person only when the sentence ties them to the company ("our
+  Fleet Manager", "… at Anglo-Eastern") or the overrides file says
+  `{"keep": true}`. Each run prints the names still waiting for that decision
+  as `review`; answer each with `keep` or `skip`.
 - Newsletter mining is deliberately narrow: it keeps a name only when a shore
   title is attached to it by a byline, brackets or a comma. Review the output
   after each run — guests from other companies and columns that run together

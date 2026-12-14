@@ -2,5 +2,7 @@
   "_readme": "Reviewed decisions that two spellings are one person. Key: '<company>|<name as it appears>'; value: the name to file the record under. Applied by `python -m talent_repo build`.",
   "Executive Ship Management|Niladri Pal": "Niladri Shekhar Pal",
   "Executive Ship Management|Kumar Shashank": "Shashank Kumar",
-  "Executive Ship Management|K. Raja Mohan": "Rajamohan Kannuswamy"
+  "Executive Ship Management|K. Raja Mohan": "Rajamohan Kannuswamy",
+  "Anglo-Eastern|Francis Akkara": "Francis Lazar Akkara",
+  "Anglo-Eastern|Tejinder Bhamra": "Tejinder Pal Singh Bhamra"
 }

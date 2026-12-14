@@ -320,7 +320,43 @@ def mine_bylines(text: str) -> list[tuple[str, str]]:
     return list(found.items())
 
 
-def pdf_to_text(data: bytes) -> str:
+_FREE_NAME = (r"(?:(?:Capt|Mr|Ms|Mrs|Dr)\.?\s+)?[A-Z][a-z’'-]+(?:\s+[A-Z]\.?)?(?:\s+[A-Z][a-z’'-]+){1,2}")
+_FREE_TITLE = (rf"(?:[A-Z][A-Za-z&/\- ]{{0,40}}?)??\b{_SHORE_ROLE}\b"
+               r"(?:\s+(?:of|for|–|-)\s+[A-Z][A-Za-z&]+(?:\s+(?:[A-Z&][A-Za-z&]*|and|of)){0,4})?"
+               r"(?:\s*\((?:[A-Z][A-Za-z ]+)\))?")
+_OWN_BEFORE = r"(?:our|AE’s|Anglo-?Eastern’s|Anglo-?Eastern)\s+"
+_MENTION_PATTERNS = [
+    re.compile(rf"\b({_FREE_NAME}),\s+({_OWN_BEFORE})?({_FREE_TITLE})"),
+    re.compile(rf"\b({_FREE_NAME})\s+\(()({_FREE_TITLE})(?=[,)])"),
+]
+_OWN_AFTER = re.compile(r"^[,)]?\s*(?:at|of|with)?\s*(?:Anglo-?\s?Eastern|AE[A-Z]{0,3}\b|our\b)")
+
+
+def mine_mentions(text: str) -> list[tuple[str, str, bool]]:
+    """(name, title, own_staff) from running prose: "Asha Rao, our Fleet Manager" / "Asha Rao (Fleet Manager)".
+
+    Looser than mine_bylines (no honorific needed), so a magazine's guests and
+    clients match too. own_staff is True only when the sentence itself ties the
+    person to the publisher ("our …", "… at Anglo-Eastern"); the rest need a
+    reviewed {"keep": true} override before they are recorded.
+    """
+    flat = re.sub(r"\s+", " ", text)
+    found: dict[str, tuple[str, bool]] = {}
+    for pattern in _MENTION_PATTERNS:
+        for match in pattern.finditer(flat):
+            name, own, title = match.group(1), match.group(2), match.group(3).strip(" ,–-")
+            name = re.sub(r"^(Capt|Mr|Ms|Mrs|Dr)\.?\s+", r"\1. ", name)
+            if _SEA_RANK.search(re.sub(r"Cadet (?=Recruitment|Training|Programme)", "", title)) or _SEA_RANK.search(name):
+                continue
+            own_staff = (bool(own) or bool(re.search(r"\b(?:of|at)\s+(?:Anglo|AE\b)", title))
+                         or bool(_OWN_AFTER.match(flat[match.end():match.end() + 40])))
+            title = re.sub(r"\s+(?:of|at)\s+Anglo.*$", "", title)
+            if name not in found or (own_staff and not found[name][1]):
+                found[name] = (title, own_staff)
+    return [(name, title, own_staff) for name, (title, own_staff) in found.items()]
+
+
+def pdf_to_text(data: bytes, layout: bool = True) -> str:
     import shutil
     import subprocess
     import tempfile
@@ -329,7 +365,8 @@ def pdf_to_text(data: bytes) -> str:
         handle.write(data)
         handle.flush()
         if shutil.which("pdftotext"):
-            return subprocess.run(["pdftotext", "-layout", handle.name, "-"], capture_output=True, text=True,
+            args = ["pdftotext", "-layout"] if layout else ["pdftotext"]  # without -layout: reading order
+            return subprocess.run([*args, handle.name, "-"], capture_output=True, text=True,
                                   errors="replace", check=False).stdout
         from pypdf import PdfReader
         return "\n".join(page.extract_text() or "" for page in PdfReader(handle.name).pages)
@@ -338,19 +375,40 @@ def pdf_to_text(data: bytes) -> str:
 _MONTHS = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"]
 
 
-def collect_newsletters(company: str, url_template: str, issues: list[tuple[int, int]], fetcher: Fetcher,
-                        out_path: Path, log=print) -> Path | None:
-    """Mine monthly newsletter PDFs (newest first); keep each person's most recent mention."""
+def _override(overrides: dict, company: str, name: str) -> dict:
+    """The reviewed entry for a name, with or without its honorific."""
+    bare = re.sub(r"^(?:Capt|Mr|Ms|Mrs|Dr)\.\s+", "", name)
+    return overrides.get(f"{company}|{name}") or overrides.get(f"{company}|{bare}") or {}
+
+
+def monthly_issues(url_template: str, months: int) -> list[tuple[str, list[str]]]:
+    """(label, candidate URLs) for the last N months of a newsletter named like jul26.pdf / Jul26.pdf."""
+    today = date.today()
+    index = today.year * 12 + today.month - 1
+    issues = []
+    for back in range(months):
+        year, month = (index - back) // 12, (index - back) % 12
+        stems = (f"{_MONTHS[month]}{year % 100:02d}", f"{_MONTHS[month].capitalize()}{year % 100:02d}")
+        issues.append((f"{_MONTHS[month].capitalize()} {year}", [url_template.format(issue=stem) for stem in stems]))
+    return issues
+
+
+def collect_newsletters(company: str, issues: list[tuple[str, list[str]]], fetcher: Fetcher, out_path: Path,
+                        log=print, prose: bool = False) -> Path | None:
+    """Mine newsletter PDFs (newest first); keep each person's most recent mention.
+
+    prose=False reads bylines and captions (mine_bylines). prose=True reads
+    names in running text (mine_mentions) and records a person only when the
+    sentence ties them to the company or a reviewed override says "keep".
+    """
     today = date.today().isoformat()
     overrides = load_overrides()
     people: dict[str, dict] = {}
-    for year, month in sorted(issues, reverse=True):
-        label = f"{_MONTHS[month - 1].capitalize()} {year}"
+    for label, urls in issues:
         text = None
-        for stem in (f"{_MONTHS[month - 1]}{year % 100:02d}", f"{_MONTHS[month - 1].capitalize()}{year % 100:02d}"):
-            url = url_template.format(issue=stem)
+        for url in urls:
             parts = urlparse(url)
-            cache = fetcher.snapshot_dir / parts.netloc / (Path(parts.path).name + ".txt")
+            cache = fetcher.snapshot_dir / parts.netloc / (Path(parts.path).name + (".flow.txt" if prose else ".txt"))
             if cache.exists():
                 text = cache.read_text(encoding="utf-8")
                 break
@@ -359,32 +417,44 @@ def collect_newsletters(company: str, url_template: str, issues: list[tuple[int,
             except Blocked:
                 continue
             if data.startswith(b"%PDF"):
-                text = pdf_to_text(data)
+                text = pdf_to_text(data, layout=not prose)
                 cache.parent.mkdir(parents=True, exist_ok=True)
                 cache.write_text(text, encoding="utf-8")
                 break
         if text is None:
             log(f"  no issue  {label}")
             continue
-        pairs = mine_bylines(text)
+        if prose:
+            mentions = mine_mentions(text)
+            pairs = [(name, title) for name, title, own_staff in mentions
+                     if own_staff or _override(overrides, company, name).get("keep")]
+            for name, title, own_staff in mentions:
+                if not own_staff and not _override(overrides, company, name):
+                    log(f"         review  {name} | {title}")
+        else:
+            pairs = mine_bylines(text)
         log(f"  {len(pairs):4} people  {label}  {url}")
         for name, title in pairs:
             from .normalize import name_key
             key = name_key(name)
-            override = overrides.get(f"{company}|{name}", {})
+            override = _override(overrides, company, name)
             if key in people or override.get("skip"):
                 continue
             title = override.get("current_title", title)
             family = role_family(title)
+            in_india = override.get("office_country") == "India"
             people[key] = {
-                "full_name": name, "current_company": company, "current_title": title,
+                "full_name": override.get("full_name", name), "current_company": company, "current_title": title,
                 "department": _FAMILY_DEPARTMENT.get(family, "Other"), "seniority": infer_seniority(title),
-                "office_city": None, "office_country": None, "vessel_types": [], "responsibility": None,
+                "office_city": override.get("office_city"), "office_country": override.get("office_country"),
+                "vessel_types": [], "responsibility": None,
                 "total_experience_years": None, "sea_experience_years": None, "shore_experience_years": None,
                 "experience_note": None, "sea_rank": "Master" if name.startswith("Capt") else None,
                 "career_history": [], "education": [], "certifications": [],
-                "india_connection": {"status": "unverified", "evidence": None},
-                "profile_summary": f"Named with the title “{title}” in the company newsletter of {label}. "
+                "india_connection": (
+                    {"status": "confirmed", "evidence": f"Placed at the company's India office by its {label} issue"}
+                    if in_india else {"status": "unverified", "evidence": None}),
+                "profile_summary": f"Named with the title “{title}” in the company’s own publication of {label}. "
                                    "The title is as printed in that issue and may have changed since.",
                 "linkedin_url": None,
                 "sources": [{"url": url, "type": "company_website", "accessed": today}],
@@ -418,6 +488,17 @@ SITES = {
         "urls": [f"https://www.executiveship.com/{page}.html" for page in (
             "aboutus", "aboutus1", "aboutus_leadership2", "aboutus_technical", "aboutus_HSEQA",
             "aboutus_operation", "aboutus_hr_sg", "aboutus_hr_india", "aboutus_finance")],
+    },
+    "anglo_eastern_magazine": {
+        # LeaderShip, the quarterly magazine; add each new issue's PDF link here (newest first).
+        "company": "Anglo-Eastern",
+        "prose": True,
+        "issues": [
+            ("Jun 2026", ["https://assets.angloeastern.com/assets/2026/05/AEUG26107-leadership-42-260514-double.pdf"]),
+            ("Mar 2026", ["https://assets.angloeastern.com/assets/2026/02/AE-LeaderShip-March-2026_Issue-41.pdf"]),
+            ("Jun 2025", ["https://assets.angloeastern.com/assets/2025/05/ae-leadership-june-2025.pdf"]),
+            ("Mar 2025", ["https://assets.angloeastern.com/assets/2025/03/ae-leadership-mar-2025.pdf"]),
+        ],
     },
     "esm_newsletters": {
         "company": "Executive Ship Management",
@@ -498,12 +579,10 @@ def card_to_record(card: Card, company: str, overrides: dict | None = None, toda
 def collect(site: str, fetcher: Fetcher | None = None, out_dir: Path = RAW_DIR, log=print) -> Path | None:
     config = SITES[site]
     fetcher = fetcher or Fetcher()
-    if "newsletter" in config:
-        today = date.today()
-        index = today.year * 12 + today.month - 1
-        months = [((index - back) // 12, (index - back) % 12 + 1) for back in range(config.get("months", 12))]
-        return collect_newsletters(config["company"], config["newsletter"], months, fetcher,
-                                   out_dir / f"site_{site}.json", log)
+    if "newsletter" in config or "issues" in config:
+        issues = config.get("issues") or monthly_issues(config["newsletter"], config.get("months", 12))
+        return collect_newsletters(config["company"], issues, fetcher, out_dir / f"site_{site}.json", log,
+                                   prose=config.get("prose", False))
     overrides = load_overrides()
     records, seen = [], set()
     for url in config["urls"]:
