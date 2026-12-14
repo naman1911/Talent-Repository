@@ -151,12 +151,18 @@ def load_json(path: Path) -> list[dict]:
 
 
 def load_all(raw_dir: Path, imports_dir: Path) -> list[tuple[str, dict]]:
-    """Return (origin file, raw record) pairs from every input file."""
+    """Return (origin file, raw record) pairs from every input file.
+
+    Order matters when two records for one person have equal confidence: the
+    first one read is kept as the base. Recruiter imports come first, then
+    batches read directly from company sites (site_*.json), then research
+    batches built from search results.
+    """
     loaded = []
-    for path in sorted(raw_dir.glob("*.json")):
-        loaded.extend((f"raw/{path.name}", rec) for rec in load_json(path))
     for path in sorted(imports_dir.glob("*.csv")):
         if path.name.upper().startswith("TEMPLATE"):
             continue
         loaded.extend((f"imports/{path.name}", rec) for rec in load_csv(path))
+    for path in sorted(raw_dir.glob("*.json"), key=lambda p: (not p.name.startswith("site_"), p.name)):
+        loaded.extend((f"raw/{path.name}", rec) for rec in load_json(path))
     return loaded

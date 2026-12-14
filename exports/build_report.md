@@ -1,11 +1,11 @@
 # Build report
 
-Built on 2026-12-14. **382 people** from 457 input records (60 merged as duplicates, 15 rejected, 0 suppressed).
+Built on 2026-12-14. **385 people** from 480 input records (80 merged as duplicates, 15 rejected, 0 suppressed).
 
 ## Coverage
 
-- With total experience in years: 62
-- With career history: 139
+- With total experience in years: 66
+- With career history: 141
 - With a public LinkedIn URL: 43
 
 ## By company
@@ -16,7 +16,7 @@ Built on 2026-12-14. **382 people** from 457 input records (60 merged as duplica
 | Executive Ship Management | 73 |
 | Anglo-Eastern | 65 |
 | Bernhard Schulte Shipmanagement | 38 |
-| Fleet Management Limited | 29 |
+| Fleet Management Limited | 32 |
 | TORM | 14 |
 | OSM Thome | 12 |
 | Wallem Group | 12 |
@@ -33,13 +33,13 @@ Built on 2026-12-14. **382 people** from 457 input records (60 merged as duplica
 
 | Role family | People |
 |---|---:|
-| Fleet / Technical Manager | 74 |
-| Leadership | 71 |
-| Crewing / Marine HR | 59 |
+| Leadership | 76 |
+| Fleet / Technical Manager | 72 |
+| Crewing / Marine HR | 58 |
 | HSEQ / DPA | 36 |
 | Marine Superintendent / Manager | 28 |
 | Technical Superintendent / Vessel Manager | 24 |
-| Training | 18 |
+| Training | 19 |
 | Other | 12 |
 | Operations | 12 |
 | Finance / Accounts | 9 |
@@ -56,10 +56,10 @@ Built on 2026-12-14. **382 people** from 457 input records (60 merged as duplica
 
 | Country | People |
 |---|---:|
-| Unknown | 188 |
+| Unknown | 190 |
 | India | 105 |
 | Singapore | 37 |
-| Hong Kong | 9 |
+| Hong Kong | 10 |
 | Philippines | 8 |
 | Indonesia | 8 |
 | Cyprus | 6 |
@@ -79,11 +79,11 @@ Built on 2026-12-14. **382 people** from 457 input records (60 merged as duplica
 
 | City | People |
 |---|---:|
-| Unknown | 235 |
+| Unknown | 237 |
 | Mumbai | 44 |
 | Singapore | 37 |
 | Chennai | 21 |
-| Hong Kong | 9 |
+| Hong Kong | 10 |
 | Kochi | 9 |
 | Pune | 6 |
 | Karjat | 4 |
@@ -102,13 +102,13 @@ Built on 2026-12-14. **382 people** from 457 input records (60 merged as duplica
 
 | Vessel type | People |
 |---|---:|
-| Oil Tanker | 31 |
-| Bulk Carrier | 26 |
-| Chemical Tanker | 20 |
-| Container | 16 |
-| LPG Carrier | 13 |
-| Offshore | 8 |
-| LNG Carrier | 5 |
+| Oil Tanker | 42 |
+| Bulk Carrier | 32 |
+| Chemical Tanker | 21 |
+| Container | 17 |
+| LPG Carrier | 14 |
+| Offshore | 10 |
+| LNG Carrier | 7 |
 | Car Carrier | 5 |
 | Product Tanker | 4 |
 
@@ -116,15 +116,15 @@ Built on 2026-12-14. **382 people** from 457 input records (60 merged as duplica
 
 | India connection | People |
 |---|---:|
-| unverified | 257 |
-| confirmed | 108 |
-| likely | 17 |
+| unverified | 252 |
+| confirmed | 110 |
+| likely | 23 |
 
 ## By confidence
 
 | Confidence | People |
 |---|---:|
-| high | 179 |
+| high | 182 |
 | medium | 126 |
 | low | 77 |
 
@@ -142,6 +142,7 @@ Built on 2026-12-14. **382 people** from 457 input records (60 merged as duplica
 | raw/site_bsm.json | 22 |
 | raw/site_esm.json | 12 |
 | raw/site_esm_newsletters.json | 51 |
+| raw/site_fleet.json | 23 |
 | raw/site_synergy.json | 102 |
 | raw/synergy_india.json | 6 |
 | raw/synergy_overseas.json | 10 |

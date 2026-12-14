@@ -15,6 +15,7 @@ Usage: python -m talent_repo collect [site ...]   (see SITES for names)
 from __future__ import annotations
 
 import json
+from functools import lru_cache
 import re
 import time
 from collections import Counter
@@ -277,6 +278,59 @@ def anglo_eastern_leadership(html: str, url: str) -> list[Card]:
     return cards
 
 
+def fleet_profile(html: str, url: str) -> list[Card]:
+    """Fleet Management: one page per person (leadership pages and "meet our people" interviews)."""
+    from bs4 import BeautifulSoup
+
+    soup = BeautifulSoup(html, "html.parser")
+    heading = soup.find("h1")
+    if not heading:
+        return []
+    name = heading.get_text(" ", strip=True)
+    title, paragraphs = None, []
+    for element in heading.find_all_next(["p", "div"]):
+        text = element.get_text(" ", strip=True)
+        if text.startswith("Back to"):
+            break
+        if element.name == "div" and element.find(["div", "p"]):
+            continue
+        classes = " ".join(element.get("class", []))
+        if title is None and text and ("text-color-black" in classes or "text-size-large" in classes) and text != name:
+            title = text
+        elif element.name == "p" and text and "heading-style" not in classes:
+            paragraphs.append(text)
+    if not title and not paragraphs:
+        return []
+    return [Card(name=re.sub(r"^Captain\s+", "Capt. ", name), title=title, bio=" ".join(paragraphs),
+                 office_city=None, office_country=None, url=url)]
+
+
+def sitemap_urls(sitemaps: str | list[str], pattern: str):
+    """A SITES "urls" entry that is read from the site's own sitemap(s) at collection time."""
+    def resolve(fetcher: Fetcher) -> list[str]:
+        found = []
+        for sitemap in ([sitemaps] if isinstance(sitemaps, str) else sitemaps):
+            found += [loc for loc in re.findall(r"<loc>(.*?)</loc>", fetcher.get(sitemap)) if re.search(pattern, loc)]
+        return found
+    return resolve
+
+
+def bsm_articles(min_id: int = 350):
+    """BSM media-centre articles linked from its listing pages; ids below min_id predate late 2023."""
+    def resolve(fetcher: Fetcher) -> list[str]:
+        found = {}
+        for listing in ("bsm-highlights/", "press-releases/", "articles/", ""):
+            try:
+                html = fetcher.get("https://www.bs-shipmanagement.com/media-centre/" + listing)
+            except Blocked:
+                continue
+            for path, number in re.findall(r'href="(?:https://www\.bs-shipmanagement\.com)?(/media-centre/article/(\d+)/[^"]*)"', html):
+                if int(number) >= min_id:
+                    found[int(number)] = "https://www.bs-shipmanagement.com" + path
+        return [found[number] for number in sorted(found, reverse=True)]
+    return resolve
+
+
 # --------------------------------------------------------------------------
 # Newsletter mining: bylines and captions that give a name with a shore title
 # --------------------------------------------------------------------------
@@ -324,36 +378,57 @@ _FREE_NAME = (r"(?:(?:Capt|Mr|Ms|Mrs|Dr)\.?\s+)?[A-Z][a-z’'-]+(?:\s+[A-Z]\.?)?
 _FREE_TITLE = (rf"(?:[A-Z][A-Za-z&/\- ]{{0,40}}?)??\b{_SHORE_ROLE}\b"
                r"(?:\s+(?:of|for|–|-)\s+[A-Z][A-Za-z&]+(?:\s+(?:[A-Z&][A-Za-z&]*|and|of)){0,4})?"
                r"(?:\s*\((?:[A-Z][A-Za-z ]+)\))?")
-_OWN_BEFORE = r"(?:our|AE’s|Anglo-?Eastern’s|Anglo-?Eastern)\s+"
-_MENTION_PATTERNS = [
-    re.compile(rf"\b({_FREE_NAME}),\s+({_OWN_BEFORE})?({_FREE_TITLE})"),
-    re.compile(rf"\b({_FREE_NAME})\s+\(()({_FREE_TITLE})(?=[,)])"),
-]
-_OWN_AFTER = re.compile(r"^[,)]?\s*(?:at|of|with)?\s*(?:Anglo-?\s?Eastern|AE[A-Z]{0,3}\b|our\b)")
+_AE = r"Anglo-?\s?Eastern|AE[A-Z]{0,3}\b"
 
 
-def mine_mentions(text: str) -> list[tuple[str, str, bool]]:
+@lru_cache(maxsize=None)
+def _mention_patterns(publisher: str):
+    own_before = rf"(?:our|(?:{publisher})(?:’s|'s)?)\s+"
+    return (
+        [re.compile(rf"\b({_FREE_NAME}),\s+({own_before})?({_FREE_TITLE})"),
+         re.compile(rf"\b({_FREE_NAME})\s+\(()({_FREE_TITLE})(?=[,)])")],
+        re.compile(rf"^[,)]?\s*(?:at|of|with|for)?\s*(?:{publisher}|our\b)"),
+        re.compile(rf"\s+(?:of|at|for)\s+(?:{publisher}).*$"),
+    )
+
+
+def mine_mentions(text: str, publisher: str = _AE) -> list[tuple[str, str, bool]]:
     """(name, title, own_staff) from running prose: "Asha Rao, our Fleet Manager" / "Asha Rao (Fleet Manager)".
 
     Looser than mine_bylines (no honorific needed), so a magazine's guests and
     clients match too. own_staff is True only when the sentence itself ties the
     person to the publisher ("our …", "… at Anglo-Eastern"); the rest need a
-    reviewed {"keep": true} override before they are recorded.
+    reviewed {"keep": true} override before they are recorded. publisher is a
+    regex for the names the company goes by in its own text.
     """
+    patterns, own_after, own_in_title = _mention_patterns(publisher)
     flat = re.sub(r"\s+", " ", text)
     found: dict[str, tuple[str, bool]] = {}
-    for pattern in _MENTION_PATTERNS:
+    for pattern in patterns:
         for match in pattern.finditer(flat):
             name, own, title = match.group(1), match.group(2), match.group(3).strip(" ,–-")
             name = re.sub(r"^(Capt|Mr|Ms|Mrs|Dr)\.?\s+", r"\1. ", name)
             if _SEA_RANK.search(re.sub(r"Cadet (?=Recruitment|Training|Programme)", "", title)) or _SEA_RANK.search(name):
                 continue
-            own_staff = (bool(own) or bool(re.search(r"\b(?:of|at)\s+(?:Anglo|AE\b)", title))
-                         or bool(_OWN_AFTER.match(flat[match.end():match.end() + 40])))
-            title = re.sub(r"\s+(?:of|at)\s+Anglo.*$", "", title)
+            # The title pattern stops at a hyphen, so "… of Anglo-Eastern" is cut to "… of Anglo".
+            in_title = own_in_title.search(title + flat[match.end():match.end() + 25])
+            in_title = in_title if in_title and in_title.start() < len(title) else None
+            own_staff = bool(own) or bool(in_title) or bool(own_after.match(flat[match.end():match.end() + 40]))
+            if in_title:
+                title = title[:in_title.start()]
             if name not in found or (own_staff and not found[name][1]):
                 found[name] = (title, own_staff)
     return [(name, title, own_staff) for name, (title, own_staff) in found.items()]
+
+
+def html_to_text(html: str) -> str:
+    """Article text without navigation, scripts or footer."""
+    from bs4 import BeautifulSoup
+
+    soup = BeautifulSoup(html, "html.parser")
+    for tag in soup(["script", "style", "noscript", "svg", "nav", "footer", "header", "form"]):
+        tag.decompose()
+    return (soup.find("main") or soup.find("article") or soup).get_text("\n", strip=True)
 
 
 def pdf_to_text(data: bytes, layout: bool = True) -> str:
@@ -394,7 +469,8 @@ def monthly_issues(url_template: str, months: int) -> list[tuple[str, list[str]]
 
 
 def collect_newsletters(company: str, issues: list[tuple[str, list[str]]], fetcher: Fetcher, out_path: Path,
-                        log=print, prose: bool = False) -> Path | None:
+                        log=print, prose: bool = False, publisher: str = _AE,
+                        where: str = "the company’s own publication of {label}") -> Path | None:
     """Mine newsletter PDFs (newest first); keep each person's most recent mention.
 
     prose=False reads bylines and captions (mine_bylines). prose=True reads
@@ -418,6 +494,9 @@ def collect_newsletters(company: str, issues: list[tuple[str, list[str]]], fetch
                 continue
             if data.startswith(b"%PDF"):
                 text = pdf_to_text(data, layout=not prose)
+            elif prose and b"<html" in data[:3000].lower():
+                text = html_to_text(data.decode("utf-8", "replace"))
+            if text is not None:
                 cache.parent.mkdir(parents=True, exist_ok=True)
                 cache.write_text(text, encoding="utf-8")
                 break
@@ -425,7 +504,7 @@ def collect_newsletters(company: str, issues: list[tuple[str, list[str]]], fetch
             log(f"  no issue  {label}")
             continue
         if prose:
-            mentions = mine_mentions(text)
+            mentions = mine_mentions(text, publisher)
             pairs = [(name, title) for name, title, own_staff in mentions
                      if own_staff or _override(overrides, company, name).get("keep")]
             for name, title, own_staff in mentions:
@@ -452,10 +531,10 @@ def collect_newsletters(company: str, issues: list[tuple[str, list[str]]], fetch
                 "experience_note": None, "sea_rank": "Master" if name.startswith("Capt") else None,
                 "career_history": [], "education": [], "certifications": [],
                 "india_connection": (
-                    {"status": "confirmed", "evidence": f"Placed at the company's India office by its {label} issue"}
+                    {"status": "confirmed", "evidence": f"Placed at the company's India office by {where.format(label=label)}"}
                     if in_india else {"status": "unverified", "evidence": None}),
-                "profile_summary": f"Named with the title “{title}” in the company’s own publication of {label}. "
-                                   "The title is as printed in that issue and may have changed since.",
+                "profile_summary": f"Named with the title “{title}” in {where.format(label=label)}. "
+                                   "The title is as printed there and may have changed since.",
                 "linkedin_url": None,
                 "sources": [{"url": url, "type": "company_website", "accessed": today}],
                 "confidence": "medium", "as_of": today,
@@ -488,6 +567,32 @@ SITES = {
         "urls": [f"https://www.executiveship.com/{page}.html" for page in (
             "aboutus", "aboutus1", "aboutus_leadership2", "aboutus_technical", "aboutus_HSEQA",
             "aboutus_operation", "aboutus_hr_sg", "aboutus_hr_india", "aboutus_finance")],
+    },
+    "fleet": {
+        "company": "Fleet Management Limited",
+        "extract": fleet_profile,
+        "urls": sitemap_urls("https://www.fleetship.com/sitemap.xml", r"/(?:leaderships|careers/people)/"),
+    },
+    "synergy_news": {
+        "company": "Synergy Marine Group",
+        "publisher": r"Synergy",
+        "articles": sitemap_urls([f"https://www.synergymarinegroup.com/post-sitemap{n}.xml" for n in ("", "2", "3")],
+                                 r"\.com/(?:press-release|news-archive|blog)/"),
+    },
+    "anglo_eastern_news": {
+        "company": "Anglo-Eastern",
+        "publisher": _AE,
+        "articles": sitemap_urls("https://www.angloeastern.com/post-sitemap.xml", r"/news-and-insights/"),
+    },
+    "bsm_news": {
+        "company": "Bernhard Schulte Shipmanagement",
+        "publisher": r"BSM\b|Bernhard Schulte|Schulte Group",
+        "articles": bsm_articles(),
+    },
+    "fleet_news": {
+        "company": "Fleet Management Limited",
+        "publisher": r"Fleet Management|Fleet\b|FML\b|Caravel",
+        "articles": sitemap_urls("https://www.fleetship.com/sitemap.xml", r"/(?:news|insights)/"),
     },
     "anglo_eastern_magazine": {
         # LeaderShip, the quarterly magazine; add each new issue's PDF link here (newest first).
@@ -579,13 +684,26 @@ def card_to_record(card: Card, company: str, overrides: dict | None = None, toda
 def collect(site: str, fetcher: Fetcher | None = None, out_dir: Path = RAW_DIR, log=print) -> Path | None:
     config = SITES[site]
     fetcher = fetcher or Fetcher()
+    if "articles" in config:
+        try:
+            issues = [(url.rstrip("/").rsplit("/", 1)[-1][:60], [url]) for url in config["articles"](fetcher)]
+        except Blocked as blocked:
+            log(f"  blocked  {blocked}")
+            return None
+        return collect_newsletters(config["company"], issues, fetcher, out_dir / f"site_{site}.json", log, prose=True,
+                                   publisher=config["publisher"], where="a news article on the company’s website")
     if "newsletter" in config or "issues" in config:
         issues = config.get("issues") or monthly_issues(config["newsletter"], config.get("months", 12))
         return collect_newsletters(config["company"], issues, fetcher, out_dir / f"site_{site}.json", log,
                                    prose=config.get("prose", False))
     overrides = load_overrides()
     records, seen = [], set()
-    for url in config["urls"]:
+    try:
+        urls = config["urls"](fetcher) if callable(config["urls"]) else config["urls"]
+    except Blocked as blocked:
+        log(f"  blocked  {blocked}")
+        return None
+    for url in urls:
         try:
             html = fetcher.get(url)
         except Blocked as blocked:

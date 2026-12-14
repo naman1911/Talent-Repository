@@ -856,5 +856,36 @@
   "keep": true,
   "full_name": "Milea Kim Karla Cabuhat",
   "current_title": "Manager, Legal and Seafarer Welfare"
+ },
+ "Fleet Management Limited|Baldeep Singh": {
+  "current_title": "Assistant General Manager, Fleet Personnel Department (Dry)",
+  "department": "Crewing/Manning",
+  "shore_experience_years": 4,
+  "sea_experience_years": 13,
+  "sea_rank": "Chief Officer",
+  "experience_note": "Own account on the company's careers page (undated): 13 years sailing, deck cadet to chief officer on tankers (2007–2020); 4 years ashore.",
+  "responsibility": "Crewing for 70–80 dry-fleet ships run by three POD managers",
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Describes himself as Indian, living in Navi Mumbai, in his profile on the company's careers page"
+  },
+  "profile_summary": "Assistant General Manager in Fleet's personnel (crewing) department for the dry fleet. Looks after 70–80 ships through three POD managers, working with technical teams and owners on manning, documentation and MLC compliance; focus on timely reliefs and crew changes at economical ports within budget. Sailed 13 years from deck cadet to chief officer on tankers (2007–2020), with Fleet since 2014, and progressed ashore from POD Manager to AGM."
+ },
+ "Fleet Management Limited|Himanshu Joshi": {
+  "current_title": "Senior Manager, Technical",
+  "office_city": "Hong Kong",
+  "office_country": "Hong Kong",
+  "shore_experience_years": 5.5,
+  "sea_experience_years": 12,
+  "sea_rank": "Chief Engineer",
+  "experience_note": "Own account on the company's careers page (undated): 12 years sailing, junior to chief engineer on tankers (2008–2019); 5.5 years ashore from February 2019.",
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Describes himself as Indian, living in Hong Kong, in his profile on the company's careers page"
+  },
+  "profile_summary": "Senior vessel manager (technical) in Hong Kong. Handles budgeting, technical operations and supply-chain logistics day to day with owners, charterers, flag states, class, suppliers and makers. Sailed 12 years from junior to chief engineer on tankers (2008–2019); ashore since February 2019, rising from Vessel Manager to Senior Vessel Manager."
+ },
+ "Fleet Management Limited|Ranvir Jatar": {
+  "department": "Marine/HSEQ"
  }
 }
