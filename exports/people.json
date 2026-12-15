@@ -407,6 +407,47 @@
   ]
  },
  {
+  "full_name": "Anand Dwivedi",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Deputy Fleet Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": "Hong Kong",
+  "office_country": "Hong Kong",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him as Deputy Fleet Manager at Anglo-Eastern, based in Hong Kong SAR. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/anand-dwivedi-7146148/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/anand-dwivedi-7146148/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "anand-dwivedi-28997135",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Anand Sharma",
   "current_company": "Anglo-Eastern",
   "current_title": "Managing Director (Technical)",
@@ -1481,16 +1522,16 @@
   "full_name": "C.N.R. Pillai",
   "current_company": "Anglo-Eastern",
   "current_title": "Senior Superintendent, Anglo-Eastern Ship Management Ltd",
-  "department": "Newbuilding/Projects",
+  "department": "Technical",
   "seniority": "Superintendent",
-  "office_city": null,
-  "office_country": null,
+  "office_city": "Hong Kong",
+  "office_country": "Hong Kong",
   "vessel_types": [],
   "responsibility": "Senior superintendent in the project team (newbuilding supervision).",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": "Technical Superintendent 2004-2006 per snippet; later dates not visible. May be stale.",
+  "experience_note": "Role dates only (2004-2006; Sep 2011 onward); totals not stated.",
   "sea_rank": null,
   "career_history": [
    {
@@ -1498,7 +1539,14 @@
     "title": "Technical Superintendent",
     "start_year": 2004,
     "end_year": 2006,
-    "note": "Per snippet."
+    "note": "Sep 2004 - Feb 2006 per LinkedIn snippet."
+   },
+   {
+    "company": "Anglo-Eastern",
+    "title": "Senior Superintendent",
+    "start_year": 2011,
+    "end_year": null,
+    "note": "Sep 2011 - Present per LinkedIn snippet."
    },
    {
     "company": "Anglo-Eastern",
@@ -1512,21 +1560,21 @@
   "certifications": [],
   "india_connection": {
    "status": "unverified",
-   "evidence": "Snippet shows employer and titles only."
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
   },
-  "profile_summary": "LinkedIn search snippet: Senior Superintendent at Anglo-Eastern Ship Management Ltd, working in the project team and gaining newbuilding-supervision experience; was a Technical Superintendent at Anglo-Eastern in 2004-2006. Whether the role is current is unclear. Source is a search-result snippet of a public LinkedIn profile; the page itself was not opened, so title and dates are self-reported and may be stale.",
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him as Senior Superintendent at Anglo-Eastern Ship Management Ltd, based in Hong Kong, with the entry running from September 2011 to the present; an earlier Technical Superintendent spell with Anglo-Eastern (2004-2006) is also listed. One snippet gave the profile location only as 'India'. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
   "linkedin_url": "https://www.linkedin.com/in/c-n-r-pillai-347a4518/",
   "sources": [
    {
     "url": "https://www.linkedin.com/in/c-n-r-pillai-347a4518/",
     "type": "linkedin_public",
-    "accessed": "2026-12-14"
+    "accessed": "2026-12-15"
    }
   ],
   "confidence": "low",
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "id": "c-n-r-pillai-40e17f93",
-  "role_family": "Newbuilding / Projects / Dry-dock",
+  "role_family": "Technical Superintendent / Vessel Manager",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -1586,6 +1634,47 @@
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Chetan Desai",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Director-Finance (India)",
+  "department": "Finance/Accounts",
+  "seniority": "C-suite/Director",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Search-result snippet: 'Experience: Anglo Eastern Ship Management · Location: Mumbai'."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result is titled 'Chetan Desai - Director-Finance (India) at Anglo Eastern', location Mumbai. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://in.linkedin.com/in/chetan-desai-5424089",
+  "sources": [
+   {
+    "url": "https://in.linkedin.com/in/chetan-desai-5424089",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "chetan-desai-15306e4f",
+  "role_family": "Finance / Accounts",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
   "previous_companies": [],
   "companies_in_bio": []
  },
@@ -2538,6 +2627,62 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Hemant Verma",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Deputy Fleet Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": "Hong Kong",
+  "office_country": "Hong Kong",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Only the start of the current role (Feb 2023) is shown.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Anglo-Eastern",
+    "title": "Vessel Manager, then Senior Vessel Manager",
+    "start_year": null,
+    "end_year": 2023,
+    "note": "Earlier titles listed in the snippet; dates not shown."
+   },
+   {
+    "company": "Anglo-Eastern",
+    "title": "Deputy Fleet Manager",
+    "start_year": 2023,
+    "end_year": null,
+    "note": "From February 2023 per LinkedIn snippet."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him as Deputy Fleet Manager at Anglo-Eastern Ship Management, Hong Kong SAR, since February 2023, after Vessel Manager and Senior Vessel Manager roles there. The indexed snippet was roughly 16 months old. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/hemant-verma-36218953/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/hemant-verma-36218953/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "hemant-verma-3d32d5d2",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Capt. Himanshu Chopra",
   "current_company": "Anglo-Eastern",
   "current_title": "Managing Director, Anglo-Eastern Maritime Services",
@@ -2599,6 +2744,96 @@
   "companies_in_bio": [
    "NYK Shipmanagement"
   ]
+ },
+ {
+  "full_name": "Hoi Ting Hedy Cheung",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Senior Purchasing/Technical Officer",
+  "department": "Purchasing/Procurement",
+  "seniority": "Executive/Officer",
+  "office_city": "Hong Kong",
+  "office_country": "Hong Kong",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Anglo-Eastern",
+    "title": "Senior Purchasing/Technical Officer",
+    "start_year": 2008,
+    "end_year": null,
+    "note": "Jul 2008 - Present per LinkedIn snippet."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows her as Senior Purchasing/Technical Officer at Anglo-Eastern Ship Management Ltd, Hong Kong SAR, with the entry running from July 2008 to the present. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/hoi-ting-hedy-cheung-b7bba26b/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/hoi-ting-hedy-cheung-b7bba26b/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "hoi-ting-hedy-cheung-e73897a1",
+  "role_family": "Technical Superintendent / Vessel Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Iena Ocampo",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Talent Acquisition Lead",
+  "department": "HR/Training",
+  "seniority": "Manager",
+  "office_city": "Hong Kong",
+  "office_country": "Hong Kong",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows her as Talent Acquisition Lead at Anglo-Eastern, Hong Kong. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/iena-ocampo-50a93638/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/iena-ocampo-50a93638/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "iena-ocampo-954b9d29",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
  },
  {
   "full_name": "Imran Vora",
@@ -3108,6 +3343,47 @@
   "as_of": "2026-12-14",
   "id": "kishore-alapati-aeeec44e",
   "role_family": "Training",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Kumar Sundaram",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Senior Project Manager",
+  "department": "Newbuilding/Projects",
+  "seniority": "Manager",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Search-result snippet places him at Anglo-Eastern, Mumbai."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him at Anglo-Eastern, Mumbai; a conference listing quoted in the snippet names him Senior Project Manager, while the profile headline itself reads only 'program manager'. The nature of the projects is not shown. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/kumar-sundaram-marinetech070349/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/kumar-sundaram-marinetech070349/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "kumar-sundaram-191e8ecb",
+  "role_family": "Newbuilding / Projects / Dry-dock",
   "experience_band": null,
   "target_company": true,
   "based_in_india": true,
@@ -5141,6 +5417,47 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Rajeev Goswami",
+  "current_company": "Anglo-Eastern",
+  "current_title": "Technical Director, Anglo Eastern (Germany) GmbH",
+  "department": "Technical",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": "Germany",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him as Technical Director at Anglo Eastern (Germany) GmbH (role marked present), located in Germany. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/rajeev-goswami-31726015/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/rajeev-goswami-31726015/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "rajeev-goswami-34eefbbb",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Rajeev Salwan",
   "current_company": "Anglo-Eastern",
   "current_title": "Managing Director",
@@ -6246,33 +6563,41 @@
   "current_title": "Senior Vessel Manager",
   "department": "Technical",
   "seniority": "Manager",
-  "office_city": null,
-  "office_country": null,
+  "office_city": "Singapore",
+  "office_country": "Singapore",
   "vessel_types": [],
   "responsibility": "Senior Vessel Manager at Anglo-Eastern (fleet and office not shown).",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": "No experience figures visible in the snippet.",
+  "experience_note": "Only the start of the current role (Apr 2023) is shown.",
   "sea_rank": null,
-  "career_history": [],
+  "career_history": [
+   {
+    "company": "Anglo-Eastern",
+    "title": "Senior Vessel Manager",
+    "start_year": 2023,
+    "end_year": null,
+    "note": "From April 2023 per LinkedIn snippet."
+   }
+  ],
   "education": [],
   "certifications": [],
   "india_connection": {
    "status": "unverified",
-   "evidence": "Snippet shows only name, title and employer."
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
   },
-  "profile_summary": "LinkedIn search-result title shows \"Srinivas Reddy - Senior Vessel Manager - Anglo-Eastern\"; office location and background were not visible. The search summary also mentioned a senior vessel manager in this result set who has executed 15+ dry dockings (China, Singapore, Bahrain, Turkey); that appears to be this profile but was not confirmed. Source is a search-result snippet of a public LinkedIn profile; the page itself was not opened, so title and dates are self-reported and may be stale.",
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him as Senior Vessel Manager at Anglo-Eastern, Singapore, in the role since April 2023. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
   "linkedin_url": "https://www.linkedin.com/in/srinivas-reddy-1002295/",
   "sources": [
    {
     "url": "https://www.linkedin.com/in/srinivas-reddy-1002295/",
     "type": "linkedin_public",
-    "accessed": "2026-12-14"
+    "accessed": "2026-12-15"
    }
   ],
   "confidence": "low",
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "id": "srinivas-reddy-d9ea3916",
   "role_family": "Technical Superintendent / Vessel Manager",
   "experience_band": null,
@@ -7929,6 +8254,47 @@
   ]
  },
  {
+  "full_name": "Abdul Khader",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Fleet Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": "Headline describes oversight of technical operations.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him as Fleet Manager at Bernhard Schulte Shipmanagement, based in Singapore, overseeing technical operations. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/abdul-khader-a2578254/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/abdul-khader-a2578254/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "abdul-khader-29233d8d",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Abhishek Tandon",
   "current_company": "Bernhard Schulte Shipmanagement",
   "current_title": "Technical Manager, Fleet Performance Centre",
@@ -7963,6 +8329,55 @@
   "as_of": "2026-12-14",
   "id": "abhishek-tandon-80e02ef2",
   "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Adam Leyson",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Technical Superintendent",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Only the start of the current role (Feb 2023) is shown.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Bernhard Schulte Shipmanagement",
+    "title": "Technical Superintendent",
+    "start_year": 2023,
+    "end_year": null,
+    "note": "Feb 2023 - Present per LinkedIn snippet."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him as Technical Superintendent at Bernhard Schulte Shipmanagement, Singapore, since February 2023. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/adam-leyson-27940736/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/adam-leyson-27940736/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "adam-leyson-977e4292",
+  "role_family": "Technical Superintendent / Vessel Manager",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -8561,6 +8976,47 @@
   "as_of": "2026-12-14",
   "id": "carolin-lier-ca64c83c",
   "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Chris Fan",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Senior Technical Superintendent",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": "Hong Kong",
+  "office_country": "Hong Kong",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him at Bernhard Schulte Shipmanagement; a post in the snippet says he was promoted to Senior Technical Superintendent at the BSM Hong Kong office (date of the post not shown). Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/chris-fan-45220516b/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/chris-fan-45220516b/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "chris-fan-dbb2a5b3",
+  "role_family": "Technical Superintendent / Vessel Manager",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -9598,6 +10054,55 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Jerjes Rivas",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Technical Superintendent",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Only the start of the current role (Jul 2015) is shown.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Bernhard Schulte Shipmanagement",
+    "title": "Technical Superintendent",
+    "start_year": 2015,
+    "end_year": null,
+    "note": "Jul 2015 - Present per LinkedIn snippet."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him as Technical Superintendent at Bernhard Schulte Shipmanagement, Singapore, with the entry running from July 2015 to the present. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/jerjes-rivas-850269199/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/jerjes-rivas-850269199/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "jerjes-rivas-c08468ec",
+  "role_family": "Technical Superintendent / Vessel Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Jeroen Deelen",
   "current_company": "Bernhard Schulte Shipmanagement",
   "current_title": "Chief Operating Officer",
@@ -9857,6 +10362,47 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Mafizul Bhuiyan",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Senior Fleet Superintendent and Technical Manager",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result describes him as Senior Fleet Superintendent and Technical Manager at Bernhard Schulte Shipmanagement, Singapore. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/mafizulbhuiyan/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/mafizulbhuiyan/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "mafizul-bhuiyan-a51b3d0f",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Martin Mac Mahon",
   "current_company": "Bernhard Schulte Shipmanagement",
   "current_title": "Environmental Compliance Manager",
@@ -10035,6 +10581,62 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Mayank Chauhan",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Senior Technical Officer",
+  "department": "Technical",
+  "seniority": "Executive/Officer",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Bernhard Schulte Shipmanagement",
+    "title": "Technical Officer (Powai, Mumbai)",
+    "start_year": null,
+    "end_year": 2024,
+    "note": "Ended April 2024 per LinkedIn snippet."
+   },
+   {
+    "company": "Bernhard Schulte Shipmanagement",
+    "title": "Senior Technical Officer",
+    "start_year": 2024,
+    "end_year": null,
+    "note": "Start year inferred from the end of the previous role in the snippet."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Search-result snippet: based in Mumbai, Maharashtra, India; earlier Technical Officer role listed at Powai."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him as Senior Technical Officer at Bernhard Schulte Shipmanagement, Mumbai; his earlier Technical Officer role at the Powai office ended in April 2024. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/mayank-chauhan2110/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/mayank-chauhan2110/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "mayank-chauhan-4ad0dc79",
+  "role_family": "Technical Superintendent / Vessel Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Miguel Garcia",
   "current_company": "Bernhard Schulte Shipmanagement",
   "current_title": "Fleet Manager",
@@ -10110,6 +10712,88 @@
   "as_of": "2026-12-14",
   "id": "mohit-kapoor-43dacdee",
   "role_family": "HSEQ / DPA",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Mohit Makkar",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Technical Superintendent",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Sea rank from the profile description (former Marine Chief Engineer); no years shown.",
+  "sea_rank": "Chief Engineer",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him at Bernhard Schulte Shipmanagement, Singapore, with a Technical Superintendent headline; the profile describes a former marine chief engineer. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/mohit-makkar-453b3781/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/mohit-makkar-453b3781/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "mohit-makkar-bb45660d",
+  "role_family": "Technical Superintendent / Vessel Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Monjur E Alam",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Senior Marine Superintendent",
+  "department": "Marine/HSEQ",
+  "seniority": "Superintendent",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him as Senior Marine Superintendent at Bernhard Schulte Shipmanagement, Singapore. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/monjur-e-alam-98942a257/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/monjur-e-alam-98942a257/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "monjur-e-alam-3bfc180c",
+  "role_family": "Marine Superintendent / Manager",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -10377,33 +11061,41 @@
   "current_title": "Technical Superintendent",
   "department": "Technical",
   "seniority": "Superintendent",
-  "office_city": null,
-  "office_country": null,
+  "office_city": "Singapore",
+  "office_country": "Singapore",
   "vessel_types": [],
   "responsibility": null,
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": null,
+  "experience_note": "Only the start of the current role (Feb 2017) is shown.",
   "sea_rank": null,
-  "career_history": [],
+  "career_history": [
+   {
+    "company": "Bernhard Schulte Shipmanagement",
+    "title": "Technical Superintendent",
+    "start_year": 2017,
+    "end_year": null,
+    "note": "Feb 2017 - Present per LinkedIn snippet; the profile header reads Senior Technical Superintendent."
+   }
+  ],
   "education": [],
   "certifications": [],
   "india_connection": {
    "status": "unverified",
-   "evidence": null
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
   },
-  "profile_summary": "Listed as Technical Superintendent at Bernhard Schulte Shipmanagement; office and fleet not shown. Seen only as a public search-result listing (page not opened; no login used).",
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him as Technical Superintendent at Bernhard Schulte Shipmanagement, Singapore, with the entry running from February 2017 to the present; the profile header reads Senior Technical Superintendent. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
   "linkedin_url": "https://www.linkedin.com/in/olav-wairisal-74285982/",
   "sources": [
    {
     "url": "https://www.linkedin.com/in/olav-wairisal-74285982/",
     "type": "linkedin_public",
-    "accessed": "2026-12-14"
+    "accessed": "2026-12-15"
    }
   ],
   "confidence": "low",
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "id": "olav-wairisal-aaa9240a",
   "role_family": "Technical Superintendent / Vessel Manager",
   "experience_band": null,
@@ -10585,6 +11277,55 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Prasanna Viswanathan",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Fleet Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Only the start of the current role (Jun 2023) is shown.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Bernhard Schulte Shipmanagement",
+    "title": "Fleet Manager",
+    "start_year": 2023,
+    "end_year": null,
+    "note": "Jun 2023 - Present per LinkedIn snippet."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him as Fleet Manager at Bernhard Schulte Shipmanagement Pte Ltd, Singapore, in the role since June 2023. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/prasanna-viswanathan-49905291/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/prasanna-viswanathan-49905291/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "prasanna-viswanathan-4bc9af00",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Rajesh Kumar",
   "current_company": "Bernhard Schulte Shipmanagement",
   "current_title": "Head of Central Purchase Team",
@@ -10593,13 +11334,27 @@
   "office_city": "Mumbai",
   "office_country": "India",
   "vessel_types": [],
-  "responsibility": "Heads BSM's Central Purchase Team. Earlier Senior Technical Superintendent at BSM Mumbai, in charge of engineering, logistic and technical matters of vessels onboard and ashore.",
+  "responsibility": "Heads the central purchase team at BSM.",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": "No totals stated. Dates for the earlier role (2017 to 2019) come from the search summary of the same profile; start of the purchasing role not shown.",
+  "experience_note": "Only the start of the current role (Jan 2019) is shown.",
   "sea_rank": null,
   "career_history": [
+   {
+    "company": "Essar Shipping",
+    "title": "Joint General Manager / Sr. Technical Superintendent",
+    "start_year": null,
+    "end_year": null,
+    "note": "Earlier role listed in the snippet; dates not shown."
+   },
+   {
+    "company": "Bernhard Schulte Shipmanagement",
+    "title": "Head of Central Purchase Team",
+    "start_year": 2019,
+    "end_year": null,
+    "note": "Jan 2019 - Present per LinkedIn snippet."
+   },
    {
     "company": "Bernhard Schulte Shipmanagement",
     "title": "Head of Central Purchase Team",
@@ -10618,26 +11373,28 @@
   "education": [],
   "certifications": [],
   "india_connection": {
-   "status": "likely",
-   "evidence": "Search summary of the profile places both the Head of Central Purchase Team role and the earlier Senior Technical Superintendent role (2017 to 2019) at BSM in Mumbai; no statement of nationality, institute or CoC was seen."
+   "status": "confirmed",
+   "evidence": "Search-result snippet gives the profile location as 'Mumbai Metropolitan Region'."
   },
-  "profile_summary": "Profile headline reads 'Head of Central Purchase Team at BSM'; the search summary also shows a 2017 to 2019 Senior Technical Superintendent role at BSM Mumbai. Very common name: match on the profile URL, not the name. Seen only as a public search-result snippet in December 2026 (undated; page not opened, no login used), so the title may be stale.",
+  "profile_summary": "As of Dec 2026 his public LinkedIn headline reads 'Head of Central Purchase Team at BSM', location Mumbai Metropolitan Region, with the role dated January 2019 to the present; an earlier Essar Shipping role as Joint General Manager / Sr. Technical Superintendent is also listed. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
   "linkedin_url": "https://www.linkedin.com/in/cerajeshkumar/",
   "sources": [
    {
     "url": "https://www.linkedin.com/in/cerajeshkumar/",
     "type": "linkedin_public",
-    "accessed": "2026-12-14"
+    "accessed": "2026-12-15"
    }
   ],
   "confidence": "low",
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "id": "rajesh-kumar-60b4643f",
   "role_family": "Purchasing / Procurement",
   "experience_band": null,
   "target_company": true,
   "based_in_india": true,
-  "previous_companies": [],
+  "previous_companies": [
+   "Essar Shipping"
+  ],
   "companies_in_bio": []
  },
  {
@@ -10772,6 +11529,47 @@
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Rhea D'costa",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Fleet Personnel Officer",
+  "department": "Crewing/Manning",
+  "seniority": "Executive/Officer",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Fleet personnel (crewing) role combined with an HR background, per headline.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Search-result snippet gives the profile location as Mumbai."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows her as Fleet Personnel Officer at Bernhard Schulte Shipmanagement, Mumbai. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/rhea-d-costa-1325b81b4/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/rhea-d-costa-1325b81b4/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "rhea-d-costa-74187d06",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
   "previous_companies": [],
   "companies_in_bio": []
  },
@@ -11574,6 +12372,88 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Tin Aung",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "LPSQ Superintendent",
+  "department": "Marine/HSEQ",
+  "seniority": "Superintendent",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him as LPSQ Superintendent at Bernhard Schulte Shipmanagement, Singapore. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/tin-aung-899b4598/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/tin-aung-899b4598/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "tin-aung-c949be87",
+  "role_family": "HSEQ / DPA",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Umesh Bajaj",
+  "current_company": "Bernhard Schulte Shipmanagement",
+  "current_title": "Marine Superintendent",
+  "department": "Marine/HSEQ",
+  "seniority": "Superintendent",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him at Bernhard Schulte Shipmanagement, Singapore, with a headline describing an experienced Marine Superintendent; no dated role entry was visible. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/umesh-bajaj-a41546a8/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/umesh-bajaj-a41546a8/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "umesh-bajaj-a6e3880f",
+  "role_family": "Marine Superintendent / Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Umesh Lulla",
   "current_company": "Bernhard Schulte Shipmanagement",
   "current_title": "Managing Director (BSM China & Hong Kong)",
@@ -12041,6 +12921,47 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Capt. Gaurav Malhotra",
+  "current_company": "Columbia Shipmanagement",
+  "current_title": "Marine Superintendent",
+  "department": "Marine/HSEQ",
+  "seniority": "Superintendent",
+  "office_city": "Limassol",
+  "office_country": "Cyprus",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": 20,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Headline: 'Marine Superintendent with over 20 years of progressive experience in the maritime...' (recorded as 20, a minimum); sea/shore split not shown.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "Search-result snippet lists a second employer entry located in 'Mumbai, Maharashtra, India' (employer name not shown); current Columbia entry is located in Cyprus."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him at Columbia Shipmanagement, Limassol (Cyprus), with a headline describing a Marine Superintendent with over 20 years of maritime experience; another employer entry on the profile is located in Mumbai. The exact current title is taken from the headline description. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/capt-gaurav-malhotra-b4191188/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/capt-gaurav-malhotra-b4191188/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "gaurav-malhotra-b9a2780a",
+  "role_family": "Marine Superintendent / Manager",
+  "experience_band": "20-30",
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Gregory Spourdalakis",
   "current_company": "Columbia Shipmanagement",
   "current_title": "Managing Director, Columbia Shipmanagement Greece",
@@ -12169,6 +13090,55 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Salvador Jr Respeto",
+  "current_company": "Columbia Shipmanagement",
+  "current_title": "Technical Fleet Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Columbia Shipmanagement",
+    "title": "Technical Fleet Manager",
+    "start_year": 2013,
+    "end_year": null,
+    "note": "Aug 2013 - Present per LinkedIn snippet (the date may cover his whole time with the company)."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him as Technical Fleet Manager at Columbia Shipmanagement (Singapore) Pte Ltd, with the entry dated Aug 2013 - Present; the profile location field reads 'Worldwide'. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/salvador-jr-respeto/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/salvador-jr-respeto/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "salvador-jr-respeto-7b6b0524",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Capt. Saurabh Mahesh",
   "current_company": "Columbia Shipmanagement",
   "current_title": "Director of Crewing (Operations), Columbia Group",
@@ -12251,6 +13221,55 @@
   "companies_in_bio": [
    "Maersk"
   ]
+ },
+ {
+  "full_name": "Shailendra Agarwala",
+  "current_company": "Columbia Shipmanagement",
+  "current_title": "Technical Superintendent",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Only the start of the current role (May 2019) is shown.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Columbia Shipmanagement",
+    "title": "Technical Superintendent",
+    "start_year": 2019,
+    "end_year": null,
+    "note": "May 2019 - Present per LinkedIn snippet."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him as Technical Superintendent at Columbia Shipmanagement, Singapore, in the role since May 2019. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/shailendraagarwala1901/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/shailendraagarwala1901/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "shailendra-agarwala-ae7aeba6",
+  "role_family": "Technical Superintendent / Vessel Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
  },
  {
   "full_name": "Simona Toma",
@@ -12490,6 +13509,47 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Tarun Sethi",
+  "current_company": "Columbia Shipmanagement",
+  "current_title": "Marine Superintendent",
+  "department": "Marine/HSEQ",
+  "seniority": "Superintendent",
+  "office_city": "Limassol",
+  "office_country": "Cyprus",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him as Marine Superintendent at Columbia Shipmanagement, location Limassol (Cyprus). Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/tarun-sethi-a0004291/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/tarun-sethi-a0004291/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "tarun-sethi-a5f2454e",
+  "role_family": "Marine Superintendent / Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Varun Iyer Mani",
   "current_company": "Columbia Shipmanagement",
   "current_title": "Fleet Operations Director",
@@ -12571,6 +13631,325 @@
   "id": "shaviya-sharma-d4770727",
   "role_family": "Purchasing / Procurement",
   "experience_band": "15-20",
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Abhishek Tiwari",
+  "current_company": "Eastern Pacific Shipping",
+  "current_title": "Marine Superintendent",
+  "department": "Marine/HSEQ",
+  "seniority": "Superintendent",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Only the start of the current role (May 2022) is shown.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Eastern Pacific Shipping",
+    "title": "Marine Superintendent",
+    "start_year": 2022,
+    "end_year": null,
+    "note": "'Working as Marine Superintendent since May 2022' per LinkedIn snippet."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Search-result snippet: location India, Mumbai office noted."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result says he has been working as Marine Superintendent at Eastern Pacific Shipping Pte. Ltd. since May 2022, located in India (Mumbai office). Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/abhishek-tiwari-15455016/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/abhishek-tiwari-15455016/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "abhishek-tiwari-1ed471a6",
+  "role_family": "Marine Superintendent / Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Marcin Jurkun",
+  "current_company": "Eastern Pacific Shipping",
+  "current_title": "SQV (Sustainability, Quality, Vetting) Superintendent",
+  "department": "Marine/HSEQ",
+  "seniority": "Superintendent",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Eastern Pacific Shipping",
+    "title": "SQV Superintendent",
+    "start_year": 2022,
+    "end_year": null,
+    "note": "January 2022 - Present per LinkedIn snippet."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him as SQV (Sustainability, Quality, Vetting) Superintendent at Eastern Pacific Shipping Pte. Ltd., Singapore, since January 2022. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/marcin-jurkun-914548102/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/marcin-jurkun-914548102/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "marcin-jurkun-e19e3f99",
+  "role_family": "Vetting",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Ranadev Chemparathy",
+  "current_company": "Eastern Pacific Shipping",
+  "current_title": "Technical Superintendent",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him as Technical Superintendent at Eastern Pacific Shipping Pte. Ltd., Singapore. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/ranadev-chemparathy-21737761/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/ranadev-chemparathy-21737761/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "ranadev-chemparathy-b1d11a20",
+  "role_family": "Technical Superintendent / Vessel Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Sanjiv Rao Pendyala",
+  "current_company": "Eastern Pacific Shipping",
+  "current_title": "Fleet Personnel Manager",
+  "department": "Crewing/Manning",
+  "seniority": "Manager",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Eastern Pacific Shipping",
+    "title": "Fleet Personnel Manager",
+    "start_year": 2020,
+    "end_year": null,
+    "note": "December 2020 - Present per LinkedIn snippet."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him as Fleet Personnel Manager at Eastern Pacific Shipping Pte. Ltd., Singapore, since December 2020. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/sanjiv-rao-pendyala-37412217/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/sanjiv-rao-pendyala-37412217/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "sanjiv-rao-pendyala-8f782945",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Sheel Srivastava",
+  "current_company": "Eastern Pacific Shipping",
+  "current_title": "Technical Superintendent",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him at Eastern Pacific Shipping Pte. Ltd., Singapore; the title comes from a post of roughly two to three years ago announcing that he had started as Technical Superintendent there, so it may have changed. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/sheel-srivastava-57298122/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/sheel-srivastava-57298122/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "sheel-srivastava-fb53dc27",
+  "role_family": "Technical Superintendent / Vessel Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Shobhit Seth",
+  "current_company": "Eastern Pacific Shipping",
+  "current_title": "Fleet Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him at Eastern Pacific Shipping Pte. Ltd., Singapore, with the headline 'Experienced Fleet Manager'; no dated role entry was visible, so the title is unconfirmed. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/shobhit-seth-61271b1b/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/shobhit-seth-61271b1b/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "shobhit-seth-c9f21041",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Swapan Trehan",
+  "current_company": "Eastern Pacific Shipping",
+  "current_title": "Superintendent, Sustainability Quality & Vetting",
+  "department": "Marine/HSEQ",
+  "seniority": "Superintendent",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Eastern Pacific Shipping",
+    "title": "Superintendent, Sustainability Quality & Vetting",
+    "start_year": 2020,
+    "end_year": null,
+    "note": "April 2020 - Present per LinkedIn snippet."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him as Superintendent, Sustainability Quality & Vetting at Eastern Pacific Shipping Pte. Ltd., Singapore, since April 2020. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/swapan-trehan-b6552a37/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/swapan-trehan-b6552a37/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "swapan-trehan-8aa281d7",
+  "role_family": "Vetting",
+  "experience_band": null,
   "target_company": true,
   "based_in_india": false,
   "previous_companies": [],
@@ -30452,6 +31831,139 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Anmol Mathur",
+  "current_company": "K Line Ship Management",
+  "current_title": "Maritime Technical Superintendent, K Marine Ship Management Pte. Ltd.",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Search-result snippet gives the profile location as Mumbai."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result describes him as a Maritime Technical Superintendent with K Marine Ship Management Pte. Ltd. (K Line group ship manager), profile location Mumbai; the title comes from a truncated headline. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/anmol-mathur-091909136/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/anmol-mathur-091909136/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "anmol-mathur-d0ab2e39",
+  "role_family": "Technical Superintendent / Vessel Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Manish Bariya",
+  "current_company": "K Line Ship Management",
+  "current_title": "Marine Superintendent, K Marine Ship Management Pte. Ltd.",
+  "department": "Marine/HSEQ",
+  "seniority": "Superintendent",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 the public LinkedIn company page of K Marine Ship Management Pte. Ltd. (K Line group ship manager, Singapore) lists him among employees as Marine Superintendent; no location shown and his own profile did not surface. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://sg.linkedin.com/company/k-marine-ship-management-pte-ltd",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "manish-bariya-6600af13",
+  "role_family": "Marine Superintendent / Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Capt. Pranshu Vashisht",
+  "current_company": "K Line Ship Management",
+  "current_title": "Senior Manager (QCG)",
+  "department": "Marine/HSEQ",
+  "seniority": "Manager",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Not shown in snippet",
+    "title": "Marine Superintendent (Singapore)",
+    "start_year": null,
+    "end_year": null,
+    "note": "Earlier role listed; employer and dates unclear in the snippet."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Search-result snippet: based in Mumbai (in.linkedin.com profile)."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him as Senior Manager (QCG) at K Line Ship Management, based in Mumbai; an earlier marine superintendent role in Singapore is also listed. 'QCG' is not expanded in the snippet. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://in.linkedin.com/in/capt-pranshu-vashisht-43780388",
+  "sources": [
+   {
+    "url": "https://in.linkedin.com/in/capt-pranshu-vashisht-43780388",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "pranshu-vashisht-e5de3768",
+  "role_family": "Marine Superintendent / Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [
+   "Not shown in snippet"
+  ],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Capt. Praveen Kumar Bansal",
   "current_company": "K Line Ship Management",
   "current_title": "CEO and Managing Director, K Line Ship Management (India) Pvt Ltd",
@@ -30486,6 +31998,96 @@
   "as_of": "2026-12-14",
   "id": "praveen-kumar-bansal-735d2277",
   "role_family": "Leadership",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Puneet Singh",
+  "current_company": "K Line Ship Management",
+  "current_title": "Marine Superintendent, K Marine Ship Management Pte. Ltd.",
+  "department": "Marine/HSEQ",
+  "seniority": "Superintendent",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 the public LinkedIn company page of K Marine Ship Management Pte. Ltd. (K Line group ship manager, Singapore) lists him among employees as Marine Superintendent; no location shown and his own profile did not surface. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://sg.linkedin.com/company/k-marine-ship-management-pte-ltd",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "puneet-singh-f0af2da4",
+  "role_family": "Marine Superintendent / Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Rakesh Rai",
+  "current_company": "K Line Ship Management",
+  "current_title": "Deputy Manager",
+  "department": "Other",
+  "seniority": "Manager",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "K Line Ship Management",
+    "title": "Deputy Manager",
+    "start_year": 2024,
+    "end_year": null,
+    "note": "Since October 2024 per snippet; result title names the employer as K Marine Ship Management Pte. Ltd."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "Search-result snippet lists the Deputy Manager role at K Line Ship Management (KLSM) in Mumbai since October 2024, but the profile location reads Singapore."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him as Deputy Manager with the K Line ship-management group (result title: K Marine Ship Management Pte. Ltd; experience entry: K Line Ship Management (KLSM), Mumbai, since October 2024). The profile location reads Singapore, so the base is uncertain; the department is not shown. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/rakesh-rai-484904187/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/rakesh-rai-484904187/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "rakesh-rai-a434ca73",
+  "role_family": "Other",
   "experience_band": null,
   "target_company": true,
   "based_in_india": true,
@@ -30736,6 +32338,246 @@
   "as_of": "2026-12-14",
   "id": "animesh-hore-4df29c53",
   "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Jatinder Dhillon",
+  "current_company": "MOL",
+  "current_title": "Marine Superintendent, MOL Shipmanagement Singapore",
+  "department": "Marine/HSEQ",
+  "seniority": "Superintendent",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Only the start of the current role (Aug 2018) is shown.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "MOL Shipmanagement Singapore",
+    "title": "Marine Superintendent",
+    "start_year": 2018,
+    "end_year": null,
+    "note": "Aug 2018 - Present per LinkedIn snippet."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him as Marine Superintendent at MOL Shipmanagement Singapore, with the role listed from August 2018 to the present. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/jatinder-dhillon-8103331a/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/jatinder-dhillon-8103331a/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "jatinder-dhillon-887b3969",
+  "role_family": "Marine Superintendent / Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [
+   "MOL Shipmanagement Singapore"
+  ],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Kuldeep Bampal",
+  "current_company": "MOL",
+  "current_title": "Fleet Manager, MOL Tankship Management (Asia)",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Only the start of the current role (Feb 2018) is shown.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "MOL",
+    "title": "Fleet Manager",
+    "start_year": 2018,
+    "end_year": null,
+    "note": "Feb 2018 - Present per LinkedIn snippet."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him as Fleet Manager at MOL Tankship Management (Asia), Singapore, with the entry running from February 2018 to the present. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/kuldeep-bampal-0265a111/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/kuldeep-bampal-0265a111/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "kuldeep-bampal-90a3798a",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "M Shamim Ahsan",
+  "current_company": "MOL",
+  "current_title": "Superintendent, MOL Tankship Management Pte. Ltd.",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result says he has been serving as Superintendent at MOL Tankship Management (Asia) Pte. Ltd., Singapore; the type of superintendent is not shown. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/m-shamim-ahsan-763a052b/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/m-shamim-ahsan-763a052b/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "m-shamim-ahsan-d2c331d7",
+  "role_family": "Technical Superintendent / Vessel Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Ramendra Joshi",
+  "current_company": "MOL",
+  "current_title": "General Manager, Marine Safety & Quality Assurance Department / Alt DPA / QEMR, MOL Tankship Management Pte. Ltd.",
+  "department": "Marine/HSEQ",
+  "seniority": "Head/GM",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": "Marine safety and quality assurance; alternate DPA and QEMR; safety lead for the company's ShipNet ERP software (per headline).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "MOL",
+    "title": "Marine Superintendent and Secondary DPA/QEMR",
+    "start_year": null,
+    "end_year": null,
+    "note": "Earlier title shown in the snippet; dates not shown."
+   },
+   {
+    "company": "MOL",
+    "title": "Senior Manager, MSQAD",
+    "start_year": 2024,
+    "end_year": null,
+    "note": "Apr 2024 - Present per one snippet; the headline now reads General Manager."
+   }
+  ],
+  "education": [],
+  "certifications": [
+   "AFNI (Associate Fellow of the Nautical Institute, post-nominal in result title)"
+  ],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result headlines him as General Manager, Marine Safety & Quality Assurance Department / Alt DPA / QEMR at MOL Tankship Management Pte. Ltd., Singapore; the experience snippet still lists Senior Manager MSQAD from April 2024, so the exact current grade should be re-checked. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/ramendra-joshi-afni-b73b51a/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/ramendra-joshi-afni-b73b51a/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "ramendra-joshi-eab5999f",
+  "role_family": "HSEQ / DPA",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Sanjay Kumar",
+  "current_company": "MOL",
+  "current_title": "Superintendent, MOL Tankship Management (Asia) Pte Ltd",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him working as a Superintendent with MOL Tankship Management (Asia) Pte Ltd, Singapore; the type of superintendent is not shown. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/sanjay-kumar-4293b21a/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/sanjay-kumar-4293b21a/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "sanjay-kumar-9c9c6295",
+  "role_family": "Technical Superintendent / Vessel Manager",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -32071,29 +33913,42 @@
   "current_title": "Manager, Maritime Education and Training",
   "department": "HR/Training",
   "seniority": "Manager",
-  "office_city": null,
-  "office_country": null,
+  "office_city": "Mumbai",
+  "office_country": "India",
   "vessel_types": [],
   "responsibility": "Maritime education and training; represented the company at an Indian maritime institute's graduation event.",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": null,
-  "sea_rank": null,
-  "career_history": [],
+  "experience_note": "Chief Engineer appears in the snippet (taken as sea rank); entry dated from Nov 2013.",
+  "sea_rank": "Chief Engineer",
+  "career_history": [
+   {
+    "company": "NYK Shipmanagement",
+    "title": "Manager Maritime Training - India",
+    "start_year": 2013,
+    "end_year": null,
+    "note": "Nov 2013 - Present per LinkedIn snippet (the date may cover his whole time with the company)."
+   }
+  ],
   "education": [],
   "certifications": [],
   "india_connection": {
-   "status": "likely",
-   "evidence": "Represented NYK Ship Management at Tolani Maritime Institute's felicitation ceremony in India (June 2025 report); his office is not stated."
+   "status": "confirmed",
+   "evidence": "Search-result title 'Manager Maritime Training - India'; profile location Mumbai (in.linkedin.com)."
   },
   "profile_summary": "As of mid-2025, 'Manager, Maritime Education and Training - NYK Ship Management Pvt Ltd'; listed among the shipping-industry dignitaries at Tolani Maritime Institute's end-of-programme felicitation ceremony for the class of 2025 (Marex Media, June 2025). Office not stated.",
-  "linkedin_url": null,
+  "linkedin_url": "https://www.linkedin.com/in/abir-dey-25ab2176/",
   "sources": [
    {
     "url": "https://new.marexmedia.com/2025/06/02/tolani-maritime-institutes-class-of-2025-shines-at-felicitation-ceremony/",
     "type": "press",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.linkedin.com/in/abir-dey-25ab2176/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
    }
   ],
   "confidence": "medium",
@@ -32102,7 +33957,7 @@
   "role_family": "Training",
   "experience_band": null,
   "target_company": true,
-  "based_in_india": false,
+  "based_in_india": true,
   "previous_companies": [],
   "companies_in_bio": []
  },
@@ -32110,26 +33965,26 @@
   "full_name": "Amar Jadhav",
   "current_company": "NYK Shipmanagement",
   "current_title": "Senior Deputy General Manager",
-  "department": "Other",
+  "department": "Management/Leadership",
   "seniority": "Head/GM",
-  "office_city": null,
-  "office_country": null,
+  "office_city": "Navi Mumbai",
+  "office_country": "India",
   "vessel_types": [],
   "responsibility": null,
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": null,
+  "experience_note": "A '20 years' remark appeared in the search results but could not be tied to this profile with certainty, so no figure is recorded.",
   "sea_rank": null,
   "career_history": [],
   "education": [],
   "certifications": [],
   "india_connection": {
-   "status": "unverified",
-   "evidence": "Speaker at NYKSM's officers' seminar in Mumbai, April 2026; office and nationality not stated."
+   "status": "confirmed",
+   "evidence": "Search-result snippet gives the profile location as Navi Mumbai."
   },
   "profile_summary": "As of April-May 2026, Senior DGM at NYK Shipmanagement; at the Officers' Seminar 2026 in Mumbai he presented a case study on diesel generator damage. Department and office are not stated in the report (the technical topic suggests a technical role, but that is not confirmed).",
-  "linkedin_url": null,
+  "linkedin_url": "https://www.linkedin.com/in/amarsingh-jadhav-a72b06120/",
   "sources": [
    {
     "url": "https://new.marexmedia.com/2026/05/21/safety-through-solidarity/",
@@ -32140,6 +33995,11 @@
     "url": "https://new.marexmedia.com/?p=4648",
     "type": "press",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.linkedin.com/in/amarsingh-jadhav-a72b06120/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
    }
   ],
   "confidence": "medium",
@@ -32148,7 +34008,7 @@
   "role_family": "Leadership",
   "experience_band": null,
   "target_company": true,
-  "based_in_india": false,
+  "based_in_india": true,
   "previous_companies": [],
   "companies_in_bio": []
  },
@@ -32214,6 +34074,55 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Ashwin Nk",
+  "current_company": "NYK Shipmanagement",
+  "current_title": "Vessel Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Only the start of the current role (Feb 2023) is shown.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "NYK Shipmanagement",
+    "title": "Vessel Manager",
+    "start_year": 2023,
+    "end_year": null,
+    "note": "Feb 2023 - Present per LinkedIn snippet."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him as Vessel Manager at NYK Shipmanagement Pte Ltd (Singapore entity), in the role since February 2023. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/ashwin-nk-12b24345/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/ashwin-nk-12b24345/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "ashwin-nk-6fa686d4",
+  "role_family": "Technical Superintendent / Vessel Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Capt. Avatansh Srivastava",
   "current_company": "NYK Shipmanagement",
   "current_title": "MTD Manager",
@@ -32265,14 +34174,14 @@
   "current_title": "General Manager, MHR",
   "department": "Crewing/Manning",
   "seniority": "Head/GM",
-  "office_city": null,
-  "office_country": null,
+  "office_city": "Singapore",
+  "office_country": "Singapore",
   "vessel_types": [],
   "responsibility": "Heads the Maritime Human Resources (MHR) function, which covers manning of the fleet.",
-  "total_experience_years": null,
+  "total_experience_years": 30,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": null,
+  "experience_note": "Snippet describes 'over three decades of global experience'; recorded as 30 (a minimum). Title taken from the record already held; the snippet itself shows no title.",
   "sea_rank": null,
   "career_history": [],
   "education": [],
@@ -32282,7 +34191,7 @@
    "evidence": "Attended and co-anchored NYKSM's India officers' events in 2025 and 2026; office and nationality not stated."
   },
   "profile_summary": "As of April-May 2026, General Manager, MHR (Maritime Human Resources) at NYK Shipmanagement; he co-anchored the Officers' Seminar 2026 in Mumbai. In February 2025 he was listed among NYKSM's top management attending the Officers' Dialogue ('General Manager MHR at NYKSM'). Office not stated.",
-  "linkedin_url": null,
+  "linkedin_url": "https://www.linkedin.com/in/deepak-arora-03276a21/",
   "sources": [
    {
     "url": "https://new.marexmedia.com/2026/05/21/safety-through-solidarity/",
@@ -32303,13 +34212,18 @@
     "url": "https://new.marexmedia.com/?p=2420",
     "type": "press",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.linkedin.com/in/deepak-arora-03276a21/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
    }
   ],
   "confidence": "medium",
   "as_of": "2026-12-14",
   "id": "deepak-arora-206bf357",
   "role_family": "Crewing / Marine HR",
-  "experience_band": null,
+  "experience_band": "30+",
   "target_company": true,
   "based_in_india": false,
   "previous_companies": [],
@@ -32362,21 +34276,70 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Devendra Meel",
+  "current_company": "NYK Shipmanagement",
+  "current_title": "Vessel Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Sea rank from the headline; no years shown.",
+  "sea_rank": "Chief Engineer",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result carries the headline 'Vessel Manager | Technical Superintendent | Chief Engineer' and says he is presently working as Vessel Manager at NYK Shipmanagement Pte Ltd, Singapore. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/devendra-meel-a8377b190/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/devendra-meel-a8377b190/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "devendra-meel-90c7b269",
+  "role_family": "Technical Superintendent / Vessel Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Diptendra Paul",
   "current_company": "NYK Shipmanagement",
   "current_title": "Senior Vessel Manager",
   "department": "Technical",
   "seniority": "Manager",
-  "office_city": null,
-  "office_country": null,
+  "office_city": "Singapore",
+  "office_country": "Singapore",
   "vessel_types": [],
   "responsibility": "Vessel (technical) management; spoke on accurate PMS inputs for procurement and maintenance.",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": null,
+  "experience_note": "With NYK Shipmanagement since April 2011 per snippet.",
   "sea_rank": null,
-  "career_history": [],
+  "career_history": [
+   {
+    "company": "NYK Shipmanagement",
+    "title": "Vessel Manager - Fleet Management",
+    "start_year": 2011,
+    "end_year": null,
+    "note": "April 2011 - Present per LinkedIn snippet."
+   }
+  ],
   "education": [],
   "certifications": [],
   "india_connection": {
@@ -32384,7 +34347,7 @@
    "evidence": "Speaker at NYKSM's officers' seminar in Mumbai, April 2026; office and nationality not stated."
   },
   "profile_summary": "As of April-May 2026, Senior Vessel Manager at NYK Shipmanagement; at the Officers' Seminar 2026 in Mumbai he spoke on data integrity in procurement and planned-maintenance (PMS) systems. Office and fleet not stated.",
-  "linkedin_url": null,
+  "linkedin_url": "https://www.linkedin.com/in/diptendrapaul/",
   "sources": [
    {
     "url": "https://new.marexmedia.com/2026/05/21/safety-through-solidarity/",
@@ -32395,6 +34358,11 @@
     "url": "https://new.marexmedia.com/?p=4648",
     "type": "press",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.linkedin.com/in/diptendrapaul/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
    }
   ],
   "confidence": "medium",
@@ -32531,6 +34499,20 @@
     "start_year": 2004,
     "end_year": null,
     "note": "Start year approximate: '22-year journey within the company' as of April 2026; earlier titles not stated."
+   },
+   {
+    "company": "NYK Shipmanagement",
+    "title": "Vessel Manager (Marine Technical Superintendent), Singapore",
+    "start_year": 2007,
+    "end_year": 2016,
+    "note": "Per LinkedIn snippet."
+   },
+   {
+    "company": "NYK Shipmanagement",
+    "title": "Country Manager",
+    "start_year": 2023,
+    "end_year": null,
+    "note": "October 2023 - Present per LinkedIn snippet."
    }
   ],
   "education": [],
@@ -32540,7 +34522,7 @@
    "evidence": "Named as Country Manager of NYKSM (India) in Marex Media reports of the company's Mumbai / Navi Mumbai officers' events of February 2025 and April 2026."
   },
   "profile_summary": "As of April-May 2026, Country Manager of NYKSM India; he gave the welcome address at the NYKSM Officers' Seminar 2026 in Mumbai and, per the report, reflected on his own 22-year journey within the company and the growth of its India operations. He held the same title at the Officers' Dialogue of February 2025 in Navi Mumbai.",
-  "linkedin_url": null,
+  "linkedin_url": "https://www.linkedin.com/in/keshav-agarwala-05344a4a/",
   "sources": [
    {
     "url": "https://new.marexmedia.com/2026/05/21/safety-through-solidarity/",
@@ -32561,6 +34543,11 @@
     "url": "https://new.marexmedia.com/?p=2420",
     "type": "press",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.linkedin.com/in/keshav-agarwala-05344a4a/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
    }
   ],
   "confidence": "medium",
@@ -32659,6 +34646,51 @@
   "as_of": "2026-12-14",
   "id": "narayan-kamath-643dbe68",
   "role_family": "Leadership",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Prakash Singh",
+  "current_company": "NYK Shipmanagement",
+  "current_title": "Vessel Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [
+   "LNG Carrier",
+   "LPG Carrier",
+   "Oil Tanker"
+  ],
+  "responsibility": "Snippet describes 3.5+ years managing LNG, LPG and VLCC vessels.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Snippet states 3.5+ years in vessel management of LNG/LPG/VLCC; total experience not stated.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him as Vessel Manager at NYK Shipmanagement Pte Ltd, Singapore, describing 3.5+ years managing LNG carriers, LPG carriers and VLCCs. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/prakash-singh-8905b114/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/prakash-singh-8905b114/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "prakash-singh-f787a2f7",
+  "role_family": "Technical Superintendent / Vessel Manager",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -32813,6 +34845,47 @@
   "id": "rinku-vats-f9dee3ab",
   "role_family": "Insurance / Claims / Legal",
   "experience_band": "20-30",
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Rochit Das",
+  "current_company": "NYK Shipmanagement",
+  "current_title": "Vessel Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him as Vessel Manager at NYK Shipmanagement Pte Ltd, Singapore. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/rochitdas/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/rochitdas/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "rochit-das-d6c2eed6",
+  "role_family": "Technical Superintendent / Vessel Manager",
+  "experience_band": null,
   "target_company": true,
   "based_in_india": false,
   "previous_companies": [],
@@ -33195,10 +35268,10 @@
   "current_title": "Group Marine Health & Safety Manager",
   "department": "Marine/HSEQ",
   "seniority": "Manager",
-  "office_city": null,
+  "office_city": "Delhi",
   "office_country": "India",
   "vessel_types": [],
-  "responsibility": null,
+  "responsibility": "Group marine health and safety; reports to the Director and VP per snippet.",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
@@ -33208,20 +35281,20 @@
   "education": [],
   "certifications": [],
   "india_connection": {
-   "status": "likely",
-   "evidence": "Search summary says the Group Marine Health & Safety Manager at OSM Thome Group is 'based in India'; the match to him rests on the job title in the result, so not marked confirmed."
+   "status": "confirmed",
+   "evidence": "Search-result snippet: experience entries list Delhi, India."
   },
-  "profile_summary": "Group Marine Health & Safety Manager at OSM Thome Group; the search summary describes the holder of that title as based in India (name not repeated in the summary; matched by the unique job title in the result). City not stated. Undated. Search-result snippet of a public LinkedIn profile; the page itself was not opened.",
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him as Group Marine Health & Safety Manager at OSM Thome, reporting to the Director and VP, with his experience entries located in Delhi, India. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
   "linkedin_url": "https://www.linkedin.com/in/anant-nath-128ab1a8/",
   "sources": [
    {
     "url": "https://www.linkedin.com/in/anant-nath-128ab1a8/",
     "type": "linkedin_public",
-    "accessed": "2026-12-14"
+    "accessed": "2026-12-15"
    }
   ],
   "confidence": "low",
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "id": "anant-nath-4d390060",
   "role_family": "HSEQ / DPA",
   "experience_band": null,
@@ -33354,6 +35427,47 @@
   "previous_companies": [
    "Thome Shipmanagement Pte Ltd"
   ],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Donnie Bagang",
+  "current_company": "OSM Thome",
+  "current_title": "Principal Vessel Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result (sg.linkedin.com) shows him at OSM Thome, Singapore; a third-party post quoted in the snippet describes him as Principal Vessel Manager at OSM Thome, while his own profile snippet shows no title. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://sg.linkedin.com/in/donnie-bagang-5a079858",
+  "sources": [
+   {
+    "url": "https://sg.linkedin.com/in/donnie-bagang-5a079858",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "donnie-bagang-62311a9b",
+  "role_family": "Technical Superintendent / Vessel Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
   "companies_in_bio": []
  },
  {
@@ -33956,6 +36070,96 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Shravan Jha",
+  "current_company": "OSM Thome",
+  "current_title": "Assistant Fleet Group Manager, Thome Ship Management Pte. Ltd.",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "With Thome since April 2017 per snippet; totals not stated.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "OSM Thome",
+    "title": "Assistant Fleet Group Manager",
+    "start_year": 2017,
+    "end_year": null,
+    "note": "Entry dated from April 2017 with no end date per LinkedIn snippet (the date may cover his whole time with the company)."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him as Assistant Fleet Group Manager at Thome Ship Management Pte. Ltd. (OSM Thome), Singapore, with an entry running from April 2017 with no end date. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/shravan-jha-45b93415/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/shravan-jha-45b93415/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "shravan-jha-873263ab",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Susnata Chakraborty",
+  "current_company": "OSM Thome",
+  "current_title": "PMS Officer",
+  "department": "Technical",
+  "seniority": "Executive/Officer",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Planned maintenance system (PMS) support.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result is titled 'Susnata Chakraborty - PMS Officer - OSM Thome'; the result surfaced in a search for OSM Thome's India offices but no location was shown. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/susnata-chakraborty-6b782253/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/susnata-chakraborty-6b782253/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "susnata-chakraborty-229635df",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Tommy Olofsen",
   "current_company": "OSM Thome",
   "current_title": "Group Managing Director",
@@ -34059,6 +36263,53 @@
   "experience_band": "30+",
   "target_company": true,
   "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Zama Shaikh",
+  "current_company": "OSM Thome",
+  "current_title": "Vessel Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [
+   "MBA (UK)",
+   "CEng",
+   "CMarEng",
+   "MIMarEST",
+   "FIMarE(I) (post-nominals shown in the result title)"
+  ],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "Result title carries the post-nominal FIMarE(I) (Fellow of the Institute of Marine Engineers (India)); location shown only as 'Eastern Suburbs'."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him as Vessel Manager at OSM Thome; the result title lists the post-nominals MBA(UK), CEng, CMarEng, MIMarEST, FIMarE(I). Location shown only as 'Eastern Suburbs' (city not identifiable). Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/mnshaikh82/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/mnshaikh82/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "zama-shaikh-eb069559",
+  "role_family": "Technical Superintendent / Vessel Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
   "previous_companies": [],
   "companies_in_bio": []
  },
@@ -34196,6 +36447,62 @@
   "as_of": "2026-12-14",
   "id": "martin-fruergaard-2a727ec9",
   "role_family": "Leadership",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Rishi Mehra",
+  "current_company": "Pacific Basin",
+  "current_title": "Global Head of Training",
+  "department": "HR/Training",
+  "seniority": "Head/GM",
+  "office_city": "Hong Kong",
+  "office_country": "Hong Kong",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "With Pacific Basin since at least 2013 per snippet; totals not stated.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Pacific Basin",
+    "title": "Marine & Safety Manager",
+    "start_year": 2013,
+    "end_year": 2023,
+    "note": "Per LinkedIn snippet."
+   },
+   {
+    "company": "Pacific Basin",
+    "title": "Global Head of Training",
+    "start_year": 2023,
+    "end_year": null,
+    "note": "Start year inferred from the end of the previous role in the snippet."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result headlines him as Global Head of Training at Pacific Basin Shipping Limited, Hong Kong; he was Marine & Safety Manager there from 2013 to 2023. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/rishimehra1971/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/rishimehra1971/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "rishi-mehra-b5c6812b",
+  "role_family": "Training",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -35703,13 +38010,103 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Jason Fernandes",
+  "current_company": "Seaspan Ship Management",
+  "current_title": "Marine Standards Superintendent",
+  "department": "Marine/HSEQ",
+  "seniority": "Superintendent",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Only the Seaspan start (May 2024) is shown.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Seaspan Ship Management",
+    "title": "Marine Standards Superintendent",
+    "start_year": 2024,
+    "end_year": null,
+    "note": "From May 2024 per LinkedIn snippet."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Search-result snippet gives the profile location as 'Mumbai Metropolitan Region'."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him as Marine Standards Superintendent at Seaspan Corporation, Mumbai Metropolitan Region, with Seaspan since May 2024. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/jason-fernandes-90569365/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/jason-fernandes-90569365/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "jason-fernandes-a51d30a4",
+  "role_family": "Marine Superintendent / Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Kaushik Natekar",
+  "current_company": "Seaspan Ship Management",
+  "current_title": "Senior Technical Superintendent",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Search-result snippet lists Seaspan Corporation as the experience and Mumbai as the location."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result carries the headline Senior Technical Superintendent, with Seaspan Corporation as employer and Mumbai as location. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/kaushik-natekar-12998625/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/kaushik-natekar-12998625/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "kaushik-natekar-0df2214d",
+  "role_family": "Technical Superintendent / Vessel Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Capt. Manoj Gandhi",
   "current_company": "Seaspan Ship Management",
   "current_title": "Vice President, Fleet Personnel",
   "department": "Crewing/Manning",
   "seniority": "Head/GM",
-  "office_city": null,
-  "office_country": null,
+  "office_city": "Mumbai",
+  "office_country": "India",
   "vessel_types": [
    "Container"
   ],
@@ -35745,11 +38142,11 @@
   "education": [],
   "certifications": [],
   "india_connection": {
-   "status": "likely",
-   "evidence": "Joined as General Manager of Seaspan Crew Management India Pvt Ltd (Mumbai) and is profiled in the feature on the Mumbai crewing division; his current base is not stated."
+   "status": "confirmed",
+   "evidence": "Search-result snippet: employer Seaspan Crew Management India Pvt Ltd, location Mumbai."
   },
   "profile_summary": "As of October-November 2024, Vice President (Fleet Personnel) at Seaspan; he opened and closed the Seaspan Forum 2024 in Mumbai. In Marex Media's feature on 20 years of Seaspan Crew Management India (August 2024) he says he joined Seaspan in September 2013 as General Manager of SCMIPL, became Director of Fleet Personnel in May 2019 and Vice President of Fleet Personnel in April 2024.",
-  "linkedin_url": null,
+  "linkedin_url": "https://www.linkedin.com/in/manoj-gandhi-84981673",
   "sources": [
    {
     "url": "https://new.marexmedia.com/2024/08/19/seaspan-corporation-commemorates-20-years-of-maritime-excellence-in-crew-management/",
@@ -35760,6 +38157,11 @@
     "url": "https://new.marexmedia.com/2024/11/25/fostering-a-culture-of-maritime-safety-accountability-and-innovation/",
     "type": "press",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.linkedin.com/in/manoj-gandhi-84981673",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
    }
   ],
   "confidence": "medium",
@@ -35768,21 +38170,19 @@
   "role_family": "Crewing / Marine HR",
   "experience_band": null,
   "target_company": true,
-  "based_in_india": false,
+  "based_in_india": true,
   "previous_companies": [],
   "companies_in_bio": []
  },
  {
-  "full_name": "Capt. Pritam Nihalani",
+  "full_name": "Manoj Suri",
   "current_company": "Seaspan Ship Management",
-  "current_title": "Fleet Personnel Manager",
-  "department": "Crewing/Manning",
-  "seniority": "Manager",
-  "office_city": null,
-  "office_country": null,
-  "vessel_types": [
-   "Container"
-  ],
+  "current_title": "Senior Vice President, Fleet Management",
+  "department": "Technical",
+  "seniority": "C-suite/Director",
+  "office_city": "Vancouver",
+  "office_country": "Canada",
+  "vessel_types": [],
   "responsibility": null,
   "total_experience_years": null,
   "sea_experience_years": null,
@@ -35794,15 +38194,129 @@
   "certifications": [],
   "india_connection": {
    "status": "unverified",
-   "evidence": "Speaker at Seaspan's Mumbai forum; base and nationality not stated."
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result is titled 'Manoj Suri - Senior Vice President, Fleet Management - Seaspan Ship Management Ltd.', with the profile placed in Vancouver, Canada. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://ca.linkedin.com/in/manoj-suri-37286147",
+  "sources": [
+   {
+    "url": "https://ca.linkedin.com/in/manoj-suri-37286147",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "manoj-suri-6f772849",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": [
+   "Fleet Management Limited"
+  ]
+ },
+ {
+  "full_name": "Neha Oroskar",
+  "current_company": "Seaspan Ship Management",
+  "current_title": "Fleet Personnel Officer",
+  "department": "Crewing/Manning",
+  "seniority": "Executive/Officer",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "With Seaspan since May 2013 per snippet; totals not stated.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Seaspan Ship Management",
+    "title": "Fleet Personnel Officer",
+    "start_year": 2013,
+    "end_year": null,
+    "note": "May 2013 - Present per LinkedIn snippet."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Search-result snippet: 'Fleet Personnel Officer, Seaspan Corporation, May 2013 - Present, Mumbai, Maharashtra, India'."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows her as Fleet Personnel Officer at Seaspan Corporation, Mumbai, with the entry running from May 2013 to the present. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/neha-oroskar-710a60a4/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/neha-oroskar-710a60a4/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "neha-oroskar-47199f89",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Capt. Pritam Nihalani",
+  "current_company": "Seaspan Ship Management",
+  "current_title": "Fleet Personnel Manager",
+  "department": "Crewing/Manning",
+  "seniority": "Manager",
+  "office_city": "Vancouver",
+  "office_country": "Canada",
+  "vessel_types": [
+   "Container"
+  ],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Not shown in snippet",
+    "title": "Ship Crewing Software Superintendent (Mumbai area)",
+    "start_year": 2013,
+    "end_year": 2016,
+    "note": "Per LinkedIn snippet; employer not shown."
+   },
+   {
+    "company": "Seaspan Ship Management",
+    "title": "Fleet Personnel Manager",
+    "start_year": 2021,
+    "end_year": null,
+    "note": "Apr 2021 - Present, Vancouver, per LinkedIn snippet."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "likely",
+   "evidence": "Search-result snippet lists an earlier Mumbai-area role (Ship Crewing Software Superintendent, 2013-2016); current role is in Vancouver, Canada."
   },
   "profile_summary": "As of October-November 2024, Fleet Personnel Manager at Seaspan; at the Seaspan Forum 2024 in Mumbai he presented 'Understanding Corruption in Maritime' and the company's anti-corruption policy and work with MACN.",
-  "linkedin_url": null,
+  "linkedin_url": "https://www.linkedin.com/in/capt-pritam-nihalani-311ab676/",
   "sources": [
    {
     "url": "https://new.marexmedia.com/2024/11/25/fostering-a-culture-of-maritime-safety-accountability-and-innovation/",
     "type": "press",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.linkedin.com/in/capt-pritam-nihalani-311ab676/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
    }
   ],
   "confidence": "medium",
@@ -35812,7 +38326,9 @@
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
-  "previous_companies": [],
+  "previous_companies": [
+   "Not shown in snippet"
+  ],
   "companies_in_bio": []
  },
  {
@@ -35855,6 +38371,47 @@
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Sarojkumar Sahu",
+  "current_company": "Seaspan Ship Management",
+  "current_title": "Maritime Crew Planning & Fleet Personnel Specialist",
+  "department": "Crewing/Manning",
+  "seniority": "Executive/Officer",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Search-result snippet lists Seaspan Corporation with a Mumbai location."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him at Seaspan Corporation, Mumbai, with the headline 'Maritime Crew Planning & Fleet Personnel Specialist' (a headline description; the formal job title is not shown). Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/sarojkumar-sahu-a9282743/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/sarojkumar-sahu-a9282743/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "sarojkumar-sahu-b2768a2e",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
   "previous_companies": [],
   "companies_in_bio": []
  },
@@ -46247,6 +48804,47 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Abhay Kumar",
+  "current_company": "V.Group (V.Ships)",
+  "current_title": "Fleet Manager, V.Ships Asia Group Pte. Ltd.",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 the public LinkedIn company page of V.Ships Asia Group Pte. Ltd. (Singapore) lists him among employees as Fleet Manager; his own profile did not surface, and the Singapore location is that of the entity, not stated for him personally. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/company/v.-ships-asia-group-pte.-ltd",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "abhay-kumar-4964ad8e",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Allan Falkenberg",
   "current_company": "V.Group (V.Ships)",
   "current_title": "Chief Operating Officer, Marine HR",
@@ -46368,6 +48966,47 @@
    "Mitsui O.S.K. Lines",
    "Shell"
   ]
+ },
+ {
+  "full_name": "Bhalchandra Chandakkar",
+  "current_company": "V.Group (V.Ships)",
+  "current_title": "Training Superintendent",
+  "department": "HR/Training",
+  "seniority": "Superintendent",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Listed on the V.Ships India company page result as 'Training Superintendant @ V Ships, Mumbai'."
+  },
+  "profile_summary": "As of Dec 2026 the public LinkedIn company page for V.Ships India lists him among employees as 'Training Superintendant @ V Ships, Mumbai'. His own profile was not among the results. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://in.linkedin.com/company/v-ships-india-pvt-ltd",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "bhalchandra-chandakkar-3a413469",
+  "role_family": "Training",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
  },
  {
   "full_name": "Dimitris Patrikios",
@@ -46818,6 +49457,47 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Prem Chand Singh",
+  "current_company": "V.Group (V.Ships)",
+  "current_title": "Fleet Manager, V.Ships Asia Group Pte. Ltd.",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 the public LinkedIn company page of V.Ships Asia Group Pte. Ltd. (Singapore) lists him among employees as Fleet Manager; his own profile did not surface, and the Singapore location is that of the entity, not stated for him personally. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/company/v.-ships-asia-group-pte.-ltd",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "prem-chand-singh-0525e337",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Priya Fernandes",
   "current_company": "V.Group (V.Ships)",
   "current_title": "Assistant Crew Manager",
@@ -46863,6 +49543,47 @@
   "experience_band": null,
   "target_company": true,
   "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Sabeena Naziri",
+  "current_company": "V.Group (V.Ships)",
+  "current_title": "Fleet Superintendent",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows this person as fleet superintendent at V.Ships, location Singapore; no dates were visible, so currency is unconfirmed. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/sabeena-naziri-a6668512/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/sabeena-naziri-a6668512/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "sabeena-naziri-e873cb3e",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
   "previous_companies": [],
   "companies_in_bio": []
  },
@@ -47091,6 +49812,47 @@
   "previous_companies": [
    "Lita Ocean"
   ],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Vaibhav Dalvi",
+  "current_company": "V.Group (V.Ships)",
+  "current_title": "Director - Crewing Operations",
+  "department": "Crewing/Manning",
+  "seniority": "C-suite/Director",
+  "office_city": "Thane",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Crewing operations, V.Ships India Pvt. Ltd.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Search-result snippet: 'Director - Crewing Operations at V.Ships India Pvt. Ltd. Thane'; profile location Thane, Maharashtra."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him as Director - Crewing Operations at V.Ships India Pvt. Ltd., location Thane (Mumbai region). Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/vaibhav-dalvi-437b7231/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/vaibhav-dalvi-437b7231/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "vaibhav-dalvi-bc1fdb53",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [],
   "companies_in_bio": []
  },
  {
@@ -47989,6 +50751,47 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Manoj Mandal",
+  "current_company": "Wallem Group",
+  "current_title": "Superintendent",
+  "department": "Technical",
+  "seniority": "Superintendent",
+  "office_city": "Hong Kong",
+  "office_country": "Hong Kong",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him as Superintendent at Wallem Group, location Hong Kong SAR. The type of superintendent (technical or marine) is not shown. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/manoj-mandal-b0770a99/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/manoj-mandal-b0770a99/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "manoj-mandal-5d14ef72",
+  "role_family": "Technical Superintendent / Vessel Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Maren Moxom",
   "current_company": "Wallem Group",
   "current_title": "Chief Financial Officer",
@@ -48227,13 +51030,62 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Rocky Gonsalves",
+  "current_company": "Wallem Group",
+  "current_title": "QMS Superintendent",
+  "department": "Marine/HSEQ",
+  "seniority": "Superintendent",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Sea rank taken from the 'Master Mariner' headline; in the current shore role since Jan 2015 per snippet.",
+  "sea_rank": "Master",
+  "career_history": [
+   {
+    "company": "Wallem Group",
+    "title": "QMS Superintendent",
+    "start_year": 2015,
+    "end_year": null,
+    "note": "Jan 2015 - Present per LinkedIn snippet."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Search-result snippet gives a Mumbai location."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result is titled 'Rocky Gonsalves - Master Mariner - QMS Superintendent - HOEGH WALLEM SHIP MANAGEMENT', with a Mumbai location. Hoegh Wallem is a joint-venture manager, not Wallem Group itself. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/rocky-gonsalves-94017b54/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/rocky-gonsalves-94017b54/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "rocky-gonsalves-102aee81",
+  "role_family": "Marine Superintendent / Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Capt. Samiran Chakraborty",
   "current_company": "Wallem Group",
   "current_title": "Global Head of Training",
   "department": "HR/Training",
   "seniority": "Head/GM",
-  "office_city": null,
-  "office_country": null,
+  "office_city": "Mumbai",
+  "office_country": "India",
   "vessel_types": [],
   "responsibility": "Global training function for Wallem's seafarers.",
   "total_experience_years": null,
@@ -48245,16 +51097,21 @@
   "education": [],
   "certifications": [],
   "india_connection": {
-   "status": "unverified",
-   "evidence": "Speaker at Wallem's officers' meet in Kochi, October 2023; base and nationality not stated."
+   "status": "confirmed",
+   "evidence": "Search-result snippet gives the profile location as Mumbai (employer Wallem Group)."
   },
   "profile_summary": "As of October-November 2023, Global Head of Training at Wallem; a speaker at the fleet officers' meet in Kochi on 10-11 October 2023, where he discussed real case studies with the officers. The report is about three years old.",
-  "linkedin_url": null,
+  "linkedin_url": "https://www.linkedin.com/in/samiran-chakraborty-1b9013136/",
   "sources": [
    {
     "url": "https://marexmedia.com/wallem-fleet-officers-hosted-at-kochi-meet",
     "type": "press",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.linkedin.com/in/samiran-chakraborty-1b9013136/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
    }
   ],
   "confidence": "medium",
@@ -48263,7 +51120,7 @@
   "role_family": "Training",
   "experience_band": null,
   "target_company": true,
-  "based_in_india": false,
+  "based_in_india": true,
   "previous_companies": [],
   "companies_in_bio": []
  },
@@ -48708,6 +51565,55 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Denis Correia",
+  "current_company": "Wilhelmsen Ship Management",
+  "current_title": "Training Superintendent, International Maritime Training Centre (Wilhelmsen group)",
+  "department": "HR/Training",
+  "seniority": "Superintendent",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Only the start of the current role (May 2022) is shown.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Wilhelmsen Ship Management",
+    "title": "Training Superintendent",
+    "start_year": 2022,
+    "end_year": null,
+    "note": "May 2022 - Present per LinkedIn snippet."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Search-result snippet gives the profile location as Mumbai, Maharashtra, India."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him as Training Superintendent at the International Maritime Training Centre (Wilhelmsen group), Mumbai, since May 2022. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/denis-correia-25101971/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/denis-correia-25101971/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "denis-correia-efbbe3af",
+  "role_family": "Training",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Duke Khoo",
   "current_company": "Wilhelmsen Ship Management",
   "current_title": "General Manager of Wilhelmsen Ship Management Singapore",
@@ -48768,6 +51674,47 @@
   "as_of": "2026-12-14",
   "id": "duke-khoo-35b40851",
   "role_family": "Leadership",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Dzulasrulnizam Mat Saad",
+  "current_company": "Wilhelmsen Ship Management",
+  "current_title": "Vessel Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": "Kuala Lumpur",
+  "office_country": "Malaysia",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him as Vessel Manager with the Wilhelmsen group (role marked present), location Kuala Lumpur, Malaysia. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/dzulasrulnizam-mat-saad-516aa422/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/dzulasrulnizam-mat-saad-516aa422/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "dzulasrulnizam-mat-saad-603d1bab",
+  "role_family": "Technical Superintendent / Vessel Manager",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -49083,6 +52030,47 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Pradeep Yamarthi",
+  "current_company": "Wilhelmsen Ship Management",
+  "current_title": "Vessel Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 the public LinkedIn company page for Wilhelmsen Ship Management lists him among employees as a Vessel Manager; no location shown and his own profile was not among the results. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://sg.linkedin.com/company/wilhelmsen-ship-management",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "pradeep-yamarthi-e19978a9",
+  "role_family": "Technical Superintendent / Vessel Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Radoslaw Walczak",
   "current_company": "Wilhelmsen Ship Management",
   "current_title": "Vice President Technical",
@@ -49231,6 +52219,55 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Saikat Dasgupta",
+  "current_company": "Wilhelmsen Ship Management",
+  "current_title": "HSEQ Manager, Marine Personnel",
+  "department": "Marine/HSEQ",
+  "seniority": "Manager",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Only the start of the current role (Aug 2024) is shown.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Wilhelmsen Ship Management",
+    "title": "HSEQ Manager, Marine Personnel",
+    "start_year": 2024,
+    "end_year": null,
+    "note": "From August 2024 per LinkedIn snippet."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him as HSEQ Manager, Marine Personnel at Wilhelmsen Ship Management, Singapore, in the role since August 2024. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/saikat-dasgupta-99464117a/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/saikat-dasgupta-99464117a/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "saikat-dasgupta-3ee4ceed",
+  "role_family": "HSEQ / DPA",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Sundeep Dhaliwal",
   "current_company": "Wilhelmsen Ship Management",
   "current_title": "General Manager of Wilhelmsen Ship Management USA",
@@ -49286,6 +52323,185 @@
   "experience_band": "20-30",
   "target_company": true,
   "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Teck Shyan Wong",
+  "current_company": "Wilhelmsen Ship Management",
+  "current_title": "Senior Vessel Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Wilhelmsen Ship Management",
+    "title": "Vessel Manager",
+    "start_year": 2022,
+    "end_year": 2025,
+    "note": "From October 2022 per snippet."
+   },
+   {
+    "company": "Wilhelmsen Ship Management",
+    "title": "Senior Vessel Manager",
+    "start_year": 2025,
+    "end_year": null,
+    "note": "From March 2025 per snippet."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him as Senior Vessel Manager at Wilhelmsen Ship Management, Singapore (since March 2025; Vessel Manager from October 2022). Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/teck-shyan-wong-08328a166/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/teck-shyan-wong-08328a166/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "teck-shyan-wong-90b0ff12",
+  "role_family": "Technical Superintendent / Vessel Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Teck Siang Sim",
+  "current_company": "Wilhelmsen Ship Management",
+  "current_title": "Head of Procurement",
+  "department": "Purchasing/Procurement",
+  "seniority": "Head/GM",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result shows him as Head of Procurement at Wilhelmsen Ship Management, Singapore. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://www.linkedin.com/in/tecksiang/",
+  "sources": [
+   {
+    "url": "https://www.linkedin.com/in/tecksiang/",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "teck-siang-sim-0cbfc2e3",
+  "role_family": "Purchasing / Procurement",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Tony Bartlett",
+  "current_company": "Wilhelmsen Ship Management",
+  "current_title": "Marine HR Manager",
+  "department": "Crewing/Manning",
+  "seniority": "Manager",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "No nationality, India base or Indian institute shown in the search-result snippet."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result (sg.linkedin.com) is titled 'Tony Bartlett - Marine HR Manager at Wilhelmsen Ship ...'; location taken from the Singapore profile domain only. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://sg.linkedin.com/in/tony-bartlett-61912118",
+  "sources": [
+   {
+    "url": "https://sg.linkedin.com/in/tony-bartlett-61912118",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "tony-bartlett-3b5de19d",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Atash Mukhija",
+  "current_company": "Zodiac Maritime",
+  "current_title": "Rating and Documentation Manager (India)",
+  "department": "Crewing/Manning",
+  "seniority": "Manager",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": null,
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Search-result snippet: 'Zodiac Maritime, Mumbai, Maharashtra, India'."
+  },
+  "profile_summary": "As of Dec 2026 a public LinkedIn result is titled 'Atash Mukhija - Rating and Documentation Manager (India ...' at Zodiac Maritime, Mumbai; the snippet body also shows the wording 'Crewing Manager', so the exact current title should be re-checked. Search-result snippet of a public LinkedIn profile seen on 15 Dec 2026; the page was not opened, and the title is self-reported and may be stale.",
+  "linkedin_url": "https://in.linkedin.com/in/atash-mukhija-a0a388165",
+  "sources": [
+   {
+    "url": "https://in.linkedin.com/in/atash-mukhija-a0a388165",
+    "type": "linkedin_public",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "low",
+  "as_of": "2026-12-15",
+  "id": "atash-mukhija-eaa02aec",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
   "previous_companies": [],
   "companies_in_bio": []
  },

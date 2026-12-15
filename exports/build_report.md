@@ -1,44 +1,45 @@
 # Build report
 
-Built on 2026-12-15. **946 people** from 1330 input records (369 merged as duplicates, 15 rejected, 0 suppressed).
+Built on 2026-12-15. **1015 people** from 1414 input records (382 merged as duplicates, 17 rejected, 0 suppressed).
 
 ## Coverage
 
-- With total experience in years: 116
-- With career history: 376
-- With a public LinkedIn URL: 221
+- With total experience in years: 118
+- With career history: 407
+- With a public LinkedIn URL: 292
 
 ## By company
 
 | Company | People |
 |---|---:|
 | Synergy Marine Group | 177 |
+| Anglo-Eastern | 159 |
 | Executive Ship Management | 159 |
-| Anglo-Eastern | 152 |
 | Fleet Management Limited | 92 |
+| Bernhard Schulte Shipmanagement | 87 |
 | Hafnia | 83 |
-| Bernhard Schulte Shipmanagement | 75 |
+| Wallem Group | 29 |
 | Scorpio Marine Management | 27 |
-| Wallem Group | 27 |
 | TORM | 23 |
-| OSM Thome | 18 |
-| V.Group (V.Ships) | 18 |
-| NYK Shipmanagement | 17 |
-| Columbia Shipmanagement | 13 |
-| Wilhelmsen Ship Management | 10 |
-| MOL | 9 |
+| V.Group (V.Ships) | 23 |
+| OSM Thome | 22 |
+| NYK Shipmanagement | 21 |
+| Columbia Shipmanagement | 17 |
+| Wilhelmsen Ship Management | 17 |
+| MOL | 14 |
+| Seaspan Ship Management | 13 |
 | MSC Shipmanagement | 9 |
 | Maersk Tankers | 8 |
-| Seaspan Ship Management | 8 |
-| Zodiac Maritime | 5 |
-| Pacific Basin | 4 |
+| Eastern Pacific Shipping | 7 |
+| K Line Ship Management | 6 |
+| Zodiac Maritime | 6 |
+| Pacific Basin | 5 |
 | Elegant Marine Services | 2 |
 | Maersk Fleet Management and Technology | 2 |
 | Nura Shipco Management | 2 |
 | Apeejay Shipping | 1 |
 | BW Maritime | 1 |
 | Dockendale Ship Management | 1 |
-| K Line Ship Management | 1 |
 | Marshal Ship Management | 1 |
 | NSK Ship Management (India) Pvt Ltd | 1 |
 
@@ -46,47 +47,48 @@ Built on 2026-12-15. **946 people** from 1330 input records (369 merged as dupli
 
 | Role family | People |
 |---|---:|
-| Fleet / Technical Manager | 148 |
-| Crewing / Marine HR | 131 |
+| Fleet / Technical Manager | 163 |
+| Crewing / Marine HR | 139 |
 | Leadership | 127 |
-| HSEQ / DPA | 94 |
-| Technical Superintendent / Vessel Manager | 92 |
-| Marine Superintendent / Manager | 77 |
-| Training | 64 |
+| Technical Superintendent / Vessel Manager | 116 |
+| HSEQ / DPA | 97 |
+| Marine Superintendent / Manager | 88 |
+| Training | 67 |
 | Operations | 53 |
 | HR / Admin | 28 |
-| Other | 24 |
+| Other | 25 |
 | Newbuilding / Projects / Dry-dock | 21 |
+| Purchasing / Procurement | 20 |
 | Commercial / Chartering | 19 |
-| Purchasing / Procurement | 19 |
-| Finance / Accounts | 13 |
+| Finance / Accounts | 14 |
 | IT / Digital | 12 |
 | Insurance / Claims / Legal | 11 |
-| Vetting | 8 |
+| Vetting | 10 |
 | Electrical / Automation Superintendent | 5 |
 
 ## By country
 
 | Country | People |
 |---|---:|
-| Unknown | 376 |
-| India | 310 |
-| Singapore | 134 |
-| Hong Kong | 40 |
+| Unknown | 371 |
+| India | 331 |
+| Singapore | 173 |
+| Hong Kong | 48 |
 | United Arab Emirates | 15 |
-| Cyprus | 12 |
+| Cyprus | 14 |
 | Philippines | 11 |
 | Indonesia | 9 |
 | Greece | 7 |
-| Germany | 6 |
+| Germany | 7 |
 | United States | 4 |
 | United Kingdom | 3 |
 | Australia | 3 |
 | Saudi Arabia | 3 |
 | Denmark | 3 |
+| Malaysia | 3 |
 | China | 2 |
 | Japan | 2 |
-| Malaysia | 2 |
+| Canada | 2 |
 | Mexico | 1 |
 | Turkey | 1 |
 | Bangladesh | 1 |
@@ -96,38 +98,38 @@ Built on 2026-12-15. **946 people** from 1330 input records (369 merged as dupli
 
 | City | People |
 |---|---:|
-| Unknown | 453 |
-| Mumbai | 154 |
-| Singapore | 134 |
+| Unknown | 448 |
+| Mumbai | 173 |
+| Singapore | 173 |
+| Hong Kong | 48 |
 | Chennai | 48 |
-| Hong Kong | 40 |
 | Kochi | 20 |
 | Dubai | 14 |
 | Lonavala | 14 |
-| Delhi | 9 |
+| Delhi | 10 |
 | Karjat | 8 |
 | Pune | 8 |
-| Limassol | 5 |
-| Navi Mumbai | 5 |
+| Limassol | 7 |
+| Navi Mumbai | 6 |
 | Kolkata | 4 |
 | Athens | 3 |
 | Copenhagen | 3 |
+| Kuala Lumpur | 3 |
 | Glasgow | 2 |
 | Hamburg | 2 |
 | Patna | 2 |
-| Chandigarh | 2 |
 
 ## By vessel type
 
 | Vessel type | People |
 |---|---:|
-| Oil Tanker | 62 |
+| Oil Tanker | 63 |
 | Bulk Carrier | 49 |
 | Chemical Tanker | 42 |
 | Container | 29 |
-| LPG Carrier | 21 |
+| LPG Carrier | 22 |
 | Product Tanker | 19 |
-| LNG Carrier | 18 |
+| LNG Carrier | 19 |
 | Offshore | 17 |
 | Other | 8 |
 | Car Carrier | 5 |
@@ -136,8 +138,8 @@ Built on 2026-12-15. **946 people** from 1330 input records (369 merged as dupli
 
 | India connection | People |
 |---|---:|
-| unverified | 540 |
-| confirmed | 304 |
+| unverified | 587 |
+| confirmed | 326 |
 | likely | 102 |
 
 ## By confidence
@@ -145,8 +147,8 @@ Built on 2026-12-15. **946 people** from 1330 input records (369 merged as dupli
 | Confidence | People |
 |---|---:|
 | high | 457 |
+| low | 305 |
 | medium | 253 |
-| low | 236 |
 
 ## Input files
 
@@ -172,6 +174,7 @@ Built on 2026-12-15. **946 people** from 1330 input records (369 merged as dupli
 | raw/r4_press_extra.json | 4 |
 | raw/r4_speakers.json | 33 |
 | raw/r5_leads_fleet_tankers.json | 59 |
+| raw/r5_leads_others.json | 84 |
 | raw/r5_leads_synergy_esm.json | 65 |
 | raw/site_anglo_eastern.json | 10 |
 | raw/site_anglo_eastern_magazine.json | 49 |
@@ -194,6 +197,7 @@ Built on 2026-12-15. **946 people** from 1330 input records (369 merged as dupli
 
 Same company, where one record has only a first name or the names differ only by a middle name or word order. If they are one person, add the pair to `data/aliases.json` and rebuild.
 
+- Anglo-Eastern: **Chetan Desai** vs **Chetan Kantilal Desai**
 - Synergy Marine Group: **Capt. Amit Prakash Sharma** vs **Amit Sharma**
 - Synergy Marine Group: **Ravinder Singh** vs **Capt. Ravinder Singh Kohli**
 
@@ -204,6 +208,7 @@ Either two different people or someone who has moved — check which record is c
 - Amit Kumar: Fleet Management Limited, OSM Thome
 - Rajesh Kumar: Bernhard Schulte Shipmanagement, Fleet Management Limited
 - Ravinder Singh: Executive Ship Management, Synergy Marine Group
+- Sanjay Kumar: Fleet Management Limited, MOL
 - Thomas Varghese: Executive Ship Management, Synergy Marine Group
 
 ## Rejected records
@@ -220,6 +225,8 @@ Either two different people or someone who has moved — check which record is c
 - `raw/bsm.json`: Abdul Khader: no title or role description
 - `raw/bsm.json`: Sheitaal Sharma: no title or role description
 - `raw/bsm.json`: Vijay Halpeth: no title or role description
+- `raw/r5_leads_others.json`: '韩士锋 (Han Shifeng)': name has no letters
+- `raw/r5_leads_others.json`: 'Евгений Колобылин (Evgeniy Kolobylin)': name has no letters
 - `raw/torm.json`: Chand Singh Bedi: no title or role description
 - `raw/torm.json`: Kadamb Singh Rawat: no title or role description
 - `raw/torm.json`: Prakhar Gupta: no title or role description
