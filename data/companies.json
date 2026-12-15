@@ -133,7 +133,7 @@
     "name": "Maersk Tankers",
     "slug": "maersk-tankers",
     "priority": 2,
-    "aliases": ["Maersk Tankers India", "Maersk Tankers India Pvt Ltd", "Maersk Fleet Management and Technology", "Maersk", "A.P. Moller - Maersk", "Maersk Line"],
+    "aliases": ["Maersk Tankers India", "Maersk Tankers India Pvt Ltd"],
     "hq": "Copenhagen",
     "india_offices": ["Mumbai"],
     "segments": ["Product Tanker", "Container"],
@@ -304,6 +304,29 @@
     "hq": "Dubai",
     "india_offices": [],
     "segments": ["Bulk Carrier"],
+    "website": "",
+    "team_pages": []
+  },
+  {
+    "name": "Maersk Fleet Management and Technology",
+    "slug": "maersk-fleet",
+    "priority": 3,
+    "aliases": ["Maersk Fleet Management and Technology India", "Maersk Fleet Management and Technology India Private Limited", "A.P. Moller - Maersk", "Maersk Line"],
+    "hq": "Copenhagen",
+    "india_offices": ["Mumbai"],
+    "segments": ["Container"],
+    "website": "https://www.maersk.com",
+    "team_pages": [],
+    "note": "A.P. Moller - Maersk's own container-fleet manager; separate from Maersk Tankers."
+  },
+  {
+    "name": "Marshal Ship Management",
+    "slug": "marshal",
+    "priority": 3,
+    "aliases": ["Marshal Ship Management Pvt Ltd", "Marshal Shipping"],
+    "hq": "Dubai",
+    "india_offices": [],
+    "segments": ["Oil Tanker"],
     "website": "",
     "team_pages": []
   }
