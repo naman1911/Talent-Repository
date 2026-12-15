@@ -159,3 +159,12 @@ shows names, headlines and locations. These are recorded with
 `data/companies.json` lists the companies, their aliases (used to normalise
 employer names) and India offices. "ASM" in the original brief means
 Anglo-Eastern Ship Management (confirmed).
+
+## Link preview image
+
+The picture that email and Teams show for the published link is
+`docs/preview.jpg` (1200 × 630). Its design is `talent_repo/preview_card.html`;
+to change it, edit that file, open it in a browser at 1200 × 630 and save a
+screenshot over `docs/preview.jpg`. The preview tags are in the head of
+`talent_repo/explorer_template.html`; if the site moves to another address,
+change the two URLs there.
