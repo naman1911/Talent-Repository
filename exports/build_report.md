@@ -1,29 +1,29 @@
 # Build report
 
-Built on 2026-12-15. **1015 people** from 1414 input records (382 merged as duplicates, 17 rejected, 0 suppressed).
+Built on 2026-12-15. **1085 people** from 1493 input records (391 merged as duplicates, 17 rejected, 0 suppressed).
 
 ## Coverage
 
-- With total experience in years: 118
-- With career history: 407
+- With total experience in years: 123
+- With career history: 412
 - With a public LinkedIn URL: 292
 
 ## By company
 
 | Company | People |
 |---|---:|
-| Synergy Marine Group | 177 |
-| Anglo-Eastern | 159 |
+| Synergy Marine Group | 178 |
+| Anglo-Eastern | 165 |
 | Executive Ship Management | 159 |
-| Fleet Management Limited | 92 |
+| Fleet Management Limited | 93 |
 | Bernhard Schulte Shipmanagement | 87 |
 | Hafnia | 83 |
 | Wallem Group | 29 |
-| Scorpio Marine Management | 27 |
+| Scorpio Marine Management | 28 |
+| V.Group (V.Ships) | 24 |
 | TORM | 23 |
-| V.Group (V.Ships) | 23 |
+| NYK Shipmanagement | 22 |
 | OSM Thome | 22 |
-| NYK Shipmanagement | 21 |
 | Columbia Shipmanagement | 17 |
 | Wilhelmsen Ship Management | 17 |
 | MOL | 14 |
@@ -31,47 +31,72 @@ Built on 2026-12-15. **1015 people** from 1414 input records (382 merged as dupl
 | MSC Shipmanagement | 9 |
 | Maersk Tankers | 8 |
 | Eastern Pacific Shipping | 7 |
-| K Line Ship Management | 6 |
+| K Line Ship Management | 7 |
+| Shipping Corporation of India | 7 |
+| Campbell Shipping | 6 |
+| Dockendale Ship Management | 6 |
 | Zodiac Maritime | 6 |
 | Pacific Basin | 5 |
+| MTM Ship Management | 4 |
+| Western Shipping | 4 |
+| d'Amico Ship Ishima | 4 |
+| Celsius Tech | 3 |
+| MMS Group (Marine Management Services) | 3 |
+| Maersk Fleet Management and Technology | 3 |
 | Elegant Marine Services | 2 |
-| Maersk Fleet Management and Technology | 2 |
+| MMS Maritime (India) | 2 |
+| Nautilus Shipping | 2 |
 | Nura Shipco Management | 2 |
+| Tomini Shipping | 2 |
 | Apeejay Shipping | 1 |
+| Ardmore Shipping | 1 |
+| Asyad Shipping | 1 |
 | BW Maritime | 1 |
-| Dockendale Ship Management | 1 |
+| Bahri Ship Management | 1 |
+| Dynacom Tankers Management | 1 |
+| Gearbulk | 1 |
+| Gulf Energy Maritime (GEM) | 1 |
+| Lila Global | 1 |
+| MMSI Ship Management | 1 |
 | Marshal Ship Management | 1 |
+| Milaha Ship Management | 1 |
 | NSK Ship Management (India) Pvt Ltd | 1 |
+| Northern Marine | 1 |
+| Ocean One Ship Management | 1 |
+| Sanmar Shipping | 1 |
+| Seaarland Management Services | 1 |
+| Seven Islands Shipping | 1 |
+| Superfleet DMCC | 1 |
 
 ## By role family
 
 | Role family | People |
 |---|---:|
-| Fleet / Technical Manager | 163 |
-| Crewing / Marine HR | 139 |
-| Leadership | 127 |
+| Fleet / Technical Manager | 168 |
+| Leadership | 154 |
+| Crewing / Marine HR | 150 |
 | Technical Superintendent / Vessel Manager | 116 |
-| HSEQ / DPA | 97 |
-| Marine Superintendent / Manager | 88 |
-| Training | 67 |
-| Operations | 53 |
-| HR / Admin | 28 |
-| Other | 25 |
-| Newbuilding / Projects / Dry-dock | 21 |
+| HSEQ / DPA | 101 |
+| Marine Superintendent / Manager | 94 |
+| Training | 71 |
+| Operations | 57 |
+| HR / Admin | 34 |
+| Other | 26 |
+| Newbuilding / Projects / Dry-dock | 22 |
 | Purchasing / Procurement | 20 |
 | Commercial / Chartering | 19 |
 | Finance / Accounts | 14 |
 | IT / Digital | 12 |
+| Vetting | 11 |
 | Insurance / Claims / Legal | 11 |
-| Vetting | 10 |
 | Electrical / Automation Superintendent | 5 |
 
 ## By country
 
 | Country | People |
 |---|---:|
-| Unknown | 371 |
-| India | 331 |
+| Unknown | 420 |
+| India | 352 |
 | Singapore | 173 |
 | Hong Kong | 48 |
 | United Arab Emirates | 15 |
@@ -98,38 +123,38 @@ Built on 2026-12-15. **1015 people** from 1414 input records (382 merged as dupl
 
 | City | People |
 |---|---:|
-| Unknown | 448 |
-| Mumbai | 173 |
+| Unknown | 508 |
+| Mumbai | 181 |
 | Singapore | 173 |
 | Hong Kong | 48 |
 | Chennai | 48 |
 | Kochi | 20 |
 | Dubai | 14 |
 | Lonavala | 14 |
-| Delhi | 10 |
+| Delhi | 11 |
 | Karjat | 8 |
 | Pune | 8 |
 | Limassol | 7 |
 | Navi Mumbai | 6 |
 | Kolkata | 4 |
 | Athens | 3 |
+| Chandigarh | 3 |
 | Copenhagen | 3 |
 | Kuala Lumpur | 3 |
 | Glasgow | 2 |
 | Hamburg | 2 |
-| Patna | 2 |
 
 ## By vessel type
 
 | Vessel type | People |
 |---|---:|
-| Oil Tanker | 63 |
-| Bulk Carrier | 49 |
-| Chemical Tanker | 42 |
+| Oil Tanker | 66 |
+| Bulk Carrier | 57 |
+| Chemical Tanker | 45 |
 | Container | 29 |
-| LPG Carrier | 22 |
-| Product Tanker | 19 |
-| LNG Carrier | 19 |
+| LPG Carrier | 26 |
+| Product Tanker | 25 |
+| LNG Carrier | 24 |
 | Offshore | 17 |
 | Other | 8 |
 | Car Carrier | 5 |
@@ -138,17 +163,17 @@ Built on 2026-12-15. **1015 people** from 1414 input records (382 merged as dupl
 
 | India connection | People |
 |---|---:|
-| unverified | 587 |
-| confirmed | 326 |
-| likely | 102 |
+| unverified | 597 |
+| confirmed | 347 |
+| likely | 141 |
 
 ## By confidence
 
 | Confidence | People |
 |---|---:|
 | high | 457 |
+| medium | 323 |
 | low | 305 |
-| medium | 253 |
 
 ## Input files
 
@@ -173,6 +198,7 @@ Built on 2026-12-15. **1015 people** from 1414 input records (382 merged as dupl
 | raw/r4_india_press.json | 81 |
 | raw/r4_press_extra.json | 4 |
 | raw/r4_speakers.json | 33 |
+| raw/r5_india_press.json | 79 |
 | raw/r5_leads_fleet_tankers.json | 59 |
 | raw/r5_leads_others.json | 84 |
 | raw/r5_leads_synergy_esm.json | 65 |
@@ -209,6 +235,7 @@ Either two different people or someone who has moved — check which record is c
 - Rajesh Kumar: Bernhard Schulte Shipmanagement, Fleet Management Limited
 - Ravinder Singh: Executive Ship Management, Synergy Marine Group
 - Sanjay Kumar: Fleet Management Limited, MOL
+- Sushant Bhatia: Celsius Tech, Fleet Management Limited
 - Thomas Varghese: Executive Ship Management, Synergy Marine Group
 
 ## Rejected records
