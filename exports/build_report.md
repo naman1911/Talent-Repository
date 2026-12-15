@@ -1,11 +1,11 @@
 # Build report
 
-Built on 2026-12-15. **1095 people** from 1516 input records (404 merged as duplicates, 17 rejected, 0 suppressed).
+Built on 2026-12-15. **1115 people** from 1556 input records (424 merged as duplicates, 17 rejected, 0 suppressed).
 
 ## Coverage
 
-- With total experience in years: 127
-- With career history: 420
+- With total experience in years: 131
+- With career history: 437
 - With a public LinkedIn URL: 292
 
 ## By company
@@ -18,14 +18,14 @@ Built on 2026-12-15. **1095 people** from 1516 input records (404 merged as dupl
 | Fleet Management Limited | 93 |
 | Bernhard Schulte Shipmanagement | 87 |
 | Hafnia | 83 |
-| Wallem Group | 29 |
-| Scorpio Marine Management | 28 |
+| Wallem Group | 37 |
+| Scorpio Marine Management | 33 |
+| Wilhelmsen Ship Management | 25 |
 | V.Group (V.Ships) | 24 |
 | TORM | 23 |
 | NYK Shipmanagement | 22 |
 | OSM Thome | 22 |
 | Columbia Shipmanagement | 17 |
-| Wilhelmsen Ship Management | 17 |
 | MOL | 14 |
 | Seaspan Ship Management | 13 |
 | MSC Shipmanagement | 9 |
@@ -40,9 +40,9 @@ Built on 2026-12-15. **1095 people** from 1516 input records (404 merged as dupl
 | MTM Ship Management | 4 |
 | Western Shipping | 4 |
 | d'Amico Ship Ishima | 4 |
-| Celsius Tech | 3 |
 | MMS Group (Marine Management Services) | 3 |
 | Maersk Fleet Management and Technology | 3 |
+| Celsius Tech | 2 |
 | Elegant Marine Services | 2 |
 | MMS Maritime (India) | 2 |
 | Nautilus Shipping | 2 |
@@ -72,21 +72,21 @@ Built on 2026-12-15. **1095 people** from 1516 input records (404 merged as dupl
 
 | Role family | People |
 |---|---:|
-| Fleet / Technical Manager | 169 |
-| Leadership | 155 |
-| Crewing / Marine HR | 152 |
+| Fleet / Technical Manager | 171 |
+| Leadership | 157 |
+| Crewing / Marine HR | 156 |
 | Technical Superintendent / Vessel Manager | 116 |
-| HSEQ / DPA | 104 |
+| HSEQ / DPA | 105 |
 | Marine Superintendent / Manager | 93 |
 | Training | 71 |
 | Operations | 59 |
 | HR / Admin | 34 |
 | Other | 26 |
-| Newbuilding / Projects / Dry-dock | 23 |
-| Purchasing / Procurement | 20 |
-| Commercial / Chartering | 19 |
-| Finance / Accounts | 14 |
-| IT / Digital | 13 |
+| Newbuilding / Projects / Dry-dock | 24 |
+| Commercial / Chartering | 23 |
+| Purchasing / Procurement | 22 |
+| Finance / Accounts | 16 |
+| IT / Digital | 15 |
 | Vetting | 11 |
 | Insurance / Claims / Legal | 11 |
 | Electrical / Automation Superintendent | 5 |
@@ -95,10 +95,10 @@ Built on 2026-12-15. **1095 people** from 1516 input records (404 merged as dupl
 
 | Country | People |
 |---|---:|
-| Unknown | 425 |
-| India | 352 |
-| Singapore | 175 |
-| Hong Kong | 48 |
+| Unknown | 434 |
+| India | 354 |
+| Singapore | 177 |
+| Hong Kong | 52 |
 | United Arab Emirates | 15 |
 | Cyprus | 14 |
 | Philippines | 12 |
@@ -106,7 +106,7 @@ Built on 2026-12-15. **1095 people** from 1516 input records (404 merged as dupl
 | Indonesia | 9 |
 | Greece | 7 |
 | United States | 5 |
-| United Kingdom | 3 |
+| United Kingdom | 4 |
 | Australia | 3 |
 | Saudi Arabia | 3 |
 | Malaysia | 3 |
@@ -114,6 +114,7 @@ Built on 2026-12-15. **1095 people** from 1516 input records (404 merged as dupl
 | Japan | 2 |
 | Canada | 2 |
 | Denmark | 2 |
+| Norway | 2 |
 | Mexico | 1 |
 | Turkey | 1 |
 | Bangladesh | 1 |
@@ -123,11 +124,11 @@ Built on 2026-12-15. **1095 people** from 1516 input records (404 merged as dupl
 
 | City | People |
 |---|---:|
-| Unknown | 513 |
-| Mumbai | 181 |
-| Singapore | 175 |
-| Hong Kong | 48 |
-| Chennai | 48 |
+| Unknown | 525 |
+| Mumbai | 182 |
+| Singapore | 177 |
+| Hong Kong | 52 |
+| Chennai | 49 |
 | Kochi | 20 |
 | Dubai | 14 |
 | Lonavala | 14 |
@@ -148,14 +149,14 @@ Built on 2026-12-15. **1095 people** from 1516 input records (404 merged as dupl
 
 | Vessel type | People |
 |---|---:|
-| Oil Tanker | 66 |
-| Bulk Carrier | 57 |
-| Chemical Tanker | 46 |
+| Oil Tanker | 67 |
+| Bulk Carrier | 60 |
+| Chemical Tanker | 48 |
 | Container | 29 |
 | LPG Carrier | 26 |
 | Product Tanker | 25 |
-| LNG Carrier | 24 |
-| Offshore | 19 |
+| LNG Carrier | 23 |
+| Offshore | 20 |
 | Other | 8 |
 | Car Carrier | 5 |
 
@@ -163,16 +164,16 @@ Built on 2026-12-15. **1095 people** from 1516 input records (404 merged as dupl
 
 | India connection | People |
 |---|---:|
-| unverified | 607 |
-| confirmed | 347 |
+| unverified | 625 |
+| confirmed | 349 |
 | likely | 141 |
 
 ## By confidence
 
 | Confidence | People |
 |---|---:|
-| high | 468 |
-| medium | 322 |
+| high | 496 |
+| medium | 314 |
 | low | 305 |
 
 ## Input files
@@ -198,10 +199,11 @@ Built on 2026-12-15. **1095 people** from 1516 input records (404 merged as dupl
 | raw/r4_india_press.json | 81 |
 | raw/r4_press_extra.json | 4 |
 | raw/r4_speakers.json | 33 |
-| raw/r5_india_press.json | 79 |
+| raw/r5_india_press.json | 78 |
 | raw/r5_leads_fleet_tankers.json | 59 |
 | raw/r5_leads_others.json | 84 |
 | raw/r5_leads_synergy_esm.json | 65 |
+| raw/r5_sites_a.json | 41 |
 | raw/r5_sites_b.json | 23 |
 | raw/site_anglo_eastern.json | 10 |
 | raw/site_anglo_eastern_magazine.json | 49 |
@@ -236,7 +238,6 @@ Either two different people or someone who has moved — check which record is c
 - Rajesh Kumar: Bernhard Schulte Shipmanagement, Fleet Management Limited
 - Ravinder Singh: Executive Ship Management, Synergy Marine Group
 - Sanjay Kumar: Fleet Management Limited, MOL
-- Sushant Bhatia: Celsius Tech, Fleet Management Limited
 - Thomas Varghese: Executive Ship Management, Synergy Marine Group
 
 ## Rejected records

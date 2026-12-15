@@ -13432,49 +13432,6 @@
   "companies_in_bio": []
  },
  {
-  "full_name": "Capt. Sushant Bhatia",
-  "current_company": "Celsius Tech",
-  "current_title": "AGM, FPD",
-  "department": "Crewing/Manning",
-  "seniority": "Manager",
-  "office_city": null,
-  "office_country": null,
-  "vessel_types": [
-   "LNG Carrier"
-  ],
-  "responsibility": null,
-  "total_experience_years": null,
-  "sea_experience_years": null,
-  "shore_experience_years": null,
-  "experience_note": "Sea rank from the title 'Capt'; no years stated. 'FPD' is given as published (not expanded by the source); department assigned on the common reading 'Fleet Personnel Department'.",
-  "sea_rank": "Master",
-  "career_history": [],
-  "education": [],
-  "certifications": [],
-  "india_connection": {
-   "status": "likely",
-   "evidence": "Named as an organiser of the Celsius Tech Officers Conference at the Novotel, Mumbai (11–12 November 2024); his office is not stated."
-  },
-  "profile_summary": "As of a January 2025 Marex Media report, Capt. Sushant Bhatia is 'AGM, FPD' at Celsius Tech Ltd and was credited with organising the company's officers' conference in Mumbai. The source does not expand 'FPD'.",
-  "linkedin_url": null,
-  "sources": [
-   {
-    "url": "https://new.marexmedia.com/2025/01/08/charting-a-greener-course/",
-    "type": "press",
-    "accessed": "2026-12-15"
-   }
-  ],
-  "confidence": "medium",
-  "as_of": "2026-12-15",
-  "id": "sushant-bhatia-059c97a2",
-  "role_family": "Crewing / Marine HR",
-  "experience_band": null,
-  "target_company": false,
-  "based_in_india": false,
-  "previous_companies": [],
-  "companies_in_bio": []
- },
- {
   "full_name": "Anca Preda",
   "current_company": "Columbia Shipmanagement",
   "current_title": "Director of Maritime HR (Cruise), Columbia Group",
@@ -16120,22 +16077,35 @@
   "office_city": null,
   "office_country": null,
   "vessel_types": [],
-  "responsibility": null,
+  "responsibility": "Crewing (Senior Executive in 2022).",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": null,
+  "experience_note": "No years stated.",
   "sea_rank": null,
-  "career_history": [],
+  "career_history": [
+   {
+    "company": "Executive Ship Management",
+    "title": "Senior Executive, Crewing",
+    "start_year": null,
+    "end_year": null,
+    "note": "Title in September 2022."
+   }
+  ],
   "education": [],
   "certifications": [],
   "india_connection": {
-   "status": "unverified",
-   "evidence": null
+   "status": "likely",
+   "evidence": "September 2022 newsletter names her among the shore employees at the event held by ESM's India field offices; her office is not stated."
   },
-  "profile_summary": "Named with the title “Associate Manager, Crewing” in the company’s own publication of Apr 2026. The title is as printed there and may have changed since.",
+  "profile_summary": "Career detail from ESM's September 2022 newsletter, which names Ms. Ashwini Kore as Senior Executive, Crewing, among the shore employees taking part in the online Independence Day and silver-jubilee event of ESM's India field offices on 12 August 2022. The current title shown is the one already held in the repository from later company publications; these older issues do not state it.",
   "linkedin_url": null,
   "sources": [
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/sep22.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   },
    {
     "url": "https://www.executiveship.com/newsletter_pdf/apr26.pdf",
     "type": "company_website",
@@ -16143,7 +16113,7 @@
    }
   ],
   "confidence": "medium",
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "id": "ashwini-kore-6f900769",
   "role_family": "Crewing / Marine HR",
   "experience_band": null,
@@ -16369,8 +16339,10 @@
   "seniority": "Head/GM",
   "office_city": "Lonavala",
   "office_country": "India",
-  "vessel_types": [],
-  "responsibility": null,
+  "vessel_types": [
+   "Bulk Carrier"
+  ],
+  "responsibility": "As Dean, Marine Engineering (2021-2023): marine-engineering training of pre-sea cadets at SIMS Lonavala.",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
@@ -16383,6 +16355,20 @@
     "start_year": 2006,
     "end_year": null,
     "note": "Start year approximate: '19 years with SIMS' (Jul 2025). Provost in 2023-2026 issues; 'Vice Principal' in Dec 2026 newsletter."
+   },
+   {
+    "company": "Executive Ship Management",
+    "title": "Second Engineer in the takeover team of ESM's first ship, bulk carrier MV Ocean Senang (Imabari)",
+    "start_year": null,
+    "end_year": null,
+    "note": "Year not stated."
+   },
+   {
+    "company": "Executive Ship Management",
+    "title": "Dean, Marine Engineering, SIMS Lonavala",
+    "start_year": null,
+    "end_year": null,
+    "note": "Title in Samundra Spirit, October 2021 to April 2023."
    }
   ],
   "education": [],
@@ -16410,6 +16396,21 @@
     "url": "https://www.samundra.com/spirit/Samundra%20Spirit%20issue%2074.pdf",
     "type": "company_website",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.samundra.com/spirit/Samundra%20Spirit%20issue%2061.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   },
+   {
+    "url": "https://www.samundra.com/spirit/Samundra%20Spirit%20issue%2056.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   },
+   {
+    "url": "https://www.samundra.com/spirit/Samundra%20Spirit%20issue%2055.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-15"
    }
   ],
   "confidence": "high",
@@ -16472,13 +16473,21 @@
   "office_city": "Mumbai",
   "office_country": "India",
   "vessel_types": [],
-  "responsibility": null,
+  "responsibility": "Human resources for ESM's India offices (HR Manager in 2022).",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
   "experience_note": "No experience figures stated. Styled 'Col.' (army rank) in the source.",
   "sea_rank": null,
-  "career_history": [],
+  "career_history": [
+   {
+    "company": "Executive Ship Management",
+    "title": "HR Manager (India)",
+    "start_year": null,
+    "end_year": null,
+    "note": "Title in January 2022."
+   }
+  ],
   "education": [],
   "certifications": [],
   "india_connection": {
@@ -16492,6 +16501,11 @@
     "url": "https://www.executiveship.com/newsletter_pdf/mar26.pdf",
     "type": "company_website",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/jan22.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-15"
    }
   ],
   "confidence": "high",
@@ -16669,6 +16683,13 @@
     "start_year": 2024,
     "end_year": null,
     "note": "Named as Nautical Faculty from June 2024."
+   },
+   {
+    "company": "Executive Ship Management",
+    "title": "Master on ESM-managed vessels (MT Alhani in 2022; Aframax Rio at New Year 2023)",
+    "start_year": null,
+    "end_year": null,
+    "note": "Ice-navigation experience described in the May 2022 newsletter."
    }
   ],
   "education": [],
@@ -16696,6 +16717,16 @@
     "url": "https://www.samundra.com/spirit/Samundra%20Spirit%20issue%2067.pdf",
     "type": "company_website",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/may22.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   },
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/feb23.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-15"
    }
   ],
   "confidence": "high",
@@ -17049,22 +17080,50 @@
   "office_city": null,
   "office_country": null,
   "vessel_types": [],
-  "responsibility": null,
+  "responsibility": "Technical fleet management; presenter on the Phoenix fleet-management system (certificates module, defect reporting) and environmental compliance; co-author on electronic main engines.",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": null,
+  "experience_note": "No years stated.",
   "sea_rank": null,
-  "career_history": [],
+  "career_history": [
+   {
+    "company": "Executive Ship Management",
+    "title": "Assistant Fleet Manager",
+    "start_year": null,
+    "end_year": null,
+    "note": "Title in February-July 2022."
+   }
+  ],
   "education": [],
   "certifications": [],
   "india_connection": {
    "status": "unverified",
-   "evidence": null
+   "evidence": "The newsletters give his title only; no nationality, Indian institute or India base is stated."
   },
-  "profile_summary": "Named with the title “Fleet Manager” in the company’s own publication of Mar 2025. The title is as printed there and may have changed since.",
+  "profile_summary": "Career detail from ESM's 2022 newsletters: Gaurav Paliwal is titled Assistant Fleet Manager in February, May and July 2022 (the April 2022 issue uses both Assistant Fleet Manager and Fleet Manager). He co-wrote the May 2022 technical article 'Electronic Main Engines - A guide for smooth operations' with D.N. Pathak and presented updates to the Phoenix 3.0 fleet-management system and environmental compliance at officers' seminars. The current title shown is the one already held in the repository from later company publications; these older issues do not state it.",
   "linkedin_url": null,
   "sources": [
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/may22.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   },
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/feb22.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   },
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/apr22.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   },
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/jul22.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   },
    {
     "url": "https://www.executiveship.com/newsletter_pdf/mar25.pdf",
     "type": "company_website",
@@ -17072,7 +17131,7 @@
    }
   ],
   "confidence": "medium",
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "id": "gaurav-paliwal-1d8cda4a",
   "role_family": "Fleet / Technical Manager",
   "experience_band": null,
@@ -17716,6 +17775,13 @@
     "start_year": null,
     "end_year": null,
     "note": "Head of E-Learning Projects since at least Jan 2023; DGM in Cochin from Oct 2024 mentions."
+   },
+   {
+    "company": "Executive Ship Management",
+    "title": "Head of E-Learning Projects",
+    "start_year": 2022,
+    "end_year": null,
+    "note": "Appointment announced June 2022, succeeding Rajan Bhandari."
    }
   ],
   "education": [],
@@ -17746,6 +17812,21 @@
     "url": "https://www.executiveship.com/newsletter_pdf/oct24.pdf",
     "type": "company_website",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/jun22.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   },
+   {
+    "url": "https://www.samundra.com/spirit/Samundra%20Spirit%20issue%2058.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   },
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/apr22.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-15"
    }
   ],
   "confidence": "high",
@@ -19659,7 +19740,15 @@
   "shore_experience_years": null,
   "experience_note": "No experience figures stated in the sources seen.",
   "sea_rank": null,
-  "career_history": [],
+  "career_history": [
+   {
+    "company": "Executive Ship Management",
+    "title": "Senior Technical Superintendent",
+    "start_year": null,
+    "end_year": null,
+    "note": "Title in July 2022."
+   }
+  ],
   "education": [],
   "certifications": [],
   "india_connection": {
@@ -19683,6 +19772,11 @@
     "url": "https://www.executiveship.com/newsletter_pdf/dec22.pdf",
     "type": "company_website",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/jul22.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-15"
    }
   ],
   "confidence": "high",
@@ -19931,7 +20025,7 @@
   "sea_experience_years": null,
   "shore_experience_years": null,
   "experience_note": "10-year long-service award in May 2026, so with ESM since about 2016. Styled 'Capt.'; sea time not stated.",
-  "sea_rank": null,
+  "sea_rank": "Master",
   "career_history": [
    {
     "company": "Executive Ship Management",
@@ -19946,6 +20040,13 @@
     "start_year": null,
     "end_year": null,
     "note": "CSO & Alternate DPA in Nov 2025; Manager, HSEQA in June 2026."
+   },
+   {
+    "company": "Executive Ship Management",
+    "title": "Senior HSEQA Superintendent / Company Security Officer",
+    "start_year": null,
+    "end_year": null,
+    "note": "Title in April and July 2022."
    }
   ],
   "education": [],
@@ -19981,6 +20082,16 @@
     "url": "https://www.executiveship.com/newsletter_pdf/dec20.pdf",
     "type": "company_website",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/apr22.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   },
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/jul22.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-15"
    }
   ],
   "confidence": "high",
@@ -21193,10 +21304,32 @@
     "start_year": null,
     "end_year": null,
     "note": "Senior Technical Superintendent from Dec 2023; ESM Singapore (Jan 2024), ESM DMCC Dubai (Jan 2025)."
+   },
+   {
+    "company": "Executive Ship Management",
+    "title": "Chief Engineer on ESM-managed vessels",
+    "start_year": null,
+    "end_year": null,
+    "note": "Listed among SIMS alumni who reached Chief Engineer."
+   },
+   {
+    "company": "Executive Ship Management",
+    "title": "Technical Superintendent",
+    "start_year": null,
+    "end_year": 2023,
+    "note": "Title in January 2022 and July 2022."
+   },
+   {
+    "company": "Executive Ship Management",
+    "title": "Senior Technical Superintendent",
+    "start_year": 2023,
+    "end_year": null,
+    "note": "Title in Samundra Spirit, April 2023."
    }
   ],
   "education": [
-   "Samundra Institute of Maritime Studies (SIMS), Lonavala - Graduate Marine Engineering (GME-02 batch, 2006)"
+   "Samundra Institute of Maritime Studies (SIMS), Lonavala - Graduate Marine Engineering (GME-02 batch, 2006)",
+   "Samundra Institute of Maritime Studies (SIMS), Lonavala — Graduate Marine Engineering (GME Batch 02)"
   ],
   "certifications": [],
   "india_connection": {
@@ -21230,6 +21363,26 @@
     "url": "https://www.executiveship.com/newsletter_pdf/nov26.pdf",
     "type": "company_website",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/jan22.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   },
+   {
+    "url": "https://www.samundra.com/spirit/Samundra%20Spirit%20issue%2058.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   },
+   {
+    "url": "https://www.samundra.com/spirit/Samundra%20Spirit%20issue%2060.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   },
+   {
+    "url": "https://www.samundra.com/spirit/Samundra%20Spirit%20issue%2061.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-15"
    }
   ],
   "confidence": "high",
@@ -21711,22 +21864,35 @@
   "office_city": null,
   "office_country": null,
   "vessel_types": [],
-  "responsibility": null,
+  "responsibility": "Marine superintendent work (2022): navigation safety guidance to Masters, e.g. managing risk during pilotage.",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": null,
+  "experience_note": "No years stated.",
   "sea_rank": "Master",
-  "career_history": [],
+  "career_history": [
+   {
+    "company": "Executive Ship Management",
+    "title": "Marine Superintendent",
+    "start_year": null,
+    "end_year": null,
+    "note": "Title in April 2022."
+   }
+  ],
   "education": [],
   "certifications": [],
   "india_connection": {
    "status": "unverified",
-   "evidence": null
+   "evidence": "The 2022 newsletter gives his byline and title only; no nationality, Indian institute or India base is stated."
   },
-  "profile_summary": "Named with the title “Asst. Manager, Vetting & Operations” in the company’s own publication of Jan 2026. The title is as printed there and may have changed since.",
+  "profile_summary": "Career detail from ESM's April 2022 newsletter, whose technical article 'Mitigate risks during Pilotage' is bylined Capt. Shiladitya Banerjee, Marine Superintendent. The current title shown is the one already held in the repository from later company publications; these older issues do not state it.",
   "linkedin_url": null,
   "sources": [
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/apr22.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   },
    {
     "url": "https://www.executiveship.com/newsletter_pdf/jan26.pdf",
     "type": "company_website",
@@ -21734,7 +21900,7 @@
    }
   ],
   "confidence": "medium",
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "id": "shiladitya-banerjee-aa9edbb3",
   "role_family": "Vetting",
   "experience_band": null,
@@ -21952,7 +22118,7 @@
   "responsibility": "Heads accounting and finance.",
   "total_experience_years": null,
   "sea_experience_years": null,
-  "shore_experience_years": null,
+  "shore_experience_years": 28,
   "experience_note": "25-year long-service award in May 2026, so with ESM since about 2001.",
   "sea_rank": null,
   "career_history": [
@@ -21962,6 +22128,20 @@
     "start_year": 2001,
     "end_year": null,
     "note": "Start year approximate: derived from 25-year long-service award (May 2026)."
+   },
+   {
+    "company": "Executive Ship Management",
+    "title": "Joined ESM as one of its first employees",
+    "start_year": 1998,
+    "end_year": null,
+    "note": null
+   },
+   {
+    "company": "Executive Ship Management",
+    "title": "Chief Financial Officer, Executive Group",
+    "start_year": null,
+    "end_year": null,
+    "note": "Title in April 2023."
    }
   ],
   "education": [],
@@ -21987,6 +22167,11 @@
     "url": "https://www.executiveship.com/newsite/company_team.asp",
     "type": "company_website",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.samundra.com/spirit/Samundra%20Spirit%20issue%2061.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-15"
    }
   ],
   "confidence": "high",
@@ -22798,11 +22983,14 @@
   "seniority": "C-suite/Director",
   "office_city": "Mumbai",
   "office_country": "India",
-  "vessel_types": [],
+  "vessel_types": [
+   "Bulk Carrier",
+   "Chemical Tanker"
+  ],
   "responsibility": "Manages manning operations of ESM India.",
   "total_experience_years": 23,
   "sea_experience_years": null,
-  "shore_experience_years": null,
+  "shore_experience_years": 19,
   "experience_note": "Sailed on ESM-managed ships before coming ashore; no years or rank stated in the extract.",
   "sea_rank": "Master",
   "career_history": [
@@ -22854,6 +23042,34 @@
     "start_year": 2023,
     "end_year": null,
     "note": "Appointed September 2023."
+   },
+   {
+    "company": "Executive Ship Management",
+    "title": "Sailing officer on ESM-managed vessels, first on the bulk carrier Maersk Senang",
+    "start_year": 2002,
+    "end_year": 2006,
+    "note": null
+   },
+   {
+    "company": "Executive Ship Management",
+    "title": "Master (first command: Sanko Rejoice)",
+    "start_year": 2006,
+    "end_year": 2007,
+    "note": null
+   },
+   {
+    "company": "Executive Ship Management",
+    "title": "Fleet Personnel / Manning Superintendent, ESM Delhi",
+    "start_year": 2007,
+    "end_year": 2016,
+    "note": "Relocated to the Mumbai office in 2016; intermediate titles not stated in this article."
+   },
+   {
+    "company": "Executive Ship Management",
+    "title": "Assistant Director, ESM India (Mumbai)",
+    "start_year": null,
+    "end_year": 2023,
+    "note": "Titled Assistant Director in January 2022 through April 2023."
    }
   ],
   "education": [],
@@ -22894,6 +23110,26 @@
     "url": "https://www.executiveship.com/newsletter_pdf/Mar23.pdf",
     "type": "company_website",
     "accessed": "2026-12-14"
+   },
+   {
+    "url": "https://www.samundra.com/spirit/Samundra%20Spirit%20issue%2061.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   },
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/jan22.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   },
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/jul22.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   },
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/oct22.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-15"
    }
   ],
   "confidence": "high",
@@ -22904,7 +23140,9 @@
   "target_company": true,
   "based_in_india": true,
   "previous_companies": [],
-  "companies_in_bio": []
+  "companies_in_bio": [
+   "Maersk"
+  ]
  },
  {
   "full_name": "Sumit Sama",
@@ -23721,18 +23959,32 @@
   "full_name": "Capt. Vinod Dubey",
   "current_company": "Executive Ship Management",
   "current_title": "Manager, Adhart",
-  "department": "Marine/HSEQ",
+  "department": "Commercial/Chartering",
   "seniority": "Manager",
   "office_city": null,
   "office_country": null,
   "vessel_types": [],
-  "responsibility": null,
+  "responsibility": "Commercial shipping at Adhart Shipping: writes on bulk-carrier and tanker markets, speed/consumption claims and laytime for ESM's newsletter.",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": null,
+  "experience_note": "No years stated.",
   "sea_rank": "Master",
   "career_history": [
+   {
+    "company": "Executive Ship Management",
+    "title": "Assistant Manager",
+    "start_year": null,
+    "end_year": 2022,
+    "note": "Byline January-September 2022."
+   },
+   {
+    "company": "Executive Ship Management",
+    "title": "Manager",
+    "start_year": 2022,
+    "end_year": null,
+    "note": "Byline from October 2022."
+   },
    {
     "company": "Executive Ship Management",
     "title": "Senior HSEQA Superintendent",
@@ -23752,11 +24004,31 @@
   "certifications": [],
   "india_connection": {
    "status": "unverified",
-   "evidence": null
+   "evidence": "The newsletters give his byline and title only; no nationality, Indian institute or India base is stated."
   },
-  "profile_summary": "Named with the title “Manager, Adhart” in the company’s own publication of Dec 2026. The title is as printed there and may have changed since.",
+  "profile_summary": "Career detail from ESM's 2022-2023 newsletters, in which Capt. Vinod Dubey wrote the monthly commercial column (dry-bulk and tanker markets, charter-party performance, laytime): he is bylined Assistant Manager, Adhart (Adhart Shipping, the Executive Group's commercial arm) from January to September 2022 and Manager, Adhart from October 2022, including February 2023. The current title shown is the one already held in the repository from later company publications; these older issues do not state it.",
   "linkedin_url": null,
   "sources": [
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/jan22.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   },
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/sep22.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   },
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/oct22.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   },
+   {
+    "url": "https://www.executiveship.com/newsletter_pdf/feb23.pdf",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   },
    {
     "url": "https://www.executiveship.com/newsletter_pdf/dec26.pdf",
     "type": "company_website",
@@ -23774,9 +24046,9 @@
    }
   ],
   "confidence": "medium",
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "id": "vinod-dubey-7592583c",
-  "role_family": "Marine Superintendent / Manager",
+  "role_family": "Commercial / Chartering",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -39204,6 +39476,175 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Capt. Ashley Cooper",
+  "current_company": "Scorpio Marine Management",
+  "current_title": "Group Marine Director, Scorpio",
+  "department": "Marine/HSEQ",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Group-level marine director for Scorpio; trustee of the seafarer welfare charity ISWAN.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Article gives title and the ISWAN trusteeship only; The article states no nationality, Indian institute or India base for this person."
+  },
+  "profile_summary": "As of November 2024, a Scorpio group news article names Capt. Ashley Cooper as Group Marine Director of Scorpio and a member of the Board of Trustees of ISWAN (International Seafarers' Welfare and Assistance Network), involved in the governance of its activities.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.scorpiogroup.net/iswan-2024-a-year-in-review/",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-15",
+  "id": "ashley-cooper-46f103b7",
+  "role_family": "Marine Superintendent / Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Dean Mihalic",
+  "current_company": "Scorpio Marine Management",
+  "current_title": "Technical Director, Scorpio Ship Management (SSM)",
+  "department": "Technical",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Technical Director of Scorpio Ship Management (title only).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Article says he sailed as an engine cadet with Scorpio; no years given.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Passing mention with title only; The article states no nationality, Indian institute or India base for this person."
+  },
+  "profile_summary": "As of March 2024, a Scorpio group article on the retirement of Capt. Firdaus Bhathena mentions that Dean Mihalic, who once sailed as an engine cadet, 'is now the Technical Director at SSM'. The mention is in passing; no biography is given.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.scorpiogroup.net/bon-voyage-captain-firdaus-bhathena/",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-15",
+  "id": "dean-mihalic-feed8d1b",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Francesco Bellusci",
+  "current_company": "Scorpio Marine Management",
+  "current_title": "Managing Director, Scorpio",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Managing Director of Scorpio (title only).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Article says he sailed on a Scorpio ship early in his career; no years given.",
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Passing mention with title only; The article states no nationality, Indian institute or India base for this person."
+  },
+  "profile_summary": "As of March 2024, a Scorpio group article on the retirement of Capt. Firdaus Bhathena mentions that Francesco Bellusci, who once sailed on a Scorpio vessel, 'is now Scorpio's Managing Director'. The mention is in passing; no biography is given.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.scorpiogroup.net/bon-voyage-captain-firdaus-bhathena/",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-15",
+  "id": "francesco-bellusci-dc26cbbb",
+  "role_family": "Leadership",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Capt. George Vasilakis",
+  "current_company": "Scorpio Marine Management",
+  "current_title": "Managing Director, Optimum Ship Management (Scorpio group)",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Heads Optimum, the Scorpio group ship manager; led its seafarer well-being programme (ombudsman, Wellbeing Ambassadors on board).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Articles say he sailed as Cadet, junior officer and later Master, then held shore-based roles; no years given.",
+  "sea_rank": "Master",
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Articles give his role at Optimum only; The article states no nationality, Indian institute or India base for this person."
+  },
+  "profile_summary": "As of August 2024, a Scorpio group article on crew welfare is bylined Captain George Vasilakis, Managing Director of Optimum Ship Management; a December 2023 Scorpio article reports that he received the 2023 Leadership Award at the SAFETY4SEA Crew Welfare Awards as Managing Director of Optimum Ship Services. He is a former Master.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.scorpiogroup.net/how-to-ensure-crew-welfare/",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   },
+   {
+    "url": "https://www.scorpiogroup.net/captain-george-receives-safety4sea-crew-welfare-award/",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-15",
+  "id": "george-vasilakis-6fb0fc81",
+  "role_family": "Leadership",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Haren Nayak",
   "current_company": "Scorpio Marine Management",
   "current_title": "Seafarer Wellness Officer",
@@ -39459,6 +39900,68 @@
   "experience_band": null,
   "target_company": true,
   "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Capt. Panagiotis Bitsakis",
+  "current_company": "Scorpio Marine Management",
+  "current_title": "Head of Crew (Optimum, Scorpio group)",
+  "department": "Crewing/Manning",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [
+   "Oil Tanker",
+   "Chemical Tanker",
+   "Bulk Carrier"
+  ],
+  "responsibility": "Manages crew operations: crew planning, compliance checks, seafarer careers and well-being, coordination with external partners.",
+  "total_experience_years": 33,
+  "sea_experience_years": 22,
+  "shore_experience_years": 11,
+  "experience_note": "Profile: first vessel as cadet in 1993 (2026 - 1993 = 33); came ashore in 2015 (1993-2015 = 22 years at sea; 2026 - 2015 = 11 ashore).",
+  "sea_rank": "Master",
+  "career_history": [
+   {
+    "company": null,
+    "title": "Cadet to Master on oil and chemical tankers (a traditional Greek shipping company)",
+    "start_year": 1993,
+    "end_year": 2015,
+    "note": "Employer not named."
+   },
+   {
+    "company": "Scorpio Marine Management",
+    "title": "Head of Crew",
+    "start_year": 2015,
+    "end_year": null,
+    "note": null
+   }
+  ],
+  "education": [],
+  "certifications": [
+   "Captain A licence (Greece)"
+  ],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Profile describes a career with Greek shipping companies and the Scorpio group's Optimum offices; The article states no nationality, Indian institute or India base for this person."
+  },
+  "profile_summary": "As of October 2025, a Scorpio 'Meet our Shore Staff' profile (Optimum) describes Captain Panagiotis Bitsakis as Head of Crew, a post he took on joining Scorpio in 2015 after a sea career that began as a cadet in 1993 on oil and chemical tankers and reached command at 31. He supported the rapid expansion of the bulk-carrier fleet and the opening of Optimum offices in Manila and Vladivostok.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.scorpiogroup.net/captain-panagiotis-bitsakis/",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-15",
+  "id": "panagiotis-bitsakis-d4af6136",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": "30+",
+  "target_company": true,
+  "based_in_india": false,
   "previous_companies": [],
   "companies_in_bio": []
  },
@@ -53497,7 +54000,7 @@
   "office_city": null,
   "office_country": null,
   "vessel_types": [],
-  "responsibility": "Maritime technology and innovation within Wallem's ship management arm; spokesman for its biofuel best-practice guidance and digital tracking of biofuel consumption.",
+  "responsibility": "Maritime technology and innovation for Wallem Ship Management; spokesman for the company's biofuel guidance (fuel systems, storage, crew training, digital tracking of biofuel consumption).",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
@@ -53508,19 +54011,24 @@
   "certifications": [],
   "india_connection": {
    "status": "unverified",
-   "evidence": "Not stated."
+   "evidence": "Company announcement gives name, title and quotes only; The page states no nationality, Indian institute or India base for this person."
   },
-  "profile_summary": "Ship Management International (article dated 21 May, year not shown on the page) quotes Abhijit Ghosh, Head of Maritime Technology and Innovation, Ship Management, Wallem Group, on Wallem's whitepaper 'Marine Biofuels: Adoption, use, and best practice', covering fuel-system, machinery, storage and crew-training precautions for FAME blends.",
+  "profile_summary": "As of May 2025, Wallem Group's own announcement of its whitepaper 'Marine Biofuels: Adoption, use and best practice' quotes Abhijit Ghosh as Head of Maritime Technology and Innovation, Ship Management, on the precautions procurement, technical and vessel staff need when adopting biofuels. The page gives no biography.",
   "linkedin_url": null,
   "sources": [
+   {
+    "url": "https://www.wallem.com/news/wallem-group-sets-out-best-practice-guidance-for-marine-biofuels",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   },
    {
     "url": "https://www.shipmanagementinternational.com/news/wallem-group-sets-out-best-practice-guidance-for-marine-biofuels",
     "type": "press",
     "accessed": "2026-12-14"
    }
   ],
-  "confidence": "medium",
-  "as_of": "2026-12-14",
+  "confidence": "high",
+  "as_of": "2026-12-15",
   "id": "abhijit-ghosh-9f823483",
   "role_family": "IT / Digital",
   "experience_band": null,
@@ -53564,6 +54072,47 @@
   "as_of": "2026-12-14",
   "id": "akhil-dhawan-c075329d",
   "role_family": "Purchasing / Procurement",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Alexander Ostrovskiy",
+  "current_company": "Wallem Group",
+  "current_title": "Senior Marine & Safety Manager",
+  "department": "Marine/HSEQ",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Marine and safety management for Wallem's managed fleet; company spokesman on the Angleviken (LR2 tanker) rescue.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Press release gives name, title and a quote only; The page states no nationality, Indian institute or India base for this person."
+  },
+  "profile_summary": "As of 2024, a Wallem Group press release quotes Alexander Ostrovskiy as Senior Marine & Safety Manager, Wallem Group, commending the crew of the Wallem-managed LR2 tanker Angleviken for rescuing a fisherman in the Java Sea. The release gives the title and a quote only.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.wallem.com/news/wallem-crew-rescue-fisherman-in-java-sea",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-15",
+  "id": "alexander-ostrovskiy-cdf8eeef",
+  "role_family": "HSEQ / DPA",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -53657,19 +54206,54 @@
   "office_city": null,
   "office_country": "Greece",
   "vessel_types": [],
-  "responsibility": "Establishing Wallem's Greece office: new business, relationships with Greek shipowners and expanding the service offering.",
+  "responsibility": "Establishing and developing Wallem's Greece office: new business, relationships with Greek ship owners and expansion of Wallem's services to clients.",
   "total_experience_years": 35,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": "Announcement says 'more than 35 years of international maritime industry experience'; sea/shore split not stated.",
+  "experience_note": "Press release: 'more than 35 years of international maritime industry experience' - entered as the stated minimum; 25 of them at Lloyd's Register.",
   "sea_rank": null,
   "career_history": [
+   {
+    "company": null,
+    "title": "Marine Engineer (start of career)",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   },
+   {
+    "company": "Lloyd's Register",
+    "title": "Marine Surveyor, rising to senior international leadership positions including leading the business in Greece and Europe",
+    "start_year": null,
+    "end_year": null,
+    "note": "25 years; dates not stated."
+   },
+   {
+    "company": "Eletson Corporation",
+    "title": "Chief Operating Officer",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   },
+   {
+    "company": "Aegean Shipping Management",
+    "title": "Chief Executive Officer",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   },
+   {
+    "company": "Ocean Technologies Group / OneOcean",
+    "title": "Senior leadership role (maritime digital solutions, commercial development)",
+    "start_year": null,
+    "end_year": 2026,
+    "note": null
+   },
    {
     "company": "Wallem Group",
     "title": "General Manager, Ship Management, Greece",
     "start_year": 2026,
     "end_year": null,
-    "note": null
+    "note": "Effective November 2026."
    },
    {
     "company": "Ocean Technologies Group / OneOcean",
@@ -53704,19 +54288,24 @@
   "certifications": [],
   "india_connection": {
    "status": "unverified",
-   "evidence": "Greece-based appointment; nothing stated about an India connection."
+   "evidence": "Press release describes a career in Greece and Europe; The page states no nationality, Indian institute or India base for this person."
   },
-  "profile_summary": "Appointed General Manager, Ship Management, Greece at Wallem Group with effect from November 2026, a newly created role reporting to the Managing Director, Ship Management, to set up and develop Wallem's Greece office. Over 35 years' experience: started as a marine engineer, 25 years with Lloyd's Register, then COO and CEO roles at Eletson Corporation and Aegean Shipping Management, and a senior role at Ocean Technologies Group/OneOcean.",
+  "profile_summary": "As of November 2026, Wallem Group's press release announces Apostolos Poulovassilis as General Manager, Ship Management, Greece, a newly created role reporting to Ioannis Stefanou, to establish Wallem's Greece office and grow its ship-management business with Greek owners. He has more than 35 years in the industry: a marine engineer, 25 years at Lloyd's Register rising from Marine Surveyor to leading the business in Greece and Europe, then COO of Eletson Corporation, CEO of Aegean Shipping Management and a senior role at Ocean Technologies Group/OneOcean.",
   "linkedin_url": null,
   "sources": [
+   {
+    "url": "https://www.wallem.com/news/wallem-group-appoints-apostolos-poulovassilis-to-lead-greek-expansion",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   },
    {
     "url": "https://new.marexmedia.com/2026/11/16/wallem-group-taps-apostolos-poulovassilis-to-spearhead-greek-market-expansion/",
     "type": "press",
     "accessed": "2026-12-14"
    }
   ],
-  "confidence": "medium",
-  "as_of": "2026-12-14",
+  "confidence": "high",
+  "as_of": "2026-12-15",
   "id": "apostolos-poulovassilis-04ba4f43",
   "role_family": "Fleet / Technical Manager",
   "experience_band": "30+",
@@ -53788,7 +54377,7 @@
   "office_city": null,
   "office_country": "Philippines",
   "vessel_types": [],
-  "responsibility": "Heads Wallem's Philippine manning agency; leads its seafarer-family and diversity programmes.",
+  "responsibility": "Heads Wallem-Westminster, Wallem's Philippine seafarer agency; leads the Women of Wallem scheme in the Philippines and oversight of the Adopt a Ship partnership.",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
@@ -53799,19 +54388,24 @@
   "certifications": [],
   "india_connection": {
    "status": "unverified",
-   "evidence": "Not stated; based with Wallem's Philippine agency."
+   "evidence": "Press release places him at the Philippines-based agency; The page states no nationality, Indian institute or India base for this person."
   },
-  "profile_summary": "As of May 2026, Ship Management International reports the RINA Maritime Diversity Award 2026 was given to Capt. Ceferino Leal, President of Wallem's Philippines-based seafarer agency Wallem-Westminster, for leading the Women of Wallem (WoW) family-support initiative and, from 2023, the agency's partnership with the IMO Adopt a Ship programme.",
+  "profile_summary": "As of May 2026, Wallem Group's press release on the RINA Maritime Diversity Award 2026 names Capt. Ceferino Leal as President of Wallem-Westminster, its Philippines-based seafarer agency; the award was given to him for his leadership of the Women of Wallem (WoW) family-support scheme and of Wallem-Westminster's partnership with the IMO-endorsed Adopt a Ship programme since 2023.",
   "linkedin_url": null,
   "sources": [
+   {
+    "url": "https://www.wallem.com/news/wallem-secures-rina-maritime-diversity-award-2026",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   },
    {
     "url": "https://www.shipmanagementinternational.com/news/wallemnbspwins-royal-institute-of-naval-architects-maritime-diversity-award-2026",
     "type": "press",
     "accessed": "2026-12-14"
    }
   ],
-  "confidence": "medium",
-  "as_of": "2026-12-14",
+  "confidence": "high",
+  "as_of": "2026-12-15",
   "id": "ceferino-leal-a767a97a",
   "role_family": "Crewing / Marine HR",
   "experience_band": null,
@@ -54220,6 +54814,127 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Kennis Lee",
+  "current_company": "Wallem Group",
+  "current_title": "Head of Procurement",
+  "department": "Purchasing/Procurement",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Leads Wallem Group's procurement division: supplier relationships and development of the procurement team.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": null,
+    "title": "Technical assistant at a ship-management company (first role)",
+    "start_year": null,
+    "end_year": null,
+    "note": "Employer and dates not stated."
+   },
+   {
+    "company": "Wallem Group",
+    "title": "Procurement, rising from a junior position to Head of Procurement",
+    "start_year": null,
+    "end_year": null,
+    "note": "Dates not stated."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Profile gives her career in procurement; The page states no nationality, Indian institute or India base for this person."
+  },
+  "profile_summary": "As of May 2024, Wallem's International Day for Women in Maritime feature profiles Kennis Lee as Head of Procurement, Wallem Group. She says her first role was as a technical assistant at a ship-management company and that she worked up from a junior position to lead the procurement division.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.wallem.com/news/a-message-from-john-rowley-ceo-wallem-group-on-international-day-for-women-in-maritime-2024",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-15",
+  "id": "kennis-lee-1399abb1",
+  "role_family": "Purchasing / Procurement",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Leila Trinidad",
+  "current_company": "Wallem Group",
+  "current_title": "Crewing System and Process Manager, Wallem Ship Management",
+  "department": "Crewing/Manning",
+  "seniority": "Manager",
+  "office_city": "Hong Kong",
+  "office_country": "Hong Kong",
+  "vessel_types": [],
+  "responsibility": "Crewing projects, training, instruction manuals, policies and procedures, business cases; crew-management process mapping, crew payroll manual, automated seafarer appraisal and training logs, digital document signing.",
+  "total_experience_years": 20,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Profile (May 2024): 'In my 18 years in ship management' - 18 in 2024 gives 20 in 2026. All shore-based (she states she has no sea experience).",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": null,
+    "title": "Financial auditor, Big-Four accounting firm (Philippines)",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   },
+   {
+    "company": null,
+    "title": "Chief Accountant, in-house ship-management company of a Japanese owner; later worked in Singapore",
+    "start_year": null,
+    "end_year": null,
+    "note": "Employer not named."
+   },
+   {
+    "company": "Wallem Group",
+    "title": "Business Process Analyst, later Crewing System and Process Manager (Wallem Shipmanagement, Hong Kong)",
+    "start_year": null,
+    "end_year": null,
+    "note": "Dates not stated."
+   }
+  ],
+  "education": [
+   "S P Jain School of Global Management — Executive MBA (admitted on scholarship, 2024)"
+  ],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Profile describes a career in the Philippines, Singapore and Hong Kong; The page states no nationality, Indian institute or India base for this person."
+  },
+  "profile_summary": "As of May 2024, Wallem's International Day for Women in Maritime feature profiles Leila Trinidad as Crewing System and Process Manager, Wallem Ship Management, in Hong Kong. A former Big-Four financial auditor in the Philippines and chief accountant of a Japanese owner's in-house ship-management company, she joined Wallem's business-process team as Business Process Analyst and has implemented crew payroll, appraisal, e-learning and e-wallet systems; she cites 18 years in ship management.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.wallem.com/news/a-message-from-john-rowley-ceo-wallem-group-on-international-day-for-women-in-maritime-2024",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-15",
+  "id": "leila-trinidad-386ff439",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": "20-30",
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Longlong Zhang",
   "current_company": "Wallem Group",
   "current_title": "M.Superintendent",
@@ -54263,42 +54978,73 @@
  {
   "full_name": "Luis Benito",
   "current_company": "Wallem Group",
-  "current_title": "Group Business Development and Marketing Director",
+  "current_title": "Group Business Development & Marketing Director",
   "department": "Commercial/Chartering",
   "seniority": "C-suite/Director",
-  "office_city": null,
-  "office_country": null,
+  "office_city": "Hong Kong",
+  "office_country": "Hong Kong",
   "vessel_types": [],
-  "responsibility": null,
-  "total_experience_years": null,
+  "responsibility": "Group business development, product management, marketing and sales strategy across Wallem's ship management, SeaSafe, ship agency and commercial services businesses.",
+  "total_experience_years": 32,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": "No experience figures stated.",
+  "experience_note": "Bio: 'three decades at Lloyd's Register' before joining Wallem in August 2024 (30 + 2 years at Wallem to 2026 = at least 32; no sea service described).",
   "sea_rank": null,
-  "career_history": [],
-  "education": [],
-  "certifications": [],
+  "career_history": [
+   {
+    "company": "Lloyd's Register",
+    "title": "Business Development Manager and General Manager in Korea; Marine Marketing Director; Innovation and Co-creation Director; Customer Success Executive Partner in Japan",
+    "start_year": null,
+    "end_year": 2024,
+    "note": "About three decades; start year not stated."
+   },
+   {
+    "company": "Wallem Group",
+    "title": "Group Business Development & Marketing Director",
+    "start_year": 2024,
+    "end_year": null,
+    "note": "Joined August 2024."
+   }
+  ],
+  "education": [
+   "Universidad Politécnica de Madrid — Naval Architect"
+  ],
+  "certifications": [
+   "Gallup-accredited Strengths Coach (April 2024)"
+  ],
   "india_connection": {
    "status": "unverified",
-   "evidence": "The page(s) read state nothing about nationality, Indian training or an India posting."
+   "evidence": "Bio states he resides in Hong Kong and has worked in Hong Kong, Japan, UK, Singapore, Korea and Spain; The page states no nationality, Indian institute or India base for this person."
   },
-  "profile_summary": "As of 25 March 2025 (agenda of Capital Link's 7th Annual Singapore Maritime Forum), Luis Benito is Group Business Development and Marketing Director of Wallem Group and spoke on the fleet-optimisation panel. No biography is given.",
+  "profile_summary": "As of December 2026, Wallem's executive-team page lists Luis Benito as Group Business Development & Marketing Director, driving revenue growth across the Ship Management, SeaSafe, Ship Agency and Commercial Services businesses. A naval architect, he joined Wallem in August 2024 after three decades at Lloyd's Register and is based in Hong Kong.",
   "linkedin_url": null,
   "sources": [
+   {
+    "url": "https://www.wallem.com/team/luis-benito",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   },
+   {
+    "url": "https://www.wallem.com/news/wallem-enables-digital-transformation-in-shipping-with-humans-in-the-loop",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   },
    {
     "url": "https://forums.capitallink.com/shipping/2025singapore/index.html",
     "type": "conference",
     "accessed": "2026-12-14"
    }
   ],
-  "confidence": "medium",
-  "as_of": "2026-12-14",
+  "confidence": "high",
+  "as_of": "2026-12-15",
   "id": "luis-benito-b6690e97",
   "role_family": "Commercial / Chartering",
-  "experience_band": null,
+  "experience_band": "30+",
   "target_company": true,
   "based_in_india": false,
-  "previous_companies": [],
+  "previous_companies": [
+   "Lloyd's Register"
+  ],
   "companies_in_bio": []
  },
  {
@@ -54348,16 +55094,37 @@
   "current_title": "Chief Financial Officer",
   "department": "Finance/Accounts",
   "seniority": "C-suite/Director",
-  "office_city": null,
-  "office_country": null,
+  "office_city": "Hong Kong",
+  "office_country": "Hong Kong",
   "vessel_types": [],
-  "responsibility": null,
+  "responsibility": "Group finance: business partnering, strategic planning, risk management, corporate strategy, FP&A and corporate finance.",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": "Joined Wallem in 2020; total experience not stated.",
+  "experience_note": "Bio gives her Wallem start (August 2020) but no total years.",
   "sea_rank": null,
   "career_history": [
+   {
+    "company": null,
+    "title": "Finance leadership positions at Schneider Electric, Stanley Black & Decker and Raytheon",
+    "start_year": null,
+    "end_year": 2020,
+    "note": "Dates not stated."
+   },
+   {
+    "company": "Wallem Group",
+    "title": "Chief Financial Officer",
+    "start_year": 2020,
+    "end_year": null,
+    "note": "Joined August 2020."
+   },
+   {
+    "company": "KC Maritime",
+    "title": "Independent Non-Executive Director (board role)",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   },
    {
     "company": "Wallem Group",
     "title": "Chief Financial Officer (title as of 2025)",
@@ -54380,29 +55147,41 @@
     "note": null
    }
   ],
-  "education": [],
-  "certifications": [],
+  "education": [
+   "University of Oxford, Saïd Business School — MBA",
+   "Texas A&M University — Bachelor's in Business Administration",
+   "University of Hong Kong — Women's Directorship Program"
+  ],
+  "certifications": [
+   "Six Sigma Expert"
+  ],
   "india_connection": {
    "status": "unverified",
-   "evidence": "Nothing stated about an India connection."
+   "evidence": "Bio states she resides in Hong Kong with experience across Asia, Europe and the USA; The page states no nationality, Indian institute or India base for this person."
   },
-  "profile_summary": "As of March 2025, Chief Financial Officer of the Wallem Group (Marex Media interview). She joined the company in 2020 after roles with Schneider Electric and Raytheon.",
+  "profile_summary": "As of December 2026, Wallem's executive-team page lists Maren Moxom as Chief Financial Officer. She joined Wallem Group in August 2020 and is based in Hong Kong; earlier she held finance leadership positions at Schneider Electric, Stanley Black & Decker and Raytheon, and she is an independent non-executive director of KC Maritime and a member of WISTA Hong Kong.",
   "linkedin_url": null,
   "sources": [
+   {
+    "url": "https://www.wallem.com/team/maren-moxom",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   },
    {
     "url": "https://new.marexmedia.com/2025/03/03/fostering-a-culture-of-careand-responsibility/",
     "type": "press",
     "accessed": "2026-12-14"
    }
   ],
-  "confidence": "medium",
-  "as_of": "2026-12-14",
+  "confidence": "high",
+  "as_of": "2026-12-15",
   "id": "maren-moxom-d6f9eb28",
   "role_family": "Finance / Accounts",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
   "previous_companies": [
+   "KC Maritime",
    "Raytheon",
    "Schneider Electric"
   ],
@@ -54540,6 +55319,64 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Queena Sze",
+  "current_company": "Wallem Group",
+  "current_title": "Procurement Manager",
+  "department": "Purchasing/Procurement",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Procurement for Wallem's operations.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": 19,
+  "experience_note": "Profile: joined Wallem in 2007 as Junior Purchaser (2026 - 2007 = 19 years with Wallem); earlier logistics years at Hong Kong International Terminal are not dated.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Hong Kong International Terminal",
+    "title": "Logistics (first job after graduation)",
+    "start_year": null,
+    "end_year": 2007,
+    "note": null
+   },
+   {
+    "company": "Wallem Group",
+    "title": "Junior Purchaser, rising to Procurement Manager",
+    "start_year": 2007,
+    "end_year": null,
+    "note": null
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Profile gives her nationality as Hong Kong, China; no India connection is stated."
+  },
+  "profile_summary": "As of May 2025, Wallem's International Day for Women in Maritime feature profiles Queena Sze as Procurement Manager, Wallem Group. She started in logistics at Hong Kong International Terminal and joined Wallem in 2007 as a Junior Purchaser.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.wallem.com/news/a-message-from-john-rowley-ceo-wallem-group-on-imos-international-day-for-women-in-maritime-2025",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-15",
+  "id": "queena-sze-4d79c844",
+  "role_family": "Purchasing / Procurement",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [
+   "Hong Kong International Terminal"
+  ],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Rahul Jairam",
   "current_company": "Wallem Group",
   "current_title": "Technical Superintendent",
@@ -54630,6 +55467,57 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Rosell Camaya",
+  "current_company": "Wallem Group",
+  "current_title": "Head of Finance Shared Services",
+  "department": "Finance/Accounts",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Leads Wallem's Finance Shared Services team supporting the Singapore, Hong Kong and Japan businesses.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": 18,
+  "experience_note": "Profile: joined Wallem in 2008 as Junior Finance Analyst (2026 - 2008 = 18 years with Wallem).",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Wallem Group",
+    "title": "Junior Finance Analyst, rising to Head of Finance Shared Services",
+    "start_year": 2008,
+    "end_year": null,
+    "note": null
+   }
+  ],
+  "education": [],
+  "certifications": [
+   "Certified Public Accountant"
+  ],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Profile gives her nationality as Filipino; no India connection is stated."
+  },
+  "profile_summary": "As of May 2025, Wallem's International Day for Women in Maritime feature profiles Rosell Camaya as Head of Finance Shared Services, Wallem Group. A Certified Public Accountant, she joined Wallem in 2008 as Junior Finance Analyst and has expanded Finance Shared Services to support the business in Singapore, Hong Kong and Japan.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.wallem.com/news/a-message-from-john-rowley-ceo-wallem-group-on-imos-international-day-for-women-in-maritime-2025",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-15",
+  "id": "rosell-camaya-50a4709e",
+  "role_family": "Finance / Accounts",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Capt. Samiran Chakraborty",
   "current_company": "Wallem Group",
   "current_title": "Global Head of Training",
@@ -54676,6 +55564,64 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Sandy Chan",
+  "current_company": "Wallem Group",
+  "current_title": "Systems Development Manager",
+  "department": "IT/Digital",
+  "seniority": "Manager",
+  "office_city": "Hong Kong",
+  "office_country": "Hong Kong",
+  "vessel_types": [],
+  "responsibility": "Development of Wallem's business systems for ship management and agency; has installed systems on board vessels.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": null,
+    "title": "System Tester (Australia)",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   },
+   {
+    "company": "Wallem Group",
+    "title": "System Developer (ship management and agency), Business Analyst, now Systems Development Manager",
+    "start_year": null,
+    "end_year": null,
+    "note": "Dates not stated; Business Analyst from about 2011."
+   }
+  ],
+  "education": [],
+  "certifications": [
+   "Project Management Professional (PMP), by 2011"
+  ],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Profile gives her nationality as Chinese and places her in Hong Kong; no India connection is stated."
+  },
+  "profile_summary": "As of May 2025, Wallem's International Day for Women in Maritime feature profiles Sandy Chan as Systems Development Manager, Wallem Group, in Hong Kong. She began as a system tester in Australia, became a system developer in ship management and agency in Hong Kong, gained her PMP certification by 2011 and led system development as Wallem Business Analyst, including setting up systems on board ships.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.wallem.com/news/a-message-from-john-rowley-ceo-wallem-group-on-imos-international-day-for-women-in-maritime-2025",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-15",
+  "id": "sandy-chan-0fa331e4",
+  "role_family": "IT / Digital",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Capt. Sanio Radhakrishnan",
   "current_company": "Wallem Group",
   "current_title": "Head of Wallem's Kochi office (technical-support centre of excellence), as described",
@@ -54715,6 +55661,55 @@
   "experience_band": null,
   "target_company": true,
   "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Senella D'souza",
+  "current_company": "Wallem Group",
+  "current_title": "Assistant Crewing Manager",
+  "department": "Crewing/Manning",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Crewing: management and deployment of seafarers and their well-being.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": 11,
+  "experience_note": "Profile: joined Wallem in late 2015 ('almost nine years later' in May 2024); 2026 - 2015 = 11 years with Wallem. Earlier career not described.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Wallem Group",
+    "title": "Crewing, now Assistant Crewing Manager",
+    "start_year": 2015,
+    "end_year": null,
+    "note": "Joined in the second half of 2015."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Profile does not state her office, nationality or training; no India connection is stated."
+  },
+  "profile_summary": "As of May 2024, Wallem's International Day for Women in Maritime feature profiles Senella D'souza as Assistant Crewing Manager, Wallem Group. She says she interviewed with Wallem in June 2015, joined later that year and had been with the company almost nine years, working on the management and deployment of seafarers.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.wallem.com/news/a-message-from-john-rowley-ceo-wallem-group-on-international-day-for-women-in-maritime-2024",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-15",
+  "id": "senella-d-souza-5e55063a",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
   "previous_companies": [],
   "companies_in_bio": []
  },
@@ -54774,32 +55769,59 @@
   "department": "IT/Digital",
   "seniority": "C-suite/Director",
   "office_city": null,
-  "office_country": null,
+  "office_country": "United Kingdom",
   "vessel_types": [],
-  "responsibility": null,
+  "responsibility": "Wallem's IT and digital strategy; Vessel IT Security and Management Services (service desk, remote and onboard vessel IT support, vulnerability management, endpoint protection, backup, security benchmarking).",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": null,
+  "experience_note": "Bio: 'over four decades of IT expertise' (IT career outside shipping, so no maritime experience figure entered); joined Wallem in May 2024.",
   "sea_rank": null,
-  "career_history": [],
-  "education": [],
+  "career_history": [
+   {
+    "company": null,
+    "title": "Senior technical and commercial IT roles at Hewlett-Packard, SAP, BP, Pepsi and AT&T",
+    "start_year": null,
+    "end_year": 2024,
+    "note": "Dates per employer not stated."
+   },
+   {
+    "company": "Wallem Group",
+    "title": "Group IT Director; Managing Director, Wallem Vessel IT Services (VITS)",
+    "start_year": 2024,
+    "end_year": null,
+    "note": "Joined May 2024; styled 'Group IT & Technology Director' in the August 2025 release."
+   }
+  ],
+  "education": [
+   "Aston University — B.Sc. Business and Systems Analysis"
+  ],
   "certifications": [],
   "india_connection": {
    "status": "unverified",
-   "evidence": "Not stated."
+   "evidence": "Bio states he resides in and has mostly worked in the UK; The page states no nationality, Indian institute or India base for this person."
   },
-  "profile_summary": "As of May 2026, Ship Management International reports that Steve Whitby, Group IT Director and Managing Director of Wallem Vessel IT Services (VITS), accepted the RINA Maritime Diversity Award 2026 on Wallem Group's behalf.",
+  "profile_summary": "As of December 2026, Wallem's executive-team page describes Steve Whitby as Group IT Director and Managing Director of Wallem Vessel IT Services (VITS), responsible for developing and executing Wallem's IT and digital strategy. He joined Wallem Group in May 2024, is based in the UK and has over four decades of IT experience in senior technical and commercial roles at Hewlett-Packard, SAP, BP, Pepsi and AT&T; in August 2025 he launched the VITS suite of vessel IT support and cyber-security services.",
   "linkedin_url": null,
   "sources": [
+   {
+    "url": "https://www.wallem.com/team/steve-whitby",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   },
+   {
+    "url": "https://www.wallem.com/news/wallem-launches-vessel-it-security-and-management-services",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   },
    {
     "url": "https://www.shipmanagementinternational.com/news/wallemnbspwins-royal-institute-of-naval-architects-maritime-diversity-award-2026",
     "type": "press",
     "accessed": "2026-12-14"
    }
   ],
-  "confidence": "medium",
-  "as_of": "2026-12-14",
+  "confidence": "high",
+  "as_of": "2026-12-15",
   "id": "steve-whitby-81bc6dbc",
   "role_family": "IT / Digital",
   "experience_band": null,
@@ -54911,6 +55933,62 @@
   "id": "suryansh-srivastava-c89d1dac",
   "role_family": "Fleet / Technical Manager",
   "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Sweedal Baptista",
+  "current_company": "Wallem Group",
+  "current_title": "Crewing Manager",
+  "department": "Crewing/Manning",
+  "seniority": "Manager",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Crewing management for Wallem.",
+  "total_experience_years": 22,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Profile: 'My career in ship management began in 2004' (2026 - 2004 = 22 years, shore-based ship management).",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": null,
+    "title": "Ship management career (from 2004)",
+    "start_year": 2004,
+    "end_year": null,
+    "note": "Employers before Wallem, if any, not stated."
+   },
+   {
+    "company": "Wallem Group",
+    "title": "Crewing Manager",
+    "start_year": null,
+    "end_year": null,
+    "note": "Start year not stated."
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Profile does not state her office, nationality or training; no India connection is stated."
+  },
+  "profile_summary": "As of May 2024, Wallem's International Day for Women in Maritime feature profiles Sweedal Baptista as Crewing Manager, Wallem Group. She says her career in ship management began in 2004; the profile does not say when she joined Wallem or where she is based.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.wallem.com/news/a-message-from-john-rowley-ceo-wallem-group-on-international-day-for-women-in-maritime-2024",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-15",
+  "id": "sweedal-baptista-2506d34e",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": "20-30",
   "target_company": true,
   "based_in_india": false,
   "previous_companies": [],
@@ -55243,6 +56321,88 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Ashok Thangadurai Kumar",
+  "current_company": "Wilhelmsen Ship Management",
+  "current_title": "PMS Manager",
+  "department": "Technical",
+  "seniority": "Manager",
+  "office_city": "Chennai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Named contact for Wilhelmsen Ship Management India's Chennai office; title 'PMS Manager' as published (not expanded on the page).",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Company offices page lists him as 'PMS Manager' at the Wilhelmsen Ship Management India address at Century Plaza, Anna Salai, Teynampet, Chennai 600018, India. Nationality not stated."
+  },
+  "profile_summary": "As of December 2026, Wilhelmsen Ship Management's 'Global Ship Management Offices' page lists Ashok Thangadurai Kumar as PMS Manager, the named contact at the company's Chennai address (Anna Salai, Teynampet) within the Wilhelmsen Ship Management India listing. The page gives the title only, with no biography.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.wilhelmsen.com/ship-management/ship-management-offices/",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-15",
+  "id": "ashok-thangadurai-kumar-df6d9269",
+  "role_family": "Fleet / Technical Manager",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Bhavinmanish Mehta",
+  "current_company": "Wilhelmsen Ship Management",
+  "current_title": "Business Development Manager - Singapore",
+  "department": "Commercial/Chartering",
+  "seniority": "Manager",
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [],
+  "responsibility": "Business development for ship management in Singapore; member of the business development team listed on the company's offices page.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Offices page gives only the title 'Business Development Manager - Singapore'; The page states no nationality, Indian institute or India base for this person."
+  },
+  "profile_summary": "As of December 2026, Wilhelmsen Ship Management's offices page lists Bhavinmanish Mehta as Business Development Manager - Singapore in its business development team, which is led by Chief Commercial Officer Roine Ahlquist. The page gives the title only, with no biography.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.wilhelmsen.com/ship-management/ship-management-offices/",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-15",
+  "id": "bhavinmanish-mehta-64e43be4",
+  "role_family": "Commercial / Chartering",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Capt. Chinna Ruparaju",
   "current_company": "Wilhelmsen Ship Management",
   "current_title": "General Manager, International Maritime Training Centre (IMTC)",
@@ -55451,21 +56611,169 @@
   "companies_in_bio": []
  },
  {
-  "full_name": "Haakon Lenz",
+  "full_name": "Felina Lin",
   "current_company": "Wilhelmsen Ship Management",
-  "current_title": "Chief Executive Officer",
-  "department": "Management/Leadership",
+  "current_title": "Vice President of Services and New Growth",
+  "department": "Commercial/Chartering",
   "seniority": "C-suite/Director",
-  "office_city": null,
-  "office_country": null,
-  "vessel_types": [],
-  "responsibility": null,
+  "office_city": "Singapore",
+  "office_country": "Singapore",
+  "vessel_types": [
+   "Offshore"
+  ],
+  "responsibility": "Grows ship management's service portfolio: launches conventional and new services that supplement the core business. Stated expertise: technical management, chartering, sale and purchase, post-fixture contract management, inspection services and newbuilding supervision.",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": "With Wilhelmsen Ship Management since 2008; total experience not stated.",
+  "experience_note": "Bio (2023): 'over a decade of commercial experience'; no start year given, so no figure entered.",
   "sea_rank": null,
   "career_history": [
+   {
+    "company": "CS Offshore Ship Management",
+    "title": "Commercial Director (based in Dubai)",
+    "start_year": null,
+    "end_year": 2023,
+    "note": "Role held before joining Wilhelmsen; start year not stated."
+   },
+   {
+    "company": "Wilhelmsen Ship Management",
+    "title": "Vice President of Services and New Growth",
+    "start_year": 2023,
+    "end_year": null,
+    "note": "Appointment announced 17 January 2023."
+   }
+  ],
+  "education": [
+   "University of London School of Business — Bachelor in Business"
+  ],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Bio states she is based in Singapore and previously worked in Dubai; The page states no nationality, Indian institute or India base for this person."
+  },
+  "profile_summary": "As of December 2026, Felina Lin is listed on Wilhelmsen Ship Management's 'Meet our people' page as Vice President of Services and New Growth, a post she was appointed to in January 2023, growing the ship-management service portfolio. Her company biography says she is based in Singapore, has over a decade of commercial experience with ship owners and managers in the offshore and marine segment, and was previously Commercial Director of CS Offshore Ship Management in Dubai.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.wilhelmsen.com/ship-management/our-people/",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   },
+   {
+    "url": "https://www.wilhelmsen.com/ship-management/our-people/felina-lin/",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   },
+   {
+    "url": "https://www.wilhelmsen.com/media-news-and-events/news/2023/felina-lin/",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-15",
+  "id": "felina-lin-2eeda5a1",
+  "role_family": "Commercial / Chartering",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [
+   "CS Offshore Ship Management"
+  ],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Gabriel Yeo",
+  "current_company": "Wilhelmsen Ship Management",
+  "current_title": "General Manager, Cyclus Marine (vessel lifecycle company under Wilhelmsen Ship Management)",
+  "department": "Newbuilding/Projects",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Heads Cyclus Marine: newbuilding, dry-docking, riding crews, retrofits, conversions and recycling services for ocean-going vessels.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Press release (datelined Singapore) gives his title and a quote only; The page states no nationality, Indian institute or India base for this person."
+  },
+  "profile_summary": "As of April 2026, a Wilhelmsen press release names Gabriel Yeo as General Manager of Cyclus Marine, the vessel lifecycle company launched under Wilhelmsen Ship Management on 15 April 2026. Cyclus Marine groups newbuilding supervision, dry-docking, riding crews, retrofits, conversions and recycling under one brand, delivered by the existing Wilhelmsen Ship Management teams.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.wilhelmsen.com/media-news-and-events/press-releases/2026/wilhelmsen-ship-management-launches-dedicated-vessel-lifecycle-company-cyclus-marine/",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-15",
+  "id": "gabriel-yeo-f204642b",
+  "role_family": "Newbuilding / Projects / Dry-dock",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Haakon Lenz",
+  "current_company": "Wilhelmsen Ship Management",
+  "current_title": "CEO and President",
+  "department": "Management/Leadership",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": "Norway",
+  "vessel_types": [],
+  "responsibility": "Leads Wilhelmsen Ship Management. As Chief Operating Officer (2021-2024) he led management centres in 8 countries and a crewing network of 10 manning offices in 9 countries. Stated priorities as CEO: seafarer recruitment (cadet programmes, more women, new source countries in Africa), competence for new fuels, and data-driven operational performance.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio: joined Wilhelmsen Ship Management in 2008 (2026 - 2008 = 18 years with the company); 'over 17 years of leadership experience within WSM' as of January 2025. Earlier years at DNV are not dated, so no total is entered. Naval architect; no sea service described.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "DNV",
+    "title": "Naval architect; based in Japan for two years",
+    "start_year": null,
+    "end_year": 2008,
+    "note": "Start year not stated."
+   },
+   {
+    "company": "Wilhelmsen Ship Management",
+    "title": "General Manager, Wilhelmsen Ship Management Norway",
+    "start_year": 2008,
+    "end_year": null,
+    "note": null
+   },
+   {
+    "company": "Wilhelmsen Ship Management",
+    "title": "Vice President, Region Europe and Americas",
+    "start_year": null,
+    "end_year": 2021,
+    "note": "Described as his longest tenure."
+   },
+   {
+    "company": "Wilhelmsen Ship Management",
+    "title": "Chief Operating Officer",
+    "start_year": 2021,
+    "end_year": 2024,
+    "note": null
+   },
+   {
+    "company": "Wilhelmsen Ship Management",
+    "title": "CEO and President",
+    "start_year": 2025,
+    "end_year": null,
+    "note": "From 1 January 2025."
+   },
    {
     "company": "Wilhelmsen Ship Management",
     "title": "Chief Executive Officer",
@@ -55508,19 +56816,34 @@
   "certifications": [],
   "india_connection": {
    "status": "unverified",
-   "evidence": "Nothing stated about an India connection."
+   "evidence": "Bio states he is based in Norway; The page states no nationality, Indian institute or India base for this person."
   },
-  "profile_summary": "CEO of Wilhelmsen Ship Management from 1 January 2025, succeeding Carl Schou (India Seatrade News, 2 October 2024). A naval architect, he began at DNV, moved into ship management with V.Ships Norway, joined Wilhelmsen Ship Management in 2008 and was Vice President for Region Europe and the United States and then Chief Operating Officer.",
+  "profile_summary": "As of December 2026, Haakon (Håkon) Lenz is CEO and President of Wilhelmsen Ship Management, a post he took up on 1 January 2025 in succession to Carl Schou. The company's biography and a January 2025 interview describe a naval architect who started at DNV (two years in Japan), joined Wilhelmsen Ship Management in 2008 as General Manager of its Norway office, then served as Vice President for Region Europe and Americas and, from 2021, as Chief Operating Officer; he is based in Norway.",
   "linkedin_url": null,
   "sources": [
+   {
+    "url": "https://www.wilhelmsen.com/ship-management/our-people/haakon-lenz/",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   },
+   {
+    "url": "https://www.wilhelmsen.com/media-news-and-events/industry-perspectives/2025/get-to-know-haakon-lenz-ship-managements-new-ceo--president/",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   },
+   {
+    "url": "https://www.wilhelmsen.com/ship-management/our-people/",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   },
    {
     "url": "https://indiaseatradenews.com/wilhelmsen-ship-management-announces-ceo-transition/",
     "type": "press",
     "accessed": "2026-12-14"
    }
   ],
-  "confidence": "medium",
-  "as_of": "2026-12-14",
+  "confidence": "high",
+  "as_of": "2026-12-15",
   "id": "haakon-lenz-e707f75b",
   "role_family": "Leadership",
   "experience_band": null,
@@ -55530,6 +56853,108 @@
    "DNV",
    "V.Group (V.Ships)"
   ],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Ivar Engen",
+  "current_company": "Wilhelmsen Ship Management",
+  "current_title": "Vice President, Information Technology",
+  "department": "IT/Digital",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": "Norway",
+  "vessel_types": [],
+  "responsibility": "Leads IT strategy for Wilhelmsen Ship Management: business systems, cybersecurity and adoption of new technology.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": "Bio: 'over two decades of experience in enterprise technology' (IT experience, not a maritime career figure), so no number entered.",
+  "sea_rank": null,
+  "career_history": [
+   {
+    "company": "Wilhelmsen Ship Management",
+    "title": "Several IT leadership roles (shared IT services, cloud platform management, digital transformation)",
+    "start_year": null,
+    "end_year": null,
+    "note": "Dates not stated."
+   },
+   {
+    "company": "Wilhelmsen Ship Management",
+    "title": "Vice President, Information Technology",
+    "start_year": null,
+    "end_year": null,
+    "note": null
+   }
+  ],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Bio states he is based in Norway; The page states no nationality, Indian institute or India base for this person."
+  },
+  "profile_summary": "As of December 2026, Ivar Engen is listed on Wilhelmsen Ship Management's 'Meet our people' page as Vice President, Information Technology (biography page dated 1 May 2025). He has over two decades in enterprise technology, has held several leadership roles within the Wilhelmsen group covering shared IT services, cloud platforms and digital transformation, and is based in Norway.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.wilhelmsen.com/ship-management/our-people/",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   },
+   {
+    "url": "https://www.wilhelmsen.com/ship-management/our-people/ivar-engen/",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-15",
+  "id": "ivar-engen-ff6130d0",
+  "role_family": "IT / Digital",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Jaime Pereira",
+  "current_company": "Wilhelmsen Ship Management",
+  "current_title": "Head - Financial & Shared Services India",
+  "department": "Finance/Accounts",
+  "seniority": "Head/GM",
+  "office_city": "Mumbai",
+  "office_country": "India",
+  "vessel_types": [],
+  "responsibility": "Named contact for Wilhelmsen Ship Management India Pvt. Ltd. (Andheri East, Mumbai); heads financial and shared services in India per the title.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "confirmed",
+   "evidence": "Company offices page lists him as 'Head - Financial & Shared Services India' under Wilhelmsen Ship Management India Pvt. Ltd., Andheri East, Mumbai 400093, India. Nationality not stated."
+  },
+  "profile_summary": "As of December 2026, Wilhelmsen Ship Management's 'Global Ship Management Offices' page lists Jaime Pereira as Head - Financial & Shared Services India, the named contact under Wilhelmsen Ship Management India Pvt. Ltd. in Andheri East, Mumbai. The page gives the title only, with no biography.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.wilhelmsen.com/ship-management/ship-management-offices/",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-15",
+  "id": "jaime-pereira-a38c9c95",
+  "role_family": "Finance / Accounts",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": true,
+  "previous_companies": [],
   "companies_in_bio": []
  },
  {
@@ -56153,6 +57578,47 @@
   "companies_in_bio": []
  },
  {
+  "full_name": "Tjard Jürgens",
+  "current_company": "Wilhelmsen Ship Management",
+  "current_title": "Head of Business Development - for WSM, WASM & Barber",
+  "department": "Commercial/Chartering",
+  "seniority": "Head/GM",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Business development across Wilhelmsen Ship Management, Wilhelmsen Ahrenkiel Ship Management and Barber Ship Management.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "Offices page gives name and title only; The page states no nationality, Indian institute or India base for this person."
+  },
+  "profile_summary": "As of December 2026, Wilhelmsen Ship Management's offices page lists Tjard Jürgens as Head of Business Development for Wilhelmsen Ship Management, Wilhelmsen Ahrenkiel Ship Management and Barber Ship Management. The page gives the title only, with no biography.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.wilhelmsen.com/ship-management/ship-management-offices/",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-15",
+  "id": "tjard-jurgens-11e76a86",
+  "role_family": "Commercial / Chartering",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
   "full_name": "Tony Bartlett",
   "current_company": "Wilhelmsen Ship Management",
   "current_title": "Marine HR Manager",
@@ -56186,6 +57652,47 @@
   "confidence": "low",
   "as_of": "2026-12-15",
   "id": "tony-bartlett-3b5de19d",
+  "role_family": "Crewing / Marine HR",
+  "experience_band": null,
+  "target_company": true,
+  "based_in_india": false,
+  "previous_companies": [],
+  "companies_in_bio": []
+ },
+ {
+  "full_name": "Wiebke Schütt",
+  "current_company": "Wilhelmsen Ship Management",
+  "current_title": "Vice President, Marine Personnel",
+  "department": "Crewing/Manning",
+  "seniority": "C-suite/Director",
+  "office_city": null,
+  "office_country": null,
+  "vessel_types": [],
+  "responsibility": "Heads marine personnel (crewing) for Wilhelmsen Ship Management per the title; no description published.",
+  "total_experience_years": null,
+  "sea_experience_years": null,
+  "shore_experience_years": null,
+  "experience_note": null,
+  "sea_rank": null,
+  "career_history": [],
+  "education": [],
+  "certifications": [],
+  "india_connection": {
+   "status": "unverified",
+   "evidence": "The people index gives name and title only; The page states no nationality, Indian institute or India base for this person."
+  },
+  "profile_summary": "As of December 2026, Wiebke Schütt is listed on Wilhelmsen Ship Management's 'Meet our people' page as Vice President, Marine Personnel. The index gives the name and title only; no biography page was found.",
+  "linkedin_url": null,
+  "sources": [
+   {
+    "url": "https://www.wilhelmsen.com/ship-management/our-people/",
+    "type": "company_website",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "confidence": "high",
+  "as_of": "2026-12-15",
+  "id": "wiebke-schutt-15f2a8fa",
   "role_family": "Crewing / Marine HR",
   "experience_band": null,
   "target_company": true,
