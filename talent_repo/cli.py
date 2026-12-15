@@ -10,6 +10,8 @@ from pathlib import Path
 
 from . import exports, pipeline
 
+SITE_PAGE = pipeline.ROOT / "docs" / "index.html"
+
 
 def _cmd_build(args) -> int:
     result = pipeline.build()
@@ -19,6 +21,11 @@ def _cmd_build(args) -> int:
           f"{len(result.warnings)} warnings)")
     for kind, path in paths.items():
         print(f"  {kind:9} {path}")
+    # GitHub Pages serves docs/index.html. Refresh it only if it is already
+    # there, so publishing stays a deliberate choice (see docs/DATA_GOVERNANCE.md).
+    if SITE_PAGE.exists():
+        SITE_PAGE.write_bytes(paths["explorer"].read_bytes())
+        print(f"  {'site':9} {SITE_PAGE}")
     return 0
 
 

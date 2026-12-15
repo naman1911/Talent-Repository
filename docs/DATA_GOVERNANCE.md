@@ -1,8 +1,18 @@
 # Data governance
 
 This repository holds personal data about named professionals. It is for
-GE Shipping's internal recruitment planning only. Keep the GitHub repository
-private and limit access to the HR / talent-acquisition team.
+GE Shipping's internal recruitment planning only. It was built to be kept in a
+private GitHub repository with access limited to the HR / talent-acquisition
+team.
+
+**Current state (December 2026):** the repository owner made the repository
+public and switched on GitHub Pages from the `docs/` folder. That means the
+explorer page (`docs/index.html`), every record in `data/raw/` and everything
+in `exports/` can be read by anyone on the internet. The page asks search
+engines not to index it, but that is a request, not access control. To take
+it back down: Settings → Pages → Unpublish site, then Settings → General →
+Change visibility → Private, and delete `docs/index.html` so the build stops
+refreshing it. Copies already taken by others cannot be recalled.
 
 ## What is collected, and from where
 

@@ -16,6 +16,7 @@ connection, and the public source the information came from.
 | I want to… | Open |
 |---|---|
 | Browse, filter and shortlist people | `exports/talent_explorer.html` (download and open in a browser; works offline) |
+| Open the same explorer from a link | `docs/index.html`, served by GitHub Pages; every `build` refreshes it. The link is public — see `docs/DATA_GOVERNANCE.md` |
 | Work in Excel | `exports/talent_repository.xlsx` (People, Career history, Sources, Summary sheets) |
 | See what the repository covers and what needs review | `exports/build_report.md` |
 | Query it | `python -m talent_repo search …` or `python -m talent_repo sql "…"` |

@@ -1,6 +1,6 @@
 # Build report
 
-Built on 2026-12-14. **845 people** from 1206 input records (346 merged as duplicates, 15 rejected, 0 suppressed).
+Built on 2026-12-15. **845 people** from 1206 input records (346 merged as duplicates, 15 rejected, 0 suppressed).
 
 ## Coverage
 
