@@ -1,19 +1,19 @@
 # Build report
 
-Built on 2026-12-15. **1095 people** from 1516 input records (404 merged as duplicates, 17 rejected, 0 suppressed).
+Built on 2026-12-15. **1085 people** from 1493 input records (391 merged as duplicates, 17 rejected, 0 suppressed).
 
 ## Coverage
 
-- With total experience in years: 127
-- With career history: 420
+- With total experience in years: 123
+- With career history: 412
 - With a public LinkedIn URL: 292
 
 ## By company
 
 | Company | People |
 |---|---:|
-| Synergy Marine Group | 186 |
-| Anglo-Eastern | 167 |
+| Synergy Marine Group | 178 |
+| Anglo-Eastern | 165 |
 | Executive Ship Management | 159 |
 | Fleet Management Limited | 93 |
 | Bernhard Schulte Shipmanagement | 87 |
@@ -72,21 +72,21 @@ Built on 2026-12-15. **1095 people** from 1516 input records (404 merged as dupl
 
 | Role family | People |
 |---|---:|
-| Fleet / Technical Manager | 169 |
-| Leadership | 155 |
-| Crewing / Marine HR | 152 |
+| Fleet / Technical Manager | 168 |
+| Leadership | 154 |
+| Crewing / Marine HR | 150 |
 | Technical Superintendent / Vessel Manager | 116 |
-| HSEQ / DPA | 104 |
-| Marine Superintendent / Manager | 93 |
+| HSEQ / DPA | 101 |
+| Marine Superintendent / Manager | 94 |
 | Training | 71 |
-| Operations | 59 |
+| Operations | 57 |
 | HR / Admin | 34 |
 | Other | 26 |
-| Newbuilding / Projects / Dry-dock | 23 |
+| Newbuilding / Projects / Dry-dock | 22 |
 | Purchasing / Procurement | 20 |
 | Commercial / Chartering | 19 |
 | Finance / Accounts | 14 |
-| IT / Digital | 13 |
+| IT / Digital | 12 |
 | Vetting | 11 |
 | Insurance / Claims / Legal | 11 |
 | Electrical / Automation Superintendent | 5 |
@@ -95,25 +95,25 @@ Built on 2026-12-15. **1095 people** from 1516 input records (404 merged as dupl
 
 | Country | People |
 |---|---:|
-| Unknown | 425 |
+| Unknown | 420 |
 | India | 352 |
-| Singapore | 175 |
+| Singapore | 173 |
 | Hong Kong | 48 |
 | United Arab Emirates | 15 |
 | Cyprus | 14 |
-| Philippines | 12 |
-| Germany | 9 |
+| Philippines | 11 |
 | Indonesia | 9 |
 | Greece | 7 |
-| United States | 5 |
+| Germany | 7 |
+| United States | 4 |
 | United Kingdom | 3 |
 | Australia | 3 |
 | Saudi Arabia | 3 |
+| Denmark | 3 |
 | Malaysia | 3 |
 | China | 2 |
 | Japan | 2 |
 | Canada | 2 |
-| Denmark | 2 |
 | Mexico | 1 |
 | Turkey | 1 |
 | Bangladesh | 1 |
@@ -123,9 +123,9 @@ Built on 2026-12-15. **1095 people** from 1516 input records (404 merged as dupl
 
 | City | People |
 |---|---:|
-| Unknown | 513 |
+| Unknown | 508 |
 | Mumbai | 181 |
-| Singapore | 175 |
+| Singapore | 173 |
 | Hong Kong | 48 |
 | Chennai | 48 |
 | Kochi | 20 |
@@ -136,13 +136,13 @@ Built on 2026-12-15. **1095 people** from 1516 input records (404 merged as dupl
 | Pune | 8 |
 | Limassol | 7 |
 | Navi Mumbai | 6 |
-| Hamburg | 4 |
 | Kolkata | 4 |
 | Athens | 3 |
 | Chandigarh | 3 |
+| Copenhagen | 3 |
 | Kuala Lumpur | 3 |
 | Glasgow | 2 |
-| Houston | 2 |
+| Hamburg | 2 |
 
 ## By vessel type
 
@@ -150,12 +150,12 @@ Built on 2026-12-15. **1095 people** from 1516 input records (404 merged as dupl
 |---|---:|
 | Oil Tanker | 66 |
 | Bulk Carrier | 57 |
-| Chemical Tanker | 46 |
+| Chemical Tanker | 45 |
 | Container | 29 |
 | LPG Carrier | 26 |
 | Product Tanker | 25 |
 | LNG Carrier | 24 |
-| Offshore | 19 |
+| Offshore | 17 |
 | Other | 8 |
 | Car Carrier | 5 |
 
@@ -163,7 +163,7 @@ Built on 2026-12-15. **1095 people** from 1516 input records (404 merged as dupl
 
 | India connection | People |
 |---|---:|
-| unverified | 607 |
+| unverified | 597 |
 | confirmed | 347 |
 | likely | 141 |
 
@@ -171,8 +171,8 @@ Built on 2026-12-15. **1095 people** from 1516 input records (404 merged as dupl
 
 | Confidence | People |
 |---|---:|
-| high | 468 |
-| medium | 322 |
+| high | 457 |
+| medium | 323 |
 | low | 305 |
 
 ## Input files
@@ -202,7 +202,6 @@ Built on 2026-12-15. **1095 people** from 1516 input records (404 merged as dupl
 | raw/r5_leads_fleet_tankers.json | 59 |
 | raw/r5_leads_others.json | 84 |
 | raw/r5_leads_synergy_esm.json | 65 |
-| raw/r5_sites_b.json | 23 |
 | raw/site_anglo_eastern.json | 10 |
 | raw/site_anglo_eastern_magazine.json | 49 |
 | raw/site_anglo_eastern_news.json | 51 |

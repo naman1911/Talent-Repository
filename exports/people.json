@@ -851,49 +851,6 @@
   "companies_in_bio": []
  },
  {
-  "full_name": "Antony Grande",
-  "current_company": "Anglo-Eastern",
-  "current_title": "CSOV Fleet Director",
-  "department": "Technical",
-  "seniority": "C-suite/Director",
-  "office_city": null,
-  "office_country": null,
-  "vessel_types": [
-   "Offshore"
-  ],
-  "responsibility": "Leads the Offshore Wind division: management of commissioning service operation vessels (CSOVs), including the Windcat Elevation series.",
-  "total_experience_years": 27,
-  "sea_experience_years": null,
-  "shore_experience_years": null,
-  "experience_note": "Magazine: 'focused on the offshore industry for over 27 years in both sea and shore roles' (as of December 2025); split not given.",
-  "sea_rank": null,
-  "career_history": [],
-  "education": [],
-  "certifications": [],
-  "india_connection": {
-   "status": "unverified",
-   "evidence": "The magazine article states nothing about nationality, Indian training or an India posting."
-  },
-  "profile_summary": "As of December 2025 (LeaderShip issue 40) Antony Grande is CSOV Fleet Director, leading Anglo-Eastern's Offshore Wind division. The magazine says he has been focused on the offshore industry for over 27 years in both sea and shore roles, managing all aspects of offshore vessels from technical management, operations and QHSE to newbuilding and conversion design and project management; he was in Singapore on 26 July 2025 for the delivery of the CSOV Windcat Rotterdam. His office is not stated.",
-  "linkedin_url": null,
-  "sources": [
-   {
-    "url": "https://assets.angloeastern.com/assets/2025/11/AE-LeaderShip-Dec-2025_Issue-40.pdf",
-    "type": "company_website",
-    "accessed": "2026-12-15"
-   }
-  ],
-  "confidence": "high",
-  "as_of": "2026-12-15",
-  "id": "antony-grande-1a2da319",
-  "role_family": "Fleet / Technical Manager",
-  "experience_band": "20-30",
-  "target_company": true,
-  "based_in_india": false,
-  "previous_companies": [],
-  "companies_in_bio": []
- },
- {
   "full_name": "Arshdeep Singh",
   "current_company": "Anglo-Eastern",
   "current_title": "Senior Vessel Manager",
@@ -2749,47 +2706,6 @@
   "as_of": "2026-12-14",
   "id": "harbinder-singh-soni-fa6567d5",
   "role_family": "HSEQ / DPA",
-  "experience_band": null,
-  "target_company": true,
-  "based_in_india": false,
-  "previous_companies": [],
-  "companies_in_bio": []
- },
- {
-  "full_name": "Helal Jafri",
-  "current_company": "Anglo-Eastern",
-  "current_title": "General Manager, Houston Office",
-  "department": "Management/Leadership",
-  "seniority": "Head/GM",
-  "office_city": "Houston",
-  "office_country": "United States",
-  "vessel_types": [],
-  "responsibility": "Heads the Houston office.",
-  "total_experience_years": null,
-  "sea_experience_years": null,
-  "shore_experience_years": null,
-  "experience_note": null,
-  "sea_rank": null,
-  "career_history": [],
-  "education": [],
-  "certifications": [],
-  "india_connection": {
-   "status": "unverified",
-   "evidence": "The magazine item states nothing about nationality, Indian training or an India posting."
-  },
-  "profile_summary": "As of August 2026 (LeaderShip issue 43) Helal Jafri is General Manager of Anglo-Eastern's Houston office. With Chief Operating Officer Carsten Ostenfeldt he visited the managed tanker MT Crystal Trinity during her call at Houston on 25 June 2026 to mark the Day of the Seafarer.",
-  "linkedin_url": null,
-  "sources": [
-   {
-    "url": "https://assets.angloeastern.com/assets/2026/08/AEUG26113-leadership-43-260817-double.pdf",
-    "type": "company_website",
-    "accessed": "2026-12-15"
-   }
-  ],
-  "confidence": "high",
-  "as_of": "2026-12-15",
-  "id": "helal-jafri-c4ff6f09",
-  "role_family": "Leadership",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -30980,50 +30896,23 @@
   "seniority": "Head/GM",
   "office_city": "Dubai",
   "office_country": "United Arab Emirates",
-  "vessel_types": [
-   "Chemical Tanker"
-  ],
-  "responsibility": "Heads the fleet group managing Hafnia's Chemical Fleet (parcel/chemical tankers) within the Technical division; spoke on decarbonisation at the Maritime Standard tanker seminar (2024).",
+  "vessel_types": [],
+  "responsibility": "Head of one of the fleet groups in Hafnia's Technical division (in-house technically managed product and chemical tankers).",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": "No year counts stated. Interview: 'extensive experience as a Master on several vessels'; more than 11 months on her last ship (BW Lara) in 2020.",
-  "sea_rank": "Master",
-  "career_history": [
-   {
-    "company": "Hafnia",
-    "title": "General Manager, Head of Fleet (Chemical Fleet)",
-    "start_year": null,
-    "end_year": null,
-    "note": "Title in September and November 2024 and in the December 2026 directory."
-   },
-   {
-    "company": null,
-    "title": "At sea: Master",
-    "start_year": null,
-    "end_year": null,
-    "note": "Master on several vessels including parcel tankers; last ship BW Lara, owned and commercially operated by Hafnia, joined at her third special survey in China at the start of the COVID-19 pandemic."
-   }
-  ],
+  "experience_note": "No experience figures stated on the directory page.",
+  "sea_rank": null,
+  "career_history": [],
   "education": [],
   "certifications": [],
   "india_connection": {
    "status": "unverified",
-   "evidence": "Interview and award page place her with Hafnia's Dubai-run Chemical Fleet; the award covers the Middle East and Indian Subcontinent region, but nothing is stated about Indian nationality, training or an India posting."
+   "evidence": "Directory places this person at Hafnia's Dubai office; nothing is stated about nationality, Indian training or an India posting."
   },
-  "profile_summary": "As of December 2026 Hafnia's staff directory lists Maria Javellana as GM, Head of Fleet, Technical division, Dubai. In a September 2024 company interview (full name given as Maria Kristina Batosalem Javellana) she describes extensive experience as a Master, her last ship being the BW Lara during the COVID-19 period, before moving ashore, where she took over managing Hafnia's Chemical Fleet. In November 2024, as 'GM, Technical Head of Fleet', she won the Maritime Standard Woman in Shipping Award in Dubai for her leadership of the Chemical Fleet and her mentoring of seafarers.",
+  "profile_summary": "As of December 2026 Hafnia's staff directory lists her as GM, Head of Fleet, Technical division, Dubai (spelled 'Maria Javallena' there; Hafnia's career page and news titles spell it 'Maria Javellana', General Manager, Head of Fleet).",
   "linkedin_url": null,
   "sources": [
-   {
-    "url": "https://hafnia.com/news/from-at-sea-to-on-shore-with-maria-javellana-gm/",
-    "type": "company_website",
-    "accessed": "2026-12-15"
-   },
-   {
-    "url": "https://hafnia.com/news/maria-javellana-winner-of-maritime-standard-woman-in-shipping-award-2024/",
-    "type": "company_website",
-    "accessed": "2026-12-15"
-   },
    {
     "url": "https://hafnia.com/contact/",
     "type": "company_website",
@@ -31036,7 +30925,7 @@
    }
   ],
   "confidence": "high",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-14",
   "id": "maria-javellana-232304f6",
   "role_family": "Fleet / Technical Manager",
   "experience_band": null,
@@ -31786,32 +31675,22 @@
   "office_city": "Singapore",
   "office_country": "Singapore",
   "vessel_types": [],
-  "responsibility": "Head of one of the fleet groups in Hafnia's Technical division; presents company fleet-performance, safety and sustainability updates at crew conferences (Hafnia / MMS conference, Gurgaon, 2025).",
+  "responsibility": "Head of one of the fleet groups in Hafnia's Technical division (in-house technically managed product and chemical tankers).",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": "No experience figures stated. Shown as a GM in Technical since at least October 2024.",
+  "experience_note": "No experience figures stated on the directory page.",
   "sea_rank": null,
   "career_history": [],
   "education": [],
   "certifications": [],
   "india_connection": {
    "status": "unverified",
-   "evidence": "He addressed a crew conference in Gurgaon in 2025, but nothing is stated about nationality, Indian training or an India posting."
+   "evidence": "Directory places this person at Hafnia's Singapore office; nothing is stated about nationality, Indian training or an India posting."
   },
-  "profile_summary": "As of December 2026 Hafnia's staff directory lists Rajesh Sapre as General Manager, Head of Fleet, Technical division, Singapore. Company news shows him as 'GM (Technical)' in October 2024, collecting a Mission to Seafarers award on a cadet's behalf in Singapore, and in March 2025 giving the company update (incident reports, results and ESG commitments) that opened the Hafnia / MMS Crew Conference in Gurgaon.",
+  "profile_summary": "As of December 2026 Hafnia's online staff directory lists Rajesh Sapre as General Manager, Head of Fleet, Technical division, at the Singapore office. No career details are given on the page.",
   "linkedin_url": null,
   "sources": [
-   {
-    "url": "https://hafnia.com/news/hafnia-awarded-at-the-mission-to-seafarers-awards-2024/",
-    "type": "company_website",
-    "accessed": "2026-12-15"
-   },
-   {
-    "url": "https://hafnia.com/news/hafnia-mms-crew-conference-2025/",
-    "type": "company_website",
-    "accessed": "2026-12-15"
-   },
    {
     "url": "https://hafnia.com/contact/",
     "type": "company_website",
@@ -31819,7 +31698,7 @@
    }
   ],
   "confidence": "high",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-14",
   "id": "rajesh-sapre-9aaf39ae",
   "role_family": "Fleet / Technical Manager",
   "experience_band": null,
@@ -31956,38 +31835,28 @@
  {
   "full_name": "Ray Lee Tong Chok",
   "current_company": "Hafnia",
-  "current_title": "Security Manager (Marine, CSO)",
+  "current_title": "Marine, Security",
   "department": "Marine/HSEQ",
-  "seniority": "Manager",
+  "seniority": "Unknown",
   "office_city": "Singapore",
   "office_country": "Singapore",
   "vessel_types": [],
-  "responsibility": "Maritime security for the fleet within the Marine team: shipboard protection measures against piracy and armed robbery, and preparation for and response to distress situations.",
+  "responsibility": null,
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": "No experience figures stated.",
+  "experience_note": "No experience figures stated on the directory page.",
   "sea_rank": null,
   "career_history": [],
   "education": [],
   "certifications": [],
   "india_connection": {
    "status": "unverified",
-   "evidence": "Speaker pages place him in Singapore; The page(s) read state nothing about nationality, Indian training or an India posting."
+   "evidence": "Directory places this person at Hafnia's Singapore office; nothing is stated about nationality, Indian training or an India posting."
   },
-  "profile_summary": "As of December 2026 Hafnia's staff directory lists Ray Lee Tong Chok under Marine, Security, at the Singapore office. Company news of July 2025 calls him 'Security Manager (Marine, CSO)' and reports that he presented Hafnia's shipboard protection measures at the ReCAAP ISC Dialogue Session in Singapore on 10 July 2025; on 23 April 2026 he was a panel speaker at the Safeguarding Lives at Sea event during Singapore Maritime Week.",
+  "profile_summary": "As of December 2026 Hafnia's online staff directory lists Ray Lee Tong Chok as Marine, Security, Marine division, at the Singapore office. No career details are given on the page.",
   "linkedin_url": null,
   "sources": [
-   {
-    "url": "https://hafnia.com/news/ray-lee-tong-chok-speaker-at-recaap-isc-dialogue-session/",
-    "type": "company_website",
-    "accessed": "2026-12-15"
-   },
-   {
-    "url": "https://hafnia.com/news/ray-lee-panel-speaker-at-singapore-maritime-week/",
-    "type": "company_website",
-    "accessed": "2026-12-15"
-   },
    {
     "url": "https://hafnia.com/contact/",
     "type": "company_website",
@@ -31995,9 +31864,9 @@
    }
   ],
   "confidence": "high",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-14",
   "id": "ray-lee-tong-chok-f5b957a8",
-  "role_family": "HSEQ / DPA",
+  "role_family": "Marine Superintendent / Manager",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
@@ -32179,7 +32048,7 @@
   "office_city": "Singapore",
   "office_country": "Singapore",
   "vessel_types": [],
-  "responsibility": "Marine superintendent in Hafnia's Marine team, styled 'Superintendent, Marine, CSO' (November 2025); company speaker on ship-to-ship transfer operations and enclosed-space entry safety.",
+  "responsibility": "Marine superintendent in Hafnia's Marine team; company speaker on enclosed-space entry safety.",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
@@ -32190,16 +32059,11 @@
   "certifications": [],
   "india_connection": {
    "status": "unverified",
-   "evidence": "Speaker page: The page(s) read state nothing about nationality, Indian training or an India posting."
+   "evidence": "Directory places this person at Hafnia's Singapore office; nothing is stated about nationality, Indian training or an India posting."
   },
-  "profile_summary": "As of December 2026 Hafnia's staff directory lists Sambit Srimany as Marine Superintendent, Singapore. Company news of November 2025 styles him 'Superintendent, Marine, CSO' and reports he was a speaker and panellist at the 15th Ship-to-Ship (STS) Best Practices Forum of the Singapore Nautical Institute and IKMAL; in September 2026 he represented Hafnia's Marine Team on a Riviera webinar panel on enclosed space entry.",
+  "profile_summary": "As of December 2026 Hafnia's staff directory lists Sambit Srimany as Marine Superintendent, Singapore. In September 2026 he represented Hafnia's Marine Team on a Riviera Maritime Media webinar panel on IMO Resolution MSC.581(110) and enclosed space entry procedures.",
   "linkedin_url": null,
   "sources": [
-   {
-    "url": "https://hafnia.com/news/sambit-srimany-speaker-at-the-15th-sts-best-practices-forum/",
-    "type": "company_website",
-    "accessed": "2026-12-15"
-   },
    {
     "url": "https://hafnia.com/contact/",
     "type": "company_website",
@@ -32212,14 +32076,16 @@
    }
   ],
   "confidence": "high",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-14",
   "id": "sambit-srimany-90bcf06a",
   "role_family": "Marine Superintendent / Manager",
   "experience_band": null,
   "target_company": true,
   "based_in_india": false,
   "previous_companies": [],
-  "companies_in_bio": []
+  "companies_in_bio": [
+   "MSC Shipmanagement"
+  ]
  },
  {
   "full_name": "Capt. Sanjay Mavinkurve",
@@ -32403,7 +32269,7 @@
   "office_city": "Singapore",
   "office_country": "Singapore",
   "vessel_types": [],
-  "responsibility": "Heads crewing for Hafnia's in-house fleet (recruitment, training and seafarer employment); chairs the IMEC Recruitment and Training Committee and sits on the IMEC Executive Committee; speaks for the company on diversity and its 'Culture Lab' vessels.",
+  "responsibility": "Heads crewing for Hafnia's in-house fleet (recruitment, training and seafarer employment); chairs the IMEC Recruitment and Training Committee.",
   "total_experience_years": 20,
   "sea_experience_years": null,
   "shore_experience_years": null,
@@ -32440,41 +32306,16 @@
    "status": "likely",
    "evidence": "Conferred an Honorary Doctorate by AMET University, Chennai (July 2026); as Head of Crewing he is the contact for Hafnia's seafarer recruitment, which for Indian crew runs through BW Maritime's India Branch office. His nationality and training are not stated."
   },
-  "profile_summary": "As of December 2026 Hafnia's staff directory and career page list Shivas Kapoor as GM, Head of Crewing, Singapore; in July 2026 AMET University, Chennai, conferred an honorary doctorate on him. He chairs the IMEC Recruitment and Training Committee (stated February 2026), was re-elected in May 2024 as a director on the IMEC Executive Committee for a term to May 2026, and was nominated in the Shoreside Team category at the Mission to Seafarers Awards 2024. A January 2025 item says he has over 20 years of maritime experience including leadership roles at Maersk, BW Fleet Management and Hafnia.",
+  "profile_summary": "As of July 2026 Hafnia announces that Shivas Kapoor, GM and Head of Crewing (Singapore), was conferred an Honorary Doctorate (Honoris Causa) by AMET University, Chennai, at its convocation on 2 July 2026, and names him Chairman of the IMEC Recruitment and Training Committee. A January 2025 item says he has over 20 years of maritime experience including leadership roles at Maersk, BW Fleet Management and Hafnia, has sat on the IMEC committee since 2018 and is a director on the IMEC Executive Committee. The staff directory and career page (December 2026) still list him as Head of Crewing.",
   "linkedin_url": null,
   "sources": [
    {
-    "url": "https://hafnia.com/news/shivas-kapoor-interviewed-by-mctc-magazine/",
+    "url": "https://hafnia.com/news/shivas-kapoor-conferred-honorary-doctorate-by-amet-university/",
     "type": "company_website",
-    "accessed": "2026-12-15"
+    "accessed": "2026-12-14"
    },
    {
-    "url": "https://hafnia.com/news/shivas-kapoor-re-elected-for-a-second-term-in-the-imec-executive-committee/",
-    "type": "company_website",
-    "accessed": "2026-12-15"
-   },
-   {
-    "url": "https://hafnia.com/news/hafnia-team-members-reflect-on-industry-participation-and-collaboration-across-the-industry/",
-    "type": "company_website",
-    "accessed": "2026-12-15"
-   },
-   {
-    "url": "https://hafnia.com/news/hafnia-awarded-at-the-mission-to-seafarers-awards-2024/",
-    "type": "company_website",
-    "accessed": "2026-12-15"
-   },
-   {
-    "url": "https://hafnia.com/news/shivas-kapoor-guest-speaker-at-lloyds-register-tech-talk/",
-    "type": "company_website",
-    "accessed": "2026-12-15"
-   },
-   {
-    "url": "https://hafnia.com/news/shivas-kapoor-speaker-on-bps-dei-panel/",
-    "type": "company_website",
-    "accessed": "2026-12-15"
-   },
-   {
-    "url": "https://hafnia.com/contact/",
+    "url": "https://hafnia.com/news/shivas-kapoor-appointed-chairman-elect-of-imec-recruitment-and-training-committee/",
     "type": "company_website",
     "accessed": "2026-12-14"
    },
@@ -32484,12 +32325,7 @@
     "accessed": "2026-12-14"
    },
    {
-    "url": "https://hafnia.com/news/shivas-kapoor-conferred-honorary-doctorate-by-amet-university/",
-    "type": "company_website",
-    "accessed": "2026-12-14"
-   },
-   {
-    "url": "https://hafnia.com/news/shivas-kapoor-appointed-chairman-elect-of-imec-recruitment-and-training-committee/",
+    "url": "https://hafnia.com/contact/",
     "type": "company_website",
     "accessed": "2026-12-14"
    },
@@ -32510,7 +32346,7 @@
    }
   ],
   "confidence": "high",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-14",
   "id": "shivas-kapoor-6bfca8f3",
   "role_family": "Crewing / Marine HR",
   "experience_band": "20-30",
@@ -32576,42 +32412,22 @@
   "vessel_types": [
    "Product Tanker"
   ],
-  "responsibility": "Vessel operations for the MR product-tanker segment (per the directory); moved into Operations from Crewing by internal transfer.",
+  "responsibility": null,
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
-  "experience_note": "No year counts stated. The June 2022 article describes her as in the early stages of her transfer from Crewing to Operations.",
+  "experience_note": "No experience figures stated on the directory page.",
   "sea_rank": null,
-  "career_history": [
-   {
-    "company": "Hafnia",
-    "title": "Operations (Singapore)",
-    "start_year": null,
-    "end_year": null,
-    "note": "Transfer year not stated. June 2022 article: 'in the early stages of her transfer to Operations'."
-   },
-   {
-    "company": "Hafnia",
-    "title": "Crewing (Singapore)",
-    "start_year": null,
-    "end_year": null,
-    "note": "Earlier role, dates not stated. Started at Hafnia in Crewing in the Singapore office before transferring."
-   }
-  ],
+  "career_history": [],
   "education": [],
   "certifications": [],
   "india_connection": {
    "status": "unverified",
-   "evidence": "The article places her at Hafnia's Singapore office; The page(s) read state nothing about nationality, Indian training or an India posting."
+   "evidence": "Directory places this person at Hafnia's Singapore office; nothing is stated about nationality, Indian training or an India posting."
   },
-  "profile_summary": "As of December 2026 Hafnia's staff directory lists Smriti Arora under Operations - MR at the Singapore office. A June 2022 company article on internal transfers says she originally started in Crewing, also in the Singapore office, and had then recently transferred to Operations.",
+  "profile_summary": "As of December 2026 Hafnia's online staff directory lists Smriti Arora as Operations - MR, Operations division, at the Singapore office. No career details are given on the page.",
   "linkedin_url": null,
   "sources": [
-   {
-    "url": "https://hafnia.com/news/grow-a-career-globally-at-hafnia-with-opportunities-to-transfer-develop-and-relocate/",
-    "type": "company_website",
-    "accessed": "2026-12-15"
-   },
    {
     "url": "https://hafnia.com/contact/",
     "type": "company_website",
@@ -32619,7 +32435,7 @@
    }
   ],
   "confidence": "high",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-14",
   "id": "smriti-arora-0c77c6d9",
   "role_family": "Operations",
   "experience_band": null,
@@ -32719,27 +32535,13 @@
   "office_city": "Singapore",
   "office_country": "Singapore",
   "vessel_types": [],
-  "responsibility": "HSEQ and marine superintendent work for Hafnia's in-house fleet; represents the company on women-in-maritime and seafarer-inclusion initiatives in Singapore and India.",
+  "responsibility": "HSEQ and marine superintendent work for Hafnia's in-house fleet; represents the company on women-in-maritime and seafarer-inclusion initiatives in India.",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
   "experience_note": "No year counts stated.",
   "sea_rank": "Master",
   "career_history": [
-   {
-    "company": "Hafnia",
-    "title": "HSEQ and Marine Superintendent",
-    "start_year": null,
-    "end_year": null,
-    "note": "Styled 'HSEQ and Marine Superintendent' in September 2024 and 'Marine and HSEQ Superintendent' in July 2026."
-   },
-   {
-    "company": "Hafnia",
-    "title": "Marine Superintendent Manager, Technical team",
-    "start_year": null,
-    "end_year": null,
-    "note": "Title in a May 2022 news item."
-   },
    {
     "company": "Hafnia",
     "title": "HSEQ Superintendent (also styled Marine and HSEQ Superintendent)",
@@ -32768,24 +32570,9 @@
    "status": "confirmed",
    "evidence": "Hafnia's July 2022 news item describes her as 'the first female Indian captain aboard a MNC merchant ship'; she also sits on the planning committee of Sagar Mein Samman, a project for Indian women seafarers."
   },
-  "profile_summary": "As of December 2026 Hafnia's staff directory lists Suneha Gadpande as HSEQ Superintendent, Singapore; company news of July 2026 calls her 'Marine and HSEQ Superintendent' and reports her appearance on the Singapore Maritime Officers' Union podcast series for the International Day for Women in Maritime, reflecting on her time at sea and her move ashore to Hafnia. In September 2024, as 'HSEQ and Marine Superintendent', she was a panellist at the Nautical Institute Annual Conference in Singapore. A May 2022 item (then 'Marine Superintendent Manager in Hafnia's Technical team') describes her as the first woman captain to command an all-women-officer ship of India.",
+  "profile_summary": "As of December 2026 Hafnia's staff directory lists Suneha Gadpande as HSEQ Superintendent, Singapore. Company news calls her Captain Suneha Gadpande, 'Marine and HSEQ Superintendent' (May 2025), a planning-committee member of the Sagar Mein Samman project for Indian women seafarers, and speaker at the Green Shipping Conclave (Mumbai, March 2025) and the 62nd National Maritime Day celebration (Mumbai, 2025). A July 2022 item (then in Hafnia's Technical team as a marine superintendent) describes her as the first female Indian captain aboard an MNC merchant ship.",
   "linkedin_url": null,
   "sources": [
-   {
-    "url": "https://hafnia.com/news/capt-suneha-gadpande-featured-on-smous-knot-your-average-podcast/",
-    "type": "company_website",
-    "accessed": "2026-12-15"
-   },
-   {
-    "url": "https://hafnia.com/news/suneha-gadpande-speaker-at-nautical-institute-annual-conference-singapore/",
-    "type": "company_website",
-    "accessed": "2026-12-15"
-   },
-   {
-    "url": "https://hafnia.com/news/suneha-gadpande-speaker-at-international-day-for-women-in-maritime-events/",
-    "type": "company_website",
-    "accessed": "2026-12-15"
-   },
    {
     "url": "https://hafnia.com/contact/",
     "type": "company_website",
@@ -32813,7 +32600,7 @@
    }
   ],
   "confidence": "high",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-14",
   "id": "suneha-gadpande-243ed880",
   "role_family": "HSEQ / DPA",
   "experience_band": null,
@@ -32831,7 +32618,7 @@
   "office_city": "Singapore",
   "office_country": "Singapore",
   "vessel_types": [],
-  "responsibility": "Heads technical management of Hafnia's in-house (internally managed) tanker fleet from Singapore; speaker at the company's seafarer conferences in India and the Philippines; sits on class-society and industry technical committees (SSA, LR SEATEC, DNV, ABS, ITTF, as of July 2023), commenting on new rule proposals.",
+  "responsibility": "Heads technical management of Hafnia's in-house (internally managed) tanker fleet from Singapore; keynote speaker at the company's seafarer conferences in India.",
   "total_experience_years": 40,
   "sea_experience_years": 16,
   "shore_experience_years": 24,
@@ -32866,24 +32653,9 @@
    "status": "confirmed",
    "evidence": "In Hafnia's September 2025 interview he says 'I was the first Indian sea staff to join the technical team in the office'."
   },
-  "profile_summary": "As of December 2026 Hafnia's staff directory lists Surajit Chanda, VP, In-House Fleet, Technical division, Singapore; in May 2026, as 'VP, Head of Technical for the In-house Fleet', he addressed Hafnia's crew conference in Clark, Philippines. In a September 2025 company interview he says he first went to sea in January 1986, sailed for 16 years and was seconded to the office in 2001, the first Indian sea staff to join its technical team. A July 2023 item records him as technical-committee representative for the Singapore Shipping Association, Lloyd's Register SEATEC, DNV's South-East Asia and Pacific committee, the ABS South-East Asia and Middle East committee and the International Tanker Technical Forum.",
+  "profile_summary": "As of December 2026 Hafnia's staff directory lists Surajit Chanda, VP, In-House Fleet, Technical division, Singapore. In a September 2025 company interview (as VP, Technical, In-House Fleet) he says he first went to sea in January 1986 as a 5th Engineer, was 2nd Engineer on the VLCC World Phoenix in 1998, sailed for 16 years (six with the same company) and was seconded to the office in 2001, the first Indian sea staff to join its technical team. He gave the keynote at Hafnia's officers' conferences in Goa (April 2024) and Bengaluru (June 2025).",
   "linkedin_url": null,
   "sources": [
-   {
-    "url": "https://hafnia.com/news/hafnia-crew-conference-in-clark-philippines/",
-    "type": "company_website",
-    "accessed": "2026-12-15"
-   },
-   {
-    "url": "https://hafnia.com/news/hafnia-team-members-reflect-on-industry-participation-and-collaboration-across-the-industry/",
-    "type": "company_website",
-    "accessed": "2026-12-15"
-   },
-   {
-    "url": "https://hafnia.com/news/hafnia-senior-officers-junior-officers-ratings-conference-in-cebu/",
-    "type": "company_website",
-    "accessed": "2026-12-15"
-   },
    {
     "url": "https://hafnia.com/contact/",
     "type": "company_website",
@@ -32911,7 +32683,7 @@
    }
   ],
   "confidence": "high",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-14",
   "id": "surajit-chanda-5410117b",
   "role_family": "Fleet / Technical Manager",
   "experience_band": "30+",
@@ -42546,46 +42318,28 @@
  {
   "full_name": "Capt. Anshul Rajvanshi",
   "current_company": "Synergy Marine Group",
-  "current_title": "Managing Director, Synergy Maritime Recruitment Services Pvt. Ltd (SMRSPL)",
-  "department": "Crewing/Manning",
+  "current_title": "Managing Director, Synergy Maritime Services Pvt. Ltd",
+  "department": "Management/Leadership",
   "seniority": "C-suite/Director",
   "office_city": "Mumbai",
   "office_country": "India",
   "vessel_types": [],
-  "responsibility": "Managing Director of SMRSPL, the Group's seafarer recruitment, crew management and training company.",
+  "responsibility": "Heads Synergy's Indian maritime services company.",
   "total_experience_years": null,
   "sea_experience_years": null,
   "shore_experience_years": null,
   "experience_note": null,
   "sea_rank": null,
-  "career_history": [
-   {
-    "company": "Synergy Marine Group",
-    "title": "Managing Director, Synergy Maritime Recruitment Services Pvt. Ltd (SMRSPL)",
-    "start_year": null,
-    "end_year": null,
-    "note": "Title on the company site in December 2024 and January 2025; the same January 2025 page also calls Maneesh Pradhan 'Managing Director of SMRSPL'."
-   }
-  ],
+  "career_history": [],
   "education": [],
   "certifications": [],
   "india_connection": {
    "status": "confirmed",
    "evidence": "Managing Director of the Indian company Synergy Maritime Services Pvt. Ltd, whose office is in Powai, Mumbai (Marex Media, January and July 2025)."
   },
-  "profile_summary": "As of January 2025 Synergy's own site names Captain Anshul Rajvanshi as Managing Director of Synergy Maritime Recruitment Services Private Limited (SMRSPL), the Group's seafarer recruitment, crewing and training company; he spoke for the Group when it was named Crewing Company of the Year at the Samudra Manthan Awards in Mumbai on 21 November 2024, and accepted an award on the founder's behalf on 30 November 2024. Trade press of January and July 2025 gives the company name as 'Synergy Maritime Services Pvt. Ltd' with an office at Powai, Mumbai.",
+  "profile_summary": "As of January 2025, MD of Synergy Maritime Services Pvt. Ltd; a panellist on seafarers' mental health and abandonment at the FSUI / SEACALL event of 5 January 2025 (Marex Media). A July 2025 report places the Synergy Maritime Services office at Powai, Mumbai.",
   "linkedin_url": null,
   "sources": [
-   {
-    "url": "https://www.synergymarinegroup.com/shore-awards/synergy-marine-wins-crewing-company-of-the-year-2024-at-samudra-mathan-awards/",
-    "type": "company_website",
-    "accessed": "2026-12-15"
-   },
-   {
-    "url": "https://www.synergymarinegroup.com/life-at-synergy/captain-rajesh-unni-honoured-for-visionary-leadership/",
-    "type": "company_website",
-    "accessed": "2026-12-15"
-   },
    {
     "url": "https://new.marexmedia.com/2025/01/16/mental-health-and-challenges-of-abandonment-for-seafarers/",
     "type": "press",
@@ -42597,10 +42351,10 @@
     "accessed": "2026-12-14"
    }
   ],
-  "confidence": "high",
-  "as_of": "2026-12-15",
+  "confidence": "medium",
+  "as_of": "2026-12-14",
   "id": "anshul-rajvanshi-a554c9b9",
-  "role_family": "Crewing / Marine HR",
+  "role_family": "Leadership",
   "experience_band": null,
   "target_company": true,
   "based_in_india": true,
@@ -43697,64 +43451,6 @@
   "companies_in_bio": []
  },
  {
-  "full_name": "Eva Bergant",
-  "current_company": "Synergy Marine Group",
-  "current_title": "Vessel operations, Synergy Germany tanker management hub (as described; job title not shown)",
-  "department": "Operations",
-  "seniority": "Unknown",
-  "office_city": "Hamburg",
-  "office_country": "Germany",
-  "vessel_types": [],
-  "responsibility": "Oversees tankers managed from the Hamburg office in an operations role: safety compliance, commercial management, crew engagement and stakeholder collaboration. Tanker type not specified on the page.",
-  "total_experience_years": null,
-  "sea_experience_years": null,
-  "shore_experience_years": null,
-  "experience_note": "Joined Synergy Germany in 2021 (stated). Start year of her earlier career with a German tanker owner is not given, so no year counts are recorded.",
-  "sea_rank": null,
-  "career_history": [
-   {
-    "company": "Synergy Marine Group",
-    "title": "Operations role, Synergy Germany (Hamburg)",
-    "start_year": 2021,
-    "end_year": null,
-    "note": "Played a key role in turning the office, then focused on bulk carriers, into a tanker management hub within a year of joining."
-   },
-   {
-    "company": null,
-    "title": "Technical, marine and safety functions, including time at sea",
-    "start_year": null,
-    "end_year": null,
-    "note": "Earlier role with a German tanker owner (not named), before she joined Synergy Germany in 2021; dates not stated."
-   }
-  ],
-  "education": [
-   "Degree in Mechanical Engineering (institution not stated); thesis on fuel oil optimisation for tankers"
-  ],
-  "certifications": [],
-  "india_connection": {
-   "status": "unverified",
-   "evidence": "The page concerns her work at Synergy Germany in Hamburg; no India link is stated."
-  },
-  "profile_summary": "As of August 2025 (company profile, page updated August 2026), Eva Bergant works at Synergy Germany in Hamburg, which she joined in 2021; she 'oversees vessels in a versatile operations role' in what became the office's tanker management hub, covering safety compliance, commercial management, crew engagement and stakeholder collaboration. She holds a degree in Mechanical Engineering, began her career with a German tanker owner in technical, marine and safety functions (including time at sea), and is an active member of WISTA Germany.",
-  "linkedin_url": null,
-  "sources": [
-   {
-    "url": "https://www.synergymarinegroup.com/life-at-synergy/eva-bergant-ship-management-journey/",
-    "type": "company_website",
-    "accessed": "2026-12-15"
-   }
-  ],
-  "confidence": "high",
-  "as_of": "2026-12-15",
-  "id": "eva-bergant-1625eb48",
-  "role_family": "Operations",
-  "experience_band": null,
-  "target_company": true,
-  "based_in_india": false,
-  "previous_companies": [],
-  "companies_in_bio": []
- },
- {
   "full_name": "Capt. G.S. Arputharaj",
   "current_company": "Synergy Marine Group",
   "current_title": "Designated Person Ashore and Company Security Officer",
@@ -44435,42 +44131,22 @@
   "office_city": null,
   "office_country": "Australia",
   "vessel_types": [],
-  "responsibility": "Vessels calling at Australian ports; direct contact for port operators and Australian charterers; vessel strategy and targets; marine suitability and other client audits and their close-out; internal audits; business development for Synergy in Australia.",
-  "total_experience_years": 20,
+  "responsibility": null,
+  "total_experience_years": null,
   "sea_experience_years": 14,
-  "shore_experience_years": 6,
-  "experience_note": "Team-page bio: 'after 14 years of seafaring he came ashore in 2020'; the interview also gives 2020 as the year he came ashore (2026 − 2020 = 6 years ashore; 14 + 6 = 20).",
+  "shore_experience_years": null,
+  "experience_note": "Bio states: “14 years of seafaring he came ashore in 2020 before being chosen to lead”",
   "sea_rank": "Master",
-  "career_history": [
-   {
-    "company": "Synergy Marine Group",
-    "title": "Regional Operations Manager, Synergy Marine Australia",
-    "start_year": null,
-    "end_year": null,
-    "note": "Title in the January 2022 interview and on the December 2026 team page."
-   },
-   {
-    "company": null,
-    "title": "At sea, from pre-sea cadet training onwards",
-    "start_year": null,
-    "end_year": 2020,
-    "note": "Employers not named; came ashore in 2020."
-   }
-  ],
+  "career_history": [],
   "education": [],
   "certifications": [],
   "india_connection": {
    "status": "unverified",
-   "evidence": "Interview concerns his Australian role; The page(s) read state nothing about nationality, Indian training or an India posting."
+   "evidence": null
   },
-  "profile_summary": "As of December 2026 Synergy's Australia team page lists Johnathon Willis as Regional Operations Manager for Australia and New Zealand: after 14 years of seafaring he came ashore in 2020 and was chosen to lead the Group's expansion into Australia. In a company interview (published January 2022, page updated January 2025) he says he began pre-sea cadet training after high school and that his role covers Synergy vessels calling at Australian ports, liaison with port operators and Australian charterers, marine suitability and client audits, internal audits and business development in Australia.",
+  "profile_summary": "Johnathon is Regional Operations Manager for Synergy in Australia and New Zealand. After 14 years of seafaring he came ashore in 2020 before being chosen to lead the Group’s expansion into Australia.",
   "linkedin_url": null,
   "sources": [
-   {
-    "url": "https://www.synergymarinegroup.com/life-at-synergy/interview-with-captain-johnathon-willis-regional-operations-manager-synergy-marine-australia/",
-    "type": "company_website",
-    "accessed": "2026-12-15"
-   },
    {
     "url": "https://www.synergymarinegroup.com/about/meet-the-team/australia/",
     "type": "company_website",
@@ -44478,10 +44154,10 @@
    }
   ],
   "confidence": "high",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-14",
   "id": "johnathon-willis-cbeef52b",
   "role_family": "Operations",
-  "experience_band": "20-30",
+  "experience_band": null,
   "target_company": true,
   "based_in_india": false,
   "previous_companies": [],
@@ -44972,52 +44648,6 @@
   "companies_in_bio": []
  },
  {
-  "full_name": "Capt. Krishna Mundath",
-  "current_company": "Synergy Marine Group",
-  "current_title": "Head of Manila office",
-  "department": "Management/Leadership",
-  "seniority": "Head/GM",
-  "office_city": "Manila",
-  "office_country": "Philippines",
-  "vessel_types": [],
-  "responsibility": "Heads the Group's Manila office (title as of June 2024); company presenter on seafarer mental health and well-being in the Philippines.",
-  "total_experience_years": null,
-  "sea_experience_years": null,
-  "shore_experience_years": null,
-  "experience_note": "No year counts stated. The 'head of Manila office' title is from June 2024; the December 2026 team page lists him without a title.",
-  "sea_rank": null,
-  "career_history": [],
-  "education": [],
-  "certifications": [],
-  "india_connection": {
-   "status": "unverified",
-   "evidence": "Based at the Manila office; The page(s) read state nothing about nationality, Indian training or an India posting."
-  },
-  "profile_summary": "As of December 2026 Synergy's Philippines team page lists Capt. Krishna Mundath (no title shown). A company article of June 2024 calls him 'head of the Synergy Marine Group's Manila office' and reports that he presented and gave closing remarks at the ALMA / AMOSUP maritime mental-health event in Manila on 16 May 2024.",
-  "linkedin_url": null,
-  "sources": [
-   {
-    "url": "https://www.synergymarinegroup.com/life-at-synergy/seafarer-mental-health-focus-at-alma/",
-    "type": "company_website",
-    "accessed": "2026-12-15"
-   },
-   {
-    "url": "https://www.synergymarinegroup.com/about/meet-the-team/philippines/",
-    "type": "company_website",
-    "accessed": "2026-12-15"
-   }
-  ],
-  "confidence": "high",
-  "as_of": "2026-12-15",
-  "id": "krishna-mundath-ba08dbc9",
-  "role_family": "Leadership",
-  "experience_band": null,
-  "target_company": true,
-  "based_in_india": false,
-  "previous_companies": [],
-  "companies_in_bio": []
- },
- {
   "full_name": "Kunal Gautam",
   "current_company": "Synergy Marine Group",
   "current_title": "Senior Technical Superintendent",
@@ -45446,34 +45076,13 @@
   "office_city": "Mumbai",
   "office_country": "India",
   "vessel_types": [],
-  "responsibility": "Group crewing: seafarer recruitment, crew management, training, competency development and welfare through SMRSPL; received the National Maritime Day 'Outstanding Foreign Employer of Indian Seafarers' awards for the Group in 2024 and 2026.",
+  "responsibility": null,
   "total_experience_years": 30,
   "sea_experience_years": null,
   "shore_experience_years": null,
   "experience_note": "Bio states: “30 years of experience, he came ashore in 2004, establishing a crewing b”",
   "sea_rank": "Marine Engineer",
   "career_history": [
-   {
-    "company": "Synergy Marine Group",
-    "title": "Chief Operating Officer – Crewing",
-    "start_year": null,
-    "end_year": null,
-    "note": "Title on the company site in August 2026 and on the December 2026 India team page."
-   },
-   {
-    "company": "Synergy Marine Group",
-    "title": "Managing Director – Global Head of Crewing",
-    "start_year": null,
-    "end_year": null,
-    "note": "Earlier styling: title on the company site in April 2026 (National Maritime Day award). Start and end years not stated."
-   },
-   {
-    "company": "Synergy Marine Group",
-    "title": "Managing Director, SMRSPL; MD for Crewing, Global Dry Fleet",
-    "start_year": null,
-    "end_year": null,
-    "note": "Earlier stylings: titles on the company site in 2024 (National Maritime Day award, Mumbai; Samudra Manthan Awards, November 2024). Start and end years not stated."
-   },
    {
     "company": "Anglo-Eastern",
     "title": "Managing Director, India",
@@ -45488,29 +45097,9 @@
    "status": "confirmed",
    "evidence": "Listed on the company's India page (Mumbai)"
   },
-  "profile_summary": "As of August 2026 Synergy names Maneesh Pradhan, Chief Operating Officer – Crewing, as receiving the Maritime Recruitment & Training Excellence Award for Synergy Maritime Recruitment Services Pvt Ltd (SMRSPL) at the IMC Golden Shield Excellence Awards in Goa. The India team page describes him as a marine engineer with 30 years of experience who came ashore in 2004, set up a crewing branch office for a large Hong Kong-based manager and moved to Mumbai as MD in 2019; he chairs India's Maritime Association of Shipowners, Shipmanagers and Agents. Earlier company pages style him 'MD for Crewing, Global Dry Fleet' (2024), 'Managing Director of SMRSPL' (November 2024) and 'Managing Director – Global Head of Crewing' (April 2026).",
+  "profile_summary": "A marine engineer with 30 years of experience, he came ashore in 2004, establishing a crewing branch office for a large Hong Kong-based manager before moving to Mumbai as MD in 2019. Chairing India’s Maritime Association of Shipowners, Ship managers and Agents, he drives collaboration on employment, training, and seafarer welfare. Committed to diversity, digitalization, and decarbonization, he champions competence, culture, cause, and consistency.",
   "linkedin_url": null,
   "sources": [
-   {
-    "url": "https://www.synergymarinegroup.com/shore-awards/maritime-recruitment-training-excellence-award-2026/",
-    "type": "company_website",
-    "accessed": "2026-12-15"
-   },
-   {
-    "url": "https://www.synergymarinegroup.com/shore-awards/nmdc-synergy-marine-outstanding-foreign-employer-indian-seafarers-2026/",
-    "type": "company_website",
-    "accessed": "2026-12-15"
-   },
-   {
-    "url": "https://www.synergymarinegroup.com/shore-awards/synergy-marine-wins-crewing-company-of-the-year-2024-at-samudra-mathan-awards/",
-    "type": "company_website",
-    "accessed": "2026-12-15"
-   },
-   {
-    "url": "https://www.synergymarinegroup.com/shore-awards/synergy-marine-group-wins-outstanding-foreign-employer-of-indian-seafarers-at-nmdc-2024/",
-    "type": "company_website",
-    "accessed": "2026-12-15"
-   },
    {
     "url": "https://www.synergymarinegroup.com/about/meet-the-team/india/",
     "type": "company_website",
@@ -45518,7 +45107,7 @@
    }
   ],
   "confidence": "high",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-14",
   "id": "maneesh-pradhan-4ca03093",
   "role_family": "Crewing / Marine HR",
   "experience_band": "30+",
@@ -46542,52 +46131,6 @@
   "companies_in_bio": []
  },
  {
-  "full_name": "Prasanth Nair",
-  "current_company": "Synergy Marine Group",
-  "current_title": "New building and conversion projects (as described; job title not shown)",
-  "department": "Newbuilding/Projects",
-  "seniority": "Unknown",
-  "office_city": "Singapore",
-  "office_country": "Singapore",
-  "vessel_types": [
-   "Offshore"
-  ],
-  "responsibility": "EPCI expertise for new building and conversion projects: engineering, estimation, budgeting, scheduling, project management and commercial evaluation.",
-  "total_experience_years": 27,
-  "sea_experience_years": null,
-  "shore_experience_years": null,
-  "experience_note": "Team-page bio: '27 years of experience in the offshore and oil and gas sector'. Sea/shore split not given.",
-  "sea_rank": null,
-  "career_history": [],
-  "education": [],
-  "certifications": [
-   "Chartered Engineer (UK)",
-   "Naval Architect (as described)"
-  ],
-  "india_connection": {
-   "status": "unverified",
-   "evidence": "Listed on the Singapore team page; The page(s) read state nothing about nationality, Indian training or an India posting."
-  },
-  "profile_summary": "As of December 2026 Synergy's Singapore leadership-team page lists Prasanth Nair, a Chartered Engineer (UK) and Naval Architect with 27 years of experience in the offshore and oil and gas sector. It says he has delivered more than 15 EPCI projects across 14 countries, supported over 50 international bids, and brings EPCI expertise to new building and conversion projects with CAPEX and OPEX management skills. No job title is shown beside his name.",
-  "linkedin_url": null,
-  "sources": [
-   {
-    "url": "https://www.synergymarinegroup.com/about/meet-the-team/singapore-3/",
-    "type": "company_website",
-    "accessed": "2026-12-15"
-   }
-  ],
-  "confidence": "high",
-  "as_of": "2026-12-15",
-  "id": "prasanth-nair-2c59b39b",
-  "role_family": "Newbuilding / Projects / Dry-dock",
-  "experience_band": "20-30",
-  "target_company": true,
-  "based_in_india": false,
-  "previous_companies": [],
-  "companies_in_bio": []
- },
- {
   "full_name": "Priya Jaishankar",
   "current_company": "Synergy Marine Group",
   "current_title": "Senior Manager — Purchase",
@@ -46640,47 +46183,6 @@
   "experience_band": null,
   "target_company": true,
   "based_in_india": true,
-  "previous_companies": [],
-  "companies_in_bio": []
- },
- {
-  "full_name": "Capt. Puji Widyantoro",
-  "current_company": "Synergy Marine Group",
-  "current_title": "Assistant General Manager, QHSE",
-  "department": "Marine/HSEQ",
-  "seniority": "Manager",
-  "office_city": null,
-  "office_country": null,
-  "vessel_types": [],
-  "responsibility": "QHSE; the award recognises HSSE performance and risk management on vessels managed for Pertamina International Shipping (crude and gas carriers).",
-  "total_experience_years": null,
-  "sea_experience_years": null,
-  "shore_experience_years": null,
-  "experience_note": null,
-  "sea_rank": null,
-  "career_history": [],
-  "education": [],
-  "certifications": [],
-  "india_connection": {
-   "status": "unverified",
-   "evidence": "Accepted an award in Indonesia; The page(s) read state nothing about nationality, Indian training or an India posting."
-  },
-  "profile_summary": "As of December 2026 Synergy names Capt. Puji Widyantoro, Assistant General Manager, QHSE, as accepting Pertamina International Shipping's Ship Management Excellence Award 2026 on the Group's behalf at the Contractor Safety Management Forum in Sentul, Indonesia, on 30 November 2026. The same page quotes the Managing Director of Synergy Marine Indonesia; his own office is not stated.",
-  "linkedin_url": null,
-  "sources": [
-   {
-    "url": "https://www.synergymarinegroup.com/shore-awards/pertamina-ship-management-excellence-award-2026/",
-    "type": "company_website",
-    "accessed": "2026-12-15"
-   }
-  ],
-  "confidence": "high",
-  "as_of": "2026-12-15",
-  "id": "puji-widyantoro-f0c68d85",
-  "role_family": "HSEQ / DPA",
-  "experience_band": null,
-  "target_company": true,
-  "based_in_india": false,
   "previous_companies": [],
   "companies_in_bio": []
  },
@@ -46871,62 +46373,6 @@
   "experience_band": null,
   "target_company": true,
   "based_in_india": true,
-  "previous_companies": [],
-  "companies_in_bio": []
- },
- {
-  "full_name": "Capt. Rahul Sachdeva",
-  "current_company": "Synergy Marine Group",
-  "current_title": "Lead, WeTeam seafarer mental-wellness programme (as described)",
-  "department": "Marine/HSEQ",
-  "seniority": "Manager",
-  "office_city": null,
-  "office_country": null,
-  "vessel_types": [],
-  "responsibility": "Leads WeTeam (seafarer mental-health and wellness support); member of the QHSE team.",
-  "total_experience_years": null,
-  "sea_experience_years": null,
-  "shore_experience_years": null,
-  "experience_note": null,
-  "sea_rank": null,
-  "career_history": [
-   {
-    "company": "Synergy Marine Group",
-    "title": "Lead, WeTeam (as described)",
-    "start_year": null,
-    "end_year": null,
-    "note": "'Has now been tasked with leading WeTeam' (article of June 2024)."
-   },
-   {
-    "company": "Synergy Marine Group",
-    "title": "QHSE team member",
-    "start_year": null,
-    "end_year": null,
-    "note": "Stated without dates."
-   }
-  ],
-  "education": [],
-  "certifications": [],
-  "india_connection": {
-   "status": "unverified",
-   "evidence": "The page(s) read state nothing about nationality, Indian training or an India posting."
-  },
-  "profile_summary": "As of June 2024 a Synergy article says Capt. Rahul Sachdeva 'has now been tasked with leading WeTeam', the Group's seafarer mental-health support programme, 'having previously been involved in the seafarer mental wellness space, and also part of Synergy's QHSE team'. He took part in the ALMA / AMOSUP maritime mental-health event in Manila on 16 May 2024. No formal job title or office is given.",
-  "linkedin_url": null,
-  "sources": [
-   {
-    "url": "https://www.synergymarinegroup.com/life-at-synergy/seafarer-mental-health-focus-at-alma/",
-    "type": "company_website",
-    "accessed": "2026-12-15"
-   }
-  ],
-  "confidence": "high",
-  "as_of": "2026-12-15",
-  "id": "rahul-sachdeva-414584bd",
-  "role_family": "Crewing / Marine HR",
-  "experience_band": null,
-  "target_company": true,
-  "based_in_india": false,
   "previous_companies": [],
   "companies_in_bio": []
  },
@@ -47565,33 +47011,19 @@
  {
   "full_name": "Capt. Ravinder Singh Kohli",
   "current_company": "Synergy Marine Group",
-  "current_title": "Managing Director, Synergy Germany; runs the Hamburg office and leads Synergy's European strategy",
+  "current_title": "Head of Copenhagen and Hamburg offices; European strategy (as described)",
   "department": "Management/Leadership",
-  "seniority": "C-suite/Director",
-  "office_city": "Hamburg",
-  "office_country": "Germany",
+  "seniority": "Head/GM",
+  "office_city": "Copenhagen",
+  "office_country": "Denmark",
   "vessel_types": [],
-  "responsibility": "Runs the Hamburg office (a tanker management hub since about 2022) and leads the Group's European strategy.",
+  "responsibility": null,
   "total_experience_years": 34,
   "sea_experience_years": 16,
   "shore_experience_years": 18,
-  "experience_note": "Team-page bio: joined in 2008 'after 16 years at sea' (2026 − 2008 = 18 years ashore; 16 + 18 = 34). The August 2025 article gives 2009 as the year he began as Synergy's first tanker superintendent. The Germany page names the Hamburg office; the Denmark page the Copenhagen office.",
+  "experience_note": "Company bio: joined in 2008 “after 16 years at sea” (2026-2008 = 18 years ashore). The Denmark page says he runs the Copenhagen office, the Germany page the Hamburg office.",
   "sea_rank": "Master",
   "career_history": [
-   {
-    "company": "Synergy Marine Group",
-    "title": "Managing Director, Synergy Germany",
-    "start_year": null,
-    "end_year": null,
-    "note": "Title in the August 2025 company article; 'today leads the Hamburg office'."
-   },
-   {
-    "company": "Synergy Marine Group",
-    "title": "Tanker superintendent",
-    "start_year": 2009,
-    "end_year": null,
-    "note": "Earlier role, end year not stated. 'Began as Synergy's first tanker superintendent in 2009' (August 2025 article); the team page gives 2008 as his joining year."
-   },
    {
     "company": "Synergy Marine Group",
     "title": null,
@@ -47604,21 +47036,11 @@
   "certifications": [],
   "india_connection": {
    "status": "unverified",
-   "evidence": "Germany team page and August 2025 article: The page(s) read state nothing about nationality, Indian training or an India posting."
+   "evidence": null
   },
-  "profile_summary": "As of December 2026 Synergy's Germany team page says Capt. Ravinder Singh Kohli is responsible for running the Hamburg office and leading Synergy's European strategy, having joined the company in 2008 after 16 years at sea. A company article of August 2025 calls him Managing Director of Synergy Germany and says he began as Synergy's first tanker superintendent in 2009 and today leads the Hamburg office. The Denmark team page also lists him for the Copenhagen office.",
+  "profile_summary": "Since joining the company in 2008 after 16 years at sea, he has contributed significantly to Synergy’s global growth. A long-distance runner, Ravinder is also a keen epicure.",
   "linkedin_url": null,
   "sources": [
-   {
-    "url": "https://www.synergymarinegroup.com/about/meet-the-team/germany/",
-    "type": "company_website",
-    "accessed": "2026-12-15"
-   },
-   {
-    "url": "https://www.synergymarinegroup.com/life-at-synergy/eva-bergant-ship-management-journey/",
-    "type": "company_website",
-    "accessed": "2026-12-15"
-   },
    {
     "url": "https://www.synergymarinegroup.com/about/meet-the-team/copenhagen/",
     "type": "company_website",
@@ -47626,7 +47048,7 @@
    }
   ],
   "confidence": "high",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-14",
   "id": "ravinder-singh-kohli-b829108e",
   "role_family": "Leadership",
   "experience_band": "30+",
@@ -49881,45 +49303,32 @@
  {
   "full_name": "Capt. Thomas Varghese",
   "current_company": "Synergy Marine Group",
-  "current_title": "Managing Director, Synergy Mideast Ship Management DMCC; head of the Dubai office and the chemical tanker section",
+  "current_title": "Head of Dubai office; chemical tanker section (as described)",
   "department": "Management/Leadership",
-  "seniority": "C-suite/Director",
+  "seniority": "Head/GM",
   "office_city": "Dubai",
   "office_country": "United Arab Emirates",
   "vessel_types": [
    "Chemical Tanker"
   ],
-  "responsibility": "Heads the Dubai entity (Synergy Mideast Ship Management DMCC) and the Group's chemical tanker section.",
+  "responsibility": null,
   "total_experience_years": 24,
   "sea_experience_years": null,
   "shore_experience_years": null,
   "experience_note": "Bio states: “24 years of maritime experience, including sailing and managing chemical”",
   "sea_rank": "Master",
-  "career_history": [
-   {
-    "company": "Synergy Marine Group",
-    "title": "Managing Director, Synergy Mideast Ship Management DMCC",
-    "start_year": null,
-    "end_year": null,
-    "note": "Title in the company's February 2025 award report."
-   }
-  ],
+  "career_history": [],
   "education": [
    "S P Jain School of Global Management — MBA, Finance and Operations"
   ],
   "certifications": [],
   "india_connection": {
    "status": "unverified",
-   "evidence": "The award page gives his Dubai title only; The page(s) read state nothing about nationality, Indian training or an India posting."
+   "evidence": null
   },
-  "profile_summary": "As of February 2025 Synergy names Captain Thomas Varghese as Managing Director of Synergy Mideast Ship Management DMCC; he accepted the Ship Manager of the Year award for the Group at the ShipTek International Awards 2025 in Dubai. The Dubai team page (December 2026) describes him as head of the Dubai office, also responsible for the Group's chemical tanker section, with over 24 years of maritime experience including sailing on and managing chemical tankers, and an MBA from S P Jain School of Global Management.",
+  "profile_summary": "Presently the head of Synergy’s Dubai office, Thomas is also responsible for the group’s chemical tanker section. He has over 24 years of maritime experience, including sailing and managing chemical tankers from shore. Thomas has earned an MBA specialising in Finance and Operations from S P Jain School of Global Management. He believes adaptable leadership is the key to sustainability.",
   "linkedin_url": null,
   "sources": [
-   {
-    "url": "https://www.synergymarinegroup.com/shore-awards/synergy-marine-wins-ship-manager-of-the-year-2025/",
-    "type": "company_website",
-    "accessed": "2026-12-15"
-   },
    {
     "url": "https://www.synergymarinegroup.com/about/meet-the-team/dubai/",
     "type": "company_website",
@@ -49927,7 +49336,7 @@
    }
   ],
   "confidence": "high",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-14",
   "id": "thomas-varghese-33b1512d",
   "role_family": "Leadership",
   "experience_band": "20-30",
@@ -50027,60 +49436,6 @@
   "companies_in_bio": []
  },
  {
-  "full_name": "Uttam Kumar",
-  "current_company": "Synergy Marine Group",
-  "current_title": "Director – IT",
-  "department": "IT/Digital",
-  "seniority": "C-suite/Director",
-  "office_city": null,
-  "office_country": null,
-  "vessel_types": [],
-  "responsibility": "IT / IT business partnering; represents the Group on digital technology (AI, blockchain and other Industry 4.0 tools) and decarbonisation reporting topics.",
-  "total_experience_years": null,
-  "sea_experience_years": null,
-  "shore_experience_years": null,
-  "experience_note": null,
-  "sea_rank": null,
-  "career_history": [
-   {
-    "company": "Synergy Marine Group",
-    "title": "Director – IT",
-    "start_year": null,
-    "end_year": null,
-    "note": "Title in April 2025; styled 'Director of IT Business Partnering' in November 2024."
-   }
-  ],
-  "education": [],
-  "certifications": [],
-  "india_connection": {
-   "status": "unverified",
-   "evidence": "He received an award in Singapore and spoke in Abu Dhabi; The page(s) read state nothing about nationality, Indian training or an India posting."
-  },
-  "profile_summary": "As of April 2025 Synergy names Uttam Kumar, 'Director – IT', as receiving the Maritime SG LowCarbon50 Award on the Group's behalf at the ceremony in Singapore. In November 2024, as 'Director of IT Business Partnering', he presented the paper 'Impact of Industry 4.0 Technologies in Enhancing Sustainability of Maritime Logistics' for Synergy at ADIPEC 2024 in Abu Dhabi. His office location is not stated.",
-  "linkedin_url": null,
-  "sources": [
-   {
-    "url": "https://www.synergymarinegroup.com/shore-awards/synergy-marine-group-recognised-lowcarbon50-award-2025/",
-    "type": "company_website",
-    "accessed": "2026-12-15"
-   },
-   {
-    "url": "https://www.synergymarinegroup.com/life-at-synergy/synergy-marine-at-adipec-2024-showcasing-leadership-in-maritime-sustainability/",
-    "type": "company_website",
-    "accessed": "2026-12-15"
-   }
-  ],
-  "confidence": "high",
-  "as_of": "2026-12-15",
-  "id": "uttam-kumar-99833b21",
-  "role_family": "IT / Digital",
-  "experience_band": null,
-  "target_company": true,
-  "based_in_india": false,
-  "previous_companies": [],
-  "companies_in_bio": []
- },
- {
   "full_name": "Vaibhav Shelar",
   "current_company": "Synergy Marine Group",
   "current_title": "Fleet Manager – Crewing",
@@ -50167,49 +49522,6 @@
   "experience_band": null,
   "target_company": true,
   "based_in_india": true,
-  "previous_companies": [],
-  "companies_in_bio": []
- },
- {
-  "full_name": "Vijay Nair",
-  "current_company": "Synergy Marine Group",
-  "current_title": "Leads Group finance operations (as described; job title not shown)",
-  "department": "Finance/Accounts",
-  "seniority": "Head/GM",
-  "office_city": "Singapore",
-  "office_country": "Singapore",
-  "vessel_types": [],
-  "responsibility": "Leads finance operations for the Group; background in corporate accounts for ship management firms.",
-  "total_experience_years": 20,
-  "sea_experience_years": null,
-  "shore_experience_years": null,
-  "experience_note": "Team-page bio: 'over two decades of experience in handling corporate accounts for leading ship management firms' (recorded as 20+).",
-  "sea_rank": null,
-  "career_history": [],
-  "education": [],
-  "certifications": [
-   "Chartered Accountant"
-  ],
-  "india_connection": {
-   "status": "unverified",
-   "evidence": "Listed on the Singapore team page; The page(s) read state nothing about nationality, Indian training or an India posting."
-  },
-  "profile_summary": "As of December 2026 Synergy's Singapore leadership-team page lists Vijay Nair, a Chartered Accountant who 'leads the finance operations for the Synergy Marine Group'. It says he has over two decades of experience in handling corporate accounts for leading ship management firms. No job title is shown beside his name.",
-  "linkedin_url": null,
-  "sources": [
-   {
-    "url": "https://www.synergymarinegroup.com/about/meet-the-team/singapore-3/",
-    "type": "company_website",
-    "accessed": "2026-12-15"
-   }
-  ],
-  "confidence": "high",
-  "as_of": "2026-12-15",
-  "id": "vijay-nair-47be5066",
-  "role_family": "Operations",
-  "experience_band": "20-30",
-  "target_company": true,
-  "based_in_india": false,
   "previous_companies": [],
   "companies_in_bio": []
  },
@@ -50845,47 +50157,6 @@
   "previous_companies": [
    "Pacific International Lines"
   ],
-  "companies_in_bio": []
- },
- {
-  "full_name": "Widyavimala Accala",
-  "current_company": "Synergy Marine Group",
-  "current_title": "QHSE Executive",
-  "department": "Marine/HSEQ",
-  "seniority": "Executive/Officer",
-  "office_city": null,
-  "office_country": null,
-  "vessel_types": [],
-  "responsibility": "QHSE; the award recognises HSSE performance and risk management on vessels managed for Pertamina International Shipping.",
-  "total_experience_years": null,
-  "sea_experience_years": null,
-  "shore_experience_years": null,
-  "experience_note": null,
-  "sea_rank": null,
-  "career_history": [],
-  "education": [],
-  "certifications": [],
-  "india_connection": {
-   "status": "unverified",
-   "evidence": "Accepted an award in Indonesia; The page(s) read state nothing about nationality, Indian training or an India posting."
-  },
-  "profile_summary": "As of December 2026 Synergy names Widyavimala Accala, QHSE Executive, as accepting Pertamina International Shipping's Ship Management Excellence Award 2026 with Capt. Puji Widyantoro at the Contractor Safety Management Forum in Sentul, Indonesia, on 30 November 2026. Office not stated.",
-  "linkedin_url": null,
-  "sources": [
-   {
-    "url": "https://www.synergymarinegroup.com/shore-awards/pertamina-ship-management-excellence-award-2026/",
-    "type": "company_website",
-    "accessed": "2026-12-15"
-   }
-  ],
-  "confidence": "high",
-  "as_of": "2026-12-15",
-  "id": "widyavimala-accala-ab01b316",
-  "role_family": "HSEQ / DPA",
-  "experience_band": null,
-  "target_company": true,
-  "based_in_india": false,
-  "previous_companies": [],
   "companies_in_bio": []
  },
  {
